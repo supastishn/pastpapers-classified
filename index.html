@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PapaCambridge CAIE Paper Opener</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>CAIE Paper Opener</h1>
+      <p class="subtitle">
+        Enter a Cambridge paper code like <code>0610/61/M/J/23 Q2(b)</code> to jump straight to PapaCambridge.
+      </p>
+    </header>
+    <section class="card">
+      <form id="paperForm" class="paper-form" novalidate>
+        <label for="paperInput" class="input-label">Paper Reference (question optional)</label>
+        <div class="input-row">
+          <input
+            id="paperInput"
+            name="paperInput"
+            type="text"
+            placeholder="0610/61/M/J/23 Q2(b)"
+            autocomplete="off"
+            spellcheck="false"
+            autofocus
+            required
+          />
+          <button type="submit" class="primary-btn">Open Paper</button>
+        </div>
+        <div class="options-row">
+          <fieldset class="doc-type-group">
+            <legend class="sr-only">Document Type</legend>
+            <label class="pill-option">
+              <input type="radio" name="docType" value="qp" checked />
+              <span>Question Paper (QP)</span>
+            </label>
+            <label class="pill-option">
+              <input type="radio" name="docType" value="ms" />
+              <span>Mark Scheme (MS)</span>
+            </label>
+            <label class="pill-option">
+              <input type="radio" name="docType" value="in" />
+              <span>Insert (IN)</span>
+            </label>
+            <label class="pill-option">
+              <input type="radio" name="docType" value="er" />
+              <span>Examiner Report (ER)</span>
+            </label>
+          </fieldset>
+          <label class="checkbox-option">
+            <input id="prefixQCheckbox" type="checkbox" />
+            <span>Search with <code>Q</code> prefix (e.g. <code>Q2</code> instead of <code>2</code>)</span>
+          </label>
+        </div>
+        <div class="examples-row">
+          <span class="examples-label">Examples:</span>
+          <button type="button" class="example-chip" data-example="0610/61/M/J/23 Q2(b)">0610/61/M/J/23 Q2(b)</button>
+          <button type="button" class="example-chip" data-example="0417/12/O/N/21 Q5(a)(i)">0417/12/O/N/21 Q5(a)(i)</button>
+          <button type="button" class="example-chip" data-example="0620/42/F/M/24">0620/42/F/M/24</button>
+          <button type="button" class="example-chip" data-example="0580/22/M/J/25 Q14(c)">0580/22/M/J/25 Q14(c)</button>
+        </div>
+      </form>
+      <div id="statusBanner" class="status-banner hidden" role="status" aria-live="polite"></div>
+    </section>
+    <section id="previewCard" class="card preview-card hidden">
+      <div class="preview-header">
+        <h2>Resolved Paper</h2>
+        <span id="filenameBadge" class="filename-badge"></span>
+      </div>
+      <dl class="details-grid">
+        <div class="detail-item">
+          <dt>Subject</dt>
+          <dd id="detailSubject">-</dd>
+        </div>
+        <div class="detail-item">
+          <dt>Paper</dt>
+          <dd id="detailPaper">-</dd>
+        </div>
+        <div class="detail-item">
+          <dt>Session</dt>
+          <dd id="detailSession">-</dd>
+        </div>
+        <div class="detail-item">
+          <dt>Year</dt>
+          <dd id="detailYear">-</dd>
+        </div>
+        <div class="detail-item">
+          <dt>Document</dt>
+          <dd id="detailDocType">-</dd>
+        </div>
+        <div class="detail-item">
+          <dt>In-Paper Search</dt>
+          <dd id="detailSearch">None</dd>
+        </div>
+      </dl>
+      <div class="url-box">
+        <span class="url-label">Target PapaCambridge URL</span>
+        <a id="directPdfLink" class="resolved-url" href="#" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+      <div class="action-buttons">
+        <a id="openPdfBtn" class="secondary-btn" href="#" target="_blank" rel="noopener noreferrer">Open PDF</a>
+        <a id="openMsBtn" class="secondary-btn" href="#" target="_blank" rel="noopener noreferrer">Open Mark Scheme</a>
+        <a id="downloadLinkBtn" class="secondary-btn" href="#" target="_blank" rel="noopener noreferrer">PapaCambridge Download</a>
+        <button id="copySearchBtn" type="button" class="secondary-btn hidden">Copy Search Term</button>
+      </div>
+      <p id="searchHint" class="search-hint hidden">
+        Uses the PDF <code>#search=</code> fragment so compatible viewers (Firefox PDF.js, Edge/Adobe) open the search for <strong id="searchHintTerm"></strong> automatically. If your browser ignores <code>#search=</code>, press <kbd>Ctrl</kbd>+<kbd>F</kbd> (or <kbd>Cmd</kbd>+<kbd>F</kbd>) in the PDF tab and search for <strong id="searchHintTermFallback"></strong>.
+      </p>
+    </section>
+    <section id="historyCard" class="card history-card hidden">
+      <div class="preview-header">
+        <h2>Recent Lookups</h2>
+        <button id="clearHistoryBtn" type="button" class="text-btn">Clear</button>
+      </div>
+      <ul id="historyList" class="history-list"></ul>
+    </section>
+  </main>
+</body>
+</html>
