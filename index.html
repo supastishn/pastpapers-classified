@@ -111,6 +111,100 @@
         Uses the PDF <code>#search=</code> fragment so compatible viewers (Firefox PDF.js, Edge/Adobe) open the search for <strong id="searchHintTerm"></strong> automatically. If your browser ignores <code>#search=</code>, press <kbd>Ctrl</kbd>+<kbd>F</kbd> (or <kbd>Cmd</kbd>+<kbd>F</kbd>) in the PDF tab and search for <strong id="searchHintTermFallback"></strong>.
       </p>
     </section>
+    <section id="classifiedCard" class="card classified-card">
+      <div class="classified-header">
+        <div>
+          <h2>Classified Chapters</h2>
+          <p class="classified-subtitle">Scans web server <code>.txt</code> files in <code>papers_&lt;SUBJECT&gt;_text/paper&lt;X&gt;/[CLASSIFIED/]</code> (ignores <code>*ms*</code> &amp; <code>*qp*</code>)</p>
+        </div>
+        <div class="classified-actions">
+          <span id="classifiedStatusBadge" class="filename-badge">Scanning...</span>
+          <label class="secondary-btn folder-picker-btn">
+            <input id="localFolderInput" type="file" webkitdirectory directory multiple class="sr-only" />
+            <span>Load Local Folder</span>
+          </label>
+          <button id="refreshClassifiedBtn" type="button" class="secondary-btn">Rescan</button>
+        </div>
+      </div>
+      <div class="selector-section">
+        <span class="selector-label">Subject</span>
+        <div id="subjectRadioGroup" class="doc-type-group" role="radiogroup" aria-label="Classified Subject"></div>
+      </div>
+      <form id="directOpenForm" class="direct-open-form" novalidate>
+        <div class="direct-field">
+          <label for="directSubjectInput">Subject Name</label>
+          <input
+            id="directSubjectInput"
+            type="text"
+            list="subjectOptionsList"
+            value="BIO"
+            placeholder="BIO, PHYS, CHEM..."
+            autocomplete="off"
+            spellcheck="false"
+            required
+          />
+          <datalist id="subjectOptionsList">
+            <option value="BIO"></option>
+            <option value="PHYS"></option>
+            <option value="CHEM"></option>
+          </datalist>
+        </div>
+        <div class="direct-field">
+          <label for="directPaperSelect">Paper</label>
+          <select id="directPaperSelect">
+            <option value="1">Paper 1</option>
+            <option value="2">Paper 2</option>
+            <option value="3">Paper 3</option>
+            <option value="4">Paper 4</option>
+            <option value="5">Paper 5</option>
+            <option value="6" selected>Paper 6</option>
+          </select>
+        </div>
+        <div class="direct-field">
+          <label for="directChapterInput">Chapter</label>
+          <input
+            id="directChapterInput"
+            type="text"
+            value="1"
+            placeholder="e.g. 1 or chapter1"
+            autocomplete="off"
+            spellcheck="false"
+            required
+          />
+        </div>
+        <button type="submit" class="secondary-btn direct-open-btn">Open Chapter</button>
+      </form>
+      <div id="paperSelectorSection" class="selector-section hidden">
+        <span class="selector-label">Available Papers</span>
+        <div id="paperChips" class="chip-group"></div>
+      </div>
+      <div id="chapterSelectorSection" class="selector-section hidden">
+        <span class="selector-label">Available Chapters</span>
+        <div id="chapterChips" class="chip-group"></div>
+      </div>
+      <div id="classifiedMessage" class="classified-message hidden" role="status" aria-live="polite"></div>
+      <div id="chapterQuestionsPanel" class="questions-panel hidden">
+        <div class="questions-panel-header">
+          <div class="questions-panel-title-wrap">
+            <h3 id="chapterQuestionsTitle">Chapter Questions</h3>
+            <span id="chapterQuestionsCount" class="filename-badge">0</span>
+            <span id="chapterClickedCount" class="clicked-badge hidden">0 clicked</span>
+          </div>
+          <div class="questions-panel-controls">
+            <input
+              id="questionFilterInput"
+              type="search"
+              class="question-filter-input"
+              placeholder="Filter questions (e.g. 23, M/J, Q2)..."
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <button id="clearClickedBtn" type="button" class="text-btn">Clear Clicked</button>
+          </div>
+        </div>
+        <div id="chapterQuestionsList" class="questions-grid"></div>
+      </div>
+    </section>
     <section id="historyCard" class="card history-card hidden">
       <div class="preview-header">
         <h2>Recent Lookups</h2>

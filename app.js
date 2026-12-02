@@ -1,7 +1,17 @@
 const PAPACAMBRIDGE_UPLOAD_BASE = "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/";
 const PAPACAMBRIDGE_DOWNLOAD_BASE = "https://pastpapers.papacambridge.com/download_file.php?files=";
 const HISTORY_STORAGE_KEY = "caie_paper_opener_history_v1";
+const CLICKED_QUESTIONS_STORAGE_KEY = "caie_clicked_questions_v1";
 const MAX_HISTORY_ITEMS = 8;
+const DEFAULT_SUBJECTS = ["BIO", "PHYS", "CHEM"];
+const SUBJECT_DISPLAY_LABELS = {
+  BIO: "BIO (0610)",
+  PHYS: "PHYS (4PH1)",
+  CHEM: "CHEM (0620)",
+};
+const PROBE_PAPER_NAMES = ["paper1", "paper2", "paper3", "paper4", "paper5", "paper6"];
+const MAX_CHAPTER_PROBE = 40;
+const PROBE_BATCH_SIZE = 5;
 const SESSION_DETAILS = {
   m: { code: "m", label: "Feb / Mar (F/M)" },
   s: { code: "s", label: "May / June (M/J)" },
@@ -36,6 +46,57 @@ const searchHintTermFallback = document.getElementById("searchHintTermFallback")
 const historyCard = document.getElementById("historyCard");
 const historyList = document.getElementById("historyList");
 const clearHistoryBtn = document.getElementById("clearHistoryBtn");
+const classifiedStatusBadge = document.getElementById("classifiedStatusBadge");
+const localFolderInput = document.getElementById("localFolderInput");
+const refreshClassifiedBtn = document.getElementById("refreshClassifiedBtn");
+const subjectRadioGroup = document.getElementById("subjectRadioGroup");
+const directOpenForm = document.getElementById("directOpenForm");
+const directSubjectInput = document.getElementById("directSubjectInput");
+const subjectOptionsList = document.getElementById("subjectOptionsList");
+const directPaperSelect = document.getElementById("directPaperSelect");
+const directChapterInput = document.getElementById("directChapterInput");
+const paperSelectorSection = document.getElementById("paperSelectorSection");
+const paperChips = document.getElementById("paperChips");
+const chapterSelectorSection = document.getElementById("chapterSelectorSection");
+const chapterChips = document.getElementById("chapterChips");
+const classifiedMessage = document.getElementById("classifiedMessage");
+const chapterQuestionsPanel = document.getElementById("chapterQuestionsPanel");
+const chapterQuestionsTitle = document.getElementById("chapterQuestionsTitle");
+const chapterQuestionsCount = document.getElementById("chapterQuestionsCount");
+const chapterClickedCount = document.getElementById("chapterClickedCount");
+const questionFilterInput = document.getElementById("questionFilterInput");
+const clearClickedBtn = document.getElementById("clearClickedBtn");
+const chapterQuestionsList = document.getElementById("chapterQuestionsList");
+function loadClickedQuestions() {
+  try {
+    const raw = localStorage.getItem(CLICKED_QUESTIONS_STORAGE_KEY);
+    if (!raw) {
+      return new Set();
+    }
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? new Set(parsed) : new Set();
+  } catch {
+    return new Set();
+  }
+}
+function saveClickedQuestions(clickedSet) {
+  try {
+    localStorage.setItem(CLICKED_QUESTIONS_STORAGE_KEY, JSON.stringify(Array.from(clickedSet)));
+  } catch {
+    return;
+  }
+}
+const classifiedState = {
+  subjects: [...DEFAULT_SUBJECTS],
+  selectedSubject: "BIO",
+  selectedPaper: null,
+  selectedChapterId: null,
+  usingLocalFiles: false,
+  subjectCache: new Map(),
+  chapterTextCache: new Map(),
+  activeLines: [],
+  clickedQuestions: loadClickedQuestions(),
+};
 function mapSessionToken(rawSession) {
   const normalized = rawSession.toLowerCase().replace(/[^a-z]/g, "");
   if (normalized === "mj" || normalized === "s" || normalized === "may" || normalized === "jun" || normalized === "june" || normalized === "mayjune") {
@@ -67,7 +128,7 @@ function parseQuestionNumber(rawQuestionSection) {
   if (!cleaned) {
     return null;
   }
-  const match = cleaned.match(/^(?:question\s*|q\s*)?(\d{1,3})(?:\s*(?:\([a-z0-9]+\)|[a-z]+|\.[a-z0-9]+))*$/i);
+  const match = cleaned.match(/^(?:question\s*|q\s*)?(\d{1,3})(?:(?:\s*[-–]\s*)?(?:\([a-z0-9]+\)|\.[a-z0-9]+)|[a-z]{1,4})*$/i);
   if (!match) {
     return { error: `Could not parse question part "${cleaned}". Use formats like Q2(b), Q2, or 2.` };
   }
@@ -295,6 +356,7 @@ function openCurrentPaper() {
   const openedWindow = window.open(urls.viewerPdfUrl, "_blank", "noopener");
   if (!openedWindow) {
     showStatus("Your browser blocked the new tab popup.", "warning", urls.viewerPdfUrl);
+    statusBanner.scrollIntoView({ behavior: "smooth", block: "nearest" });
     return;
   }
   const searchNote = urls.searchTerm ? ` with search "${urls.searchTerm}"` : "";
@@ -348,3 +410,757 @@ clearHistoryBtn.addEventListener("click", () => {
   renderHistory();
 });
 renderHistory();
+function naturalCompare(a, b) {
+  return a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" });
+}
+function isIgnoredTxtFilename(filename) {
+  return /ms|qp/i.test(filename);
+}
+function formatPaperLabel(paperName) {
+  const match = paperName.match(/^paper[-_ ]*(\d+)$/i);
+  if (match) {
+    return `Paper ${match[1]}`;
+  }
+  return paperName;
+}
+function formatChapterLabel(filename) {
+  const stem = filename.replace(/\.txt$/i, "");
+  const match = stem.match(/^chapter[-_ ]*(\d+)$/i);
+  if (match) {
+    return `Chapter ${match[1]}`;
+  }
+  return stem;
+}
+function extractPaperNumber(paperName) {
+  const match = paperName.match(/^paper[-_ ]*(\d+)$/i);
+  return match ? match[1] : null;
+}
+function normalizeDirectPaperName(rawPaper) {
+  const cleaned = rawPaper.trim();
+  if (/^\d+$/.test(cleaned)) {
+    return `paper${cleaned}`;
+  }
+  return cleaned;
+}
+function normalizeDirectChapterFilename(rawChapter) {
+  const cleaned = rawChapter.trim();
+  if (/^\d+$/.test(cleaned)) {
+    return `chapter${cleaned}.txt`;
+  }
+  if (/\.txt$/i.test(cleaned)) {
+    return cleaned;
+  }
+  return `${cleaned}.txt`;
+}
+function setClassifiedMessage(text, kind) {
+  if (!text) {
+    classifiedMessage.textContent = "";
+    classifiedMessage.className = "classified-message hidden";
+    return;
+  }
+  classifiedMessage.textContent = text;
+  classifiedMessage.className = `classified-message${kind ? ` ${kind}` : ""}`;
+}
+function renderSubjectChoices() {
+  subjectRadioGroup.textContent = "";
+  subjectOptionsList.textContent = "";
+  for (const subject of classifiedState.subjects) {
+    const label = document.createElement("label");
+    label.className = "pill-option";
+    const input = document.createElement("input");
+    input.type = "radio";
+    input.name = "classifiedSubject";
+    input.value = subject;
+    input.checked = subject === classifiedState.selectedSubject;
+    const span = document.createElement("span");
+    span.textContent = SUBJECT_DISPLAY_LABELS[subject] || subject;
+    label.appendChild(input);
+    label.appendChild(span);
+    subjectRadioGroup.appendChild(label);
+    const option = document.createElement("option");
+    option.value = subject;
+    subjectOptionsList.appendChild(option);
+  }
+}
+function parseDirectoryListingHtml(htmlText, dirHref) {
+  if (!htmlText || /id=["']paperForm["']/i.test(htmlText)) {
+    return null;
+  }
+  const doc = new DOMParser().parseFromString(htmlText, "text/html");
+  const baseUrl = new URL(dirHref, window.location.href);
+  const anchors = Array.from(doc.querySelectorAll("a[href]"));
+  const subdirs = new Set();
+  const txtFiles = [];
+  const seenFiles = new Set();
+  for (const anchor of anchors) {
+    const rawHref = anchor.getAttribute("href");
+    if (!rawHref || rawHref.startsWith("?") || rawHref.startsWith("#") || rawHref.startsWith("../")) {
+      continue;
+    }
+    let resolved;
+    try {
+      resolved = new URL(rawHref, baseUrl);
+    } catch {
+      continue;
+    }
+    if (resolved.origin !== baseUrl.origin || !resolved.href.startsWith(baseUrl.href)) {
+      continue;
+    }
+    const relative = resolved.pathname.slice(baseUrl.pathname.length);
+    if (!relative) {
+      continue;
+    }
+    const cleanRelative = decodeURIComponent(relative).replace(/^\/+/, "");
+    if (!cleanRelative || cleanRelative.startsWith("..")) {
+      continue;
+    }
+    if (cleanRelative.endsWith("/")) {
+      const folderName = cleanRelative.slice(0, -1);
+      if (folderName && !folderName.includes("/")) {
+        subdirs.add(folderName);
+      }
+    } else if (!cleanRelative.includes("/") && /\.txt$/i.test(cleanRelative)) {
+      if (!isIgnoredTxtFilename(cleanRelative) && !seenFiles.has(cleanRelative.toLowerCase())) {
+        seenFiles.add(cleanRelative.toLowerCase());
+        txtFiles.push({
+          name: cleanRelative,
+          url: resolved.href,
+        });
+      }
+    }
+  }
+  return {
+    subdirs: Array.from(subdirs),
+    txtFiles,
+  };
+}
+async function fetchDirectoryListing(dirPath) {
+  const dirUrl = new URL(dirPath, window.location.href).href;
+  const response = await fetch(dirUrl, { cache: "no-store" });
+  if (!response.ok) {
+    return null;
+  }
+  const contentType = (response.headers.get("content-type") || "").toLowerCase();
+  if (contentType && !contentType.includes("text/html")) {
+    return null;
+  }
+  const text = await response.text();
+  return parseDirectoryListingHtml(text, dirUrl);
+}
+function looksLikeHtmlDocument(text) {
+  const trimmed = text.trimStart().toLowerCase();
+  return trimmed.startsWith("<!doctype") || trimmed.startsWith("<html") || trimmed.startsWith("<head");
+}
+async function probeTxtFile(filePath) {
+  const filename = filePath.split("/").pop();
+  if (isIgnoredTxtFilename(filename)) {
+    return null;
+  }
+  const fileUrl = new URL(filePath, window.location.href).href;
+  try {
+    const response = await fetch(fileUrl, { cache: "no-store" });
+    if (!response.ok) {
+      return null;
+    }
+    const contentType = (response.headers.get("content-type") || "").toLowerCase();
+    if (contentType.includes("text/html")) {
+      return null;
+    }
+    const text = await response.text();
+    if (looksLikeHtmlDocument(text)) {
+      return null;
+    }
+    return {
+      name: filename,
+      url: fileUrl,
+      preloadedText: text,
+    };
+  } catch (error) {
+    if (error instanceof TypeError) {
+      throw error;
+    }
+    return null;
+  }
+}
+async function probeChaptersInFolder(folderPath) {
+  const found = [];
+  const initialBatch = [];
+  for (let chapterNum = 1; chapterNum <= PROBE_BATCH_SIZE; chapterNum += 1) {
+    initialBatch.push(probeTxtFile(`${folderPath}chapter${chapterNum}.txt`));
+  }
+  const initialResults = await Promise.all(initialBatch);
+  for (const item of initialResults) {
+    if (item) {
+      found.push(item);
+    }
+  }
+  if (found.length === 0) {
+    return found;
+  }
+  for (let start = PROBE_BATCH_SIZE + 1; start <= MAX_CHAPTER_PROBE; start += PROBE_BATCH_SIZE) {
+    const batch = [];
+    for (let chapterNum = start; chapterNum < start + PROBE_BATCH_SIZE && chapterNum <= MAX_CHAPTER_PROBE; chapterNum += 1) {
+      batch.push(probeTxtFile(`${folderPath}chapter${chapterNum}.txt`));
+    }
+    const results = await Promise.all(batch);
+    let batchHits = 0;
+    for (const item of results) {
+      if (item) {
+        found.push(item);
+        batchHits += 1;
+      }
+    }
+    if (batchHits === 0) {
+      break;
+    }
+  }
+  return found;
+}
+async function scanRootForSubjects() {
+  if (window.location.protocol === "file:" || classifiedState.usingLocalFiles) {
+    return;
+  }
+  try {
+    const rootListing = await fetchDirectoryListing("./");
+    if (!rootListing) {
+      return;
+    }
+    const mergedSubjects = [...DEFAULT_SUBJECTS];
+    for (const subdir of rootListing.subdirs) {
+      const match = subdir.match(/^papers_([a-z0-9]+)_text$/i);
+      if (match) {
+        const subjectCode = match[1].toUpperCase();
+        if (!mergedSubjects.includes(subjectCode)) {
+          mergedSubjects.push(subjectCode);
+        }
+      }
+    }
+    classifiedState.subjects = mergedSubjects;
+    renderSubjectChoices();
+  } catch {
+    return;
+  }
+}
+async function discoverChaptersForPaper(subject, paperName) {
+  const candidateDirs = [
+    `papers_${subject}_text/${paperName}/CLASSIFIED/`,
+    `papers_${subject}_text/${paperName}/`,
+  ];
+  const chapterMap = new Map();
+  for (const dirPath of candidateDirs) {
+    let listing = null;
+    try {
+      listing = await fetchDirectoryListing(dirPath);
+    } catch (error) {
+      if (error instanceof TypeError) {
+        throw error;
+      }
+    }
+    if (listing && listing.txtFiles.length > 0) {
+      for (const fileInfo of listing.txtFiles) {
+        if (isIgnoredTxtFilename(fileInfo.name)) {
+          continue;
+        }
+        const key = `${dirPath}${fileInfo.name}`;
+        if (!chapterMap.has(key)) {
+          chapterMap.set(key, {
+            id: key,
+            name: fileInfo.name,
+            label: formatChapterLabel(fileInfo.name),
+            url: fileInfo.url,
+          });
+        }
+      }
+    } else {
+      const probed = await probeChaptersInFolder(dirPath);
+      for (const fileInfo of probed) {
+        const key = `${dirPath}${fileInfo.name}`;
+        if (!chapterMap.has(key)) {
+          chapterMap.set(key, {
+            id: key,
+            name: fileInfo.name,
+            label: formatChapterLabel(fileInfo.name),
+            url: fileInfo.url,
+          });
+          classifiedState.chapterTextCache.set(key, fileInfo.preloadedText);
+        }
+      }
+    }
+  }
+  return Array.from(chapterMap.values()).sort((a, b) => naturalCompare(a.name, b.name));
+}
+async function discoverSubjectPapers(subject) {
+  if (classifiedState.subjectCache.has(subject)) {
+    return classifiedState.subjectCache.get(subject);
+  }
+  if (window.location.protocol === "file:" && !classifiedState.usingLocalFiles) {
+    return { status: "file_protocol", papers: [] };
+  }
+  const subjectRoot = `papers_${subject}_text/`;
+  let rootListing = null;
+  try {
+    rootListing = await fetchDirectoryListing(subjectRoot);
+  } catch (error) {
+    if (error instanceof TypeError) {
+      return { status: "network_blocked", papers: [] };
+    }
+  }
+  let candidatePapers = [];
+  if (rootListing) {
+    candidatePapers = rootListing.subdirs
+      .filter((dirName) => /^paper[a-z0-9_-]*$/i.test(dirName))
+      .sort(naturalCompare);
+    if (candidatePapers.length === 0) {
+      const emptyResult = { status: "empty", papers: [] };
+      classifiedState.subjectCache.set(subject, emptyResult);
+      return emptyResult;
+    }
+  } else {
+    candidatePapers = PROBE_PAPER_NAMES;
+  }
+  let papers = [];
+  try {
+    const discovered = await Promise.all(
+      candidatePapers.map(async (paperName) => {
+        const chapters = await discoverChaptersForPaper(subject, paperName);
+        if (chapters.length === 0) {
+          return null;
+        }
+        return {
+          name: paperName,
+          label: formatPaperLabel(paperName),
+          chapters,
+        };
+      })
+    );
+    papers = discovered.filter(Boolean).sort((a, b) => naturalCompare(a.name, b.name));
+  } catch (error) {
+    if (error instanceof TypeError) {
+      return { status: "network_blocked", papers: [] };
+    }
+    return { status: "error", papers: [] };
+  }
+  const result = {
+    status: papers.length > 0 ? "ready" : "empty",
+    papers,
+  };
+  classifiedState.subjectCache.set(subject, result);
+  return result;
+}
+function getSelectedPaperObject(subjectData) {
+  if (!subjectData || !subjectData.papers.length) {
+    return null;
+  }
+  return subjectData.papers.find((paper) => paper.name === classifiedState.selectedPaper) || subjectData.papers[0];
+}
+function getSelectedChapterObject(paperObj) {
+  if (!paperObj || !paperObj.chapters.length) {
+    return null;
+  }
+  return paperObj.chapters.find((chapter) => chapter.id === classifiedState.selectedChapterId) || null;
+}
+function updateClickedCountBadge() {
+  const clickedInChapter = classifiedState.activeLines.filter((line) => classifiedState.clickedQuestions.has(line)).length;
+  if (clickedInChapter > 0) {
+    chapterClickedCount.textContent = `${clickedInChapter} clicked`;
+    chapterClickedCount.classList.remove("hidden");
+  } else {
+    chapterClickedCount.classList.add("hidden");
+  }
+}
+function renderChapterQuestions() {
+  const query = questionFilterInput.value.trim().toLowerCase();
+  const filteredLines = query
+    ? classifiedState.activeLines.filter((line) => line.toLowerCase().includes(query))
+    : classifiedState.activeLines;
+  chapterQuestionsList.textContent = "";
+  chapterQuestionsCount.textContent = query
+    ? `${filteredLines.length} / ${classifiedState.activeLines.length}`
+    : `${classifiedState.activeLines.length}`;
+  updateClickedCountBadge();
+  if (classifiedState.activeLines.length === 0) {
+    const note = document.createElement("div");
+    note.className = "question-item-note";
+    note.textContent = "This chapter file does not contain any entries yet.";
+    chapterQuestionsList.appendChild(note);
+    return;
+  }
+  if (filteredLines.length === 0) {
+    const note = document.createElement("div");
+    note.className = "question-item-note";
+    note.textContent = `No questions match "${questionFilterInput.value.trim()}".`;
+    chapterQuestionsList.appendChild(note);
+    return;
+  }
+  for (const line of filteredLines) {
+    const isClicked = classifiedState.clickedQuestions.has(line);
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `question-item-btn${isClicked ? " clicked" : ""}`;
+    const textSpan = document.createElement("span");
+    textSpan.className = "question-item-text";
+    textSpan.textContent = line;
+    const checkSpan = document.createElement("span");
+    checkSpan.className = "question-item-check";
+    checkSpan.setAttribute("aria-hidden", "true");
+    checkSpan.textContent = "✓";
+    btn.appendChild(textSpan);
+    btn.appendChild(checkSpan);
+    btn.addEventListener("click", () => {
+      classifiedState.clickedQuestions.add(line);
+      saveClickedQuestions(classifiedState.clickedQuestions);
+      btn.classList.add("clicked");
+      updateClickedCountBadge();
+      paperInput.value = line;
+      updatePreviewFromInput();
+      openCurrentPaper();
+    });
+    chapterQuestionsList.appendChild(btn);
+  }
+}
+async function selectChapter(chapterObj, paperObj) {
+  classifiedState.selectedChapterId = chapterObj.id;
+  renderClassifiedChaptersList(paperObj);
+  chapterQuestionsTitle.textContent = `${classifiedState.selectedSubject} • ${paperObj.label} • ${chapterObj.label}`;
+  chapterQuestionsCount.textContent = "Loading...";
+  chapterClickedCount.classList.add("hidden");
+  chapterQuestionsList.textContent = "";
+  chapterQuestionsPanel.classList.remove("hidden");
+  const chapterNumMatch = chapterObj.name.match(/^chapter[-_ ]*(\d+)\.txt$/i);
+  if (chapterNumMatch) {
+    directChapterInput.value = chapterNumMatch[1];
+  }
+  try {
+    let rawText;
+    if (classifiedState.chapterTextCache.has(chapterObj.id)) {
+      rawText = classifiedState.chapterTextCache.get(chapterObj.id);
+    } else if (chapterObj.localFile) {
+      rawText = await chapterObj.localFile.text();
+      classifiedState.chapterTextCache.set(chapterObj.id, rawText);
+    } else {
+      const response = await fetch(chapterObj.url, { cache: "no-store" });
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
+      }
+      rawText = await response.text();
+      if (looksLikeHtmlDocument(rawText)) {
+        throw new Error("Unexpected HTML response");
+      }
+      classifiedState.chapterTextCache.set(chapterObj.id, rawText);
+    }
+    classifiedState.activeLines = rawText
+      .split(/\r?\n/)
+      .map((line) => line.trim())
+      .filter(Boolean);
+    renderChapterQuestions();
+  } catch {
+    classifiedState.activeLines = [];
+    chapterQuestionsCount.textContent = "Unavailable";
+    const note = document.createElement("div");
+    note.className = "question-item-note";
+    note.textContent = `Could not load ${chapterObj.name}. Verify the file exists and is readable.`;
+    chapterQuestionsList.appendChild(note);
+  }
+}
+function renderClassifiedChaptersList(paperObj) {
+  chapterChips.textContent = "";
+  if (!paperObj || paperObj.chapters.length === 0) {
+    chapterSelectorSection.classList.add("hidden");
+    return;
+  }
+  chapterSelectorSection.classList.remove("hidden");
+  for (const chapter of paperObj.chapters) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `selector-chip${chapter.id === classifiedState.selectedChapterId ? " active" : ""}`;
+    btn.textContent = chapter.label;
+    btn.title = chapter.name;
+    btn.addEventListener("click", () => {
+      selectChapter(chapter, paperObj);
+    });
+    chapterChips.appendChild(btn);
+  }
+}
+function renderClassifiedPapers(subjectData) {
+  paperChips.textContent = "";
+  chapterChips.textContent = "";
+  chapterQuestionsPanel.classList.add("hidden");
+  if (subjectData.status === "file_protocol" || subjectData.status === "network_blocked") {
+    classifiedStatusBadge.textContent = "Local Folder Needed";
+    paperSelectorSection.classList.add("hidden");
+    chapterSelectorSection.classList.add("hidden");
+    setClassifiedMessage(
+      "Direct file:// viewing blocks automatic scanning. Run a local web server (e.g. python -m http.server), host on GitHub Pages, or click \"Load Local Folder\" above.",
+      "warning"
+    );
+    return;
+  }
+  if (subjectData.status === "error") {
+    classifiedStatusBadge.textContent = "Unavailable";
+    paperSelectorSection.classList.add("hidden");
+    chapterSelectorSection.classList.add("hidden");
+    setClassifiedMessage(
+      `Could not scan classified files for ${classifiedState.selectedSubject}. Try using the Subject / Paper / Chapter opener above or click Rescan.`,
+      "error"
+    );
+    return;
+  }
+  if (!subjectData.papers.length) {
+    classifiedStatusBadge.textContent = "Unavailable";
+    paperSelectorSection.classList.add("hidden");
+    chapterSelectorSection.classList.add("hidden");
+    setClassifiedMessage(
+      `No classified papers found for ${classifiedState.selectedSubject}. You can still enter a Subject, Paper (1-6), and Chapter above to open a specific file directly.`,
+      ""
+    );
+    return;
+  }
+  setClassifiedMessage("", "");
+  paperSelectorSection.classList.remove("hidden");
+  const activePaper = getSelectedPaperObject(subjectData);
+  classifiedState.selectedPaper = activePaper.name;
+  const paperNum = extractPaperNumber(activePaper.name);
+  if (paperNum && Array.from(directPaperSelect.options).some((opt) => opt.value === paperNum)) {
+    directPaperSelect.value = paperNum;
+  }
+  const totalChapters = subjectData.papers.reduce((sum, paper) => sum + paper.chapters.length, 0);
+  classifiedStatusBadge.textContent = `${totalChapters} chapter${totalChapters === 1 ? "" : "s"}`;
+  for (const paper of subjectData.papers) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `selector-chip${paper.name === activePaper.name ? " active" : ""}`;
+    btn.textContent = `${paper.label} (${paper.chapters.length})`;
+    btn.addEventListener("click", () => {
+      classifiedState.selectedPaper = paper.name;
+      classifiedState.selectedChapterId = null;
+      renderClassifiedPapers(subjectData);
+    });
+    paperChips.appendChild(btn);
+  }
+  renderClassifiedChaptersList(activePaper);
+  const selectedChapter = getSelectedChapterObject(activePaper) || activePaper.chapters[0];
+  if (selectedChapter) {
+    selectChapter(selectedChapter, activePaper);
+  }
+}
+async function loadClassifiedSubject(subject) {
+  classifiedState.selectedSubject = subject;
+  classifiedState.selectedPaper = null;
+  classifiedState.selectedChapterId = null;
+  directSubjectInput.value = subject;
+  classifiedStatusBadge.textContent = "Scanning...";
+  paperSelectorSection.classList.add("hidden");
+  chapterSelectorSection.classList.add("hidden");
+  chapterQuestionsPanel.classList.add("hidden");
+  setClassifiedMessage(`Scanning ${subject} classified files...`, "");
+  const subjectData = await discoverSubjectPapers(subject);
+  if (classifiedState.selectedSubject !== subject) {
+    return;
+  }
+  renderClassifiedPapers(subjectData);
+}
+async function openChapterDirectly() {
+  const rawSubject = directSubjectInput.value.trim();
+  const rawPaper = directPaperSelect.value;
+  const rawChapter = directChapterInput.value.trim();
+  if (!rawSubject || !rawChapter) {
+    setClassifiedMessage("Please enter a subject name and a chapter number or filename.", "warning");
+    return;
+  }
+  const subjectUpper = rawSubject.toUpperCase();
+  const subjectVariants = subjectUpper === rawSubject ? [rawSubject] : [subjectUpper, rawSubject];
+  const paperName = normalizeDirectPaperName(rawPaper);
+  const chapterFilename = normalizeDirectChapterFilename(rawChapter);
+  if (isIgnoredTxtFilename(chapterFilename)) {
+    setClassifiedMessage(`"${chapterFilename}" was ignored because *ms* and *qp* files are excluded.`, "warning");
+    return;
+  }
+  if (classifiedState.usingLocalFiles) {
+    for (const subjectKey of subjectVariants) {
+      const subjectData = classifiedState.subjectCache.get(subjectKey);
+      if (subjectData) {
+        const paperObj = subjectData.papers.find((p) => p.name.toLowerCase() === paperName.toLowerCase());
+        const chapterObj = paperObj && paperObj.chapters.find((c) => c.name.toLowerCase() === chapterFilename.toLowerCase());
+        if (chapterObj) {
+          classifiedState.selectedSubject = subjectKey;
+          classifiedState.selectedPaper = paperObj.name;
+          classifiedState.selectedChapterId = chapterObj.id;
+          renderSubjectChoices();
+          renderClassifiedPapers(subjectData);
+          return;
+        }
+      }
+    }
+    setClassifiedMessage(`Could not find ${chapterFilename} in local files for ${subjectUpper} ${formatPaperLabel(paperName)}.`, "error");
+    return;
+  }
+  if (window.location.protocol === "file:") {
+    setClassifiedMessage("Direct file:// viewing blocks file loading. Use a local web server, GitHub Pages, or click \"Load Local Folder\" above.", "warning");
+    return;
+  }
+  classifiedStatusBadge.textContent = "Opening...";
+  setClassifiedMessage(`Opening ${subjectUpper} ${formatPaperLabel(paperName)} ${chapterFilename}...`, "");
+  let foundEntry = null;
+  let matchedSubject = subjectUpper;
+  for (const subjectCandidate of subjectVariants) {
+    const candidatePaths = [
+      `papers_${subjectCandidate}_text/${paperName}/CLASSIFIED/${chapterFilename}`,
+      `papers_${subjectCandidate}_text/${paperName}/${chapterFilename}`,
+    ];
+    for (const path of candidatePaths) {
+      try {
+        const probed = await probeTxtFile(path);
+        if (probed) {
+          foundEntry = {
+            id: path,
+            name: probed.name,
+            label: formatChapterLabel(probed.name),
+            url: probed.url,
+            preloadedText: probed.preloadedText,
+          };
+          matchedSubject = subjectCandidate;
+          break;
+        }
+      } catch {
+        setClassifiedMessage("Network/CORS error prevented loading the file. Ensure you are running on a web server or click \"Load Local Folder\".", "error");
+        classifiedStatusBadge.textContent = "Unavailable";
+        return;
+      }
+    }
+    if (foundEntry) {
+      break;
+    }
+  }
+  if (!foundEntry) {
+    classifiedStatusBadge.textContent = "Unavailable";
+    setClassifiedMessage(
+      `Could not find "${chapterFilename}" at papers_${subjectUpper}_text/${paperName}/CLASSIFIED/${chapterFilename} or papers_${subjectUpper}_text/${paperName}/${chapterFilename}.`,
+      "error"
+    );
+    return;
+  }
+  if (!classifiedState.subjects.includes(matchedSubject)) {
+    classifiedState.subjects.push(matchedSubject);
+  }
+  classifiedState.selectedSubject = matchedSubject;
+  renderSubjectChoices();
+  directSubjectInput.value = matchedSubject;
+  classifiedState.chapterTextCache.set(foundEntry.id, foundEntry.preloadedText);
+  const existingData = classifiedState.subjectCache.get(matchedSubject) || { status: "ready", papers: [] };
+  existingData.status = "ready";
+  let paperObj = existingData.papers.find((p) => p.name.toLowerCase() === paperName.toLowerCase());
+  if (!paperObj) {
+    paperObj = {
+      name: paperName,
+      label: formatPaperLabel(paperName),
+      chapters: [],
+    };
+    existingData.papers.push(paperObj);
+    existingData.papers.sort((a, b) => naturalCompare(a.name, b.name));
+  }
+  if (!paperObj.chapters.some((c) => c.id === foundEntry.id)) {
+    paperObj.chapters.push({
+      id: foundEntry.id,
+      name: foundEntry.name,
+      label: foundEntry.label,
+      url: foundEntry.url,
+    });
+    paperObj.chapters.sort((a, b) => naturalCompare(a.name, b.name));
+  }
+  classifiedState.subjectCache.set(matchedSubject, existingData);
+  classifiedState.selectedPaper = paperObj.name;
+  classifiedState.selectedChapterId = foundEntry.id;
+  renderClassifiedPapers(existingData);
+}
+function loadFromLocalFileList(fileList) {
+  const files = Array.from(fileList || []);
+  const grouped = new Map();
+  for (const subject of classifiedState.subjects) {
+    grouped.set(subject, new Map());
+  }
+  for (const file of files) {
+    const relPath = (file.webkitRelativePath || file.name).replace(/\\/g, "/");
+    const match = relPath.match(/(?:^|\/)papers_([a-z0-9]+)_text\/(paper[^/]+)\/(?:classified\/)?([^/]+\.txt)$/i);
+    if (!match) {
+      continue;
+    }
+    const subject = match[1].toUpperCase();
+    const paperName = match[2];
+    const filename = match[3];
+    if (isIgnoredTxtFilename(filename)) {
+      continue;
+    }
+    if (!classifiedState.subjects.includes(subject)) {
+      classifiedState.subjects.push(subject);
+    }
+    if (!grouped.has(subject)) {
+      grouped.set(subject, new Map());
+    }
+    const papersMap = grouped.get(subject);
+    if (!papersMap.has(paperName)) {
+      papersMap.set(paperName, []);
+    }
+    papersMap.get(paperName).push({
+      id: relPath,
+      name: filename,
+      label: formatChapterLabel(filename),
+      localFile: file,
+    });
+  }
+  classifiedState.usingLocalFiles = true;
+  classifiedState.subjectCache.clear();
+  classifiedState.chapterTextCache.clear();
+  renderSubjectChoices();
+  for (const subject of classifiedState.subjects) {
+    const papersMap = grouped.get(subject) || new Map();
+    const papers = Array.from(papersMap.entries())
+      .map(([paperName, chapters]) => ({
+        name: paperName,
+        label: formatPaperLabel(paperName),
+        chapters: chapters.sort((a, b) => naturalCompare(a.name, b.name)),
+      }))
+      .sort((a, b) => naturalCompare(a.name, b.name));
+    classifiedState.subjectCache.set(subject, {
+      status: papers.length > 0 ? "ready" : "empty",
+      papers,
+    });
+  }
+  loadClassifiedSubject(classifiedState.selectedSubject);
+}
+subjectRadioGroup.addEventListener("change", (event) => {
+  const target = event.target;
+  if (target && target.name === "classifiedSubject" && target.checked) {
+    loadClassifiedSubject(target.value);
+  }
+});
+directOpenForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  openChapterDirectly();
+});
+refreshClassifiedBtn.addEventListener("click", async () => {
+  classifiedState.usingLocalFiles = false;
+  classifiedState.subjects = [...DEFAULT_SUBJECTS];
+  classifiedState.subjectCache.clear();
+  classifiedState.chapterTextCache.clear();
+  await scanRootForSubjects();
+  renderSubjectChoices();
+  loadClassifiedSubject(classifiedState.selectedSubject);
+});
+localFolderInput.addEventListener("change", (event) => {
+  if (event.target.files && event.target.files.length > 0) {
+    loadFromLocalFileList(event.target.files);
+  }
+});
+questionFilterInput.addEventListener("input", () => {
+  renderChapterQuestions();
+});
+clearClickedBtn.addEventListener("click", () => {
+  classifiedState.clickedQuestions.clear();
+  saveClickedQuestions(classifiedState.clickedQuestions);
+  renderChapterQuestions();
+});
+renderSubjectChoices();
+(async () => {
+  await scanRootForSubjects();
+  loadClassifiedSubject(classifiedState.selectedSubject);
+})();
