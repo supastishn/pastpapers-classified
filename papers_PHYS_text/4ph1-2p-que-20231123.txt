@@ -1,0 +1,1305 @@
+--- Page 1 ---
+Please check the examination details below before entering your candidate information
+Candidate surname
+
+Centre Number
+
+Other names
+
+Candidate Number
+
+Pearson Edexcel International GCSE (9–1)
+
+Wednesday 22 November 2023
+Morning (Time: 1 hour 15 minutes)
+
+Paper
+reference
+
+Physics
+
+4PH1/2P
+ 
+
+UNIT: 4PH1
+PAPER: 2P
+You must have:
+Ruler, calculator, Equation Booklet (enclosed)
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+• Use
+Fill
+in
+boxes at the top of this page with your name,
+• centrethe
+number and candidate number.
+all questions.
+• Answer
+the questions in the spaces provided
+• Answer
+– there may be more space than you need.
+• Show all the steps in any calculations and state the units.
+
+Information
+
+total mark for this paper is 70.
+• The
+marks for each question are shown in brackets
+• The
+– use this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+• Read
+your answers neatly and in good English.
+• Write
+Try
+to
+every question.
+• Checkanswer
+• your answers if you have time at the end.
+Turn over
+
+P73429A
+
+©2023 Pearson Education Ltd.
+Z:1/1/1/1/1/1/
+
+*P73429A0128*
+
+--- Page 2 ---
+energy transferred = current × voltage × time
+frequency =
+
+1
+time period
+
+E = I×V×t
+f=
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2×π×r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+You may find the following formulae useful.
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		
+v2 = u2 + (2 × a × s)
+pressure × volume = constant
+
+p1 × V1 = p2 × V2
+
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1
+T2
+
+force =
+
+change in momentum
+time taken
+
+change of wavelength velocity of a galaxy
+=
+wavelength
+speed of light
+
+F=
+
+( mv − mu )
+t
+
+λ − λ0 Δ λ v
+=
+=
+λ0
+λ0
+c
+
+change in thermal energy = mass × specific heat capacity × change in temperature
+		
+ΔQ = m × c × ΔT
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P73429A0228*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+FORMULAE
+
+--- Page 3 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+Turn over
+
+
+
+*P73429A0328*
+
+3
+
+--- Page 4 ---
+1 This question is about nuclear reactions.
+(a) Nuclear fusion and nuclear fission release energy from the nuclear stores
+of atoms.
+		 The table gives some statements about nuclear fusion and some statements
+about nuclear fission.
+		 Place ticks () in the table to show whether each statement applies to nuclear
+fusion or nuclear fission.
+
+Statement
+
+Nuclear fusion
+
+(3)
+
+Nuclear fission
+
+happens in the cores of stars
+happens when a nucleus absorbs a neutron
+causes a large nucleus to split
+produces radioactive daughter nuclei
+uses hydrogen to produce helium
+
+4
+
+*P73429A0428*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+Some questions must be answered with a cross in a box . If you change your mind about an
+answer, put a line through the box and then mark your new answer with a cross .
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+Answer ALL questions.
+
+--- Page 5 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) In nuclear fusion, two positively charged nuclei must overcome the effects of the
+repulsive electrostatic force between them.
+		 Explain the two conditions needed to overcome the effects of this repulsive force
+and achieve nuclear fusion.
+
+(4)
+
+1  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+2  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 1 = 7 marks)
+
+
+
+*P73429A0528*
+
+5
+
+Turn over
+
+--- Page 6 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+Diagram 1 shows the raised lower leg of a person.
+F
+
+0.25 m
+0.28 m
+
+pivot
+
+weight of
+lower leg
+
+0.55 m
+Diagram 1
+
+6
+
+*P73429A0628*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+2 This question is about moments.
+
+--- Page 7 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(a) (i) The moment of the weight of the lower leg about the pivot is 19 N m.
+			 A vertical force, F, is applied to the person’s foot to keep the lower leg raised.
+			 The lower leg does not move.
+			 Calculate the magnitude of force F, using the formula
+moment = force × perpendicular distance from pivot
+(2)
+
+force F =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+		
+
+(ii) Which distance is used to calculate the moment of the weight of the lower leg
+about the pivot?
+A 0.25 m
+
+(1)
+
+B 0.28 m
+C 0.30 m
+D 0.55 m
+
+
+
+*P73429A0728*
+
+7
+
+Turn over
+
+--- Page 8 ---
+force Y
+
+support A
+
+support B
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+force X
+
+weight of
+lower leg
+Diagram 2
+
+8
+
+*P73429A0828*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) Diagram 2 shows the person resting their lower leg on two supports.
+
+--- Page 9 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+		
+
+(i) The centre of gravity of the lower leg is 0.25 m away from support A and
+0.35 m away from support B.
+
+			 Explain whether force X or force Y is larger.
+			 Ignore the weight of the upper leg.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) A bag of ice is placed on the lower leg, vertically above the centre of gravity.
+
+			 This causes force X and force Y to increase.
+			 The bag is then moved towards the person’s foot.
+			 Describe how force X and force Y change as the bag is moved towards the
+person’s foot.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 2 = 9 marks)
+
+
+
+*P73429A0928*
+
+9
+
+Turn over
+
+--- Page 10 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+12V supply
++ –
+
+V
+
+A
+
+lid
+beaker
+
+insulating material
+
+water
+electrical heater
+
+10
+
+thermometer
+
+*P73429A01028*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+3 The diagram shows some apparatus that can be used to determine the specific
+heat capacity of water.
+
+--- Page 11 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(a) Describe how a student could use this apparatus to determine the specific
+heat capacity of water.
+		 Include details of any additional equipment needed in your answer.
+
+(6)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+*P73429A01128*
+
+11
+
+Turn over
+
+--- Page 12 ---
+54 000
+
+mass of water in kg
+
+0.56
+
+temperature change of water in °C
+
+22
+
+			 Use the student’s results to calculate the specific heat capacity of water.
+
+(3)
+
+specific heat capacity of water =  . . . . . . . . . . . . . . . . J / kg °C
+		
+
+(ii) Give two reasons why the energy from the heater is not all retained in the
+thermal store of the water.
+
+(2)
+
+1  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+2  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 3 = 11 marks)
+
+12
+
+*P73429A01228*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+energy transferred to the thermal
+store of the water in J
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) (i) The table shows the student’s results.
+
+--- Page 13 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+Turn over
+
+
+
+*P73429A01328*
+
+13
+
+--- Page 14 ---
+iron core
+
+16 W
+
+secondary coil
+
+output
+
+(a) The input power to the transformer is 16 W.
+		 The transformer is used for 2.5 hours.
+		 Calculate the energy transferred to the transformer during this time.
+
+(3)
+
+energy transferred =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . J
+
+14
+
+*P73429A01428*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+primary coil
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+4 The diagram shows a step-down transformer.
+
+--- Page 15 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) Explain how a transformer works.
+		 In your answer, include reasons for using
+•
+
+two coils
+
+•
+
+the iron core
+
+•
+
+an a.c. power supply
+
+(6)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(c) State how the primary coil of the transformer can be changed to increase the
+output voltage.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 4 = 10 marks)
+
+
+
+*P73429A01528*
+
+15
+
+Turn over
+
+--- Page 16 ---
+Calculate the initial temperature of the steam in kelvin (K).
+
+(1)
+
+initial temperature =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . K
+(b) The temperature-time graph shows how the temperature of the steam changes
+during the cooling process.
+		 The steam eventually becomes ice (water in a solid state).
+
+A
+B
+
+C
+
+Temperature
+
+D
+
+E
+
+Time
+		
+
+(i) The graph shows five stages, A, B, C, D and E, of the cooling process.
+
+			 State which stages of the cooling process show a change of state.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+16
+
+*P73429A01628*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(a) The steam is cooled from an initial temperature of 150 °C.
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+5 A sample of steam (water in a gas state) is cooled using a very cold freezer.
+
+--- Page 17 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+		
+
+(ii) Describe the differences in the arrangement of particles when the sample is in
+a gas state (steam) and a solid state (ice).
+
+			 You may draw a diagram to help your answer.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		 (iii) Explain whether or not the energy in the kinetic store of the particles changes
+when the sample is changing state.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 5 = 7 marks)
+
+
+
+*P73429A01728*
+
+17
+
+Turn over
+
+--- Page 18 ---
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The diagram shows an air track that can be used to investigate motion
+without friction.
+		 Air comes out through a series of small holes in the air track. The air lifts the glider
+slightly above the track.
+		 A small spacecraft engine floats at rest on a cushion of air.
+spacecraft engine
+
+glider
+air in
+		
+
+air holes
+
+(i) State the momentum of the spacecraft engine when it is at rest.
+
+(1)
+
+momentum =  . . . . . . . . . . . . . . . . kg m / s
+		
+
+(ii) The spacecraft engine ejects large numbers of xenon ions to the left.
+
+			 A mass of 2.6 × 10−8 kg of xenon ions leaves the engine with a mean speed
+of 26 km / s.
+			 Calculate the momentum of all the ejected xenon ions.
+
+(3)
+
+momentum =  . . . . . . . . . . . . . . . . kg m / s
+18
+
+*P73429A01828*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(a) State the principle of conservation of momentum.
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+6 This question is about momentum and forces.
+
+--- Page 19 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+		 (iii) State the magnitude and direction of the spacecraft engine’s momentum after
+these xenon ions leave the engine.
+
+(2)
+
+magnitude of momentum =  . . . . . . . . . . . . . . . . kg m / s
+direction of momentum =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		 (iv) The ions exert a force of 2.6 mN on the spacecraft engine.
+			 The spacecraft engine has a mass of 1.2 kg.
+			 Calculate the acceleration of the engine.
+			 Give your answer to 2 significant figures.
+
+(4)
+
+acceleration =  . . . . . . . . . . . . . . . . . . . . . . m / s2
+
+
+
+*P73429A01928*
+
+19
+
+Turn over
+
+--- Page 20 ---
+When the engine is used, 9.9 × 10−8 kg of xenon ions leave the engine
+each second.
+		 A student suggests that this small spacecraft engine would not be useful because
+the acceleration it produces is very small.
+		 Evaluate the student’s suggestion.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 13 marks)
+
+20
+
+*P73429A02028*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+		 The spacecraft carries a mass of 0.75 kg of xenon ions for the engine.
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(c) The engine is designed to accelerate a spacecraft while the spacecraft is travelling
+through space.
+
+--- Page 21 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+Turn over
+
+
+
+*P73429A02128*
+
+21
+
+--- Page 22 ---
+y direction: 1 square = 5.0 V
+x direction: 1 square = 0.0020 s
+
+(a) Give the name of the piece of equipment that is connected to the oscilloscope to
+detect the sound wave.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) (i) Use the trace on the oscilloscope to determine the time period of the
+detected sound wave.
+
+(2)
+
+time period =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
+		
+
+(ii) Calculate the frequency of the detected sound wave.
+
+(1)
+
+frequency =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . Hz
+
+22
+
+*P73429A02228*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+oscilloscope settings:
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+7 The diagram shows the screen of an oscilloscope when a sound wave is detected, and
+the oscilloscope settings.
+
+--- Page 23 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(c) (i) State the formula linking energy transferred, charge and voltage.
+
+		
+
+(1)
+
+(ii) The effective voltage of the oscilloscope trace can be calculated using
+the formula
+effective voltage =
+
+amplitude of trace in V
+2
+
+			 Use the effective voltage to calculate the energy transferred when 6.3 × 10−5 C
+of charge passes through the oscilloscope.
+
+(3)
+
+energy transferred =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . J
+(Total for Question 7 = 8 marks)
+
+
+
+*P73429A02328*
+
+23
+
+Turn over
+
+--- Page 24 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(a) The diagram shows two identical stars, A and B, orbiting each other.
+direction
+of orbit
+star A
+
+star B
+
+towards Earth
+		 Light from each star arrives at Earth.
+		 As the stars move in their orbit, the wavelength of the light observed at Earth
+changes due to the Doppler effect.
+		 Add an X to the diagram to show the position of star B when the light emitted
+from it shows maximum red-shift when detected on Earth.
+
+24
+
+*P73429A02428*
+
+(1)
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+8 This question is about red‑shift.
+
+--- Page 25 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) Light is received on Earth from a distant galaxy.
+		 The longest wavelength of light arriving at Earth from the galaxy is 561 nm.
+		 A lamp on Earth produces the same light with a wavelength of 550 nm.
+		 Calculate the velocity of the galaxy.
+		 [speed of light = 3.0 × 108 m / s]
+
+(4)
+
+velocity =  . . . . . . . . . . . . . . . . . . . . . . . m / s
+(Total for Question 8 = 5 marks)
+TOTAL FOR PAPER = 70 MARKS
+
+
+
+*P73429A02528*
+
+25
+
+--- Page 26 ---
+
+
+*P73429A02628*
+
+26
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+--- Page 27 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+
+
+*P73429A02728*
+
+27
+
+--- Page 28 ---
+
+
+*P73429A02828*
+
+28
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+--- Page 29 ---
+Pearson Edexcel International GCSE (9–1)
+Wednesday 22 November 2023
+Paper
+reference
+
+4PH1/2P
+
+Physics
+
+ 
+
+UNIT: 4PH1
+PAPER: 2P
+
+Equation Booklet
+Do not return this Booklet with the question paper.
+
+Turn over
+
+P73429A
+©2023 Pearson Education Ltd.
+
+Z:1/1/1/1/1/1/
+
+*P73429A*
+
+--- Page 30 ---
+These equations may be required for both International GCSE Physics (4PH1) and
+International GCSE Combined Science (4SD0) papers.
+1. Forces and Motion
+average speed =
+
+distance moved
+time taken
+
+acceleration = change in velocity
+time taken
+
+a
+
+v  u 
+t
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+v2  u 2   2  a  s 
+force = mass × acceleration
+
+F=m×a
+
+weight = mass × gravitational field strength
+
+W=m×g
+
+2. Electricity
+power = current × voltage
+
+P=I×V
+
+energy transferred = current × voltage × time
+
+E=I×V×t
+
+voltage = current × resistance
+
+V=I×R
+
+charge = current × time
+
+Q=I×t
+
+energy transferred = charge × voltage
+
+E=Q×V
+
+3. Waves
+wave speed = frequency × wavelength
+
+v=f×λ
+
+1
+time period
+
+f =
+
+1
+T
+
+sin angle of incidence 
+sin angle of refraction
+
+n=
+
+sin i
+sin r
+
+1
+refractive index
+
+sin c =
+
+frequency =
+
+refractive index =
+
+sin critical angle  
+
+2
+
+1
+n
+
+P73429A
+
+
+--- Page 31 ---
+4. Energy resources and energy transfers
+efficiency =
+
+useful energy output
+×100%
+total energy output
+
+work done = force × distance moved
+
+W=F×d
+
+gravitational potential energy = mass × gravitational field strength × height
+GPE = m × g × h
+kinetic energy =
+power =
+
+1
+× mass × speed2
+2
+
+1
+KE   m  v 2
+2
+P=
+
+W
+t
+
+mass
+volume
+
+
+
+m
+V
+
+force
+area
+
+p=
+
+F
+A
+
+work done
+time taken
+
+5. Solids, liquids and gases
+density =
+
+pressure =
+
+pressure difference = height × density × gravitational field strength
+p=h×ρ×g
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1 T2
+
+pressure × volume = constant
+
+p 1 × V1 = p 2 × V2
+
+8. Astrophysics
+orbital speed =
+
+2   orbital radius
+time period
+
+v
+
+2  r
+T
+
+The equations on the following page will only be required for International GCSE Physics.
+
+P73429A
+
+
+3
+
+Turn over
+
+--- Page 32 ---
+These additional equations may be required in International GCSE Physics papers 2P
+and 2PR.
+1. Forces and Motion
+momentum = mass × velocity
+force =
+
+change in momentum
+time taken
+
+p=m×v
+F
+
+ mv  mu 
+t
+
+moment = force × perpendicular distance from the pivot
+5. Solids, liquids and gases
+change in thermal energy = mass × specific heat capacity × change in temperature
+ΔQ = m × c × ΔT
+6. Magnetism and electromagnetism
+relationship between input and output voltages for a transformer
+input (primary) voltage
+primary turns
+=
+output (secondary) voltage secondary turns
+input power = output power
+
+Vp Ip = Vs Is
+for 100% efficiency
+
+8. Astrophysics
+change in wavelength velocity of a galaxy
+=
+reference wavelength
+speed of light
+
+  0  v
+
+
+0
+0 c
+
+END OF EQUATION LIST
+
+4
+
+P73429A
+

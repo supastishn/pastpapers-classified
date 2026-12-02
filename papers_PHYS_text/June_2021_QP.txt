@@ -1,0 +1,1156 @@
+--- Page 1 ---
+PMT
+Please check the examination details below before entering your candidate information
+Candidate surname
+
+Other names
+
+Pearson Edexcel
+International GCSE (9–1)
+
+Centre Number
+
+Paper
+reference
+
+Time 2 hours
+
+Candidate Number
+
+4PH1/1P 4SD0/1P
+
+Physics
+Science (Double Award) 4SD0
+
+PAPER: 1P
+
+You must have:
+Calculator, ruler, protractor
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+• Use
+Fill in the boxes at the top of this page with your name,
+• centre
+number and candidate number.
+all questions.
+• Answer
+Answer
+the questions in the spaces provided
+• – there may
+be more space than you need.
+all the steps in any calculations and state the units.
+• Show
+Some questions must be answered with a cross in a box . If you change your
+• mind
+about an answer, put a line through the box and then mark your new
+answer with a cross
+
+.
+
+Information
+
+total mark for this paper is 110.
+• The
+marks for each question are shown in brackets
+• The
+– use this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+• Read
+your answers neatly and in good English.
+• Write
+to answer every question.
+• Try
+Check
+your answers if you have time at the end.
+• Good luck
+with your examination.
+•
+
+P67159A
+©2021 Pearson Education Ltd.
+
+1/1/1/1/1/1/
+
+*P67159A0128*
+
+Turn over
+
+--- Page 2 ---
+PMT
+
+FORMULAE
+You may find the following formulae useful.
+energy transferred = current × voltage × time
+frequency =
+
+1
+time period
+
+E = I×V×t
+f=
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+orbital speed =
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		
+v2 = u2 + (2 × a × s)
+pressure × volume = constant
+
+p1 × V1 = p2 × V2
+
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1
+T2
+
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P67159A0228*
+
+--- Page 3 ---
+PMT
+
+BLANK PAGE
+
+*P67159A0328*
+
+3
+
+Turn over
+
+--- Page 4 ---
+PMT
+
+Answer ALL questions.
+1 (a) (i) Which of these coloured stars has the highest surface temperature?
+
+(1)
+
+			A orange
+			B red
+			C white
+			D yellow
+		
+
+(ii) Which of these is a stage in the life cycle of the Sun?
+
+(1)
+
+			A black hole
+			B neutron star
+			C supernova
+			D white dwarf
+		
+
+(iii) Which of these is the stage nearest the end of the life cycle of a star with a
+mass much greater than the Sun?
+
+			A main sequence
+			B protostar
+			C supernova
+			D white dwarf
+
+4
+
+*P67159A0428*
+
+(1)
+
+--- Page 5 ---
+PMT
+
+(b) The diagram shows the orbit of a comet around a star.
+		
+
+Draw a labelled arrow to show the force acting on the comet due to the star.
+
+(2)
+
+not to scale
+comet
+
+star
+
+(Total for Question 1 = 5 marks)
+
+*P67159A0528*
+
+5
+
+Turn over
+
+--- Page 6 ---
+PMT
+
+2 A student uses iron filings to investigate the magnetic field pattern around a bar magnet.
+(a) Name the apparatus that the student could use to find the direction of the field lines.
+(1)
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The student draws a diagram of the magnetic field pattern of the magnet.
+		
+
+The student makes three mistakes.
+
+		
+
+Draw a circle around each mistake on the diagram.
+
+N
+
+6
+
+S
+
+*P67159A0628*
+
+(3)
+
+--- Page 7 ---
+PMT
+
+(c) The magnet is made of a magnetically hard material.
+		
+
+Describe what is meant by the term magnetically hard.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 2 = 6 marks)
+
+*P67159A0728*
+
+7
+
+Turn over
+
+--- Page 8 ---
+PMT
+
+3 The diagram shows a model of a chain reaction in a nuclear fission reactor.
+A ball falls through the hole and hits a mousetrap.
+This mousetrap then releases another ball.
+Each released ball hits a different mousetrap.
+ball
+hole
+plastic box
+
+mousetraps
+(a) Each mousetrap represents a uranium-235 nucleus.
+		
+
+(i) Name the particle represented by the balls.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) Describe what is meant by the term nuclear fission.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+8
+
+*P67159A0828*
+
+--- Page 9 ---
+PMT
+
+		
+
+(iii) Describe what is meant by the term chain reaction.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The walls of a real nuclear reactor are not made of plastic.
+		
+
+Give a suitable material for the walls of a real nuclear reactor.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(c) Use words from the box to complete the sentences about the moderator and
+control rods in a nuclear reactor.
+
+(4)
+
+absorb       ionise       neutralise       reflect       slow
+boron       granite       graphite       paper       uranium
+
+The moderator in a nuclear reactor can be made of  .
+The moderator is designed to . . . . . . . . . . . . . . . . . . .  neutrons.
+The control rods in a nuclear reactor can be made of  .
+The control rods are designed to . . . . . . . . . . .  neutrons.
+(Total for Question 3 = 10 marks)
+
+*P67159A0928*
+
+9
+
+Turn over
+
+--- Page 10 ---
+PMT
+
+4 The diagram shows a velocity-time graph for a car from the time the driver sees an
+obstacle in the road until the car comes to rest.
+
+30
+Velocity
+20
+in m/s
+10
+0
+
+0
+
+2.0
+
+4.0
+
+6.0
+
+8.0
+
+Time in seconds
+(a) (i) Calculate the acceleration of the car between 1.8 and 8.0 seconds.
+
+(3)
+
+acceleration =  . . . . . . . . . . . . . . . . . . . . . . . m/s2
+		
+
+(ii) Calculate the braking distance of the car.
+
+(3)
+
+braking distance =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
+
+10
+
+*P67159A01028*
+
+--- Page 11 ---
+PMT
+
+		
+
+(iii) Explain the effect, if any, of increased driver tiredness on the thinking distance
+and on the braking distance of the car.
+
+(4)
+
+thinking distance.. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+braking distance. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) Which of these represents the distance-time graph for the car?
+
+Distance
+
+(1)
+
+Distance
+B
+
+A
+
+Time
+
+Time
+
+Distance
+
+Distance
+
+C
+
+D
+
+Time
+
+Time
+(Total for Question 4 = 11 marks)
+
+*P67159A01128*
+
+11
+
+Turn over
+
+--- Page 12 ---
+PMT
+
+BLANK PAGE
+
+12
+
+*P67159A01228*
+
+--- Page 13 ---
+PMT
+
+5 The diagram shows a circuit used to investigate the relationship between current and
+voltage for a light-emitting diode (LED).
+variable
+power supply
++
+−
+
+270 Ω
+
+(a) Draw meters on the diagram to measure the voltage of the LED and the current in the LED.
+(3)
+
+*P67159A01328*
+
+13
+
+Turn over
+
+--- Page 14 ---
+PMT
+
+(b) The table shows the results of the investigation.
+Voltage in V
+
+Current in mA
+
+0.00
+
+0.0
+
+0.30
+
+0.5
+
+0.35
+
+2.5
+
+0.40
+
+1.5
+
+0.45
+
+2.0
+
+0.50
+
+4.5
+
+0.55
+
+9.0
+
+0.60
+
+15.0
+
+		
+
+(i) Plot the results on the grid.
+
+		
+
+(ii) One of the results is anomalous.
+
+			
+		
+
+14
+
+On the graph, draw a circle around the anomalous result.
+
+(iii) Draw a curve of best fit.
+
+*P67159A01428*
+
+(3)
+
+(1)
+(1)
+
+--- Page 15 ---
+PMT
+
+		
+
+(iv) Give a reason why a line graph is the best way of showing these results.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(v) State the formula linking voltage, current and resistance.
+
+		
+
+(vi) Any current larger than 15 mA will permanently damage the LED.
+
+			
+
+The resistor in the circuit has a resistance of 270 Ω.
+
+			
+
+Use the results from the investigation to determine the maximum voltage of
+the power supply without damaging the LED.
+
+(1)
+
+(4)
+
+maximum voltage =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . V
+(Total for Question 5 = 14 marks)
+
+*P67159A01528*
+
+15
+
+Turn over
+
+--- Page 16 ---
+PMT
+
+6 The diagram shows a container of water.
+The container has a heater in the bottom corner, a temperature sensor and a lid.
+lid
+temperature
+sensor
+
+heater
+(a) Explain how a convection current is formed in the container.
+		
+
+You may add to the diagram or draw your own diagram to support your answer.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+16
+
+*P67159A01628*
+
+--- Page 17 ---
+PMT
+
+(b) The graph shows how the temperature sensor reading changes with time.
+		
+
+It shows the change in temperature when the container is full of water and when
+the container is empty.
+
+Key
+Temperature
+
+container empty
+container full
+
+Time
+		
+
+(i) Describe the relationship between temperature and time when the container
+is full of water.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) Explain the differences between the two curves on the graph.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 9 marks)
+
+*P67159A01728*
+
+17
+
+Turn over
+
+--- Page 18 ---
+PMT
+
+7 (a) The diagram shows tracks produced by radiation in a device called a cloud chamber.
+		
+
+The tracks are formed when particles ionise the material in the cloud chamber.
+
+		
+
+Alpha particles produce the shorter, thicker tracks.
+
+		
+
+Beta particles produce the longer, thinner tracks.
+
+		
+
+Explain why alpha particles produce the shorter, thicker tracks.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) Uranium-235 is an isotope of uranium that can decay by emitting an alpha particle.
+		
+
+(i) Describe what is meant by the term isotope.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+18
+
+*P67159A01828*
+
+--- Page 19 ---
+PMT
+
+		
+
+(ii) Complete the equation for the decay of uranium-235
+
+U →
+
+235
+92
+		
+
+Th +
+
+231
+
+(2)
+
+α
+
+2
+
+(iii) Uranium-235 decays to thorium-231 with a half-life of 700 million years.
+
+			
+
+When a rock was formed, it contained 6400 million uranium-235 nuclei and
+no thorium-231 nuclei.
+
+			
+
+Show that after 2100 million years there are seven times more thorium nuclei
+than uranium nuclei in the rock.
+
+(5)
+
+(Total for Question 7 = 11 marks)
+
+*P67159A01928*
+
+19
+
+Turn over
+
+--- Page 20 ---
+PMT
+
+8 (a) Describe how two magnets can be arranged to produce a uniform magnetic field.
+		
+
+You may draw a diagram to support your answer.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The diagram shows a wire in a uniform magnetic field.
+
+magnetic field
+
+movement
+of wire
+
+0.00
+ammeter
+
+		
+
+(i) The wire is moved up and down repeatedly in the magnetic field.
+
+			
+
+Explain the effect that this movement has on the ammeter reading.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+20
+
+*P67159A02028*
+
+--- Page 21 ---
+PMT
+
+		
+
+(ii) Explain the effects on the ammeter reading of moving the wire with the same
+amplitude but at a higher frequency.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 8 = 9 marks)
+
+*P67159A02128*
+
+21
+
+Turn over
+
+--- Page 22 ---
+PMT
+
+9 The photograph shows a whale jumping out of the surface of the sea.
+
+(Source: © Alexander Baumann/Shutterstock)
+
+(a) At the top of the jump, the whale’s velocity is 0 m/s.
+		
+
+The whale falls 2.2 m from the top of the jump to the surface of the sea.
+
+		
+
+Calculate the velocity of the whale when it hits the surface of the sea.
+
+(4)
+
+velocity =  . . . . . . . . . . . . . . . . . . . . . . . . . m/s
+
+22
+
+*P67159A02228*
+
+--- Page 23 ---
+PMT
+
+(b) A resultant force causes the whale to slow down when it hits the surface of the sea.
+		
+
+(i) Draw an arrow to show this resultant force.
+
+(1)
+
+(Source: © Eugenia Petrovskaya/Shutterstock)
+
+		
+
+(ii) The resultant force acting on the whale is 18 000 N.
+
+			
+
+The mass of the whale is 4100 kg.
+
+			
+
+Calculate the acceleration of the whale.
+
+(3)
+
+acceleration =  . . . . . . . . . . . . . . . . . . . . . . . m/s2
+(Total for Question 9 = 8 marks)
+
+*P67159A02328*
+
+23
+
+Turn over
+
+--- Page 24 ---
+PMT
+
+10 The diagram shows a device called a hydraulic lift.
+The hydraulic lift consists of a tube of oil with a piston at each end.
+piston X
+
+piston Y
+cross-sectional area
+1.2 m2
+cross-sectional area
+4.8 m2
+
+57 cm
+oil
+(a) Calculate the pressure difference between the bottom of piston X and the bottom
+of the oil.
+		
+
+[density of oil = 820 kg/m3]
+
+(3)
+
+pressure difference =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Pa
+(b) A 24 kg mass is placed on piston X.
+		
+
+(i) Calculate the weight of the 24 kg mass.
+
+			Give the unit.
+
+(3)
+
+weight =  unit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+24
+
+*P67159A02428*
+
+--- Page 25 ---
+PMT
+
+		
+
+(ii) Calculate the extra pressure on the oil due to the mass.
+
+(2)
+
+extra pressure =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Pa
+		
+
+(iii) The oil transfers the same extra pressure to piston Y.
+
+			
+
+Calculate the force acting upwards on piston Y due to the extra pressure.
+
+(3)
+
+force =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+(c) Piston Y starts at rest, rises slowly and then comes to rest.
+		
+
+State how the following energy stores have changed from before the motion to
+after the motion is complete.
+
+Energy store
+
+(4)
+
+Change
+
+gravitational potential energy
+of piston X
+gravitational potential energy
+of piston Y
+chemical energy of piston Y
+kinetic energy of piston Y
+
+(Total for Question 10 = 15 marks)
+
+*P67159A02528*
+
+25
+
+Turn over
+
+--- Page 26 ---
+PMT
+
+11 Diagram 1 shows what happens when light is incident on a piece of transparent material.
+ray of
+light
+X
+
+not to scale
+
+Y
+
+Z
+
+Diagram 1
+(a) When very bright light shines on this transparent material, a small amount of light
+is reflected at point X.
+		
+
+(i) On diagram 2, draw the reflected ray from point X.
+
+(2)
+
+incident ray
+
+64°
+X
+
+refracted ray
+Diagram 2
+		
+
+(ii) Measure the angle of refraction at point X on diagram 2.
+
+(1)
+
+angle =  . . . . . . . . . . . . . degrees
+
+26
+
+*P67159A02628*
+
+--- Page 27 ---
+PMT
+
+		
+
+(iii) State the formula linking refractive index, angle of incidence and angle of refraction.
+(1)
+
+		
+
+(iv) Show that the refractive index of the transparent material is about 1.7
+
+		
+
+(v) State the formula linking refractive index and critical angle.
+
+		
+
+(vi) Calculate the critical angle for the transparent material.
+
+(2)
+
+(1)
+
+(2)
+
+critical angle =  . . . . . . . . . . . . . degrees
+
+QUESTION 11 CONTINUES ON NEXT PAGE
+
+*P67159A02728*
+
+27
+
+Turn over
+
+--- Page 28 ---
+PMT
+
+(b) Explain the behaviour of the light at points Y and Z.
+
+(3)
+
+ray of
+light
+X
+
+not to scale
+
+Y
+
+Z
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 11 = 12 marks)
+TOTAL FOR PAPER = 110 MARKS
+
+28
+
+*P67159A02828*

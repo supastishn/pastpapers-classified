@@ -1,0 +1,1869 @@
+--- Page 1 ---
+Please check the examination details below before entering your candidate information
+Candidate surname
+
+Other names
+
+Pearson Edexcel
+International GCSE (9–1)
+
+Centre Number
+
+Candidate Number
+
+Wednesday 22 May 2019
+Paper Reference 4PH1/1PR 4SD0/1PR
+
+Afternoon (Time: 2 hours)
+
+Physics
+
+Unit: 4PH1
+Science (Double Award) 4SD0
+Paper: 1PR
+You must have:
+Ruler, protractor, calculator
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+• Use
+Fill in the boxes at the top of this page with your name,
+• centre
+number and candidate number.
+Answer
+• Answer allthequestions.
+in the spaces provided
+• – there may bequestions
+more space than you need.
+all the steps in any calculations and state the units.
+• Show
+Some
+questions must be answered with a cross in a box . If you change
+• your mind
+about an answer, put a line through the box and then mark
+your new answer with a cross
+
+.
+
+Information
+
+total mark for this paper is 110.
+• The
+T
+
+he
+for each question are shown in brackets
+• – usemarks
+this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+• Read
+your answers neatly and in good English.
+• Write
+Try
+to
+every question.
+• Checkanswer
+• your answers if you have time at the end.
+Turn over
+
+P60184A
+©2019 Pearson Education Ltd.
+
+1/1/1/1/1/1/
+
+*P60184A0136*
+
+--- Page 2 ---
+1
+time period
+
+f=
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2×π×r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+p1 × V1 = p2 × V2
+
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1
+T2
+
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P60184A0236*
+
+DO NOT WRITE IN THIS AREA
+
+pressure × volume = constant
+
+DO NOT WRITE IN THIS AREA
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		
+v2 = u2 + (2 × a × s)
+
+DO NOT WRITE IN THIS AREA
+
+frequency =
+
+E = I×V×t
+
+DO NOT WRITE IN THIS AREA
+
+energy transferred = current × voltage × time
+
+DO NOT WRITE IN THIS AREA
+
+You may find the following formulae useful.
+
+DO NOT WRITE IN THIS AREA
+
+FORMULAE
+
+--- Page 3 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+Turn over
+
+*P60184A0336*
+
+3
+
+--- Page 4 ---
+(a) The diagram shows the orbits of two astronomical objects around a star.
+
+object A
+object B
+
+DO NOT WRITE IN THIS AREA
+
+1 This question is about stars.
+
+DO NOT WRITE IN THIS AREA
+
+Answer ALL questions.
+
+(1)
+
+			A a comet
+			B a galaxy
+
+DO NOT WRITE IN THIS AREA
+
+(ii) What is object A?
+
+(2)
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(i) Add a labelled arrow to the diagram to show the type of force from the star
+acting on object A.
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+star
+
+			C a moon
+			D a planet
+		
+
+(iii) What is object B?
+
+(1)
+
+			A a comet
+			B a galaxy
+			C a moon
+			D a planet
+
+4
+
+*P60184A0436*
+
+--- Page 5 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) State the name given to a large collection of billions of stars.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(c) Physicists classify stars according to their colour.
+		
+
+Each group of stars of similar colour is called a spectral class.
+
+		
+
+The table gives information about colour and surface temperature for three
+spectral classes of stars.
+
+		
+
+The Sun belongs to spectral class G.
+
+		
+
+Spectral class
+
+Colour
+
+B
+
+blue-white
+
+G
+
+yellow
+
+M
+
+orange-red
+
+Surface temperature
+in kelvin
+
+5600
+
+Complete the table by suggesting values for the missing surface temperatures.
+
+(2)
+
+(d) There are stars in the universe with masses much greater than the mass of the Sun.
+		
+
+Describe what happens to these high-mass stars when they leave the main sequence stage
+of their evolution.
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 1 = 10 marks)
+
+*P60184A0536*
+
+5
+
+Turn over
+
+--- Page 6 ---
+(i) State the role of the moderator in a nuclear fission power station.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) Some of the daughter nuclei produced in nuclear fission are highly radioactive
+and emit high energy neutrons when they decay.
+
+			
+
+Explain which feature of a nuclear fission reactor reduces the risks from these
+high energy neutrons.
+
+DO NOT WRITE IN THIS AREA
+
+(a) A nuclear fission power station generates electricity.
+
+DO NOT WRITE IN THIS AREA
+
+2 Some of the energy stored in the nuclei of atoms can be used to generate electricity.
+
+(2)
+
+		
+
+(iii) The daughter nuclei can cause contamination and irradiation.
+
+			
+
+Describe the difference between contamination and irradiation.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+6
+
+*P60184A0636*
+
+--- Page 7 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) Nuclear fusion is another process that could be used to generate electricity.
+		
+
+(i) Describe the process of nuclear fusion.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) State where nuclear fusion occurs naturally.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(iii) Generating electricity from nuclear fusion is very difficult as the conditions
+needed are hard to achieve and maintain.
+
+			
+
+Explain the conditions required for nuclear fusion.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 2 = 11 marks)
+
+*P60184A0736*
+
+7
+
+Turn over
+
+--- Page 8 ---
+Pb
+
+(a) State what is meant by the term isotope.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+210
+82
+
+DO NOT WRITE IN THIS AREA
+
+3 Lead-210 is a radioactive isotope of lead and is represented using this symbol.
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) How many protons are in the nucleus of lead-210?
+
+(c) (i) A sample of lead-210 has an initial activity of 240 Bq.
+			
+
+After 66 years, the activity of the sample is 30 Bq.
+
+			
+
+Calculate the half-life of lead-210.
+
+(2)
+
+half-life =  . . . . . . . . . . . . . . . . . . . . . years
+
+8
+
+DO NOT WRITE IN THIS AREA
+
+		D 292
+
+DO NOT WRITE IN THIS AREA
+
+		C 210
+
+DO NOT WRITE IN THIS AREA
+
+		B 128
+
+DO NOT WRITE IN THIS AREA
+
+(1)
+
+		A	 82
+
+*P60184A0836*
+
+--- Page 9 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(ii) Lead-210 decays into lead-206 through a number of stages.
+
+			
+
+This involves one alpha decay and a number of beta decays.
+
+			
+
+This incomplete equation summarises these stages.
+
+210
+82
+
+Pb →
+
+206
+82
+
+Pb +
+
+α +
+
+			
+
+Complete the equation by giving the missing numbers.
+
+			
+
+Write your answers in the spaces provided.
+
+0
+ –1
+
+β
+
+(2)
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(Total for Question 3 = 7 marks)
+
+*P60184A0936*
+
+9
+
+Turn over
+
+--- Page 10 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+4 Photograph 1 shows an outdoor swimming pool.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) State what happens to the average speed of the water molecules as the water
+is heated.
+
+(1)
+
+DO NOT WRITE IN THIS AREA
+
+(i) State how energy is transferred from the Sun to the water.
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+(a) The water in the swimming pool is heated by the Sun during the day.
+
+DO NOT WRITE IN THIS AREA
+
+Photograph 1
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+10
+
+*P60184A01036*
+
+--- Page 11 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) The water in the swimming pool cools down at night.
+		
+
+(i) Suggest why the water cools down at night.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) Photograph 2 shows the swimming pool with a plastic cover over the water.
+
+Photograph 2
+			
+
+Explain why the plastic cover reduces how much the water cools down at night.
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 4 = 7 marks)
+
+*P60184A01136*
+
+11
+
+Turn over
+
+--- Page 12 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+*P60184A01236*
+
+12
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+--- Page 13 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+5 A student is given a type of putty that conducts electricity.
+He rolls the putty into cylinders of different cross-sectional area.
+The photograph shows the cylinders.
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+The student investigates how the electrical resistance of the putty is affected by its
+cross-sectional area.
+(a) The diagram shows the cross-sectional area of one of the cylinders of putty.
+drawn to scale
+
+		
+
+(i) Use the diagram to determine the mean diameter of the cylinder of putty.
+
+(2)
+
+mean diameter =  . . . . . . . . . . . . . . . . . . . . . . . . . . . cm
+		
+
+(ii) Calculate the cross-sectional area of the cylinder of putty in cm2.
+
+			
+
+[area of a circle = π × radius2]
+
+(2)
+
+cross-sectional area =  . . . . . . . . . . . . . . . . . . . . . . . . . cm2
+
+*P60184A01336*
+
+13
+
+Turn over
+
+--- Page 14 ---
+He measures the voltage of the cylinder and the current in the circuit.
+
+		
+
+Complete the circuit diagram, adding suitable instruments to measure the voltage
+of the cylinder and the current in the circuit.
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+(b) The student connects a cylinder of putty to a battery.
+
+		
+
+He repeats this for other cylinders.
+
+		
+
+The table shows some of his results.
+
+		
+
+Cross-sectional
+area in cm2
+
+Voltage in V
+
+Current in A
+
+Resistance in Ω
+
+4.5
+
+4.56
+
+0.049
+
+91.2
+
+6.2
+
+4.56
+
+0.059
+
+77.3
+
+9.1
+
+4.56
+
+0.068
+
+67.1
+
+13.9
+
+4.56
+
+0.085
+
+53.6
+
+18.1
+
+4.56
+
+0.094
+
+48.5
+
+24.6
+
+4.56
+
+0.107
+
+(i) Calculate the resistance of the cylinder when the cross-sectional area of the
+cylinder is 24.6 cm2.
+
+			
+
+Give your answer to 3 significant figures.
+
+(2)
+
+resistance =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Ω
+14
+
+*P60184A01436*
+
+DO NOT WRITE IN THIS AREA
+
+(c) The student uses his voltage and current measurements to calculate the
+resistance of this cylinder.
+
+DO NOT WRITE IN THIS AREA
+
+(3)
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+putty cylinder
+
+--- Page 15 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(ii) Plot a graph of resistance on the y-axis and cross-sectional area on the x-axis.
+
+		
+
+(iii) Draw the curve of best fit.
+
+*P60184A01536*
+
+(3)
+(1)
+
+15
+
+Turn over
+
+--- Page 16 ---
+DO NOT WRITE IN THIS AREA
+
+		
+
+The diagram shows the circuit he uses.
+
+DO NOT WRITE IN THIS AREA
+
+(d) The student extends his investigation by connecting two new identical cylinders
+to a battery.
+
+		
+
+Discuss how his measurements of voltage and current compare with the measurements
+when only one of these cylinders is used.
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+He measures the voltage of each cylinder and the total current in the circuit.
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+putty cylinder
+
+DO NOT WRITE IN THIS AREA
+
+putty cylinder
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 5 = 17 marks)
+
+16
+
+*P60184A01636*
+
+--- Page 17 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+6 The photograph shows a small glass ball used to investigate density and pressure.
+
+(a) The mass of the ball is 19 g.
+		
+
+The density of the ball is 2.3 g/cm3.
+
+		
+
+(i) State the formula linking density, mass and volume.
+
+		
+
+(ii) Calculate the volume of the ball.
+
+(1)
+
+(2)
+
+volume =  . . . . . . . . . . . . . . . . . . . . . . . . . cm3
+(b) The ball is dropped into deep water and sinks to a depth of 560 cm.
+		
+
+		
+
+(i) State the formula linking pressure difference, height, density and gravitational
+field strength.
+
+(1)
+
+(ii) Calculate the increase in pressure at this depth.
+
+			
+
+[density of water = 1000 kg/m3]
+
+(2)
+
+increase in pressure =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Pa
+(Total for Question 6 = 6 marks)
+
+*P60184A01736*
+
+17
+
+Turn over
+
+--- Page 18 ---
+● the measuring equipment needed
+			● details of the independent, dependent and control variables
+			● how the average speed will be determined
+		
+
+You may include a diagram to help your answer.
+
+(6)
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+Your answer should include
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+(a) Design a suitable method for the student’s investigation.
+
+DO NOT WRITE IN THIS AREA
+
+7 A student investigates how the surface material of a ramp affects the average speed
+of a block sliding down the ramp.
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+18
+
+*P60184A01836*
+
+--- Page 19 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) Justify why the student should display their results as a bar chart.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 7 = 7 marks)
+
+*P60184A01936*
+
+19
+
+Turn over
+
+--- Page 20 ---
+A
+
+DO NOT WRITE IN THIS AREA
+
+60 –
+
+B
+
+40 –
+Velocity
+in m / s
+20 –
+C
+0–
+0
+
+20
+
+40
+
+60
+
+80
+
+100
+
+DO NOT WRITE IN THIS AREA
+
+8 The graph shows how the velocity of a parachute jumper changes with time.
+
+120
+
+			A acceleration and air resistance are equal
+
+(1)
+
+			B acceleration and velocity are equal
+			C weight and acceleration are equal
+			D weight and air resistance are equal
+		
+
+(ii) Which is the best estimate of the distance fallen by the parachute jumper
+from the start until point A?
+
+			A 50 m
+			B 1300 m
+			C 2300 m
+			D 2700 m
+
+20
+
+*P60184A02036*
+
+DO NOT WRITE IN THIS AREA
+
+(i) Which statement is correct about the parachute jumper at point A?
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+(a) At point A, the parachute jumper is falling at terminal velocity and has not yet
+opened her parachute.
+
+DO NOT WRITE IN THIS AREA
+
+Time in s
+
+(1)
+
+--- Page 21 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) The parachute jumper opens her parachute at point B.
+		
+
+Her velocity decreases until she reaches terminal velocity again at point C.
+
+		
+
+Explain this change in velocity.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(c) After point C, the parachute jumper continues to fall at a constant velocity.
+		
+
+As she falls, energy is transferred from a gravitational store.
+
+		
+
+Which store is the energy transferred into?
+
+(1)
+
+			A chemical store
+			B gravitational store
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+			C kinetic store
+			D thermal store
+(Total for Question 8 = 7 marks)
+
+*P60184A02136*
+
+21
+
+Turn over
+
+--- Page 22 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+*P60184A02236*
+
+22
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+--- Page 23 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+9 (a) A light ray travels from air into water.
+		
+
+Diagram 1 shows the direction of the light ray and the wavefronts in air.
+
+light ray
+
+wavefront
+
+air
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+water
+
+Diagram 1
+		
+
+The refractive index of water is greater than the refractive index of air.
+
+		
+
+(i) Complete diagram 1 by showing
+
+			● the wavefronts in the water
+			● the path of the light ray in the water
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(3)
+
+(ii) Explain what happens to the wavelength of light when it passes from air into water.
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+*P60184A02336*
+
+23
+
+Turn over
+
+--- Page 24 ---
+DO NOT WRITE IN THIS AREA
+
+		
+
+The wavefronts are not shown in this diagram.
+
+air
+glass
+
+DO NOT WRITE IN THIS AREA
+
+(b) Diagram 2 shows what can happen when a light ray travelling in glass meets the
+boundary with air.
+
+		
+
+(ii) Measure the angle of incidence in diagram 2.
+
+(1)
+(1)
+
+DO NOT WRITE IN THIS AREA
+
+(i) Add the normal to diagram 2.
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+Diagram 2
+
+DO NOT WRITE IN THIS AREA
+
+light ray
+
+angle of incidence =  . . . . . . . . . . . . . . degrees
+		
+
+(iii) The glass has a refractive index of 1.6
+
+			
+
+Calculate the critical angle of the glass-air boundary.
+
+(3)
+
+critical angle =  . . . . . . . . . . . . . . degrees
+
+24
+
+*P60184A02436*
+
+--- Page 25 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(iv) Explain the path of the light ray shown in diagram 2.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(Total for Question 9 = 13 marks)
+
+*P60184A02536*
+
+25
+
+Turn over
+
+--- Page 26 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+*P60184A02636*
+
+26
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+--- Page 27 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+10 (a) Diagram 1 shows a van accelerating along a horizontal road.
+		
+
+The horizontal forces acting on the van are shown.
+force X
+
+driving force = 2500 N
+Diagram 1
+		
+
+(i) Force X opposes the motion of the van.
+
+			
+
+State the name of force X.
+
+(1)
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) The resultant force acting on the van is 1500 N.
+
+			
+
+Calculate the magnitude of force X.
+
+			
+
+[assume X is the only horizontal force opposing the motion of the van]
+
+(1)
+
+force X =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+
+*P60184A02736*
+
+27
+
+Turn over
+
+--- Page 28 ---
+Diagram 2
+		
+
+(i) State the formula linking resultant force, mass and acceleration.
+
+		
+
+(ii) The mass of the van is 1900 kg.
+
+			Give the unit.
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+(3)
+
+DO NOT WRITE IN THIS AREA
+
+Calculate the acceleration of the van when it brakes.
+
+DO NOT WRITE IN THIS AREA
+
+			
+
+(1)
+
+DO NOT WRITE IN THIS AREA
+
+resultant
+force = 14 kN
+
+DO NOT WRITE IN THIS AREA
+
+(b) Diagram 2 shows the resultant force acting on the van when it brakes.
+
+acceleration =  unit  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		
+
+(iii) The van was travelling at an initial speed of 18 m/s before braking and coming to rest.
+
+			
+
+Calculate the distance travelled by the van while it is braking.
+
+			
+
+[assume that the acceleration remains constant]
+
+(3)
+
+distance travelled =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
+28
+
+*P60184A02836*
+
+--- Page 29 ---
+(iv) Describe two factors that would increase the braking distance.
+
+(2)
+
+1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(c) When the van is fully loaded its mass increases to 2500 kg.
+		
+
+Calculate the time taken to bring the fully loaded van to rest when it is travelling
+at an initial speed of 18 m/s.
+
+		
+
+[assume that the resultant force during braking remains at 14 kN]
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(4)
+
+time =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(Total for Question 10 = 15 marks)
+
+*P60184A02936*
+
+29
+
+Turn over
+
+--- Page 30 ---
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+You may use a diagram to help your answer.
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+(a) Describe a method he could use to determine the shape and direction of the
+magnetic field produced by a bar magnet.
+
+DO NOT WRITE IN THIS AREA
+
+11 A student investigates the magnetic fields produced by magnets.
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+30
+
+*P60184A03036*
+
+--- Page 31 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) The diagram shows the shape of the magnetic field around the bar magnet.
+
+S
+
+N
+
+		
+
+(i) Add two arrows to the diagram to show the direction of the magnetic field.
+
+		
+
+(ii) Explain how the diagram shows that the strength of the magnetic field changes.
+(2)
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+*P60184A03136*
+
+31
+
+Turn over
+
+--- Page 32 ---
+A student uses a different magnet.
+
+		
+
+The student measures the magnetic field strength at different distances from the
+north pole of this magnet.
+
+		
+
+The graph shows his results.
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+6.0 –
+
+DO NOT WRITE IN THIS AREA
+
+(c) Magnetic field strength can be measured in units of milli-tesla (mT).
+
+5.0 –
+
+0.0 –
+10
+
+20
+
+30
+
+40
+
+50
+
+60
+
+70
+
+DO NOT WRITE IN THIS AREA
+
+1.0 –
+
+DO NOT WRITE IN THIS AREA
+
+2.0 –
+
+DO NOT WRITE IN THIS AREA
+
+3.0 –
+
+DO NOT WRITE IN THIS AREA
+
+Magnetic
+field strength
+in mT
+
+4.0 –
+
+80
+
+Distance from magnet in mm
+
+32
+
+*P60184A03236*
+
+--- Page 33 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+The student concludes that his results obey this relationship.
+magnetic field strength × distance2 = constant
+
+		
+
+Use data from the graph to deduce whether the student’s results support this conclusion.
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(Total for Question 11 = 10 marks)
+TOTAL FOR PAPER = 110 MARKS
+
+*P60184A03336*
+
+33
+
+--- Page 34 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+*P60184A03436*
+
+34
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+--- Page 35 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+*P60184A03536*
+
+35
+
+--- Page 36 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+*P60184A03636*
+
+36
+
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE

@@ -1,0 +1,1736 @@
+--- Page 1 ---
+PMT
+Please check the examination details below before entering your candidate information
+Candidate surname
+
+Pearson Edexcel
+International GCSE (9–1)
+
+Other names
+
+Centre Number
+
+Candidate Number
+
+Wednesday 20 May 2020
+Afternoon (Time: 2 hours)
+
+Paper Reference 4PH1/1P 4SD0/1P
+
+Physics
+
+Unit: 4PH1
+Science (Double Award) /4SD0
+Paper: 1P
+You must have:
+Ruler, calculator
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+• Use
+Fill
+in
+boxes at the top of this page with your name,
+• centrethe
+number and candidate number.
+all questions.
+• Answer
+the questions in the spaces provided
+• Answer
+– there may be more space than you need.
+• Show all the steps in any calculations and state the units.
+
+Information
+
+total mark for this paper is 110.
+• The
+marks for each question are shown in brackets
+• The
+– use this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+• Read
+your answers neatly and in good English.
+• Write
+to answer every question.
+• Try
+Check
+• your answers if you have time at the end.
+
+Turn over
+
+P65064A
+©2020 Pearson Education Ltd.
+
+1/1/1/1/1/1
+
+*P65064A0132*
+
+--- Page 2 ---
+PMT
+
+energy transferred = current × voltage × time
+frequency =
+
+1
+time period
+
+E  I V  t
+f=
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v
+
+2  r
+T
+
+orbital speed 
+
+2  orbital radius
+time period
+
+DO NOT WRITE IN THIS AREA
+
+You may find the following formulae useful.
+
+DO NOT WRITE IN THIS AREA
+
+FORMULAE
+
+pressure
+= constan t
+temperature
+
+p1 p2
+=
+T1 T2
+
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P65064A0232*
+
+DO NOT WRITE IN THIS AREA
+
+p1  V1  p2  V2
+
+DO NOT WRITE IN THIS AREA
+
+pressure × volume = constant
+
+DO NOT WRITE IN THIS AREA
+
+v 2  u 2  (2  a  s )
+
+			
+
+DO NOT WRITE IN THIS AREA
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+
+--- Page 3 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+DO NOT WRITE IN THIS AREA
+
+PMT
+
+Turn over
+
+*P65064A0332*
+
+3
+
+--- Page 4 ---
+PMT
+
+(a) The boxes give three types of wave behaviour and the diagrams give three examples
+of wave behaviour.
+		
+
+Draw one straight line from each wave behaviour to the example that best shows
+that behaviour.
+
+Wave behaviour
+
+(3)
+
+Example
+
+DO NOT WRITE IN THIS AREA
+
+1 This question is about wave behaviour.
+
+DO NOT WRITE IN THIS AREA
+
+Answer ALL questions.
+
+air
+
+refraction
+
+air
+glass
+
+reflection
+
+4
+
+*P65064A0432*
+
+DO NOT WRITE IN THIS AREA
+
+glass
+
+DO NOT WRITE IN THIS AREA
+
+air
+
+DO NOT WRITE IN THIS AREA
+
+aluminium
+
+DO NOT WRITE IN THIS AREA
+
+total internal reflection
+
+--- Page 5 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) State two properties that all waves have in common.
+
+(2)
+
+1  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(Total for Question 1 = 5 marks)
+
+*P65064A0532*
+
+5
+
+Turn over
+
+--- Page 6 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+The diagram shows the train on a track.
+The train starts braking at point P and stops moving at point Q.
+
+
+P
+
+Q
+
+DO NOT WRITE IN THIS AREA
+
+2 This question is about the movement of a train.
+
+The graph shows how the train’s velocity changes with time as the train travels from P to Q.
+
+20
+
+DO NOT WRITE IN THIS AREA
+
+Velocity
+in m/s
+
+DO NOT WRITE IN THIS AREA
+
+30
+
+DO NOT WRITE IN THIS AREA
+
+40
+
+DO NOT WRITE IN THIS AREA
+
+50
+
+10
+
+0
+
+0
+
+10
+
+20
+
+30
+
+40
+
+50
+
+Time in s
+
+6
+
+*P65064A0632*
+
+60
+
+70
+
+--- Page 7 ---
+PMT
+
+(a) Calculate the acceleration of the train.
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(3)
+
+		
+
+acceleration = ………………………………………… m/s2
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) Calculate the distance travelled by the train from P to Q.
+
+		
+
+(3)
+
+distance = ………………………………………… m
+
+(c) Draw a line on the graph to show how the train’s velocity will change if its initial velocity
+is the same but the braking force is lower.
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(2)
+(Total for Question 2 = 8 marks)
+
+*P65064A0732*
+
+7
+
+Turn over
+
+--- Page 8 ---
+PMT
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+(a) Describe the stages in the evolution of a star similar in mass to the Sun.
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+3 This question is about stars.
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The process of energy release in the core of a star is different to the process of
+energy release in a nuclear reactor in a power station.
+		
+
+Describe how these processes of energy release are different.
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 3 = 7 marks)
+
+8
+
+*P65064A0832*
+
+--- Page 9 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+4 (a) (i) State Hooke’s Law.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) The graph shows how the extension of a rubber band varies with the force applied.
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+Extension
+
+			
+			
+
+Force
+Explain how the graph shows that the rubber band does not obey Hooke’s Law.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+*P65064A0932*
+
+9
+
+Turn over
+
+--- Page 10 ---
+PMT
+
+Diagram 1
+		
+
+A person rotates the propeller of the model aeroplane, which twists the rubber band.
+
+		
+
+He then releases the propeller and it spins.
+
+		
+
+Energy transfer occurs during this process.
+
+		
+
+The box lists words associated with energy.
+electrostatic
+
+mechanical
+
+elastic
+
+magnetic
+
+heating
+
+chemical
+
+radiation
+
+		
+
+Use words from the box to complete the passage.
+
+		
+
+The person does . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  work to twist the rubber band.
+
+		
+
+As the person twists the rubber band it extends, increasing the  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(3)
+
+DO NOT WRITE IN THIS AREA
+
+gravitational
+
+DO NOT WRITE IN THIS AREA
+
+kinetic
+
+DO NOT WRITE IN THIS AREA
+
+			
+
+DO NOT WRITE IN THIS AREA
+
+rubber band
+
+DO NOT WRITE IN THIS AREA
+
+propeller
+
+DO NOT WRITE IN THIS AREA
+
+(b) Diagram 1 shows a model aeroplane powered by a rubber band.
+
+energy store of the rubber band. When the rubber band is released it does mechanical work,
+increasing the . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  energy store of the propeller.
+
+10
+
+*P65064A01032*
+
+--- Page 11 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(c) Diagram 2 shows the aeroplane flying horizontally to the right.
+lift
+
+thrust
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+Diagram 2
+
+		
+
+The aeroplane flies at a constant speed.
+
+		
+
+Diagram 2 shows two forces acting on the aeroplane.
+
+		
+
+Draw labelled arrows on diagram 2 to show two more forces acting on the aeroplane.
+(4)
+(Total for Question 4 = 11 marks)
+
+*P65064A01132*
+
+11
+
+Turn over
+
+--- Page 12 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+*P65064A01232*
+
+12
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+DO NOT WRITE IN THIS AREA
+
+PMT
+
+--- Page 13 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+5 A student does an investigation to determine the current-voltage graph for an
+unknown component, X.
+The student uses this equipment
+		•
+
+component X
+
+		•
+
+cell
+
+		•
+
+variable resistor
+
+		•
+
+ammeter
+
+		•
+
+voltmeter
+
+		•
+
+connecting wires
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(a) Complete the circuit diagram to show how the student should set up this equipment
+for her investigation.
+(4)
+
+component X
+
+*P65064A01332*
+
+13
+
+Turn over
+
+--- Page 14 ---
+PMT
+
+0.10
+
+0
+
+0.20
+
+0
+
+0.30
+
+0
+
+0.40
+
+0
+
+0.50
+
+2
+
+0.60
+
+8
+
+0.70
+
+33
+
+0.80
+
+140
+
+Plot current on the y-axis and voltage on the x-axis.
+
+(ii) Draw a curve of best fit.
+
+*P65064A01432*
+
+(3)
+(1)
+
+DO NOT WRITE IN THIS AREA
+
+0
+
+DO NOT WRITE IN THIS AREA
+
+0.00
+
+DO NOT WRITE IN THIS AREA
+
+14
+
+Current in mA
+
+(i) Plot a graph of the student’s results on the grid.
+
+			
+		
+
+Voltage in V
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+The table shows her results.
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+(b) The student completes her investigation.
+
+--- Page 15 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(iii) State the name of component X.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 5 = 9 marks)
+
+*P65064A01532*
+
+15
+
+Turn over
+
+--- Page 16 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+6.0 V
+
+6.8 mA
+
+490 Ω
+
+DO NOT WRITE IN THIS AREA
+
+6 The diagram shows an electric circuit.
+
+(a) When the thermistor is in hot water, its resistance is 490 Ω.
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 8 marks)
+16
+
+*P65064A01632*
+
+DO NOT WRITE IN THIS AREA
+
+(3)
+
+DO NOT WRITE IN THIS AREA
+
+(b) Explain how the voltage across the fixed resistor changes when the hot water is
+replaced with cold water.
+
+(5)
+DO NOT WRITE IN THIS AREA
+
+Show that the resistance of the fixed resistor is about 400 Ω.
+
+DO NOT WRITE IN THIS AREA
+
+--- Page 17 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+7 This is a question about Io, a moon of Jupiter.
+The diagram shows two jets of gas from volcanoes on Io.
+One jet of gas is from the volcano Prometheus and the other is from the volcano Tvashtar.
+Tvashtar
+
+Prometheus
+
+(a) Gas particles in the Prometheus jet leave the surface of Io and move vertically upwards.
+		
+
+The particles reach their maximum height when their speed is zero.
+
+		
+
+Some particles in the Prometheus jet reach a maximum height of 92 km.
+
+		
+
+Calculate the initial speed of these particles as they leave the surface of Io.
+
+		
+
+[acceleration due to gravity on Io = 1.8 m/s2]
+
+		
+
+(3)
+
+initial speed = ………………………………………… m/s
+
+*P65064A01732*
+
+17
+
+Turn over
+
+--- Page 18 ---
+PMT
+
+chamber
+		
+		
+
+(i) Explain how the gas particles exert a pressure on the walls of the chamber.
+
+(3)
+
+DO NOT WRITE IN THIS AREA
+
+jet of gas
+
+DO NOT WRITE IN THIS AREA
+
+(b) Before the gas particles leave the surface of Io, they are trapped in a chamber.
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) The Tvashtar chamber has the same volume as the Prometheus chamber and
+contains the same number of molecules of the same type of gas.
+
+			
+
+The temperature of the gas in the Prometheus chamber is 1200 K.
+
+			
+
+The temperature of the gas in the Tvashtar chamber is 1600 K.
+
+			
+
+The pressure of the gas in the Prometheus chamber is 8.2 kPa.
+
+			
+
+Calculate the pressure of the gas in the Tvashtar chamber.
+
+			
+18
+
+pressure = ………………………………………… kPa
+
+*P65064A01832*
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(3)
+
+--- Page 19 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(iii) Explain why the pressure inside the chambers increases when the temperature
+increases.
+
+			
+
+Use ideas about particles in your answer.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(iv) Explain why the particles from the Tvashtar chamber reach a greater maximum height
+than the particles from the Prometheus chamber.
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(Total for Question 7 = 15 marks)
+
+*P65064A01932*
+
+19
+
+Turn over
+
+--- Page 20 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+*P65064A02032*
+
+20
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+DO NOT WRITE IN THIS AREA
+
+PMT
+
+--- Page 21 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+8 This question is about atmospheric optical illusions.
+(a) A mirage is an optical illusion formed due to total internal reflection of light from the sky
+at the boundary between cold air and hot air.
+		
+
+Diagram 1 shows how a mirage is formed.
+
+patch of sky
+
+eye
+cold air
+hot air
+
+89° 89°
+
+image of patch of sky
+
+not to scale
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+Diagram 1
+		
+
+(i) State the formula linking critical angle and refractive index.
+
+		
+
+(ii) The critical angle of the cold air at the boundary is 88.500°
+
+			
+
+Calculate the refractive index of the cold air.
+
+			
+
+Give your answer to 5 significant figures.
+
+			
+
+(1)
+
+(3)
+
+refractive index = …………………………………………
+
+*P65064A02132*
+
+21
+
+Turn over
+
+--- Page 22 ---
+PMT
+
+The refractive index of the atmosphere is greater than the refractive index of space.
+
+			
+
+Complete the diagram by drawing the path of the ray of light through the atmosphere.
+(2)
+
+space
+atmosphere
+
+DO NOT WRITE IN THIS AREA
+
+			
+
+DO NOT WRITE IN THIS AREA
+
+(b) (i) Diagram 2 shows a ray of light from the Sun.
+
+ray of light from Sun
+
+ray of light from Sun
+
+DO NOT WRITE IN THIS AREA
+
+(ii) Diagram 3 shows a ray of light from the Sun when the Sun is directly overhead.
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+Diagram 2
+
+DO NOT WRITE IN THIS AREA
+
+Earth
+
+space
+atmosphere
+Earth
+Diagram 3
+			
+
+Explain why the ray of light does not change direction when it enters the atmosphere.
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+22
+
+*P65064A02232*
+
+--- Page 23 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(iii) Explain why the wavelength of the light reduces when it enters the atmosphere.
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(iv) Suggest why the Sun appears not to be circular when it is close to the horizon
+at sunset.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 8 = 11 marks)
+
+*P65064A02332*
+
+23
+
+Turn over
+
+--- Page 24 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+The radio has a battery which stores energy when the handle is turned.
+(a) The diagram shows the part of the radio called a generator.
+The generator produces a voltage which does electrical work on the battery.
+
+N
+coil
+S
+handle
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+Explain how the generator produces a voltage.
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+et
+magn
+
+connected
+to battery
+
+DO NOT WRITE IN THIS AREA
+
+net
+mag
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+9 This question is about a radio powered by a person turning a handle.
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+24
+
+*P65064A02432*
+
+--- Page 25 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) The radio receives a radio wave of frequency 93 MHz.
+		
+
+(i) State the formula linking speed, frequency and wavelength of a wave.
+
+		
+
+(ii) Calculate the wavelength of the radio wave.
+
+			
+
+			
+
+[speed of radio waves = 3.0 × 108 m/s]
+
+(1)
+
+(3)
+
+wavelength = ………………………………………… m
+
+(c) The signal received by the radio is converted into an alternating current (a.c.) signal.
+		
+
+(i) Describe how the loudspeaker in the radio converts this a.c. signal into a sound wave.
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) State a modification that would increase the force on the loudspeaker coil.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 9 = 12 marks)
+
+*P65064A02532*
+
+25
+
+Turn over
+
+--- Page 26 ---
+PMT
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(ii) Technetium-99 is formed when the element molybdenum-99 decays.
+
+			
+
+Complete the nuclear equation for the decay of molybdenum into technetium-99
+(2)
+
+99 Mo
+42
+
+→
+
+99
+
+Tc +   0
+
+β
+
+Include details of a safety precaution in your answer.
+
+(5)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+(b) Describe an experiment that a scientist could use to demonstrate that the emission
+from technetium-99 is gamma radiation.
+
+DO NOT WRITE IN THIS AREA
+
+			
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+(a) (i) Describe the difference between the nuclei of technetium-98 and technetium-99
+(2)
+
+DO NOT WRITE IN THIS AREA
+
+10 Technetium-98 and technetium-99 are isotopes of the element technetium.
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+26
+
+*P65064A02632*
+
+--- Page 27 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(c) A scientist measures the count rate at different distances from the technetium source.
+		
+
+The graph shows how the count rate changes with distance from the technetium source.
+100
+
+80
+
+60
+Count rate
+in kBq
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+40
+
+20
+
+0
+		
+
+0
+
+1
+
+2
+3
+Distance in m
+
+4
+
+5
+
+The scientist suggests that the relationship between the count rate and distance is
+(distance)2 × count rate = constant
+Use data from the graph to determine whether these results support this relationship.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 10 = 13 marks)
+
+*P65064A02732*
+
+27
+
+Turn over
+
+--- Page 28 ---
+PMT
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(ii) State a similarity between an artificial satellite’s orbit and a moon’s orbit.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) KALPANA-1 was an artificial satellite used to monitor the weather.
+(i) The diagram shows the orbit of the satellite.
+
+Earth
+
+KALPANA-1 satellite
+
+			
+		
+
+KALPANA-1 has an orbital speed of 3.1 km/s and completes one orbit in 24 hours.
+
+		
+
+Calculate the height of KALPANA-1’s orbit above the Earth’s surface.
+
+		
+
+[radius of Earth = 6400 km]
+
+		
+28
+
+(4)
+
+height above surface = ………………………………………… km
+
+*P65064A02832*
+
+DO NOT WRITE IN THIS AREA
+
+not to scale
+
+orbital
+speed
+DO NOT WRITE IN THIS AREA
+
+height above
+surface of
+Earth
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+(a) (i) State a difference between an artificial satellite’s orbit and a planet’s orbit.
+
+DO NOT WRITE IN THIS AREA
+
+11 This question is about satellites and their orbits.
+
+--- Page 29 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(ii) The Doppler effect occurs when there is relative motion between the source
+of waves and the observer of the waves.
+
+			
+
+Explain how the Doppler effect causes a change in the observed frequency
+of the waves.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(iii) Suggest why the radio waves from KALPANA-1 detected on the Earth’s surface
+are not affected by the Doppler effect.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(Total for Question 11 = 11 marks)
+TOTAL FOR PAPER = 110 MARKS
+
+*P65064A02932*
+
+29
+
+--- Page 30 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+*P65064A03032*
+
+30
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+DO NOT WRITE IN THIS AREA
+
+PMT
+
+--- Page 31 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+DO NOT WRITE IN THIS AREA
+
+PMT
+
+*P65064A03132*
+
+31
+
+--- Page 32 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+*P65064A03232*
+
+32
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+DO NOT WRITE IN THIS AREA
+
+PMT

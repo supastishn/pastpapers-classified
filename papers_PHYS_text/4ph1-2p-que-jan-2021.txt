@@ -1,0 +1,994 @@
+--- Page 1 ---
+Please check the examination details below before entering your candidate information
+Candidate surname
+
+Other names
+
+Pearson Edexcel
+International GCSE (9–1)
+
+Centre Number
+
+Candidate Number
+
+Friday 15 January 2021
+Afternoon (Time: 1 hour 15 minutes)
+
+Paper Reference 4PH1/2P
+
+Physics
+Unit: 4PH1
+Paper: 2P
+You must have:
+Calculator, ruler
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+• Use
+Fill
+in
+boxes at the top of this page with your name,
+• centrethe
+number and candidate number.
+all questions.
+• Answer
+the questions in the spaces provided
+• Answer
+– there may be more space than you need.
+all the steps in any calculations and state the units.
+• Show
+Some questions must be answered with a cross in a box . If you change your
+• mind
+about an answer, put a line through the box and then mark your new
+answer with a cross
+
+.
+
+Information
+
+total mark for this paper is 70.
+• The
+marks for each question are shown in brackets
+• The
+– use this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+• Read
+your answers neatly and in good English.
+• Write
+Try
+to
+every question.
+• Checkanswer
+• your answers if you have time at the end.
+Turn over
+
+P68388A
+©2021 Pearson Education Ltd.
+
+1/1/1/
+
+*P68388A0124*
+
+--- Page 2 ---
+FORMULAE
+You may find the following formulae useful.
+energy transferred = current × voltage × time
+frequency =
+
+1
+time period
+
+E = I×V×t
+f=
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2×π×r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		
+v2 = u2 + (2 × a × s)
+pressure × volume = constant
+
+p1 × V1 = p2 × V2
+
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1
+T2
+
+force =
+
+change in momentum
+time taken
+
+change of wavelength velocity of a galaxy
+=
+wavelength
+speed of light
+
+F=
+
+( mv − mu )
+t
+
+λ − λ0 Δ λ v
+=
+=
+λ0
+λ0
+c
+
+change in thermal energy = mass × specific heat capacity × change in temperature
+		
+ΔQ = m × c × ΔT
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P68388A0224*
+
+--- Page 3 ---
+BLANK PAGE
+
+*P68388A0324*
+
+3
+
+Turn over
+
+--- Page 4 ---
+Answer ALL questions.
+1 The photograph shows a security camera.
+The camera detects light waves and sound waves.
+
+(a) State two differences between light waves and sound waves.
+
+(2)
+
+1  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+2  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The camera detects infrared waves, which allow the camera to record videos in the dark.
+		
+
+(i) Which of these electromagnetic waves has a longer wavelength than
+infrared waves?
+A gamma rays
+B microwaves
+C ultraviolet rays
+D visible light waves
+
+4
+
+*P68388A0424*
+
+(1)
+
+--- Page 5 ---
+(ii) Which of these is another use for infrared waves?
+
+(1)
+
+A fluorescent lamps
+B heating lamps
+C satellite transmissions
+D sterilising medical equipment
+		
+
+(iii) Which of these is a harmful effect of infrared waves?
+A blindness
+
+(1)
+
+B cancer
+C internal heating of body tissue
+D skin burns
+(c) The grid shows the oscilloscope trace for a quiet, low‑pitch sound wave.
+		
+
+The security camera has an alarm that produces a loud, high‑pitch sound.
+
+		
+
+On the grid, draw a trace to represent the sound wave produced by the alarm.
+
+(2)
+
+(Total for Question 1 = 7 marks)
+
+*P68388A0524*
+
+5
+
+Turn over
+
+--- Page 6 ---
+2 The nuclear equation shows how a nucleus of uranium‑236 may undergo nuclear fission.
+236
+92
+
+94
+U → 140
+Xe
++
+Sr +
+54
+38
+
+1
+0
+
+n
+
+(a) Determine how many neutrons are released in this fission process.
+
+(1)
+
+number of neutrons =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(b) The table gives some of the constituents of this nuclear fission.
+		
+
+Complete the table by putting one tick (ü) in each row to show whether the
+constituent is a parent nucleus or a daughter nucleus.
+
+Constituent
+
+Parent nucleus
+
+(2)
+
+Daughter nucleus
+
+strontium‑94
+uranium‑236
+xenon‑140
+(c) Describe how the neutrons released in this fission process can cause a chain reaction.
+(2)
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 2 = 5 marks)
+
+6
+
+*P68388A0624*
+
+--- Page 7 ---
+3 A student uses this apparatus to investigate moments.
+
+elastic bands at
+15 cm intervals
+
+newton meter
+force applied
+
+base of
+clamp stand
+
+This is the student’s method.
+•
+
+attach elastic bands at 15 cm intervals on a one metre tall clamp stand
+
+•
+
+attach a newton meter to the highest elastic band and measure the
+horizontal force required to tilt the stand
+
+•
+
+repeat the method at each 15 cm interval
+
+(a) Name an instrument that the student should use to accurately measure the
+distances on the clamp stand.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+*P68388A0724*
+
+7
+
+Turn over
+
+--- Page 8 ---
+(b) The table shows the student’s results.
+Distance
+in cm
+
+Force applied
+in N
+
+15.0
+
+10.0
+
+30.0
+
+5.6
+
+45.0
+
+		
+
+60.0
+
+2.6
+
+75.0
+
+2.2
+
+90.0
+
+1.8
+
+(i) The photograph shows the reading on the newton meter when the
+distance is 45.0 cm.
+
+			
+
+Use the photograph to determine the force required to tilt the stand when the
+distance is 45.0 cm.
+
+(1)
+
+force =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+		
+
+(ii) Give a reason why this newton meter is unsuitable for measuring the force for
+distances less than 15.0 cm.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(c) (i) Plot a graph of the student’s results on the grid.
+		
+
+8
+
+(ii) Draw the curve of best fit.
+
+*P68388A0824*
+
+(3)
+(1)
+
+--- Page 9 ---
+(d) The student concludes that the moment required to tilt the clamp stand does not
+change when the distance is varied.
+		
+
+Use data from the table or the graph to evaluate the student’s conclusion.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 3 = 11 marks)
+
+*P68388A0924*
+
+9
+
+Turn over
+
+--- Page 10 ---
+4 The bar chart gives information about how some of the electrical power in the United
+States of America (USA) was generated in the year 2018.
+40
+
+30
+Percentage of
+electrical power
+generated (%)
+
+20
+
+10
+
+0
+
+Coal
+
+Natural
+gas
+
+Nuclear
+
+Solar
+
+Water
+
+Wind
+
+Energy resource
+(a) Most of the electricity generated in the USA uses non‑renewable energy resources.
+		
+
+(i) State what is meant by the term non‑renewable.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) Determine the percentage of electrical power generated using the
+non‑renewable energy resources shown on the bar chart.
+
+(2)
+
+percentage =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . %
+
+10
+
+*P68388A01024*
+
+--- Page 11 ---
+(b) In 2018, the USA generated more than half of its electrical power by burning
+fossil fuels.
+		
+
+Explain one way that burning fossil fuels can be harmful to the environment.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(c) The mean total electrical power output of the USA in 2018 was 4.76 × 1011  W.
+		
+
+(i) Calculate the mean electrical power output from solar energy resources.
+
+(2)
+
+mean electrical power output =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . W
+
+*P68388A01124*
+
+11
+
+Turn over
+
+--- Page 12 ---
+(ii) The mean total electrical power output of the USA in 2018 was 4.76 × 1011  W.
+
+			
+
+A typical solar farm generates 250 W of electrical power for every 1.0 m2 of
+land area used.
+
+			
+
+Calculate the amount of land area needed if the USA were to generate all of
+its electrical power using solar energy resources.
+
+(2)
+
+land area =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m2
+		
+
+(iii) The total land area of the USA is 9.83 × 1012 m2.
+
+			
+
+Discuss whether the USA could generate all of its electrical power using solar
+energy resources.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 4 = 12 marks)
+
+12
+
+*P68388A01224*
+
+--- Page 13 ---
+BLANK PAGE
+
+*P68388A01324*
+
+13
+
+Turn over
+
+--- Page 14 ---
+5 Transformers are useful in the transmission of electricity.
+(a) The diagram shows a step‑down transformer.
+metal core
+
+Output
+voltage = 230 V
+current = 95 A
+
+Input
+voltage = 275 kV
+
+		
+
+(i) Give the name of a suitable metal that could be used in the core of the transformer.
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) State the formula linking input power and output power for a transformer.
+
+		
+
+(iii) The step‑down transformer has an input voltage of 275 kV and an
+output voltage of 230 V.
+
+			
+
+The transformer has an output current of 95 A.
+
+			
+
+Calculate the input current to the transformer.
+
+			
+
+Assume the transformer is 100% efficient.
+
+(1)
+
+(3)
+
+input current =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . A
+
+14
+
+*P68388A01424*
+
+--- Page 15 ---
+(b) Explain how transformers are useful in the large‑scale transmission of electricity.
+		
+
+You may draw a diagram to support your answer.
+
+(5)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 5 = 10 marks)
+
+*P68388A01524*
+
+15
+
+Turn over
+
+--- Page 16 ---
+6 The Hertzsprung‑Russell diagram shows the relationship between the absolute magnitude
+and colour of stars.
+–5
+
+0
+
+Absolute
+magnitude
+
++5
+
+Sun
+
++10
+
++15
+blue
+
+white
+
+yellow
+
+red
+
+Colour
+The position of the Sun is shown on the Hertzsprung‑Russell diagram.
+(a) Star W is a white dwarf.
+		
+
+Add a W to the Hertzsprung‑Russell diagram to show the position of star W.
+
+(1)
+
+(b) Star X is a red giant.
+		
+
+Add an X to the Hertzsprung‑Russell diagram to show the position of star X.
+
+(1)
+
+(c) Star Y is a main sequence star that is much larger than the Sun.
+		
+
+Add a Y to the Hertzsprung‑Russell diagram to show the position of star Y.
+
+(1)
+
+(d) Star Z has the same surface temperature as the Sun, but would be dimmer than
+the Sun if it were the same distance away from Earth as the Sun.
+		
+
+16
+
+Add a Z to the Hertzsprung‑Russell diagram to show the position of star Z.
+
+*P68388A01624*
+
+(1)
+
+--- Page 17 ---
+(e) The Moon is the brightest object in the night sky.
+		
+
+Suggest why the Moon cannot be shown on the Hertzsprung‑Russell diagram.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 5 marks)
+
+*P68388A01724*
+
+17
+
+Turn over
+
+--- Page 18 ---
+7 The diagram shows a child’s toy for accelerating steel balls.
+magnet
+ball A
+
+ball B
+ball C
+
+This is how the toy works.
+•
+
+the toy uses three identical steel balls, each with a mass of 4.1 g
+
+•
+
+ball A moves towards the magnet
+
+•
+
+ball B is in contact with the magnet
+
+•
+
+balls B and C are initially at rest and are in contact with each other
+
+•
+
+when ball A collides with the magnet, ball C moves away from the magnet
+
+(a) Ball A moves towards the magnet with an initial velocity of 0.15 m/s.
+		
+
+Calculate the initial momentum of ball A.
+
+(2)
+
+initial momentum =  . . . . . . . . . . . . . . . . . . kg m/s
+(b) Ball A is attracted to the magnet.
+		
+
+Explain how this attraction affects the momentum of ball A as it approaches
+the magnet.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+18
+
+*P68388A01824*
+
+--- Page 19 ---
+(c) When ball A collides with the magnet, a force of 1.3 N is exerted on ball C for a
+time of 0.0025 s.
+		
+
+This causes ball C to move away from the magnet.
+
+		
+
+Calculate the change in velocity of ball C due to this force.
+
+(3)
+
+change in velocity =  . . . . . . . . . . . . . . . . . . . . . . . . . m/s
+(Total for Question 7 = 7 marks)
+
+*P68388A01924*
+
+19
+
+Turn over
+
+--- Page 20 ---
+8 The diagram shows a simplified view of part of an inkjet printer.
+negatively charged
+ink drop
+
+–
+
+negatively charged
+plate
+
+–
+
++
+
+–
+
++
+
+–
+
++ positively charged
+
+–
+
++
+
+–
+
++
+
+–
+
++
+
+plate
+
+paper
+A negatively charged ink drop falls vertically between a pair of charged plates.
+(a) The ink drop experiences a horizontal electrostatic force as it falls.
+		
+
+Explain the direction of the electrostatic force exerted on the ink drop by the
+charged plates.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) On the diagram, draw the path of the ink drop as it falls between the charged plates
+until it hits the paper.
+(2)
+
+20
+
+*P68388A02024*
+
+--- Page 21 ---
+(c) (i) The ink drop experiences a horizontal force of 8.5 × 10–7 N when it is between
+the charged plates.
+			
+
+The mass of the ink drop is 1.1 × 10–10 kg.
+
+			
+
+Calculate the horizontal acceleration of the ink drop when it is between the
+charged plates.
+
+(3)
+
+acceleration =  . . . . . . . . . . . . . . . . . . . . . . . m/s2
+		
+
+(ii) The ink drop has no initial horizontal velocity before it passes between the
+charged plates.
+
+			
+
+After passing between the charged plates, the horizontal velocity of the ink
+drop is 3.9 m/s.
+
+			
+
+Calculate the horizontal distance travelled by the ink drop as it passes
+between the charged plates.
+
+			
+
+Give your answer in mm.
+
+(4)
+
+distance =  . . . . . . . . . . . . . . . . . . . . . . . . mm
+
+*P68388A02124*
+
+21
+
+Turn over
+
+--- Page 22 ---
+(d) Explain how another ink drop could be deflected in the opposite direction by a
+greater distance using the charged plates in the inkjet printer.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 8 = 13 marks)
+TOTAL FOR PAPER = 70 MARKS
+
+22
+
+*P68388A02224*
+
+--- Page 23 ---
+BLANK PAGE
+
+*P68388A02324*
+
+23
+
+--- Page 24 ---
+BLANK PAGE
+
+24
+
+*P68388A02424*

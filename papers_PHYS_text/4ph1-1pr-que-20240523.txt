@@ -1,0 +1,1753 @@
+--- Page 1 ---
+Please check the examination details below before entering your candidate information
+Candidate surname
+
+Centre Number
+
+Other names
+
+Candidate Number
+
+Pearson Edexcel International GCSE (9–1)
+
+Wednesday 22 May 2024
+Morning (Time: 2 hours)
+
+Paper
+reference
+
+4PH1/1PR 4SD0/1PR
+
+Physics
+
+ 
+
+UNIT: 4PH1
+Science (Double Award) 4SD0
+PAPER: 1PR
+You must have:
+Ruler, calculator, protractor, Equation Booklet (enclosed)
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+•• Use
+Fill in the boxes at the top of this page with your name,
+centre number and candidate number.
+all questions.
+•• Answer
+Answer the questions in the spaces provided
+
+•
+
+– there may be more space than you need.
+Show all the steps in any calculations and state the units.
+
+Information
+
+total mark for this paper is 110.
+• The
+marks for each question are shown in brackets
+• The
+– use this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+• Read
+your answers neatly and in good English.
+• Write
+to answer every question.
+• Try
+Check
+• your answers if you have time at the end.
+Turn over
+
+P73428A
+
+©2024 Pearson Education Ltd.
+F:1/1/1/1/1/1/
+
+*P73428A0136*
+
+--- Page 2 ---
+energy transferred = current × voltage × time
+frequency =
+
+1
+time period
+
+E = I×V×t
+f=
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2×π×r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+You may find the following formulae useful.
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		
+v2 = u2 + (2 × a × s)
+pressure × volume = constant
+
+p1 × V1 = p2 × V2
+
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1
+T2
+
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P73428A0236*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+FORMULAE
+
+--- Page 3 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+Turn over
+
+
+
+*P73428A0336*
+
+3
+
+--- Page 4 ---
+1 The table shows an incomplete electromagnetic spectrum.
+radio
+waves
+
+microwaves
+
+A
+
+visible
+light
+
+B
+
+x-rays
+
+gamma
+rays
+
+Two parts of the electromagnetic spectrum are missing.
+The missing parts are labelled A and B.
+(a) (i) Name the part labelled A.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) Name the part labelled B.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) (i) Give a use of microwaves.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) Give a use of gamma rays.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 1 = 4 marks)
+
+4
+
+*P73428A0436*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+Some questions must be answered with a cross in a box . If you change your mind about an
+answer, put a line through the box and then mark your new answer with a cross .
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+Answer ALL questions.
+
+--- Page 5 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+Turn over
+
+
+
+*P73428A0536*
+
+5
+
+--- Page 6 ---
+The circuit the heater is connected to is fitted with a circuit breaker, which breaks the
+circuit if the current gets too high.
+(a) Give an advantage of using a circuit breaker instead of using a fuse.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+6
+
+*P73428A0636*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(Source: © Yevhen Prozhyrko / Shutterstock)
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+2 The photograph shows an electric heater connected to the mains electricity supply.
+
+--- Page 7 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) The voltage of the mains electricity supply is 230 V.
+		
+
+(i) State the formula linking power, current and voltage.
+
+		
+
+(ii) The normal operating current of the heater is 11 A.
+
+(1)
+
+			 Calculate the input power to the heater for this current.
+			 Give your answer in kW.
+
+(3)
+
+power =  . . . . . . . . . . . . . . . . . . . . . . . . . . . kW
+(c) The circuit breaker has a rating of 16 A.
+		 Suggest a reason why the heater may switch off before it reaches its normal
+operating current.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 2 = 6 marks)
+
+
+
+*P73428A0736*
+
+7
+
+Turn over
+
+--- Page 8 ---
+(i) Calculate a speed of 403 miles per hour in metres per second (m / s).
+			 [1 mile = 1600 m]
+
+(2)
+
+speed =  . . . . . . . . . . . . . . . . . . . . . . . m / s
+		 (ii) During the test, the vehicle travelled past two markers.
+			 The markers were placed a known distance apart.
+			 Describe how these markers could be used to determine the speed of
+the vehicle.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+8
+
+*P73428A0836*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(a) During a test, the vehicle travelled at a speed of 403 miles per hour.
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+3 In 1947, the Railton Mobil Special was the first ground vehicle to achieve a speed of
+more than 400 miles per hour.
+
+--- Page 9 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) The diagram shows the vehicle travelling at a constant speed.
+direction of travel
+
+driving force
+		 One of the horizontal forces acting on the vehicle has been drawn.
+		 Complete the diagram by drawing a labelled arrow for the other horizontal force
+acting on the vehicle.
+
+(3)
+
+(Total for Question 3 = 8 marks)
+
+
+
+*P73428A0936*
+
+9
+
+Turn over
+
+--- Page 10 ---
+Complete the table by adding ticks (ü) to show which stages of evolution occur
+in the life cycle of the Sun.
+
+Stage of evolution
+
+(4)
+
+Occurs in the life cycle of the Sun
+
+black hole
+main sequence
+nebula
+neutron star
+red giant
+red supergiant
+supernova
+white dwarf
+(b) When viewed from Earth, the surface of the Sun is yellow in colour.
+		 The surface of another star, Betelgeuse, is red in colour.
+		 Explain the difference between the Sun and Betelgeuse, based on the different
+colours of their surfaces.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+10
+
+*P73428A01036*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(a) The table shows the different stages in the evolution of stars of different masses.
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+4 This question is about the Sun.
+
+--- Page 11 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(c) The Sun transfers energy to the Earth by radiation.
+		
+
+(i) Give a reason why energy is not transferred from the Sun to the Earth by
+conduction or convection.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) A satellite orbiting the Earth contains sensitive equipment that can be
+damaged if it gets too hot.
+
+			 Explain which colour would be most appropriate for the outer surface of the
+satellite to protect the equipment.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 4 = 9 marks)
+
+
+
+*P73428A01136*
+
+11
+
+Turn over
+
+--- Page 12 ---
+(a) The student decides to measure the mass and the volume of each rock.
+		 Describe a method the student could use to accurately determine the mass and
+the volume of each rock.
+		 You may draw a diagram to help your answer.
+
+(5)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+12
+
+*P73428A01236*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(Source: © Chake / Shutterstock)
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+5 A student needs to determine the density of some small rocks that appear to all be
+made of the same material.
+
+--- Page 13 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) The table shows the student’s results for three of the rocks.
+Rock
+
+Mass in g
+
+Volume in cm3
+
+A
+
+15
+
+6.3
+
+B
+
+13
+
+6.1
+
+C
+
+16
+
+7.5
+
+		
+
+(i) State the formula linking density, mass and volume.
+
+		
+
+(ii) After looking at the data, the student concludes that one of the rocks may be
+made of a different material from the others.
+
+			 Using the data from the table, justify the student’s conclusion.
+
+(1)
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 5 = 10 marks)
+
+
+
+*P73428A01336*
+
+13
+
+Turn over
+
+--- Page 14 ---
+A
+
+B
+
+(a) (i) Measure the angle of incidence and the angle of refraction for ray A as it
+enters the glass block.
+
+(2)
+
+angle of incidence =  . . . . . . . . . . . . . degrees
+angle of refraction =  . . . . . . . . . . . . . degrees
+		
+
+(ii) State the formula linking refractive index, angle of incidence and angle
+of refraction.
+
+		 (iii) Calculate the refractive index of the glass.
+
+(1)
+
+(3)
+
+refractive index =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+14
+
+*P73428A01436*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+normal
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+6 The diagram shows two rays of green light entering a semicircular glass block.
+
+--- Page 15 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) (i) Complete the path of ray A until it crosses ray B.
+			 Label the point where the rays cross with the letter F.
+		
+
+(2)
+
+(ii) The refractive index of glass for red light is lower than for green light.
+
+			 Explain what would happen to point F if red light were used instead of
+green light.
+			 You may draw a diagram to help your answer.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 11 marks)
+
+
+
+*P73428A01536*
+
+15
+
+Turn over
+
+--- Page 16 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(a) The student is given this equipment to investigate component X.
+•
+
+battery
+
+•
+
+variable resistor
+
+•
+
+ammeter
+
+•
+
+voltmeter
+
+•
+
+connecting wires
+
+		 The diagram shows an incomplete circuit containing the battery and
+component X.
+		 Complete the diagram by drawing a circuit the student could use for
+their investigation.
+
+(4)
+
+X
+
+16
+
+*P73428A01636*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+7 A student investigates the voltage-current characteristics of an unknown
+component, X.
+
+--- Page 17 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) The graph shows the results of the investigation.
+4
+
+3
+
+Current
+2
+in mA
+
+1
+
+0
+
+0
+
+1
+
+2
+
+3
+Voltage in V
+
+4
+
+5
+
+		
+
+(i) Draw a line of best fit on the graph.
+
+		
+
+(ii) Calculate the resistance of component X when the voltage is 4.2 V.
+
+			 Give the unit.
+
+6
+
+(1)
+
+(5)
+
+resistance =  unit  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+*P73428A01736*
+
+17
+
+Turn over
+
+--- Page 18 ---
+(iii) Which of these is equivalent to 4.2 V?
+
+B 4.2 seconds per joule (s / J)
+C 4.2 joules per second (J / s)
+D 4.2 joules per coulomb (J / C)
+		 (iv) The student concludes that component X is a filament lamp.
+			 Comment on the student’s conclusion.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 7 = 13 marks)
+
+18
+
+*P73428A01836*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+A 4.2 coulombs per second (C / s)
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(1)
+
+--- Page 19 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+Turn over
+
+
+
+*P73428A01936*
+
+19
+
+--- Page 20 ---
+131
+53
+
+I
+
+(i) How many neutrons are in the nucleus of an atom of iodine-131?
+
+(1)
+
+A 53
+B 78
+C 131
+D 184
+		
+
+(ii) Iodine-131 is radioactive and decays with a half-life of 8 days.
+
+			 State what is meant by the term half-life.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+20
+
+*P73428A02036*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(a) Iodine-131 is represented by this symbol.
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+8 This question is about radioactive isotopes used for medical imaging.
+
+--- Page 21 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+		 (iii) The cross (×) on the graph shows the initial number of atoms in a sample of
+iodine-131.
+			 Draw three more crosses (×) on the graph to show how the number of atoms
+of iodine-131 in the sample changes during three half-lives.
+			 [iodine-131 half-life = 8 days]
+
+(3)
+
+20 000
+
+15 000
+Number
+of atoms
+10 000
+
+5000
+
+0
+
+0
+
+5
+
+10
+
+15
+
+20
+
+25
+
+Time in days
+		 (iv) Use a curve of best fit on the graph to estimate the time taken for the number
+of atoms in the sample to decrease to 5000.
+
+(2)
+
+time taken =  . . . . . . . . . . . . . . . . . . . . . . . days
+
+
+
+*P73428A02136*
+
+21
+
+Turn over
+
+--- Page 22 ---
+(i) State the name of a piece of equipment that can detect the radiation emitted
+by iodine-131.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) Give a reason why gamma radiation is more likely to be detected outside the
+body than beta radiation.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+22
+
+*P73428A02236*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+		 A patient swallows a tablet containing iodine-131. The radiation emitted can be
+detected outside the body.
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) When iodine-131 decays, it emits beta radiation and gamma radiation.
+
+--- Page 23 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(c) Technetium-99m is another radioactive isotope.
+		 Iodine-131 and technetium-99m are both used as medical tracers. Medical tracers
+use radiation detected outside the body to diagnose illnesses.
+		 The table gives information about some of the properties of iodine-131 and
+technetium-99m when they undergo radioactive decay.
+Isotope
+
+Type(s) of radiation
+emitted
+
+Half-life
+
+iodine-131
+
+beta and gamma
+
+8 days
+
+technetium-99m
+
+gamma
+
+6 hours
+
+		 Explain why technetium-99m is likely to be safer than iodine-131 when used as a
+medical tracer.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 8 = 13 marks)
+
+
+
+*P73428A02336*
+
+23
+
+Turn over
+
+--- Page 24 ---
+before
+		
+
+after
+
+(i) State which energy store increases in the rubber band after it has
+been stretched.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) State the main method of energy transfer when the rubber band is stretched.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		 (iii) State the source of the energy transferred to the rubber band.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+24
+
+*P73428A02436*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(a) The photographs show a rubber band before and after it has been stretched.
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+9 A student stretches a rubber band.
+
+--- Page 25 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) The diagram shows a force-extension graph for a rubber band.
+Force
+
+loading
+unloading
+
+0
+
+		
+
+0
+
+Extension
+
+(i) State how the graph shows that the rubber band does not obey Hooke’s law.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) Explain how the graph shows that the rubber band is elastic.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+*P73428A02536*
+
+25
+
+Turn over
+
+--- Page 26 ---
+(i) The band travels with an initial speed of 13 m / s.
+
+			 When the band reaches its maximum height above the student’s hand, the
+band has a speed of 0 m / s.
+			 Calculate the maximum height that the band reaches.
+			 Give your answer to 2 significant figures.
+			
+[ acceleration due to gravity = −10 m / s2 ]
+
+(4)
+
+maximum height =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
+
+26
+
+*P73428A02636*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(c) The student stretches the rubber band and then releases it. The band moves
+vertically upwards.
+
+--- Page 27 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+		
+
+(ii) The band reaches its maximum height.
+
+			 Explain the motion of the band as it falls from its maximum height to
+the ground.
+			 Refer to forces in your answer.
+			 You may assume
+•
+
+the band does not rotate
+
+•
+
+the band does not reach terminal velocity
+
+(5)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 9 = 15 marks)
+
+
+
+*P73428A02736*
+
+27
+
+Turn over
+
+--- Page 28 ---
+coil rotates
+in direction
+of arrow
+
+N
+S
+slip rings
+A
+brushes
+
+lamp
+
+Diagram 1
+(a) When the coil rotates in the direction of the arrow, the ammeter displays a
+small current.
+		 Explain how the generator produces a current.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+28
+
+*P73428A02836*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+windmill
+blades
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+10 Diagram 1 shows a generator inside a small wind turbine. The generator is connected
+to a lamp and the windmill blades.
+
+--- Page 29 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) The generator in the wind turbine acts as an alternating current (a.c.)
+power supply.
+		 Diagram 2 shows an electric circuit containing the generator being used to
+charge a mobile phone battery.
+generator
+
+mobile phone
+battery
+Diagram 2
+		
+
+(i) Direct current (d.c.) is needed to charge the battery.
+
+			 Explain why there is a diode in the circuit.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) Explain how the current in the battery will change if the wind speed increases.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+*P73428A02936*
+
+29
+
+Turn over
+
+--- Page 30 ---
+Calculate the mean current in the battery.
+
+(3)
+
+mean current =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . A
+(Total for Question 10 = 9 marks)
+
+30
+
+*P73428A03036*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+		 The battery gains 14 kJ of energy in 8400 seconds.
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(c) The mean voltage across the battery is 7.2 V.
+
+--- Page 31 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+Turn over
+
+
+
+*P73428A03136*
+
+31
+
+--- Page 32 ---
+Diagram 1
+		 The molecules collide with all the surfaces of the container. This exerts an
+outward force on the container and causes pressure.
+		 Describe how the motion of the gas molecules causes an equal pressure on all the
+walls of the container.
+		 You may add to diagram 1 to help your answer.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+32
+
+*P73428A03236*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(a) Diagram 1 shows some of the molecules of a gas in a sealed container.
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+11 This question is about gas pressure.
+
+--- Page 33 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) The width of the container is slowly decreased so that the volume of the
+container is smaller than before.
+		 Diagram 2 shows the width of the container before and after this change. All
+other dimensions of the container remain the same.
+
+before
+
+after
+
+8.4 cm
+
+5.0 cm
+Diagram 2
+
+		 The initial volume of the gas is 130 cm3.
+		 The initial pressure of the gas is 100 kPa.
+		 Calculate the pressure of the gas after the width of the container is decreased.
+		 Assume the temperature of the gas remains constant.
+
+(4)
+
+pressure =  . . . . . . . . . . . . . . . . . . . . . . . . . . kPa
+(Total for Question 11 = 6 marks)
+
+
+
+*P73428A03336*
+
+33
+
+Turn over
+
+--- Page 34 ---
+bung
+
+beaker
+boiling tube
+containing air
+
+hot water
+
+(a) Energy is transferred from the thermal store of the water to the thermal store of
+the air in the boiling tube with an efficiency of 16%.
+		 The air in the boiling tube gains 1800 J of energy during this process. This is
+defined as the useful energy transfer.
+		 Calculate the amount of energy wasted during this process.
+
+(4)
+
+energy wasted =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . J
+
+34
+
+*P73428A03436*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+The boiling tube is placed in a beaker containing hot water.
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+12 Air is trapped in a boiling tube by sealing the boiling tube with a rubber bung.
+
+--- Page 35 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) Give two ways that the apparatus could be modified to improve the efficiency of
+the energy transfer.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 12 = 6 marks)
+TOTAL FOR PAPER = 110 MARKS
+
+
+
+*P73428A03536*
+
+35
+
+--- Page 36 ---
+
+
+*P73428A03636*
+
+36
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+--- Page 37 ---
+Pearson Edexcel International GCSE (9–1)
+
+Wednesday 22 May 2024
+Morning (Time: 2 hours)
+
+Paper
+reference
+
+4PH1/1PR 4SD0/1PR
+
+Physics
+
+ 
+
+UNIT: 4PH1
+
+Science (Double Award) 4SD0
+PAPER: 1PR
+Equation Booklet
+Do not return this Booklet with the question paper.
+
+Turn over
+
+P73428A
+©2024 Pearson Education Ltd.
+
+F:1/1/1/1/1/1/
+
+*P73428A*
+
+--- Page 38 ---
+These equations may be required for both International GCSE Physics (4PH1) and
+International GCSE Combined Science (4SD0) papers.
+1. Forces and Motion
+average speed =
+
+distance moved
+time taken
+
+acceleration = change in velocity
+time taken
+
+a
+
+v  u 
+t
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+v2  u 2   2  a  s 
+force = mass × acceleration
+
+F=m×a
+
+weight = mass × gravitational field strength
+
+W=m×g
+
+2. Electricity
+power = current × voltage
+
+P=I×V
+
+energy transferred = current × voltage × time
+
+E=I×V×t
+
+voltage = current × resistance
+
+V=I×R
+
+charge = current × time
+
+Q=I×t
+
+energy transferred = charge × voltage
+
+E=Q×V
+
+3. Waves
+wave speed = frequency × wavelength
+
+v=f×λ
+
+1
+time period
+
+f =
+
+1
+T
+
+sin angle of incidence 
+sin angle of refraction
+
+n=
+
+sin i
+sin r
+
+1
+refractive index
+
+sin c =
+
+frequency =
+
+refractive index =
+
+sin critical angle  
+
+2
+
+1
+n
+
+P73428A
+
+
+--- Page 39 ---
+4. Energy resources and energy transfers
+efficiency =
+
+useful energy output
+×100%
+total energy output
+
+work done = force × distance moved
+
+W=F×d
+
+gravitational potential energy = mass × gravitational field strength × height
+GPE = m × g × h
+kinetic energy =
+power =
+
+1
+× mass × speed2
+2
+
+1
+KE   m  v 2
+2
+P=
+
+W
+t
+
+mass
+volume
+
+
+
+m
+V
+
+force
+area
+
+p=
+
+F
+A
+
+work done
+time taken
+
+5. Solids, liquids and gases
+density =
+
+pressure =
+
+pressure difference = height × density × gravitational field strength
+p=h×ρ×g
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1
+T2
+
+pressure × volume = constant
+
+p 1 × V1 = p 2 × V2
+
+8. Astrophysics
+orbital speed =
+
+2   orbital radius
+time period
+
+v
+
+2  r
+T
+
+The equations on the following page will only be required for International GCSE Physics.
+
+P73428A
+
+
+3
+
+Turn over
+
+--- Page 40 ---
+These additional equations may be required in International GCSE Physics papers 2P
+and 2PR.
+1. Forces and Motion
+momentum = mass × velocity
+force =
+
+change in momentum
+time taken
+
+p=m×v
+F
+
+ mv  mu 
+t
+
+moment = force × perpendicular distance from the pivot
+5. Solids, liquids and gases
+change in thermal energy = mass × specific heat capacity × change in temperature
+ΔQ = m × c × ΔT
+6. Magnetism and electromagnetism
+relationship between input and output voltages for a transformer
+input (primary) voltage
+primary turns
+=
+output (secondary) voltage secondary turns
+input power = output power
+
+Vp Ip = Vs Is
+for 100% efficiency
+
+8. Astrophysics
+change in wavelength velocity of a galaxy
+=
+reference wavelength
+speed of light
+
+  0  v
+
+
+0
+0 c
+
+END OF EQUATION LIST
+
+4
+
+P73428A
+

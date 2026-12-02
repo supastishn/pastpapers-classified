@@ -1,0 +1,1008 @@
+--- Page 1 ---
+Please check the examination details below before entering your candidate information
+Candidate surname
+
+Centre Number
+
+Other names
+
+Candidate Number
+
+Pearson Edexcel International GCSE (9–1)
+Time 1 hour 15 minutes
+
+Physics
+
+Paper
+reference
+
+4PH1/2PR
+ 
+
+UNIT: 4PH1
+PAPER: 2PR
+You must have:
+Ruler, calculator
+
+Total Marks
+
+Instructions
+
+black ink or ball‑point pen.
+• Use
+If
+pencil
+used for diagrams/sketches/graphs it must be dark (HB or B).
+• Fill in theis boxes
+the top of this page with your name,
+• centre number andat candidate
+number.
+all questions.
+• Answer
+Answer
+the questions in the spaces provided
+• – there may
+be more space than you need.
+• Show all the steps in any calculations and state the units.
+
+Information
+
+total mark for this paper is 70.
+• The
+The
+for each question are shown in brackets
+• – usemarks
+this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+• Read
+your answers neatly and in good English.
+• Write
+Try
+to
+every question.
+• Checkanswer
+• your answers if you have time at the end.
+
+Turn over
+
+P71899A
+©2023 Pearson Education Ltd.
+
+J:1/1/1/1/1/
+
+*P71899A0124*
+
+--- Page 2 ---
+FORMULAE
+You may find the following formulae useful.
+energy transferred = current × voltage × time
+frequency =
+
+1
+time period
+
+E = I×V×t
+f=
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2×π×r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		
+v2 = u2 + (2 × a × s)
+pressure × volume = constant
+
+p1 × V1 = p2 × V2
+
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1
+T2
+
+force =
+
+change in momentum
+time taken
+
+change of wavelength velocity of a galaxy
+=
+wavelength
+speed of light
+
+F=
+
+( mv − mu )
+t
+
+λ − λ0 Δ λ v
+=
+=
+λ0
+λ0
+c
+
+change in thermal energy = mass × specific heat capacity × change in temperature
+		
+ΔQ = m × c × ΔT
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P71899A0224*
+
+
+
+--- Page 3 ---
+BLANK PAGE
+
+
+
+*P71899A0324*
+
+3
+
+Turn over
+
+--- Page 4 ---
+Answer ALL questions.
+Some questions must be answered with a cross in a box . If you change your mind about an
+answer, put a line through the box and then mark your new answer with a cross .
+1 The diagram is an incomplete Hertzsprung‑Russell diagram which astronomers use to
+compare stars.
+
+R
+
+Q
+
+P
+
+Colour
+(a) The y‑axis label is missing.
+		
+
+Which of these is the correct label for the y‑axis?
+
+(1)
+
+A absolute magnitude
+B apparent magnitude
+C scalar magnitude
+D vector magnitude
+
+4
+
+*P71899A0424*
+
+
+
+--- Page 5 ---
+(b) The box contains words to identify the shaded areas P, Q and R on the
+Hertzsprung‑Russell diagram.
+
+		
+
+white dwarfs
+
+main sequence
+
+black holes
+
+supernovae
+
+red giants
+dwarf planets
+
+Use words from the box to identify P, Q and R.
+
+(3)
+
+P.  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Q . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+R.  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(c) Explain which side of the diagram contains stars with the highest
+surface temperature.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 1 = 6 marks)
+
+
+
+*P71899A0524*
+
+5
+
+Turn over
+
+--- Page 6 ---
+2 This is a question about electromagnetic waves.
+(a) State which colour in the visible spectrum has the shortest wavelength.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) Explain a hazard of ultraviolet radiation to the human body.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(c) (i) State the formula linking speed, wavelength and frequency of a wave.
+
+		
+
+(1)
+
+(ii) Calculate the frequency of radio waves with a wavelength of 15 m.
+
+			
+
+[speed of light = 300 000 000 m/s]
+
+(2)
+
+frequency =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Hz
+(Total for Question 2 = 6 marks)
+
+6
+
+*P71899A0624*
+
+
+
+--- Page 7 ---
+BLANK PAGE
+
+
+
+*P71899A0724*
+
+7
+
+Turn over
+
+--- Page 8 ---
+3 A tumble dryer is a household device that dries clothes.
+The clothes rotate in a heated cylinder.
+Clothes often stick together when they are dry because they become
+electrostatically charged.
+A student investigates how different materials charge electrostatically in a model
+tumble dryer.
+The diagram shows the model tumble dryer.
+
+direction of rotation
+
+cylinder
+
+squares of
+material
+This is the student’s method.
+•
+
+put four dry squares of the same material into the cylinder
+
+•
+
+rotate the cylinder at constant speed for three minutes
+
+•
+
+remove any squares that are stuck together
+
+•
+
+measure the force needed to pull the squares apart
+
+•
+
+repeat this for squares of different material
+
+(a) (i) Name a device the student could use to measure a force.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) State the independent and dependent variables in this investigation.
+
+(2)
+
+independent. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+dependent. .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		
+
+(iii) State a control variable in this investigation.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+8
+
+*P71899A0824*
+
+
+
+--- Page 9 ---
+(b) Explain how the squares of material stick together.
+		
+
+Use ideas about electrostatic charge in your answer.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(c) The table shows some of the student’s results.
+
+		
+
+Material
+
+Mean force to separate squares
+in N
+
+wool
+
+5.4
+
+polyester
+
+3.2
+
+acrylic
+
+6.5
+
+Explain which type of graph is the most appropriate to present the results from
+this investigation.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+*P71899A0924*
+
+9
+
+Turn over
+
+--- Page 10 ---
+(d) (i) State the formula linking charge, current and time.
+
+		
+
+(1)
+
+(ii) When the squares of material are pulled apart there is a small spark.
+
+			
+
+There is a current of 4.3 × 10–6 A in the air for a time of 2.3 × 10–3 s.
+
+			
+
+Calculate the charge that is transferred.
+
+(2)
+
+charge =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . C
+(Total for Question 3 = 12 marks)
+
+10
+
+*P71899A01024*
+
+
+
+--- Page 11 ---
+BLANK PAGE
+
+
+
+*P71899A01124*
+
+11
+
+Turn over
+
+--- Page 12 ---
+4 Diagram 1 shows a circuit built by a student.
+
+83 mA
+
+17 Ω
+
+6.2 Ω
+
+228 mA
+
+Diagram 1
+(a) (i) State the formula linking voltage, current and resistance.
+
+		
+
+(ii) Calculate the voltage across the 17 Ω resistor.
+
+(1)
+
+(3)
+
+voltage =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . V
+		
+
+(iii) State the voltage across the 6.2 Ω resistor.
+
+(1)
+
+voltage =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . V
+		
+
+(iv) Calculate the current in the battery.
+
+(2)
+
+current =  . . . . . . . . . . . . . . . . . . . . . . . . . . . mA
+
+12
+
+*P71899A01224*
+
+
+
+--- Page 13 ---
+(b) Diagram 2 shows a second circuit built by the student using the same battery
+and resistors.
+
+17 Ω
+
+6.2 Ω
+Diagram 2
+
+		
+
+Explain how the current in the battery will change now the resistors are
+connected in series.
+
+		
+
+You do not need to do any calculations in your answer.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 4 = 10 marks)
+
+
+
+*P71899A01324*
+
+13
+
+Turn over
+
+--- Page 14 ---
+5 A transformer is used to charge a mobile phone.
+The diagram shows a label on the transformer.
+input voltage: 230 V
+input current: 0.067 A
+output voltage: 5.0 V
+output current: 3.1 A
+
+(a) Explain how the information in the label shows that the transformer is a
+step‑down transformer.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) Show that the transformer is approximately 100% efficient.
+
+14
+
+*P71899A01424*
+
+(3)
+
+
+
+--- Page 15 ---
+(c) (i) State the formula linking input voltage, output voltage and turns ratio for
+a transformer.
+
+		
+
+(1)
+
+(ii) The primary coil has 1500 turns.
+
+			
+
+Calculate the number of turns on the secondary coil.
+
+(3)
+
+turns on secondary coil =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(Total for Question 5 = 9 marks)
+
+
+
+*P71899A01524*
+
+15
+
+Turn over
+
+--- Page 16 ---
+6 This question is about the use of water in central heating systems.
+(a) A student does an investigation to find the specific heat capacity of water.
+		
+
+16
+
+This is the list of equipment they use.
+•
+
+heater with a power output of 50 W
+
+•
+
+power supply
+
+•
+
+beaker
+
+•
+
+water
+
+•
+
+thermometer
+
+•
+
+stopwatch
+
+•
+
+connecting leads
+
+•
+
+balance
+
+*P71899A01624*
+
+
+
+--- Page 17 ---
+Describe an investigation the student could use to find the specific heat capacity
+of water.
+
+		
+
+You may draw a diagram to help your answer.
+
+(5)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+*P71899A01724*
+
+17
+
+Turn over
+
+--- Page 18 ---
+(b) The diagram shows a simplified central heating system viewed from above.
+radiator
+boiler
+
+radiator
+
+house
+pipe
+
+radiator
+		
+
+Pipes transport hot water around a house to radiators and back to the boiler.
+
+		
+
+The boiler heats water from 16 °C to 65 °C.
+
+		
+
+(i) Calculate the energy transferred from the boiler to 75 kg of water to raise the
+temperature of the water from 16 °C to 65 °C.
+
+			
+
+[for water, specific heat capacity = 4200 J/kg °C]
+
+(3)
+
+energy =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . J
+
+18
+
+*P71899A01824*
+
+
+
+--- Page 19 ---
+(ii) The radiators transfer energy from the water to the air in the house.
+
+			
+
+The temperature of the water in the heating system decreases by 4 °C due to
+heat transferred to the air.
+
+			
+
+This causes the air in the house to increase in temperature by 15 °C.
+
+			
+
+The mass of air in the house and the mass of water in the heating system are
+approximately the same.
+
+			
+
+Explain why there is a larger temperature change in the air.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 11 marks)
+
+
+
+*P71899A01924*
+
+19
+
+Turn over
+
+--- Page 20 ---
+7 A crumple zone is a safety feature in a car.
+It is a part of the car that is designed to collapse during a collision.
+A student investigates the effectiveness of crumple zones.
+The student rolls two model cars down a ramp.
+Each car comes to rest when it hits a large metal block.
+A data logger measures the mean force applied to the car during the collision with
+the block.
+The diagram shows the equipment used in the investigation.
+
+metal
+block
+
+ramp
+
+data
+logger
+0.0 N
+
+Car 1 has a paper crumple zone at the front.
+Car 2 has no paper crumple zone.
+The table shows the student’s results.
+Car
+
+Mean force on car from block
+in N
+
+Velocity just before car hits block
+in m/s
+
+1
+
+2.5
+
+3.0
+
+2
+
+4.9
+
+3.0
+
+(a) The mass of each car is 0.074 kg.
+		
+
+Calculate the time taken for the velocity of car 1 to decrease from 3.0 m/s
+to 0.0 m/s.
+
+(3)
+
+time taken =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
+
+20
+
+*P71899A02024*
+
+
+
+--- Page 21 ---
+(b) State the magnitude and direction of the force on the metal block, when car 2
+collides with the block.
+
+(2)
+
+magnitude =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+direction =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(c) Explain why the mean force from the block on car 1 is smaller than the mean
+force on car 2.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 7 = 7 marks)
+
+
+
+*P71899A02124*
+
+21
+
+Turn over
+
+--- Page 22 ---
+8 Between 1929 and 1931, physicists Hubble and Humason investigated the red‑shift of
+light from galaxies at different distances from the Earth.
+The distance unit they used is the megaparsec (Mpc).
+(a) Describe what is meant by the term red‑shift.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The graph shows some of the results of their investigation.
+0.10
+
+0.08
+
+0.06
+Change in
+wavelength
+in nm
+
+0.04
+
+0.02
+
+0.00
+
+0.0
+
+0.5
+
+1.0
+
+1.5
+2.0
+Distance in Mpc
+
+		
+
+(i) Draw a circle to show the anomalous data point.
+
+		
+
+(ii) Draw the line of best fit on the graph.
+
+22
+
+2.5
+
+*P71899A02224*
+
+3.0
+
+(1)
+(1)
+
+
+
+--- Page 23 ---
+(iii) The reference wavelength of the light used in this investigation is 660 nm.
+
+			
+
+Use information from the graph to determine the velocity of a galaxy at a
+distance of 0.75 Mpc.
+
+			
+
+[speed of light = 300 000 km/s]
+
+(3)
+
+velocity =  . . . . . . . . . . . . . . . . . . . . . . . km/s
+		
+
+(iv) Explain why the graph from Hubble’s investigation provides evidence for the
+expansion of the universe.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 8 = 9 marks)
+TOTAL FOR PAPER = 70 MARKS
+
+
+
+*P71899A02324*
+
+23
+
+--- Page 24 ---
+BLANK PAGE
+
+24
+
+*P71899A02424*
+
+

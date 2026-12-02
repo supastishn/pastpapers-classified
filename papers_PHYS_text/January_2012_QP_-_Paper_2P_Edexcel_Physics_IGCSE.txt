@@ -1,0 +1,730 @@
+--- Page 1 ---
+PMT
+
+Write your name here
+Surname
+
+Other names
+
+Centre Number
+
+Edexcel
+International GCSE
+
+Candidate Number
+
+Physics
+Unit: 4PH0
+Paper: 2P
+Wednesday 18 January 2012 – Morning
+Time: 1 hour
+
+Paper Reference
+
+4PH0/2P
+
+Materials required for examination.
+Ruler, calculator
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+t Use
+in the boxes at the top of this page with your name,
+t Fill
+centre number and candidate number.
+all questions.
+t Answer
+Answer
+the
+in the spaces provided
+t – there may bequestions
+more space than you need.
+all the steps in any calculations and state the units.
+t Show
+Some questions must be answered with a cross in a box . If you change
+t your
+mind about an answer, put a line through the box and then mark
+your new answer with a cross
+
+.
+
+Information
+
+total mark for this paper is 60.
+t The
+The
+marks
+each question are shown in brackets
+t – use this asfora guide
+as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+t Read
+an eye on the time.
+t Keep
+Write
+answers neatly and in good English.
+t Try toyour
+every question.
+t Checkanswer
+t your answers if you have time at the end.
+
+P40139A
+©2012 Pearson Education Ltd.
+
+1/1/1/
+
+*P40139A0116*
+
+Turn over
+
+--- Page 2 ---
+PMT
+
+EQUATIONS
+You may find the following equations useful.
+energy transferred = current × voltage × time
+
+E=I×V×t
+
+pressure × volume = constant
+
+p1 × V1 = p2 × V2
+
+frequency =
+
+1
+time period
+
+f =
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v =
+
+2× × r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+p1 p2
+=
+T1 T2
+
+pressure
+= constant
+temperature
+force =
+
+change in momentum
+time taken
+
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P40139A0216*
+
+--- Page 3 ---
+PMT
+
+Answer ALL questions.
+1 The diagram shows a wave on the sea.
+
+A
+
+C
+B
+
+D
+(a) (i) Which letter shows the wavelength of the wave?
+(1)
+A
+B
+C
+D
+(ii) Which letter shows the amplitude of the wave?
+(1)
+A
+B
+C
+D
+(b) A man watches some waves pass his boat.
+He sees the crest of the waves pass him every 5 s.
+Calculate the frequency of these waves.
+(2)
+
+Frequency =  Hz
+(Total for Question 1 = 4 marks)
+
+*P40139A0316*
+
+3
+
+Turn over
+
+--- Page 4 ---
+PMT
+
+2 Two students, Jenny and Cho, are investigating motion.
+Jenny walks in a straight line.
+Cho measures the distance Jenny has walked at 10 s intervals.
+(a) State two measuring instruments the students should use.
+(2)
+1 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . .. . . . . . . . . . . . . . . . .
+2 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . .. . . . . . . . . . . . . . . . .
+(b) The table shows their measurements.
+
+4
+
+Time in s
+
+Distance walked in m
+
+0
+
+0
+
+10
+
+14
+
+20
+
+19
+
+30
+
+24
+
+40
+
+28
+
+50
+
+30
+
+60
+
+31
+
+*P40139A0416*
+
+--- Page 5 ---
+PMT
+
+Draw a graph of distance against time for this data.
+(3)
+–
+35 –
+30 –
+25 –
+distance
+walked 20 –
+in m
+15 –
+10 –
+5–
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+0–
+0
+
+10
+
+20
+
+30
+
+40 50
+time in s
+
+60
+
+70
+
+80
+
+(c) How far had Jenny walked after 35 s?
+(1)
+Distance walked =  m
+(d) (i) Describe how Jenny’s speed changed during the investigation.
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(ii) What feature of the graph shows this change?
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 2 = 8 marks)
+
+*P40139A0516*
+
+5
+
+Turn over
+
+--- Page 6 ---
+PMT
+
+3 This question is about electrostatic charges.
+(a) Complete the sentences using words from the box.
+Each word may be used once, more than once or not at all.
+(2)
+electrons
+
+negative
+
+neutral
+
+neutrons
+
+positive
+
+protons
+
+When a plastic rod is rubbed with a cloth, the plastic rod gains 
+After the plastic rod has been rubbed with the cloth, the plastic rod has a
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+charge.
+
+(b) Electrostatic charges can be useful during paint spraying.
+
+(i) The droplets of paint are given the same charge as they leave the sprayer.
+Explain why this is an advantage.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+6
+
+*P40139A0616*
+
+--- Page 7 ---
+PMT
+
+(ii) The droplets of paint are positively charged.
+The object being painted is given a negative charge.
+Explain why this is an advantage.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(c) Give one hazard caused by electrostatic charges and state how the risk from this
+hazard can be reduced.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 3 = 8 marks)
+
+*P40139A0716*
+
+7
+
+Turn over
+
+--- Page 8 ---
+PMT
+
+4 The picture shows a runner.
+
+(a) As he runs, the runner gets hot.
+To avoid overheating, his body sweats.
+As the sweat evaporates, it cools his body.
+Use ideas about particles to explain why evaporation leads to cooling.
+(3)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+8
+
+*P40139A0816*
+
+--- Page 9 ---
+PMT
+
+(b) At the end of a long race, runners are given a shiny foil sheet to wear.
+This stops them cooling down too quickly.
+
+(i) Suggest why a runner might cool down too quickly if he does not wear a foil sheet.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(ii) Explain how the foil sheet reduces heat loss.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 4 = 7 marks)
+
+*P40139A0916*
+
+9
+
+Turn over
+
+--- Page 10 ---
+PMT
+
+5 A student investigates the principle of moments.
+He connects a ruler to a stand with a pivot.
+He hangs a 2 N weight from the 60 cm mark on the ruler.
+He uses a forcemeter to hold the ruler horizontal.
+The scale on the forcemeter reads from 0 N to 10 N.
+
+ruler
+pivot
+
+2 N weight
+
+stand
+
+(a) How could the student check that the ruler is horizontal?
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(b) (i) State the equation linking moment, force and distance from the pivot.
+(1)
+
+(ii) Calculate the moment of the 2 N weight.
+State the unit.
+(3)
+
+Moment =  Unit 
+10
+
+*P40139A01016*
+
+--- Page 11 ---
+PMT
+
+(c) The student holds the ruler horizontal with the forcemeter at the 10 cm mark.
+He expects the reading on the forcemeter to be 12 N.
+The actual reading is 10 N.
+(i) Explain why the correct reading should be larger than 12 N.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(ii) Explain why the actual reading is only 10 N.
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(d) A picture in the student’s textbook shows two fishermen using a pole to carry some fish.
+A
+
+B
+pole
+
+fish
+Fisherman A and fisherman B feel different forces on their shoulders.
+Use ideas about moments to explain why fisherman A feels the larger force.
+(3)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 5 = 12 marks)
+
+*P40139A01116*
+
+11
+
+Turn over
+
+--- Page 12 ---
+PMT
+
+6 The diagram shows a coal-fired power station.
+
+steam
+water
+
+furnace
+and boiler
+
+condenser
+
+turbines
+
+generator
+
+transformer
+
+(a) (i) In which part of the power station is heat energy usefully converted to kinetic
+energy?
+(1)
+A boiler
+B turbine
+C generator
+D wires
+(ii) In which part of the power station is kinetic energy usefully converted to
+electrical energy?
+(1)
+A boiler
+B turbine
+C generator
+D wires
+
+12
+
+*P40139A01216*
+
+--- Page 13 ---
+PMT
+
+(b) A transformer is used to convert the 25 kV output from the power station to 115 kV.
+(i) State the equation linking power, voltage and current.
+(1)
+
+(ii) Compare the input current and the output current of the transformer.
+Assume there are no energy losses in the transformer.
+(3)
+
+(iii) State one advantage of transmitting electricity at high voltages.
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(c) Some power stations use uranium as a fuel.
+Describe the problems that arise from the disposal of waste from this type of power
+station.
+(4)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 11 marks)
+
+*P40139A01316*
+
+13
+
+Turn over
+
+--- Page 14 ---
+PMT
+
+7 A student blows up two balloons to the same size.
+She puts one balloon into a freezer.
+After a while, the student compares the two balloons.
+The balloon that has been cooled is smaller.
+
+(a) Use ideas about particles to explain why the cooled balloon is smaller.
+(4)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+14
+
+*P40139A01416*
+
+--- Page 15 ---
+PMT
+
+(b) The student decides to investigate the link between temperature and the size of
+the balloon.
+She writes a plan.
+
+I will change the temperature of the balloon by putting
+it into a freezer.
+To get a range of different temperatures I will put the
+balloon into the freezer for different times.
+I will measure the temperature of the balloon using a
+thermometer.
+To measure the size of the balloon I will take it out of
+the freezer and line it up next to a ruler.
+To make sure it is a fair test I will repeat the
+experiment three times.
+I will plot a graph of size against temperature.
+There are several faults in the student’s plan.
+Identify three of these faults and suggest an improvement to correct each one.
+(6)
+1 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . .. . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+2 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . .. . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+3 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . .. . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 7 = 10 marks)
+TOTAL FOR PAPER = 60 MARKS
+
+*P40139A01516*
+
+15
+
+--- Page 16 ---
+PMT
+
+BLANK PAGE
+
+16
+
+*P40139A01616*

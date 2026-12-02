@@ -1,0 +1,1698 @@
+--- Page 1 ---
+PMT
+Please check the examination details below before entering your candidate information
+Candidate surname
+
+Centre Number
+
+Other names
+
+Candidate Number
+
+Pearson Edexcel International GCSE (9–1)
+Paper
+reference
+
+Time 2 hours
+
+4PH1/1PR 4SD0/1PR
+
+Physics
+
+ 
+
+UNIT: 4PH1
+
+Science (Double Award) 4SD0
+PAPER: 1PR
+You must have:
+Ruler, protractor, calculator, Equation Booklet (enclosed)
+
+Total Marks
+
+Instructions
+
+black ink or ball‑point pen.
+• Use
+Fill
+in
+boxes at the top of this page with your name,
+• centrethe
+number and candidate number.
+all questions.
+• Answer
+the questions in the spaces provided
+• Answer
+– there may be more space than you need.
+• Show all the steps in any calculations and state the units.
+
+Information
+
+total mark for this paper is 110.
+• The
+marks for each question are shown in brackets
+• The
+– use this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+• Read
+your answers neatly and in good English.
+• Write
+to answer every question.
+• Try
+Check
+• your answers if you have time at the end.
+
+Turn over
+
+P70952A
+©2022 Pearson Education Ltd.
+
+Q:1/1/1/1/
+
+*P70952A0128*
+
+--- Page 2 ---
+PMT
+
+FORMULAE
+You may find the following formulae useful.
+energy transferred = current × voltage × time
+frequency =
+
+1
+time period
+
+E = I×V×t
+f=
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2×π×r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		
+v2 = u2 + (2 × a × s)
+pressure × volume = constant
+
+p1 × V1 = p2 × V2
+
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1
+T2
+
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P70952A0228*
+
+
+
+--- Page 3 ---
+PMT
+
+Answer ALL questions.
+Some questions must be answered with a cross in a box . If you change your mind about an
+answer, put a line through the box and then mark your new answer with a cross .
+1 This question is about astrophysics.
+(a) Which of these do planets orbit?
+
+(1)
+
+A an artificial satellite
+B a comet
+C a moon
+D a star
+(b) Which of these has the largest diameter?
+
+(1)
+
+A a galaxy
+B the Solar System
+C the Sun
+D the universe
+(c) Which of these has the smallest diameter?
+
+(1)
+
+A a galaxy
+B the Moon
+C a star
+D the Solar System
+(d) At the surface of the Earth, the gravitational field strength is 10 N/kg.
+		
+
+At the surface of the Moon, the gravitational field strength is 1.7 N/kg.
+
+		
+
+Give a reason for the difference in gravitational field strength.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 1 = 4 marks)
+
+
+
+*P70952A0328*
+
+3
+
+Turn over
+
+--- Page 4 ---
+PMT
+
+2 This question is about electromagnetic waves.
+(a) Draw a straight line from each electromagnetic wave to its correct use.
+		
+
+One has been done for you.
+
+(4)
+
+Electromagnetic wave
+
+Use
+
+infrared
+
+detecting broken bones
+inside the body
+
+radio
+
+detecting forged banknotes
+using fluorescent lamps
+
+ultraviolet
+
+television broadcasts
+
+x‑ray
+
+human vision
+
+visible light
+
+cooking food
+
+(b) State a hazard to humans of excessive exposure to infrared waves.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(c) State a precaution that would reduce a person’s risk of exposure to
+ultraviolet waves.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 2 = 6 marks)
+
+4
+
+*P70952A0428*
+
+
+
+--- Page 5 ---
+PMT
+
+3 The diagram shows an electric circuit containing component X and a lamp connected
+in series.
+
+0.0018 A
+
+X
+
+(a) (i) Add another component to the diagram to measure the voltage of
+component X.
+		
+
+(ii) Give the name of component X.
+
+(1)
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+*P70952A0528*
+
+5
+
+Turn over
+
+--- Page 6 ---
+PMT
+
+(b) The graph shows how the resistance of component X changes with light intensity.
+5000
+
+4000
+
+3000
+Resistance
+in Ω
+2000
+
+1000
+
+0
+
+0
+
+2.0
+
+4.0
+
+6.0
+
+8.0
+
+10.0
+
+Light intensity in arbitrary units
+		
+
+(i) Use the graph to determine the resistance of component X when the light
+intensity is 4.0 arbitrary units.
+
+(2)
+
+resistance =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Ω
+		
+
+(ii) The current in the circuit is 0.0018 A.
+
+			
+
+Calculate the voltage across component X at a light intensity of
+4.0 arbitrary units.
+
+(3)
+
+voltage =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . V
+
+6
+
+*P70952A0628*
+
+
+
+--- Page 7 ---
+PMT
+
+		
+
+(iii) Explain what happens to the brightness of the lamp when component X is
+covered with a dark sheet of paper.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 3 = 9 marks)
+
+
+
+*P70952A0728*
+
+7
+
+Turn over
+
+--- Page 8 ---
+PMT
+
+4 Diagram 1 shows an ice cube floating at rest in a beaker of water.
+
+ice
+cube
+water
+Diagram 1
+(a) State the value of the resultant force on the ice cube.
+
+(1)
+resultant force =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+
+(b) Diagram 2 shows the ice cube pushed down into the water by force X.
+		
+
+The ice cube is at rest in this new position.
+force X
+
+ice
+cube
+water
+Diagram 2
+		
+
+8
+
+(i) State the formula linking pressure difference, height, density and
+gravitational field strength.
+
+*P70952A0828*
+
+(1)
+
+
+
+--- Page 9 ---
+PMT
+
+		
+
+(ii) The bottom of the ice cube is 0.041 m below the surface of the water.
+
+			
+
+The density of water is 1000 kg/m3.
+
+			
+
+Show that the pressure difference between the bottom of the ice cube and
+the surface of the water is about 400 Pa.
+
+		
+
+(iii) State the formula linking pressure, force and area.
+
+		
+
+(iv) The area of the base of the ice cube is 0.0017 m2.
+
+			
+
+(2)
+
+(1)
+
+Calculate the upward force on the bottom of the cube from the water due to
+the pressure difference.
+
+(2)
+
+upward force =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+		
+
+(v) Explain why the ice cube will accelerate upwards when force X is removed.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 4 = 9 marks)
+
+
+
+*P70952A0928*
+
+9
+
+Turn over
+
+--- Page 10 ---
+PMT
+
+5 Table 1 shows the colour of some stars.
+Star
+
+Colour
+
+Sun
+
+yellow
+
+Rigel
+
+blue
+
+Betelgeuse
+
+red
+
+Arcturus
+
+orange
+
+Sirius
+
+white
+Table 1
+
+(a) Complete table 2 by giving the stars in order of increasing surface temperature.
+		
+
+The hottest star, Rigel, has been done for you.
+
+Coolest
+
+(3)
+Hottest
+Rigel
+
+Table 2
+(b) A star has a much larger mass than the Sun.
+		
+
+Describe the evolution of this star after it has left the main sequence.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+10
+
+*P70952A01028*
+
+
+
+--- Page 11 ---
+PMT
+
+(c) The graph shows the relationship between the peak wavelength of light emitted
+by a star and the surface temperature of the star.
+1000
+
+800
+
+600
+Peak
+wavelength
+in nm
+
+400
+
+200
+
+0
+
+0
+
+5
+
+10
+
+15
+
+20
+
+Surface temperature in thousands of K
+		
+
+A scientist suggests that the two variables are linked by this formula.
+peak wavelength × surface temperature = constant
+
+		
+
+Use data from the graph to justify this formula.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 5 = 10 marks)
+
+
+
+*P70952A01128*
+
+11
+
+Turn over
+
+--- Page 12 ---
+PMT
+
+6 Diagram 1 shows a simple loudspeaker.
+The coil is connected to an alternating current (a.c.) supply.
+tube
+magnet
+N
+
+S
+paper cone
+N
+coil on tube
+Diagram 1
+(a) Describe how the loudspeaker produces sound.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+12
+
+*P70952A01228*
+
+
+
+--- Page 13 ---
+PMT
+
+(b) Diagram 2 shows two loudspeakers connected in series with a variable resistor.
+		
+
+The variable resistor is set to 5.0 Ω.
+5.0 Ω
+
+1.5 V
+
+0.15 A
+
+Diagram 2
+		
+
+(i) The total voltage across the two loudspeakers is 0.75 V and the current in the
+circuit is 0.15 A.
+
+			
+
+Show that the total power of the two loudspeakers is about 0.1 W.
+
+			
+
+[power = current × voltage]
+
+
+
+*P70952A01328*
+
+(2)
+
+13
+
+Turn over
+
+--- Page 14 ---
+PMT
+
+		
+
+(ii) A student varies the resistance of the variable resistor.
+
+			
+
+			
+		
+
+14
+
+The table shows the power of the loudspeakers for different resistance values
+of the variable resistor.
+Resistance of variable resistor in Ω
+
+Power of loudspeakers in W
+
+0.0
+
+0.000
+
+2.5
+
+0.100
+
+5.0
+
+0.113
+
+7.5
+
+0.108
+
+10.0
+
+0.100
+
+12.5
+
+0.092
+
+15.0
+
+0.084
+
+Plot the student’s results on the grid.
+
+(iii) Draw a curve of best fit.
+
+*P70952A01428*
+
+(3)
+(2)
+
+
+
+--- Page 15 ---
+PMT
+
+(c) Diagram 3 shows the loudspeakers connected in series to a cell.
+		
+
+Diagram 4 shows the loudspeakers connected in parallel to the same cell.
+1.5 V
+
+1.5 V
+
+0.30 A
+
+1.2 A
+
+Diagram 3
+		
+
+Diagram 4
+
+Comment on how the total resistance of the loudspeakers in diagram 3 compares
+with the total resistance of the loudspeakers in diagram 4.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 15 marks)
+
+
+
+*P70952A01528*
+
+15
+
+Turn over
+
+--- Page 16 ---
+PMT
+
+7 Radon is a radioactive gas that contributes to background radiation.
+(a) Describe what is meant by the term background radiation.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The graph shows the activity of a sample of radon‑222.
+1200
+
+1000
+
+800
+Activity
+in kBq
+600
+
+400
+
+200
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Time in days
+		
+
+(i) State what is meant by the term half‑life.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+16
+
+*P70952A01628*
+
+
+
+--- Page 17 ---
+PMT
+
+		
+
+(ii) Use the graph to determine the half‑life of radon‑222.
+
+(2)
+
+half‑life =  . . . . . . . . . . . . . . . . . . . . . . . . days
+(c) Radon‑222 is formed by multiple alpha decays of uranium‑234.
+		
+
+Complete the nuclear equation by giving the missing information.
+
+234
+92
+
+U → 222Rn + 3
+
+(3)
+
+α
+
+(d) Radon‑222 also emits alpha radiation.
+		
+
+Explain the hazard to humans of breathing in air contaminated with radon‑222.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 7 = 11 marks)
+
+
+
+*P70952A01728*
+
+17
+
+Turn over
+
+--- Page 18 ---
+PMT
+
+8 Hailstones are small pieces of ice that sometimes fall to the ground during storms.
+(a) (i) Describe how to determine the density of a hailstone.
+			
+
+Assume that hailstones are spherical.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) The mean volume of a hailstone is 1.1 cm3.
+
+			
+
+The mean mass of a hailstone is 0.94 g.
+
+			
+
+Calculate the mean density of a hailstone.
+
+			Give the unit.
+
+(3)
+
+density =  unit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+18
+
+*P70952A01828*
+
+
+
+--- Page 19 ---
+PMT
+
+(b) Hailstones can be lifted to the top of clouds.
+		
+
+The diagram shows the movement of some hailstones in a cloud.
+
+cloud
+
+movement
+of hailstones
+
+warm ground
+		
+
+Suggest how hailstones are lifted to the top of the cloud by convection.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 8 = 9 marks)
+
+
+
+*P70952A01928*
+
+19
+
+Turn over
+
+--- Page 20 ---
+PMT
+
+9 The diagram shows an empty metal container that has a hole in the top.
+
+container
+
+(a) Describe how the air molecules in the container exert a pressure on its inner walls.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The container is heated for a long time.
+		
+
+Explain what happens to the number of air molecules in the container.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+20
+
+*P70952A02028*
+
+
+
+--- Page 21 ---
+PMT
+
+(c) A lid is placed on the hot container.
+		
+
+The lid seals the hole and the container is allowed to cool.
+
+		
+
+As the container cools, it collapses.
+
+container
+with lid
+
+		
+
+collapsed
+container
+
+Explain why the container collapses.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 9 = 7 marks)
+
+
+
+*P70952A02128*
+
+21
+
+Turn over
+
+--- Page 22 ---
+PMT
+
+10 Diagram 1 shows a trolley seen from above.
+A copper rod is attached to the front of the trolley.
+The rod is connected to a voltmeter fixed to the trolley.
+copper rod
+trolley
+
+V
+
+Diagram 1
+(a) Diagram 2 shows the path of the trolley, backwards and forwards through a very
+strong magnetic field directed into the page.
+		
+
+The shaded area shows the magnetic field.
+
+magnetic field into page
+path of trolley
+
+Diagram 2
+		
+
+(i) A voltage is induced in the copper rod as the trolley moves through the
+magnetic field.
+
+			
+
+Explain why the sign of the voltmeter reading changes as the trolley moves
+backwards and forwards.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+22
+
+*P70952A02228*
+
+
+
+--- Page 23 ---
+PMT
+
+		
+
+(ii) Give a reason why the magnitude of the induced voltage might change.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The voltmeter is replaced by a resistor.
+		
+
+A charge of 1.4 × 10–4 C flows in the resistor during a time of 0.78 s.
+
+		
+
+(i) Calculate the mean current in the resistor.
+
+(3)
+
+mean current =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . A
+		
+
+(ii) The thermal energy store of the resistor increases by 2.3 × 10–6 J as energy is
+transferred to it electrically.
+
+			
+
+Calculate the mean voltage across the resistor when a charge of 1.4 × 10–4 C
+transfers this energy.
+
+(3)
+
+mean voltage =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . V
+(Total for Question 10 = 10 marks)
+
+
+
+*P70952A02328*
+
+23
+
+Turn over
+
+--- Page 24 ---
+PMT
+
+11 (a) Diagram 1 shows water waves just before they reflect off the side of a
+stationary boat.
+
+wavefronts
+
+direction
+of travel
+side of boat
+Diagram 1
+		
+
+		
+
+(i) Draw the normal at the point where the direction of travel of the waves meets
+the side of the boat.
+(ii) Measure the angle of incidence of the water waves.
+
+(1)
+(1)
+
+angle of incidence =  . . . . . . . . . . . . . degrees
+		
+
+(iii) Complete the diagram to show the wavefronts after they reflect off the side of
+the boat.
+
+(3)
+
+(b) The boat starts to move, creating its own waves on the surface of the water.
+		
+
+(i) Surface water waves are transverse.
+
+			
+
+Describe the difference between transverse waves and longitudinal waves.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+24
+
+*P70952A02428*
+
+
+
+--- Page 25 ---
+PMT
+
+		
+
+(ii) Diagram 2 shows the boat moving towards an observer.
+
+boat
+
+observer
+
+Diagram 2
+			
+
+Explain why the frequency of the water waves measured by the observer is
+larger than the frequency of the water waves created by the boat.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 11 = 10 marks)
+
+
+
+*P70952A02528*
+
+25
+
+Turn over
+
+--- Page 26 ---
+PMT
+
+12 This question is about a parachutist.
+(a) A parachutist leaves a helicopter that is hovering above the ground.
+		
+
+The parachutist is initially at rest and falls vertically downwards.
+
+		
+
+Calculate the speed of the parachutist after they have fallen through a distance
+of 1300 m.
+
+		
+
+Ignore the effect of air resistance.
+
+(4)
+
+speed =  . . . . . . . . . . . . . . . . . . . . . . . . . m/s
+(b) When the parachutist is much nearer to the ground, they open their parachute.
+		
+
+The parachutist slows down.
+
+		
+
+(i) Explain the change in speed of the parachutist.
+
+			
+
+Use ideas about forces in your answer.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+26
+
+*P70952A02628*
+
+
+
+--- Page 27 ---
+PMT
+
+		
+
+(ii) It is observed that from when the parachute opens to just before the
+parachutist touches the ground, the GPE store and the KE store of
+the parachutist both decrease, yet energy is still conserved.
+
+			Justify these observations.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 12 = 10 marks)
+TOTAL FOR PAPER = 110 MARKS
+
+
+
+*P70952A02728*
+
+27
+
+--- Page 28 ---
+PMT
+
+BLANK PAGE
+
+28
+
+*P70952A02828*
+
+
+
+--- Page 29 ---
+PMT
+
+Pearson Edexcel International GCSE (9–1)
+May–June 2022 Assessment Window
+Paper
+reference
+
+4PH1/1PR 4SD0/1PR
+
+Physics
+
+ 
+
+UNIT: 4PH1
+
+Science (Double Award) 4SD0
+PAPER: 1PR
+Equation Booklet
+Do not return this Booklet with the question paper.
+
+Turn over
+
+P70952A
+©2022 Pearson Education Ltd.
+
+Q:1/1/1/1/
+
+*P70952A*
+
+--- Page 30 ---
+PMT
+
+These equations may be required for both International GCSE Physics (4PH1) and
+International GCSE Combined Science (4SD0) papers.
+1. Forces and Motion
+average speed =
+
+distance moved
+time taken
+
+acceleration = change in velocity
+time taken
+
+a
+
+v  u 
+t
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+v2  u 2   2  a  s 
+force = mass × acceleration
+
+F=m×a
+
+weight = mass × gravitational field strength
+
+W=m×g
+
+2. Electricity
+power = current × voltage
+
+P=I×V
+
+energy transferred = current × voltage × time
+
+E=I×V×t
+
+voltage = current × resistance
+
+V=I×R
+
+charge = current × time
+
+Q=I×t
+
+energy transferred = charge × voltage
+
+E=Q×V
+
+3. Waves
+wave speed = frequency × wavelength
+
+v=f×λ
+
+1
+time period
+
+f =
+
+1
+T
+
+sin angle of incidence 
+sin angle of refraction
+
+n=
+
+sin i
+sin r
+
+1
+refractive index
+
+sin c =
+
+frequency =
+
+refractive index =
+
+sin critical angle  
+
+2
+
+1
+n
+
+P70952A
+
+
+--- Page 31 ---
+PMT
+
+4. Energy resources and energy transfers
+efficiency =
+
+useful energy output
+×100%
+total energy output
+
+work done = force × distance moved
+
+W=F×d
+
+gravitational potential energy = mass × gravitational field strength × height
+GPE = m × g × h
+kinetic energy =
+power =
+
+1
+× mass × speed2
+2
+
+1
+KE   m  v 2
+2
+P=
+
+W
+t
+
+mass
+volume
+
+
+
+m
+V
+
+force
+area
+
+p=
+
+F
+A
+
+work done
+time taken
+
+5. Solids, liquids and gases
+density =
+
+pressure =
+
+pressure difference = height × density × gravitational field strength
+p=h×ρ×g
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1 T2
+
+pressure × volume = constant
+
+p 1 × V1 = p 2 × V2
+
+8. Astrophysics
+orbital speed =
+
+2   orbital radius
+time period
+
+v
+
+2  r
+T
+
+The equations on the following page will only be required for International GCSE Physics.
+
+P70952A
+
+
+3
+
+Turn over
+
+--- Page 32 ---
+PMT
+
+These additional equations may be required in International GCSE Physics papers 2P
+and 2PR.
+1. Forces and Motion
+momentum = mass × velocity
+force =
+
+change in momentum
+time taken
+
+p=m×v
+F
+
+ mv  mu 
+t
+
+moment = force × perpendicular distance from the pivot
+5. Solids, liquids and gases
+change in thermal energy = mass × specific heat capacity × change in temperature
+ΔQ = m × c × ΔT
+6. Magnetism and electromagnetism
+relationship between input and output voltages for a transformer
+input (primary) voltage
+primary turns
+=
+output (secondary) voltage secondary turns
+input power = output power
+
+Vp Ip = Vs Is
+for 100% efficiency
+
+8. Astrophysics
+change in wavelength velocity of a galaxy
+=
+reference wavelength
+speed of light
+
+  0  v
+
+
+0
+0 c
+
+END OF EQUATION LIST
+
+4
+
+P70952A
+

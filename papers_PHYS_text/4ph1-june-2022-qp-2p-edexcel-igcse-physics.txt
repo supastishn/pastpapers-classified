@@ -1,0 +1,932 @@
+--- Page 1 ---
+Please check the examination details below before entering your candidate information
+Candidate surname
+
+Centre Number
+
+Other names
+
+Candidate Number
+
+Pearson Edexcel International GCSE (9–1)
+Time 1 hour 15 minutes
+
+Paper
+reference
+
+Physics
+
+4PH1/2P
+ 
+
+UNIT: 4PH1
+PAPER: 2P
+
+You must have:
+Ruler, calculator, Equation Booklet (enclosed)
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+• Use
+Fill
+in
+boxes at the top of this page with your name,
+• centrethe
+number and candidate number.
+all questions.
+• Answer
+the questions in the spaces provided
+• Answer
+– there may be more space than you need.
+• Show all the steps in any calculations and state the units.
+
+Information
+
+total mark for this paper is 70.
+• The
+marks for each question are shown in brackets
+• The
+– use this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+• Read
+your answers neatly and in good English.
+• Write
+to answer every question.
+• Try
+Check
+• your answers if you have time at the end.
+
+Turn over
+
+P70953A
+©2022 Pearson Education Ltd.
+
+Q:1/1/1/
+
+*P70953A0124*
+
+--- Page 2 ---
+FORMULAE
+You may find the following formulae useful.
+energy transferred = current × voltage × time
+frequency =
+
+1
+time period
+
+E = I×V×t
+f=
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2×π×r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		
+v2 = u2 + (2 × a × s)
+pressure × volume = constant
+
+p1 × V1 = p2 × V2
+
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1
+T2
+
+force =
+
+change in momentum
+time taken
+
+change of wavelength velocity of a galaxy
+=
+wavelength
+speed of light
+
+F=
+
+( mv − mu )
+t
+
+λ − λ0 Δ λ v
+=
+=
+λ0
+λ0
+c
+
+change in thermal energy = mass × specific heat capacity × change in temperature
+		
+ΔQ = m × c × ΔT
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P70953A0224*
+
+
+
+--- Page 3 ---
+BLANK PAGE
+
+
+
+*P70953A0324*
+
+3
+
+Turn over
+
+--- Page 4 ---
+Answer ALL questions.
+Some questions must be answered with a cross in a box . If you change your mind about an
+answer, put a line through the box and then mark your new answer with a cross .
+1 A student uses a watt-meter to measure the power of
+electrically‑operated appliances.
+
+(a) State what is meant by the term power.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+4
+
+*P70953A0424*
+
+
+
+--- Page 5 ---
+(b) The student measures the mean power output (in watts) for six
+different appliances.
+		
+
+Diagram 1 shows their results.
+
+Toaster = 1068 W
+Kettle = 2025 W
+Laptop = 47 W
+Electric drill = 713 W
+Television = 59 W
+Hair dryer = 1511 W
+
+Diagram 1
+		
+
+
+
+Draw a results table for the student’s results.
+
+*P70953A0524*
+
+(2)
+
+5
+
+Turn over
+
+--- Page 6 ---
+(c) The student measures the power output for a different appliance.
+		
+
+Diagram 2 shows their raw data.
+
+199 W       202 W       201 W
+213 W       200 W       201 W
+
+Diagram 2
+		
+
+(i) The student identifies an anomalous result in their data.
+
+			
+		
+
+Draw a circle around the anomalous result.
+
+(1)
+
+(ii) Calculate the mean power output for this appliance.
+
+			
+
+Give your answer to three significant figures.
+
+(3)
+
+mean power output =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . W
+(Total for Question 1 = 7 marks)
+
+6
+
+*P70953A0624*
+
+
+
+--- Page 7 ---
+BLANK PAGE
+
+
+
+*P70953A0724*
+
+7
+
+Turn over
+
+--- Page 8 ---
+2 This question is about momentum.
+(a) Which of these is the correct unit for momentum?
+
+(1)
+
+A kg / m / s
+B kg2 m / s
+C kg m / s2
+D kg m / s
+(b) The diagram shows an object before and after an explosion.
+		
+
+The object breaks into two parts, P and Q.
+
+		
+
+The parts move away from each other in opposite directions.
+
+object
+
+4.8 kg
+Before
+		
+
+stationary
+
+v
+
+P
+
+Q
+
+2.9 kg
+
+1.9 kg
+
+3.7 m / s
+
+After
+
+(i) State what is meant by the principle of conservation of momentum.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) Calculate the magnitude of the velocity of part P after the explosion.
+
+(3)
+
+velocity =  . . . . . . . . . . . . . . . . . . . . . . . m / s
+
+8
+
+*P70953A0824*
+
+
+
+--- Page 9 ---
+(c) A child drops an egg from a height of 10 cm and the egg lands on the floor.
+		
+
+Explain why the egg is less likely to break if the floor is covered with a thick carpet
+than if the floor were covered in hard tiles.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 2 = 8 marks)
+
+
+
+*P70953A0924*
+
+9
+
+Turn over
+
+--- Page 10 ---
+3 Mobile phone charger X contains a transformer and is used to charge the
+phone’s battery.
+Diagram 1 shows the information on charger X.
+Input voltage = 230 V
+Output voltage = 5.0 V
+Output current = 1.2 A
+Diagram 1
+(a) (i) The power of the charger can be calculated using the formula
+power = current × voltage
+			
+
+Calculate the output power of charger X.
+
+(2)
+
+output power =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . W
+		
+
+(ii) Calculate the input current to charger X.
+
+			
+
+Assume that charger X is 100% efficient.
+
+(3)
+
+input current =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . A
+
+10
+
+*P70953A01024*
+
+
+
+--- Page 11 ---
+(b) Charger X transfers a charge of 10 500 C to the mobile phone battery.
+		
+
+(i) State the formula linking charge, current and time.
+
+		
+
+(ii) Calculate the time in minutes to transfer a charge of 10 500 C to the battery.
+
+(1)
+
+(3)
+
+time =  . . . . . . . . . . . . . minutes
+		
+
+(iii) Charger Y can also be used to charge the mobile phone battery.
+
+			
+
+Diagram 2 shows the information label for charger Y.
+Input voltage = 230 V
+Output voltage = 5.0 V
+Output current = 2.1 A
+Diagram 2
+
+			
+
+Explain how the time taken to transfer the same amount of charge to the
+mobile phone battery will be affected when charger Y is used instead of
+charger X.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+*P70953A01124*
+
+11
+
+Turn over
+
+--- Page 12 ---
+(c) Both chargers contain step-down transformers.
+		
+
+Explain how a step-down transformer works.
+
+		
+
+You may include a diagram to support your answer.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 3 = 15 marks)
+
+12
+
+*P70953A01224*
+
+
+
+--- Page 13 ---
+BLANK PAGE
+
+
+
+*P70953A01324*
+
+13
+
+Turn over
+
+--- Page 14 ---
+4 Sound waves with a frequency above the range of human hearing are known
+as ultrasound.
+(a) State the frequency range for human hearing.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The frequency of ultrasound waves can be determined using an oscilloscope.
+		
+
+(i) Give the name of the piece of apparatus that could be connected to the
+oscilloscope to detect the ultrasound waves.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) The time period of the ultrasound waves must be measured to determine
+their frequency.
+
+			
+
+Describe how the oscilloscope is used to measure the time period of the
+ultrasound waves.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+14
+
+*P70953A01424*
+
+
+
+--- Page 15 ---
+(c) The diagram shows the oscilloscope screen when an ultrasound wave is detected.
+		
+
+The oscilloscope settings are also shown.
+
+oscilloscope settings:
+y direction: 1 square = 2 V
+x direction: 1 square = 5 × 10−6 s
+
+		
+
+(i) Determine the time period of the ultrasound waves.
+
+(2)
+
+time period =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
+		
+
+(ii) Calculate the frequency of the ultrasound waves.
+
+(2)
+
+frequency =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . Hz
+(Total for Question 4 = 10 marks)
+
+
+
+*P70953A01524*
+
+15
+
+Turn over
+
+--- Page 16 ---
+5 (a) The table gives some statements about different parts of a nuclear reactor.
+		
+
+Place ticks () in the boxes to show which statements are about the moderator
+and which statements are about a control rod in a nuclear reactor.
+
+Moderator
+
+(3)
+
+Control rod
+
+absorbs excess neutrons
+can be made of boron
+can be made of water or graphite
+is lowered into or raised from the reactor
+core to adjust the rate of reaction
+reduces the speed of neutrons so they are
+more likely to cause fission
+(b) Describe the role of shielding around a nuclear reactor.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+16
+
+*P70953A01624*
+
+
+
+--- Page 17 ---
+(c) A uranium fuel rod is made from fuel pellets that contain uranium‑235 and
+uranium‑238.
+		
+
+Only uranium‑235 undergoes nuclear fission in the reactor core.
+
+		
+
+Energy is released when the uranium‑235 nuclei undergo fission.
+
+		
+
+The box gives some data about a typical uranium fuel pellet.
+Total mass of uranium in fuel pellet
+
+0.0088 kg
+
+Percentage (by mass) of uranium‑235 in fuel pellet
+
+		
+
+3.0 %
+
+Mass of uranium‑235 atom
+
+3.90 × 10−25 kg
+
+Total energy released from fuel pellet due to fission
+
+2.17 × 1010 J
+
+(i) Calculate the number of uranium‑235 atoms in the fuel pellet.
+
+(2)
+
+number of uranium‑235 atoms =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		
+
+(ii) Calculate the energy released when the nucleus of a single atom of
+uranium‑235 undergoes fission.
+
+(2)
+
+energy released =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . J
+(Total for Question 5 = 9 marks)
+
+
+
+*P70953A01724*
+
+17
+
+Turn over
+
+--- Page 18 ---
+6 The universe began with an event known as the Big Bang.
+(a) Describe how the size and temperature of the universe have changed since
+the Big Bang.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) Discuss two pieces of evidence that support the Big Bang theory.
+
+(6)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 8 marks)
+
+18
+
+*P70953A01824*
+
+
+
+--- Page 19 ---
+7 This question is about specific heat capacity.
+(a) State what is meant by the term specific heat capacity.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) A student uses this method to measure the specific heat capacity of water.
+•
+
+place an aluminium block of known mass in an oven at a temperature
+of 220 °C
+
+•
+
+place water of known mass in a container at a temperature of 20 °C
+
+•
+
+leave the aluminium block in the oven for 10 minutes
+
+•
+
+remove the aluminium block from the oven and place the block in the water
+
+•
+
+measure the maximum temperature of the water after it has been heated by
+the aluminium block
+
+		
+
+The student uses their data to calculate the specific heat capacity of water.
+
+		
+
+Give two ways that they could improve their method to increase the accuracy of
+their value of specific heat capacity.
+
+(2)
+
+1  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+2  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+*P70953A01924*
+
+19
+
+Turn over
+
+--- Page 20 ---
+(c) The box shows the student’s data.
+Mass of aluminium block = 1.6 kg
+Mass of water = 2.3 kg
+Initial temperature of water = 20 °C
+Maximum temperature of water = 38 °C
+		
+
+(i) When the water reaches its maximum temperature, the water and
+aluminium block are in thermal equilibrium.
+
+			
+
+State the temperature of the aluminium block as it reaches thermal
+equilibrium with the water.
+
+(1)
+
+temperature of aluminium =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . °C
+		
+
+(ii) Calculate the temperature change of the water when it has been heated to its
+maximum temperature.
+
+(1)
+
+temperature change of water =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . °C
+		
+
+(iii) The water gains 190 000 J of energy in its thermal store as it is heated to its
+maximum temperature.
+
+			
+
+Calculate the specific heat capacity of water.
+
+(3)
+
+specific heat capacity of water =  . . . . . . . . . . . . . . . . J / kg °C
+
+20
+
+*P70953A02024*
+
+
+
+--- Page 21 ---
+(d) After finishing the experiment, the student removes the aluminium block and
+places the container of water into a freezer.
+		
+
+The water loses energy at a constant rate and cools from 38 °C to –20 °C.
+
+		
+
+The water freezes and turns into ice at 0 °C.
+
+		
+
+Ice has a lower specific heat capacity than water.
+
+		
+
+Use the axes to sketch a temperature-time graph from when the water is placed
+in the freezer until it reaches its lowest temperature.
+
+		
+
+No calculations are required.
+
+(4)
+
+40
+
+30
+
+20
+Temperature
+in °C
+10
+
+0
+
+Time
+
+−10
+
+−20
+(Total for Question 7 = 13 marks)
+TOTAL FOR PAPER = 70 MARKS
+
+
+
+*P70953A02124*
+
+21
+
+--- Page 22 ---
+BLANK PAGE
+
+22
+
+*P70953A02224*
+
+
+
+--- Page 23 ---
+BLANK PAGE
+
+
+
+*P70953A02324*
+
+23
+
+--- Page 24 ---
+BLANK PAGE
+
+24
+
+*P70953A02424*
+
+

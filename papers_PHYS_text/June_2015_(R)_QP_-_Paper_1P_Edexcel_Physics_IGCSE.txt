@@ -1,0 +1,1416 @@
+--- Page 1 ---
+PMT
+
+Write your name here
+Surname
+
+Other names
+
+Centre Number
+
+Pearson Edexcel
+International GCSE
+
+Candidate Number
+
+Physics
+Unit: 4PH0
+Paper: 1PR
+Wednesday 20 May 2015 – Afternoon
+Time: 2 hours
+
+Paper Reference
+
+4PH0/1PR
+
+You must have:
+Ruler, calculator
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+t Use
+in the boxes at the top of this page with your name,
+t Fill
+centre number and candidate number.
+all questions.
+t Answer
+the questions in the spaces provided
+t Answer
+– there may be more space than you need.
+all the steps in any calculations and state the units.
+t Show
+Some
+questions must be answered with a cross in a box . If you change
+t your mind
+about an answer, put a line through the box and then mark
+your new answer with a cross
+
+.
+
+Information
+
+The total mark for this paper is 120.
+t The
+for each question are shown in brackets
+t – usemarks
+this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+t Read
+Keep
+on the time.
+t Write anyoureyeanswers
+and in good English.
+t Try to answer everyneatly
+t Check your answersquestion.
+if you have time at the end.
+t
+
+P44265A
+©2015 Pearson Education Ltd.
+
+1/1/1/1/
+
+*P44265A0136*
+
+Turn over
+
+--- Page 2 ---
+PMT
+
+EQUATIONS
+You may find the following equations useful.
+energy transferred = current × voltage × time
+
+E=I×V×t
+
+pressure × volume = constant
+
+p1 × V1 = p2 × V2
+
+frequency =
+
+1
+time period
+
+f =
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2× π× r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+pressure
+= constant
+temperature
+force =
+
+p1 p2
+=
+T1 T2
+
+change in momentum
+time taken
+
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P44265A0236*
+
+--- Page 3 ---
+PMT
+
+Answer ALL questions.
+1 A student finds this representation of nuclear fission on a website.
+daughter
+nucleus
+n
+uranium
+nucleus
+n
+
+n
+
+n
+daughter
+nucleus
+(a) Describe what happens when nuclear fission of uranium occurs.
+(3)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(b) The daughter nuclei move off with high speed.
+Name the type of energy that this gives them.
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 1 = 4 Marks)
+
+*P44265A0336*
+
+3
+
+Turn over
+
+--- Page 4 ---
+PMT
+
+2 The diagram shows part of a lighting circuit in a house.
+The circuit is protected by fuse F.
+F
+
+L
+
+0.26 A 0.43 A
+
+0.17 A
+
+0.26 A
+
+0.26 A
+
+P
+(a) Give two reasons why the lamps are wired in parallel.
+(2)
+1 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . .. . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+2 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . .. . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+(b) What is the current at P?
+(1)
+  A 0.17 A
+  B 0.26 A
+  C 0.43 A
+  D 1.38 A
+
+4
+
+*P44265A0436*
+
+--- Page 5 ---
+PMT
+
+(c) Explain how the fuse protects the circuit.
+(3)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(d) (i) State the equation linking power, current and voltage.
+(1)
+
+(ii) Calculate the power of lamp L.
+[assume the mains voltage is 230 V]
+(2)
+
+power =  W
+(iii) Calculate the amount of energy transferred by lamp L in 3 minutes.
+Give the unit.
+(3)
+
+energy transferred =  unit 
+
+*P44265A0536*
+
+5
+
+Turn over
+
+--- Page 6 ---
+PMT
+
+(e) This diagram shows another lighting circuit.
+
+W
+
+X
+
+Z
+
+Y
+
+S2
+
+S1
+
+(i) Complete the table by putting a tick (9) in the box if the lamp is lit and
+a cross (8) in the box if the lamp is not lit.
+(2)
+S1 position
+
+S2 position
+
+W
+
+X
+
+W
+
+Y
+
+Z
+
+X
+
+Z
+
+Y
+
+lamp lit
+(9 or 8)
+
+(ii) Suggest where this circuit would be useful in a house.
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 2 = 15 marks)
+
+6
+
+*P44265A0636*
+
+--- Page 7 ---
+PMT
+
+3 The diagram shows changes to light waves passing from air into glass.
+incident ray
+
+wavefronts
+
+air
+
+glass
+
+(a) (i) The effect shown in the diagram is
+(1)
+   A diffraction
+ 
+
+B dispersion
+
+ 
+
+C reflection
+
+ 
+
+D refraction
+(ii) State two ways in which the light waves change as they pass into the glass.
+(2)
+
+1 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . .. . . . . . . . . . . . . . . . . .
+2 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . .. . . . . . . . . . . . . . . . . .
+(b) (i) Draw the normal to the incident ray on the diagram.
+(1)
+(ii) Label the angle of incidence on the diagram.
+(1)
+(Total for Question 3 = 5 marks)
+
+*P44265A0736*
+
+7
+
+Turn over
+
+--- Page 8 ---
+PMT
+
+4 This question is about electromagnetic waves.
+(a) (i) Which of these has the shortest wavelength?
+(1)
+   A infrared
+   B microwaves
+   C ultraviolet
+   D visible light
+(ii) Which of these statements is not correct?
+(1)
+   A electromagnetic waves are longitudinal
+   B electromagnetic waves can transfer energy
+   C electromagnetic waves can travel between stars
+   D electromagnetic waves travel at the same speed in free space
+(iii) Which of these is a use for x-rays?
+(1)
+   A broadcasting television
+   B cooking a potato
+   C looking at the internal structure of objects
+   D looking through night vision goggles
+
+8
+
+*P44265A0836*
+
+--- Page 9 ---
+PMT
+
+(b) Gamma radiation is used in hospitals even though it can be dangerous.
+(i) Describe one use of gamma radiation in hospitals.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(ii) Explain the risks to patients and doctors of using gamma radiation.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(iii) State one way of reducing the risks to a doctor who uses gamma radiation.
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 4 = 8 marks)
+
+*P44265A0936*
+
+9
+
+Turn over
+
+--- Page 10 ---
+PMT
+
+5 A student investigates the speed of different toy cars as they roll down a slope.
+
+starting
+height
+
+(a) The student makes this prediction.
+¶7KHPRUHZHLJKWDWR\FDUKDVWKHIDVWHULWZLOOUROOGRZQWKHVORSH·
+(i) What is the independent variable in the student’s prediction?
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(ii) What is the dependent variable in the student’s prediction?
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(b) State two factors that the student should keep constant in his investigation.
+(2)
+1 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . .. . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+2 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . .. . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+10
+
+*P44265A01036*
+
+--- Page 11 ---
+PMT
+
+(c) Put ticks (9) in the boxes to show which pieces of apparatus the student needs
+for his investigation.
+One has been done for you.
+(2)
+battery
+joulemeter
+micrometer
+newtonmeter
+ruler
+
+9
+
+stopwatch
+thermometer
+
+(d) Describe what the student should do to test his prediction that the more weight
+the toy car has, the faster it will roll down the slope.
+(5)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 5 = 11 marks)
+
+*P44265A01136*
+
+11
+
+Turn over
+
+--- Page 12 ---
+PMT
+
+BLANK PAGE
+
+12
+
+*P44265A01236*
+
+--- Page 13 ---
+PMT
+
+6 (a) The diagram shows part of an electric circuit.
+Complete the circuit diagram by adding
+Ɣ
+Ɣ
+Ɣ
+Ɣ
+
+a resistor in series with the lamp and battery
+a second lamp in parallel with the first lamp
+a voltmeter that measures the voltage across the resistor
+an ammeter that measures the current in the resistor
+(4)
+
+*P44265A01336*
+
+13
+
+Turn over
+
+--- Page 14 ---
+PMT
+
+(b) The current in a resistor is measured for different voltages.
+The table shows the results.
+Voltage in V
+
+Current in A
+
+1.0
+
+0.10
+
+2.5
+
+0.25
+
+3.0
+
+0.30
+
+4.5
+
+0.40
+
+5.0
+
+0.50
+
+6.0
+
+0.60
+
+(i) Plot a graph of this data on the grid.
+(ii) Circle the anomalous point on the graph.
+(iii) Draw a line of best fit.
+
+14
+
+*P44265A01436*
+
+(4)
+(1)
+(1)
+
+--- Page 15 ---
+PMT
+
+(iv) State the equation linking voltage, current and resistance.
+(1)
+
+(v) Use your graph to find a value for the resistance of the resistor.
+(2)
+
+resistance  ȍ
+(Total for Question 6 = 13 marks)
+
+*P44265A01536*
+
+15
+
+Turn over
+
+--- Page 16 ---
+PMT
+
+7 The diagram shows a man pulling a child on a sledge.
+
+(a) The acceleration of the sledge is 1.5 m/s2.
+The mass of the child and sledge is 38 kg.
+(i) State the equation linking force, mass and acceleration.
+(1)
+
+(ii) Calculate the force needed to produce this acceleration.
+(2)
+
+force =  N
+(iii) Suggest a reason why the force exerted on the sledge by the man must be
+greater than the force calculated.
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+16
+
+*P44265A01636*
+
+--- Page 17 ---
+PMT
+
+(b) The sledge starts from rest and accelerates at 1.5 m/s2 until its velocity is 2.8 m/s.
+(i) State the relationship between acceleration, velocity and time.
+(1)
+
+(ii) Show that the time taken to reach 2.8 m/s is about 2 s.
+(2)
+
+*P44265A01736*
+
+17
+
+Turn over
+
+--- Page 18 ---
+PMT
+
+(c) This velocity-time graph shows the motion of the sledge as it travels down a hill.
+3.5 –
+3–
+2.5 –
+velocity
+in m / s
+
+2–
+1.5 –
+1–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+0–
+0
+
+–
+
+0.5 –
+2
+
+4
+
+6
+
+8
+time in s
+
+10
+
+12
+
+14
+
+16
+
+(i) Calculate the distance travelled by the sledge.
+(3)
+
+distance travelled =  m
+(ii) State the equation linking average speed, distance moved and time taken.
+(1)
+
+18
+
+*P44265A01836*
+
+--- Page 19 ---
+PMT
+
+(iii) Calculate the average speed of the sledge for the whole journey.
+(2)
+
+average speed =  m/s
+(Total for Question 7 = 13 marks)
+
+*P44265A01936*
+
+19
+
+Turn over
+
+--- Page 20 ---
+PMT
+
+8 All gases above absolute zero exert a pressure on the walls of their container.
+(a) (i) State the value of absolute zero in qC.
+(1)
+
+absolute zero =  qC
+(ii) Explain, in terms of its molecules, how a gas exerts a pressure on the walls of
+its container.
+(3)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+20
+
+*P44265A02036*
+
+--- Page 21 ---
+PMT
+
+(b) A pressure switch is used in a washing machine to control the flow of water.
+The water pushes on a flexible container and compresses some trapped air.
+When the pressure of this trapped air reaches 104 kPa, the pressure switch turns
+the water off.
+The pressure of the trapped air is given by this relationship
+pressure of the
+trapped air
+
+=
+
+atmospheric
+pressure
+
++
+
+pressure difference
+caused by water
+
+(i) State the equation linking pressure difference, height, density and g.
+(1)
+
+(ii) Calculate the height of water in the machine when the pressure of the
+trapped air reaches 104 kPa and the switch operates.
+[atmospheric pressure = 100 kPa, density of water = 1000 kg/m3]
+(4)
+
+height of water =  m
+(Total for Question 8 = 9 marks)
+
+*P44265A02136*
+
+21
+
+Turn over
+
+--- Page 22 ---
+PMT
+
+9 Diagram 1 shows some of the apparatus used to investigate the force on a
+current-carrying wire, XY, in a magnetic field.
+to variable
+power supply
+
+Y
+
+N
+S
+X
+
+Diagram 1
+(a) Diagram 2 shows the poles of the magnet viewed from above.
+Draw the uniform magnetic field between the poles.
+(2)
+
+S
+
+N
+
+Diagram 2
+
+22
+
+*P44265A02236*
+
+--- Page 23 ---
+PMT
+
+(b) The current-carrying wire XY is at right angles to the magnetic field.
+The current in the wire is 10 A.
+(i) Suggest why the wire used in this investigation must be thick.
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(ii) Explain why the wire XY experiences a force when there is a current
+in the circuit.
+(3)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(iii) State two ways in which this force can be reduced.
+(2)
+1 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . .. . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+2 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . .. . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 9 = 8 marks)
+
+*P44265A02336*
+
+23
+
+Turn over
+
+--- Page 24 ---
+PMT
+
+10 The table shows some data about planets in our Solar System.
+
+Planet
+
+Diameter
+in km
+
+Distance from
+Sun in 106 km
+
+Time of orbit
+in Earth days
+or Earth years
+
+Mercury
+
+4 880
+
+58
+
+88 d
+
+0.33
+
+Venus
+
+12 100
+
+108
+
+224 d
+
+4.9
+
+Earth
+
+12 800
+
+150
+
+365 d
+
+6.0
+
+Mars
+
+6 790
+
+228
+
+687 d
+
+0.64
+
+Jupiter
+
+143 000
+
+778
+
+11.9 y
+
+1 900
+
+Saturn
+
+121 000
+
+1 427
+
+29.5 y
+
+570
+
+Uranus
+
+51 000
+
+2 870
+
+84 y
+
+87
+
+Neptune
+
+50 000
+
+4 497
+
+165 y
+
+100
+
+Mass of planet
+in 1024 kg
+
+Use data from the table to answer these questions.
+(a) Which planet has about the same diameter as the Earth?
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(b) Jupiter has the largest gravitational field strength.
+Suggest a reason for this.
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+24
+
+*P44265A02436*
+
+--- Page 25 ---
+PMT
+
+(c) (i) State the equation linking density, mass and volume.
+(1)
+
+(ii) Calculate the density of Neptune in kg/km3.
+You may assume that Neptune is a sphere and that its volume is given by
+volume =
+
+4π r 3
+3
+
+(3)
+
+density =  kg/km3
+(d) Calculate the orbital speed of Earth in km/s.
+(3)
+
+orbital speed =  km/s
+
+*P44265A02536*
+
+25
+
+Turn over
+
+--- Page 26 ---
+PMT
+
+(e) A student says
+¶7KHVPDOOHUWKHSODQHWWKHVKRUWHULWVSHULRGRIRUELW·
+Use data from the table to evaluate this statement.
+(3)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 10 = 12 marks)
+
+26
+
+*P44265A02636*
+
+--- Page 27 ---
+PMT
+
+BLANK PAGE
+
+*P44265A02736*
+
+27
+
+Turn over
+
+--- Page 28 ---
+PMT
+
+11 A student investigates how the energies of a ball and spring change when the ball
+and spring vibrate together.
+The diagrams and bar charts show how the energies of the ball and spring vary with
+the position of the ball.
+The ball has a mass of 1 kg.
+30 –
+ball at top
+
+25 –
+20 –
+energy
+in J 15 –
+10 –
+5–
+ground level
+
+0–
+
+GPE KE EPE Total
+
+30 –
+25 –
+20 –
+energy
+in J 15 –
+
+ball in middle
+
+10 –
+5–
+ground level
+
+0–
+
+GPE KE EPE Total
+
+30 –
+25 –
+20 –
+energy
+in J 15 –
+10 –
+ball at bottom
+
+5–
+ground level
+
+0–
+
+GPE = gravitational potential energy of the ball (zero at ground level)
+KE
+
+= kinetic energy of the ball
+
+EPE = elastic potential energy of the spring
+
+28
+
+*P44265A02836*
+
+GPE KE EPE Total
+
+--- Page 29 ---
+PMT
+
+Use information from the diagrams and the bar charts to describe what happens to
+the energy, speed and position of the ball as it vibrates on the spring.
+(6)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 11 = 6 marks)
+
+*P44265A02936*
+
+29
+
+Turn over
+
+--- Page 30 ---
+PMT
+
+12 A teacher uses this apparatus to demonstrate radioactivity to his students.
+counter
+
+source
+
+absorber
+
+detector
+© Focus Investigations
+
+(a) The teacher needs to take some safety precautions.
+Put one tick (9) on each row to show whether the safety precaution is needed or not.
+Two have been done for you.
+(2)
+safety precaution
+
+needed
+
+not touch the source with bare hands
+
+9
+
+not needed
+
+use tongs
+9
+
+wear gloves
+wear goggles
+students sit at least two metres away
+wear a lead apron
+store source in a lead box
+
+30
+
+*P44265A03036*
+
+--- Page 31 ---
+PMT
+
+(b) The teacher uses this method to investigate radioactivity.
+Ɣ place the detector 10 cm from the radioactive source
+Ɣ record the count with different absorbent materials between the source and
+the detector
+Ɣ repeat the investigation using a different radioactive source
+Ɣ also repeat the investigation without a source
+The table shows his results.
+Counts in 30 s for each material
+Source used
+
+5 mm of
+aluminium
+
+5 mm of
+lead
+
+0.2 mm of
+paper
+
+5 mm of
+plastic
+
+5 mm of
+stone
+
+5 mm of
+wood
+
+barium-133
+
+3 843
+
+1 989
+
+not taken
+
+4 551
+
+10 408
+
+4 557
+
+strontium-90
+
+14
+
+15
+
+42 770
+
+182
+
+13
+
+331
+
+none
+
+15
+
+15
+
+14
+
+15
+
+14
+
+15
+
+(i) State why the teacher keeps the distance constant between the source and
+the detector.
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+(ii) Explain why there is a reading when no source is used.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+*P44265A03136*
+
+31
+
+Turn over
+
+--- Page 32 ---
+PMT
+
+(iii) Explain which of the materials the teacher used is the best absorber
+of radiation.
+(3)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(iv) A student makes this conclusion.
+¶6WRQHLVWKHZRUVWDEVRUEHURIUDGLDWLRQ·
+Evaluate this conclusion.
+(3)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+32
+
+*P44265A03236*
+
+--- Page 33 ---
+PMT
+
+(v) Explain what type of radiation strontium-90 emits.
+(3)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(vi) Suggest why the teacher does not take a reading for barium-133 and paper.
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(vii) Barium-133 and strontium-90 both have a half-life of over 10 years.
+Suggest why isotopes with a much shorter half-life are not suitable for
+this investigation.
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 12 = 16 marks)
+TOTAL FOR PAPER = 120 MARKS
+
+*P44265A03336*
+
+33
+
+--- Page 34 ---
+PMT
+
+BLANK PAGE
+
+34
+
+*P44265A03436*
+
+--- Page 35 ---
+PMT
+
+BLANK PAGE
+
+*P44265A03536*
+
+35
+
+--- Page 36 ---
+PMT
+
+BLANK PAGE
+
+Every effort has been made to contact copyright holders to obtain their permission for the use of copyright material.
+Pearson Education Ltd. will, if notified, be happy to rectify any errors or omissions and include any such rectifications in
+future editions.
+36
+
+*P44265A03636*

@@ -1,0 +1,1022 @@
+--- Page 1 ---
+PMT
+
+Write your name here
+Surname
+
+Other names
+
+Centre Number
+
+Pearson Edexcel Certificate
+Pearson Edexcel
+International GCSE
+
+Candidate Number
+
+Physics
+
+Unit: KPH0/4PH0
+Paper: 2P
+Thursday 19 January 2017 – Afternoon
+Time: 1 hour
+
+Paper Reference
+
+KPH0/2P
+4PH0/2P
+
+You must have:
+Ruler, calculator
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+• Use
+Fill in the boxes at the top of this page with your name,
+• centre
+number and candidate number.
+all questions.
+• Answer
+Answer
+the questions in the spaces provided
+• – there may
+be more space than you need.
+all the steps in any calculations and state the units.
+• Show
+Some questions must be answered with a cross in a box . If you change
+• your
+mind about an answer, put a line through the box and then mark
+your new answer with a cross
+
+.
+
+Information
+
+total mark for this paper is 60.
+• The
+The
+for each question are shown in brackets
+• – usemarks
+this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+• Read
+your answers neatly and in good English.
+• Write
+Try
+to
+every question.
+• Checkanswer
+• your answers if you have time at the end.
+
+P48394A
+©2017 Pearson Education Ltd.
+
+1/1/1/1/1/
+
+*P48394A0116*
+
+Turn over
+
+--- Page 2 ---
+PMT
+
+f =
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2× π× r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+pressure
+= constant
+temperature
+force =
+
+p1 p2
+=
+T1 T2
+
+change in momentum
+time taken
+
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+1
+time period
+
+DO NOT WRITE IN THIS AREA
+
+frequency =
+
+DO NOT WRITE IN THIS AREA
+
+p1 × V1 = p2 × V2
+
+DO NOT WRITE IN THIS AREA
+
+pressure × volume = constant
+
+DO NOT WRITE IN THIS AREA
+
+E=I×V×t
+
+DO NOT WRITE IN THIS AREA
+
+energy transferred = current × voltage × time
+
+DO NOT WRITE IN THIS AREA
+
+You may find the following equations useful.
+
+DO NOT WRITE IN THIS AREA
+
+EQUATIONS
+
+2
+
+*P48394A0216*
+
+--- Page 3 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+Answer ALL questions.
+1 (a) The table gives some properties of different types of radiation.
+Type of radiation
+
+Nature
+
+alpha (α)
+
+helium nucleus
+
+Relative charge
+
+high
+
+beta (β)
+gamma (γ)
+
+Ionising ability
+
+electromagnetic wave
+
+–1
+
+medium
+
+0
+
+low
+
+(i) Complete the table by giving the two missing properties.
+
+(2)
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(ii) Which type of radiation from the table has the lowest penetrating power?
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(iii) Which types of radiation from the table can be completely absorbed by 5 mm
+of aluminium?
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+
+(1)
+
+and  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) Carbon-14 is a radioactive isotope of carbon.
+It decays by beta emission to form an isotope of nitrogen.
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+Complete the nuclear equation for the decay of carbon-14.
+
+(2)
+
+14
+
+C
+
+N
+
+β
+
++
+
+6
+
+–1
+(Total for Question 1 = 6 marks)
+
+*P48394A0316*
+
+3
+
+Turn over
+
+--- Page 4 ---
+PMT
+
+2 (a) State the principle of moments.
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) A student uses the principle of moments to find the weight of a rock.
+This is the student’s method.
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+(2)
+
+● he balances a metre rule at its mid-point on a pivot
+● he hangs a beaker from the 40 cm mark on the rule
+● he places the rock in the beaker
+● he then hangs a 0.2 N plastic strip from the rule on the other side of the pivot
+● he adjusts the position of the plastic strip until the rule balances
+metre rule
+
+rock and beaker
+at 40 cm
+
+pivot at 50 cm
+
+0.2 N plastic
+strip at 80 cm
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+4
+
+*P48394A0416*
+
+DO NOT WRITE IN THIS AREA
+
+(i) Describe how the student could use an electronic balance to check that the
+plastic strip weighs 0.2 N.
+
+--- Page 5 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(ii) Suggest how the student could improve the precision of one of his measurements.
+(1)
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(iii) State the equation linking moment, force and perpendicular distance from the pivot.
+(1)
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(iv) Use the principle of moments to calculate the force acting on the metre rule
+at the 40 cm mark.
+
+(3)
+
+force =  . . . . . . . . . . . . . . . . . . . . . . . N
+(v) Suggest a reason why the weight of the rock will be different from your
+calculated force.
+
+(1)
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 2 = 10 marks)
+
+*P48394A0516*
+
+5
+
+Turn over
+
+--- Page 6 ---
+PMT
+
+y direction: 1 square = 1 V
+x direction: 1 square = 0.01 s
+
+(i) Calculate the frequency of this sound wave.
+
+(3)
+
+(ii) On the diagram, draw the signal for a quieter sound wave of a higher pitch.
+
+(2)
+
+(Total for Question 3 = 6 marks)
+
+*P48394A0616*
+
+DO NOT WRITE IN THIS AREA
+
+frequency =  . . . . . . . . . . . . . . . . . . . . Hz
+
+6
+
+DO NOT WRITE IN THIS AREA
+
+oscilloscope settings:
+
+DO NOT WRITE IN THIS AREA
+
+(b) A student uses a microphone and an oscilloscope to display a sound wave.
+The diagram shows the trace on the oscilloscope screen.
+
+DO NOT WRITE IN THIS AREA
+
+D sound waves transmit energy
+
+DO NOT WRITE IN THIS AREA
+
+C sound waves can be diffracted
+
+DO NOT WRITE IN THIS AREA
+
+B sound waves are transverse
+
+DO NOT WRITE IN THIS AREA
+
+A sound waves can be refracted
+
+DO NOT WRITE IN THIS AREA
+
+(1)
+
+DO NOT WRITE IN THIS AREA
+
+3 (a) Which of these statements about sound waves is not correct?
+
+--- Page 7 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+4 A student investigates how adding insulation to a beaker of hot water changes the rate
+at which the water cools down.
+
+(a) The student writes this plan for her investigation.
+
+I will use five beakers of the same size.
+I will wrap each beaker with a different number of layers of the same
+type of insulation.
+3
+
+I will pour 300 cm of boiling water into each beaker and wait until the
+temperature of the water falls to 85 °C.
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+I will then start a timer and record the final temperature of the water
+after 15 minutes.
+
+(i) State the independent variable in the student’s investigation.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(ii) State the dependent variable in the student’s investigation.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+*P48394A0716*
+
+7
+
+Turn over
+
+--- Page 8 ---
+PMT
+
+38
+
+2
+
+35
+
+3
+
+35
+
+4
+
+35
+
+DO NOT WRITE IN THIS AREA
+
+1
+
+DO NOT WRITE IN THIS AREA
+
+42
+
+DO NOT WRITE IN THIS AREA
+
+43
+
+DO NOT WRITE IN THIS AREA
+
+0
+
+DO NOT WRITE IN THIS AREA
+
+Temperature
+difference in °C
+
+DO NOT WRITE IN THIS AREA
+
+Final temperature
+in °C
+
+DO NOT WRITE IN THIS AREA
+
+Number of layers
+of insulation
+
+DO NOT WRITE IN THIS AREA
+
+(b) The table shows the student’s results.
+
+(i) Complete the table by calculating the final temperatures.
+The first one has been done for you.
+(ii) Draw a bar chart to show the relationship between number of layers of
+insulation and temperature difference.
+
+(2)
+
+(4)
+
+DO NOT WRITE IN THIS AREA
+
+8
+
+*P48394A0816*
+
+--- Page 9 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(iii) Describe the relationship between the number of layers of insulation and the
+temperature difference.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(iv) Suggest how the student could improve the reliability of her results.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 4 = 11 marks)
+
+*P48394A0916*
+
+9
+
+Turn over
+
+--- Page 10 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+(a) The halogen lamp has a power of 50 W when operating at its normal voltage.
+
+DO NOT WRITE IN THIS AREA
+
+5 The photograph shows a halogen lamp.
+
+Calculate the amount of electrical energy transferred to the halogen lamp in 40 hours.
+(3)
+
+electrical energy transferred =  . . . . . . . . . . . . . . . . . . . . . . . . J
+(b) A student notices that in addition to producing light, the lamp also gets hot.
+She concludes that the lamp cannot be 100% efficient.
+Explain whether the student’s conclusion is correct.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+10
+
+*P48394A01016*
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+--- Page 11 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(c) The lamp must not be connected directly to mains voltage.
+A step-down transformer must be used.
+Describe the structure of a step-down transformer.
+You may draw a diagram to help your answer.
+
+(3)
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(d) A step-down transformer reduces voltage from 230 V to 12 V.
+The secondary current is 4.2 A.
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(i) State the equation linking input power and output power for a transformer.
+[assume that the transformer is 100% efficient]
+
+(ii) Calculate the primary current.
+
+(1)
+
+(3)
+
+primary current =  . . . . . . . . . . . . . . . . . . . . . . . . A
+(Total for Question 5 = 12 marks)
+
+*P48394A01116*
+
+11
+
+Turn over
+
+--- Page 12 ---
+PMT
+
+6 (a) Which of these quantities is a scalar?
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) The diagram shows the horizontal forces acting on a van at a particular instant,
+as it accelerates.
+
+DO NOT WRITE IN THIS AREA
+
+D velocity
+
+DO NOT WRITE IN THIS AREA
+
+C force
+
+DO NOT WRITE IN THIS AREA
+
+B energy
+
+DO NOT WRITE IN THIS AREA
+
+A acceleration
+
+DO NOT WRITE IN THIS AREA
+
+(1)
+
+air resistance
+and friction
+1250 N
+driving force
+8000 N
+(i) Calculate the resultant horizontal force acting on the van.
+
+(1)
+
+resultant force =  . . . . . . . . . . . . . . . . . . . . . . . . N
+(ii) State the equation linking resultant force, mass and acceleration.
+
+(1)
+
+(iii) The mass of the van is 2500 kg.
+Calculate the acceleration of the van.
+(3)
+
+acceleration =  unit .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+12
+
+*P48394A01216*
+
+DO NOT WRITE IN THIS AREA
+
+Give the unit.
+
+--- Page 13 ---
+PMT
+
+70
+
+–
+
+60
+
+–
+
+30 40 50
+time in s
+
+–
+
+–
+
+20
+
+–
+
+10
+
+–
+
+–
+
+0–
+0
+
+–
+
+velocity
+
+–
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(c) The graph shows how the velocity of a van changes with time.
+
+80
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+Explain the shape of the graph.
+Use ideas about forces in your answer.
+
+(5)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 11 marks)
+
+*P48394A01316*
+
+13
+
+Turn over
+
+--- Page 14 ---
+PMT
+
+C newtons per metre (N/m)
+D newtons per square metre (N/m2)
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+B joules per square metre (J/m2)
+
+DO NOT WRITE IN THIS AREA
+
+A joules per metre (J/m)
+
+(1)
+
+DO NOT WRITE IN THIS AREA
+
+Which of these is equivalent to pascals (Pa)?
+
+DO NOT WRITE IN THIS AREA
+
+(a) The pressure sensor measures pressure in pascals (Pa).
+
+DO NOT WRITE IN THIS AREA
+
+flask containing air
+
+DO NOT WRITE IN THIS AREA
+
+temperature sensor
+
+DO NOT WRITE IN THIS AREA
+
+pressure sensor
+
+DO NOT WRITE IN THIS AREA
+
+7 A student uses a pressure sensor to measure the pressure of air in a sealed flask.
+
+14
+
+*P48394A01416*
+
+--- Page 15 ---
+PMT
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) The student places the flask in a beaker containing hot water.
+
+beaker containing
+hot water
+
+The pressure of the air in the flask increases.
+Explain why the pressure of the air in the flask increases.
+Use ideas about molecules in your answer.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 7 = 4 marks)
+TOTAL FOR PAPER = 60 MARKS
+
+*P48394A01516*
+
+15
+
+--- Page 16 ---
+*P48394A01616*
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+16
+
+DO NOT WRITE IN THIS AREA
+
+Every effort has been made to contact copyright holders to obtain their permission for the use of copyright material.
+Pearson Education Ltd. will, if notified, be happy to rectify any errors or omissions and include any such rectifications in
+future editions.
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+DO NOT WRITE IN THIS AREA
+
+PMT

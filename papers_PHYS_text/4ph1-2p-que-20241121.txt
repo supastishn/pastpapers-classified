@@ -1,0 +1,1174 @@
+--- Page 1 ---
+Please check the examination details below before entering your candidate information
+Candidate surname
+
+Centre Number
+
+Other names
+
+Candidate Number
+
+Pearson Edexcel International GCSE (9–1)
+
+Wednesday 20 November 2024
+Morning (Time: 1 hour 15 minutes)
+
+Paper
+reference
+
+Physics
+
+4PH1/2P
+ 
+
+UNIT: 4PH1
+PAPER: 2P
+You must have:
+Ruler, calculator, Equation Booklet (enclosed)
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+•• Use
+If pencil is used for diagrams/sketches/graphs it must be dark (HB or B).
+in the boxes at the top of this page with your name,
+• Fill
+centre number and candidate number.
+all questions.
+•• Answer
+Answer the questions in the spaces provided
+– there may be more space than you need.
+• Show all the steps in any calculations and state the units.
+
+Information
+
+total mark for this paper is 70.
+•• The
+The marks for each question are shown in brackets
+– use this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+•• Read
+Write your answers neatly and in good English.
+to answer every question.
+•• Try
+Check your answers if you have time at the end.
+Turn over
+
+P75953A
+
+©2024 Pearson Education Ltd.
+V:1/1/1/1/1/
+
+*P75953A0120*
+
+--- Page 2 ---
+energy transferred = current × voltage × time
+frequency =
+
+1
+time period
+
+E = I×V×t
+f=
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2×π×r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+You may find the following formulae useful.
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+v2 = u2 + (2 × a × s)
+pressure × volume = constant
+
+p1 × V1 = p2 × V2
+
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1
+T2
+
+force =
+
+change in momentum
+time taken
+
+change of wavelength velocity of a galaxy
+=
+wavelength
+speed of light
+
+F=
+
+( mv − mu )
+t
+
+λ − λ0 Δ λ v
+=
+=
+λ0
+λ0
+c
+
+change in thermal energy = mass × specific heat capacity × change in temperature
+ΔQ = m × c × ΔT
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+
+22
+
+*P75953A0220*
+*P73429A0228*
+
+
+
+
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+FORMULAE
+
+--- Page 3 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+Answer ALL questions.
+Some questions must be answered with a cross in a box . If you change your mind about an
+answer, put a line through the box and then mark your new answer with a cross .
+1 This question is about nuclear decay.
+(a) Which of these is the same as a beta particle?
+
+(1)
+
+A electromagnetic wave
+B electron
+C helium nucleus
+D neutron
+(b) Which of these is the same as an alpha particle?
+
+(1)
+
+A electromagnetic wave
+B helium nucleus
+C neutron
+D proton
+(c) Complete the nuclear equation for an alpha decay.
+
+Am →
+
+241
+95
+
+237
+
+(3)
+
+Np +
+
+  α
+
+(Total for Question 1 = 5 marks)
+
+
+
+*P75953A0320*
+
+3
+
+Turn over
+
+--- Page 4 ---
+rod
+
+When the rod is rubbed with the cloth, the cloth becomes positively charged and the
+rod becomes negatively charged.
+(a) Explain how the cloth has become positively charged.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The negatively charged rod makes contact with a metal object connected to
+the ground.
+		 There is an ammeter in series with the object and the ground.
+		
+
+(i) Explain why the ammeter shows a current for a short time and then shows
+no current.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+4
+
+*P75953A0420*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+cloth
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+2 The diagram shows a rod and a cloth.
+
+--- Page 5 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+		
+
+(ii) State the formula linking charge transferred, current and time.
+
+(1)
+
+		 (iii) The mean current displayed on the ammeter is 6.8 × 10–6 A.
+			 The current lasts for 3.7 ms.
+			 Calculate the charge transferred.
+
+(3)
+
+charge =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . C
+(Total for Question 2 = 8 marks)
+
+
+
+*P75953A0520*
+
+5
+
+Turn over
+
+--- Page 6 ---
+3 (a) State the principle of conservation of momentum.
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The diagram shows object A and object B moving in opposite directions.
+		 The arrows show the direction of the velocities of the two objects.
+
+Object A
+Object B
+
+6
+
+*P75953A0620*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(1)
+
+--- Page 7 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+		 Before the collision object A has a momentum of 39 kg m/s.
+		 After the collision object A and object B stick together and stop moving.
+(i) State the magnitude of the momentum of object B before the collision.
+
+		
+
+(1)
+
+momentum =  . . . . . . . . . . . . . . . . . . kg m/s
+		
+
+(ii) State the formula linking momentum, mass and velocity.
+
+(1)
+
+		 (iii) The mass of object A is 8.1 kg.
+			 Calculate the velocity of object A before the collision.
+
+(2)
+
+velocity =  . . . . . . . . . . . . . . . . . . . . . . . . . m/s
+		 (iv) The time taken for the collision is 0.56 s.
+			 Calculate the average force on object A.
+
+(2)
+
+force =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+		
+
+(v) Give the direction and magnitude of the force on object B from object A.
+
+(2)
+
+magnitude =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+direction =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(Total for Question 3 = 9 marks)
+
+
+
+*P75953A0720*
+
+7
+
+Turn over
+
+--- Page 8 ---
+0
+Absolute
+magnitude
+
+5
+
+10
+
+15
+Temperature
+Diagram 1
+(a) (i) Draw a cross to show the position of the Sun on the HR diagram.
+		
+
+(1)
+
+(ii) In approximately 4 billion years, the Sun will enter the next stage of
+its evolution.
+
+			 Draw a circle on the HR diagram around the area that will include the Sun in
+the next stage of its evolution.
+(b) Describe the stars that are in the top left corner of the HR diagram.
+
+(1)
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+8
+
+*P75953A0820*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+–5
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+4 Diagram 1 shows a Hertzsprung–Russell (HR) diagram.
+
+--- Page 9 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(c) Diagram 2 shows how the brightness of two stars, star A and star B, changes
+with time.
+		 These stars are called Cepheid variables.
+
+star A = bright
+Brightness
+
+star B = less bright
+
+0
+
+100 000
+
+200 000
+
+300 000
+
+400 000
+
+500 000
+
+600 000
+
+Time in seconds
+Diagram 2
+		
+
+(i) Determine the period of the variation in brightness for these stars.
+
+(2)
+
+period =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
+		
+
+(ii) Calculate the frequency of the variation in brightness for these stars.
+
+(2)
+
+frequency =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . Hz
+
+
+
+*P75953A0920*
+
+9
+
+Turn over
+
+--- Page 10 ---
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		 (iv) Star A and star B have the same absolute magnitude but star A is always
+brighter than star B in the night sky.
+			 Explain how this is possible.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 4 = 11 marks)
+
+10
+
+*P75953A01020*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+		 (iii) State what is meant by the term absolute magnitude.
+
+--- Page 11 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+5 Diagram 1 shows the apparatus a student uses to determine the specific heat
+capacity of a liquid.
+power supply
+
+A
+
+V
+lid
+insulating material
+liquid
+
+electrical heater
+
+thermometer
+Diagram 1
+
+(a) Describe a suitable method the student could use to determine the specific heat
+capacity of the liquid.
+
+(5)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+*P75953A01120*
+
+11
+
+Turn over
+
+--- Page 12 ---
+70
+P
+
+Temperature
+in C
+
+Q
+
+60
+
+50
+
+40
+
+30
+0
+
+5
+
+10
+
+15
+
+20
+
+25
+
+30
+
+Time in minutes
+		
+
+(i) What is happening to the liquid between points P and Q on the graph?
+
+(1)
+
+A melting
+B freezing
+C boiling
+D condensing
+		
+
+(ii) Use the graph to determine the change in temperature of the liquid after
+15 minutes of heating.
+
+(1)
+
+temperature difference =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . °C
+
+12
+
+*P75953A01220*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+80
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) The graph shows the student’s results.
+
+--- Page 13 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+		 (iii) The power of the heater is 48 W and the mass of the liquid is 0.53 kg.
+			 Calculate the specific heat capacity of the liquid.
+
+(3)
+
+specific heat capacity =  . . . . . . . . . . . . . . . . J / kg °C
+(Total for Question 5 = 10 marks)
+
+
+
+*P75953A01320*
+
+13
+
+Turn over
+
+--- Page 14 ---
+2.6 cm
+
+2.6 cm
+
+pivot
+8.1 N
+
+(a) (i) State the formula linking moment, force and perpendicular distance from
+a pivot.
+
+		
+
+(1)
+
+(ii) Calculate the total moment of the two forces required to turn the tap around
+the pivot.
+
+			 Give your answer in N cm.
+
+(3)
+
+total moment =  . . . . . . . . . . . . . . . . . . . . . . N cm
+
+14
+
+*P75953A01420*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+8.1 N
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+6 The diagram shows forces used to turn a tap.
+
+--- Page 15 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) The tap is used to put some water in a bucket.
+		 Describe the arrangement and motion of the water particles in liquid water.
+		 You may draw a diagram to help your answer.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 7 marks)
+
+
+
+*P75953A01520*
+
+15
+
+Turn over
+
+--- Page 16 ---
+(a) (i) Describe a change in the turbine’s energy stores from when the turbine is at
+rest to when it is moving at full speed.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) Describe a change in the turbine’s energy stores when the wind is blowing
+but the turbine moves at constant speed.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+16
+
+*P75953A01620*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(Source: © Pla2na / Shutterstock)
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+7 The photograph shows a wind turbine used for supplying energy on a large scale.
+
+--- Page 17 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(b) (i) State the formula linking efficiency to useful energy output and total
+energy output.
+
+		
+
+(1)
+
+(ii) The wind transfers 1.2 × 106 J of energy to the turbine.
+
+			 The total mass of the turbine blades is 16 000 kg.
+			 The wind causes the turbine blades to accelerate from rest to an average
+speed of 7.6 m/s.
+			 Calculate the efficiency of the turbine.
+
+(4)
+
+efficiency =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(Total for Question 7 = 9 marks)
+
+
+
+*P75953A01720*
+
+17
+
+Turn over
+
+--- Page 18 ---
+wall
+
+The sound reflects off the wall and back to the student.
+(a) Give an appropriate method for measuring the distance between the student and
+the wall.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The student uses a stopwatch to determine the time taken for the sound to travel
+from them to the wall and back again.
+		 The distance from the student to the wall is 65 m.
+		 The student measures a time of 0.35 seconds when the sound has travelled to the
+wall and back again.
+		 Calculate the speed of sound from the student’s data.
+
+(3)
+
+speed of sound =  . . . . . . . . . . . . . . . . . . . . . . . . . m/s
+
+18
+
+*P75953A01820*
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+The diagram shows the positions of the student and the wall.
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+8 A student investigates the speed of sound by making a loud sound in front of a large
+wall a long distance away.
+
+--- Page 19 ---
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+(c) Evaluate this method for determining an accurate value for the speed of sound.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(d) Explain an improvement to the student’s method.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 8 = 11 marks)
+TOTAL FOR PAPER = 70 MARKS
+
+
+
+*P75953A01920*
+
+19
+
+--- Page 20 ---
+
+
+*P75953A02020*
+
+20
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+--- Page 21 ---
+Pearson Edexcel International GCSE (9–1)
+
+Wednesday 20 November 2024
+Morning (Time: 1 hour 15 minutes)
+
+Paper
+reference
+
+4PH1/2P
+
+Physics
+
+ 
+
+UNIT: 4PH1
+PAPER: 2P
+
+Equation Booklet
+Do not return this Booklet with the question paper.
+
+Turn over
+
+P75953A
+©2024 Pearson Education Ltd.
+
+V:1/1/1/1/1/
+
+*P75953A*
+
+--- Page 22 ---
+These equations may be required for both International GCSE Physics (4PH1) and
+International GCSE Combined Science (4SD0) papers.
+1. Forces and Motion
+average speed =
+
+distance moved
+time taken
+
+acceleration = change in velocity
+time taken
+
+a
+
+v  u 
+t
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+v2  u 2   2  a  s 
+force = mass × acceleration
+
+F=m×a
+
+weight = mass × gravitational field strength
+
+W=m×g
+
+2. Electricity
+power = current × voltage
+
+P=I×V
+
+energy transferred = current × voltage × time
+
+E=I×V×t
+
+voltage = current × resistance
+
+V=I×R
+
+charge = current × time
+
+Q=I×t
+
+energy transferred = charge × voltage
+
+E=Q×V
+
+3. Waves
+wave speed = frequency × wavelength
+
+v=f×λ
+
+1
+time period
+
+f =
+
+1
+T
+
+sin angle of incidence 
+sin angle of refraction
+
+n=
+
+sin i
+sin r
+
+1
+refractive index
+
+sin c =
+
+frequency =
+
+refractive index =
+
+sin critical angle  
+
+2
+
+1
+n
+
+P75953A
+
+
+--- Page 23 ---
+4. Energy resources and energy transfers
+efficiency =
+
+useful energy output
+×100%
+total energy output
+
+work done = force × distance moved
+
+W=F×d
+
+gravitational potential energy = mass × gravitational field strength × height
+GPE = m × g × h
+kinetic energy =
+power =
+
+1
+× mass × speed2
+2
+
+1
+KE   m  v 2
+2
+P=
+
+W
+t
+
+mass
+volume
+
+
+
+m
+V
+
+force
+area
+
+p=
+
+F
+A
+
+work done
+time taken
+
+5. Solids, liquids and gases
+density =
+
+pressure =
+
+pressure difference = height × density × gravitational field strength
+p=h×ρ×g
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1 T2
+
+pressure × volume = constant
+
+p 1 × V1 = p 2 × V2
+
+8. Astrophysics
+orbital speed =
+
+2   orbital radius
+time period
+
+v
+
+2  r
+T
+
+The equations on the following page will only be required for International GCSE Physics.
+
+P75953A
+
+
+3
+
+Turn over
+
+--- Page 24 ---
+These additional equations may be required in International GCSE Physics papers 2P
+and 2PR.
+1. Forces and Motion
+momentum = mass × velocity
+force =
+
+change in momentum
+time taken
+
+p=m×v
+F
+
+ mv  mu 
+t
+
+moment = force × perpendicular distance from the pivot
+5. Solids, liquids and gases
+change in thermal energy = mass × specific heat capacity × change in temperature
+ΔQ = m × c × ΔT
+6. Magnetism and electromagnetism
+relationship between input and output voltages for a transformer
+input (primary) voltage
+primary turns
+=
+output (secondary) voltage secondary turns
+input power = output power
+
+Vp Ip = Vs Is
+for 100% efficiency
+
+8. Astrophysics
+change in wavelength velocity of a galaxy
+=
+reference wavelength
+speed of light
+
+  0  v
+
+
+0
+0 c
+
+END OF EQUATION LIST
+
+4
+
+P75953A
+

@@ -1,0 +1,877 @@
+--- Page 1 ---
+Please check the examination details below before entering your candidate information
+Candidate surname
+
+Other names
+
+Pearson Edexcel
+International GCSE (9–1)
+Time 1 hour 15 minutes
+
+Centre Number
+
+Candidate Number
+
+Paper
+reference
+
+4PH1/2P
+
+Physics
+
+PAPER: 2P
+
+You must have:
+Calculator, ruler
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+• Use
+Fill in the boxes at the top of this page with your name,
+• centre
+number and candidate number.
+all questions.
+• Answer
+Answer
+the questions in the spaces provided
+• – there may
+be more space than you need.
+all the steps in any calculations and state the units.
+• Show
+Some questions must be answered with a cross in a box . If you change your
+• mind
+about an answer, put a line through the box and then mark your new
+answer with a cross
+
+.
+
+Information
+
+total mark for this paper is 70.
+• The
+marks for each question are shown in brackets
+• The
+– use this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+• Read
+your answers neatly and in good English.
+• Write
+to answer every question.
+• Try
+Check
+your answers if you have time at the end.
+• Good luck
+with your examination.
+•
+
+P67161A
+©2021 Pearson Education Ltd.
+
+1/1/1/1/
+
+*P67161A0124*
+
+Turn over
+
+--- Page 2 ---
+FORMULAE
+You may find the following formulae useful.
+energy transferred = current × voltage × time
+frequency =
+
+1
+time period
+
+E = I×V×t
+f=
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2×π×r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		
+v2 = u2 + (2 × a × s)
+pressure × volume = constant
+
+p1 × V1 = p2 × V2
+
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1
+T2
+
+force =
+
+change in momentum
+time taken
+
+change of wavelength velocity of a galaxy
+=
+wavelength
+speed of light
+
+F=
+
+( mv − mu )
+t
+
+λ − λ0 Δ λ v
+=
+=
+λ0
+λ0
+c
+
+change in thermal energy = mass × specific heat capacity × change in temperature
+		
+ΔQ = m × c × ΔT
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P67161A0224*
+
+--- Page 3 ---
+BLANK PAGE
+
+*P67161A0324*
+
+3
+
+Turn over
+
+--- Page 4 ---
+Answer ALL questions.
+1 (a) This is an incomplete Hertzsprung-Russell diagram.
+Absolute
+magnitude
+
+Temperature
+		
+
+(i) Which of these is in the shaded area of the diagram?
+
+(1)
+
+		A black holes
+		B main sequence stars
+		C neutron stars
+		D protostars
+		
+
+(ii) On the diagram, draw the area to show the position of white dwarf stars.
+
+			Label this area WD.
+		
+
+(iii) On the diagram, draw the area to show the position of red giant stars.
+
+			
+		
+
+(1)
+
+Label this area RG.
+
+(1)
+
+(iv) State what is meant by the term absolute magnitude.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+4
+
+*P67161A0424*
+
+--- Page 5 ---
+(b) The Sun emits various parts of the electromagnetic spectrum.
+		
+
+(i) Which part of the electromagnetic spectrum causes damage to human
+surface skin cells?
+
+(1)
+
+			A microwaves
+			B radio waves
+			C ultraviolet
+			D visible light
+		
+
+(ii) Which of these increases the risk of damage to human surface skin cells?
+
+(1)
+
+			A sunbathing
+			B using protective sun cream
+			C very cloudy weather
+			D wearing sunglasses
+(Total for Question 1 = 7 marks)
+
+*P67161A0524*
+
+5
+
+Turn over
+
+--- Page 6 ---
+2 Two students investigate the speed of sound.
+Student A has a device that makes a loud sound.
+Student B has a stopwatch.
+A sound wave travels from student A to the wall and is reflected back to student B.
+wall
+
+not to scale
+210 metres
+
+120 metres
+A
+
+B
+
+(a) Calculate the total distance the sound wave travels from student A to the wall and
+back to student B.
+
+(1)
+
+distance =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
+(b) Student B hears the sound before and after the sound wave reflects from the wall.
+		
+
+When student B hears the sound before reflection, he starts the stopwatch.
+
+		
+
+When student B hears the sound after reflection, he stops the stopwatch.
+
+		
+
+The students repeat this experiment five times.
+
+		
+
+The table shows the students’ results.
+Time in s
+0.50
+
+0.62
+
+		
+
+Calculate the mean (average) time.
+
+		
+
+Give your answer to 2 significant figures.
+
+0.52
+
+0.58
+
+0.55
+
+(2)
+
+mean time =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
+
+6
+
+*P67161A0624*
+
+--- Page 7 ---
+(c) Calculate the speed of sound for this investigation.
+
+(4)
+
+speed =  . . . . . . . . . . . . . . . . . . . . . . . . . m/s
+(d) Suggest a reason why the students’ results are not always the same.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 2 = 8 marks)
+
+*P67161A0724*
+
+7
+
+Turn over
+
+--- Page 8 ---
+3 The diagram shows part of a radio antenna.
+The plastic tube protects the radio antenna from bad weather.
+Dust particles carried by the wind rub against the plastic tube.
+After some time, the dust particles cause the tube to become positively charged.
+
+plastic tube
+
+antenna
+
+metal mast
+
+wire attached
+to Earth
+(a) State the property of plastic that allows it to become electrostatically charged.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) Explain how the plastic tube becomes positively charged.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+8
+
+*P67161A0824*
+
+--- Page 9 ---
+(c) The plastic tube is attached to a metal mast.
+		
+
+This would cause the metal mast to become positively charged.
+
+		
+
+Explain why there is a wire connecting the metal mast to the Earth.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(d) The plastic tube gains a charge of 4.3 mC.
+		
+
+The energy stored on the tube is 3.7 J.
+
+		
+
+Calculate the voltage between the plastic tube and the metal mast.
+
+(3)
+
+voltage =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . V
+(e) An engineer is working on the radio antenna.
+		
+
+Describe the hazard to the engineer if there is no earth wire.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 3 = 11 marks)
+
+*P67161A0924*
+
+9
+
+Turn over
+
+--- Page 10 ---
+4 (a) A student investigates a sound wave with a frequency of 25 000 Hz.
+		
+
+(i) Calculate the wavelength of this sound wave.
+
+			
+
+[speed of sound = 330 m/s]
+
+(3)
+
+wavelength =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
+		
+
+(ii) The oscilloscope trace represents the sound wave.
+
+Oscilloscope settings
+y direction: 1 square = 5 V
+x direction: 1 square = 0.01 ms
+
+			
+
+Determine the amplitude of the oscilloscope trace.
+
+(2)
+
+amplitude =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . V
+
+10
+
+*P67161A01024*
+
+--- Page 11 ---
+(b) (i) Diagram 1 shows a coil of wire wrapped around a cardboard tube.
+			
+
+The coil is fixed to the cardboard tube.
+
+			
+
+On diagram 1, draw field lines to represent the magnetic field produced when
+the current is in the direction shown.
+
+(3)
+
+Diagram 1
+
+*P67161A01124*
+
+11
+
+Turn over
+
+--- Page 12 ---
+(ii) Diagram 2 shows a model of a loudspeaker that uses the coil and the cardboard tube.
+			
+
+The cardboard tube is fixed to a thin piece of card, which is clamped at both ends.
+cardboard tube
+card
+coil
+to alternating
+current supply
+
+bar magnet
+
+Diagram 2
+			
+
+The student holds a bar magnet near the bottom of the cardboard tube.
+
+			
+
+Explain why this causes the loudspeaker to produce a sound.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+12
+
+*P67161A01224*
+
+--- Page 13 ---
+(iii) When the frequency of the alternating current is 10 kHz, the student hears a sound.
+
+			
+
+The student increases the frequency of the alternating current to 25 kHz.
+
+			
+
+Explain why the student cannot hear a sound now, even though the card is
+still vibrating.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(iv) Suggest a change to the apparatus that would increase the loudness of the
+sound when the frequency of the alternating current is 10 kHz.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 4 = 14 marks)
+
+*P67161A01324*
+
+13
+
+Turn over
+
+--- Page 14 ---
+BLANK PAGE
+
+14
+
+*P67161A01424*
+
+--- Page 15 ---
+5 The diagram shows some of the apparatus a student uses to investigate the effect of
+heating a solid substance.
+12 V supply
+
+lid
+
+insulating material
+
+beaker
+thermometer
+solid substance
+electrical heater
+(a) Describe how the student could use their apparatus to help determine the
+specific heat capacity of the substance.
+		
+
+You should give details of any additional apparatus needed in your answer.
+
+(5)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+*P67161A01524*
+
+15
+
+Turn over
+
+--- Page 16 ---
+(b) The student continues to heat the substance, keeping the power of the heater constant.
+		
+
+The graph shows how the temperature of the substance changes with time.
+
+50
+
+40
+Temperature
+in °C
+30
+
+20
+
+10
+
+0
+
+		
+
+0
+
+Time
+
+(i) Use the graph to determine the melting point of this substance.
+
+(1)
+
+melting point =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . °C
+		
+
+(ii) Describe, in terms of particles, what is happening in the substance when the
+graph line is horizontal.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+16
+
+*P67161A01624*
+
+--- Page 17 ---
+(iii) Suggest why the two non-horizontal lines on the graph have different gradients.
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 5 = 10 marks)
+
+*P67161A01724*
+
+17
+
+Turn over
+
+--- Page 18 ---
+6 This is a question about a nuclear fusion power station.
+(a) Explain what happens during nuclear fusion.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The diagram shows how a fusion power station could supply the National Grid in
+the future.
+pylon, 330 kV
+
+fusion
+power station
+28 kA, 21 kV
+
+		
+
+step-up
+transformer
+
+(i) State the main method of energy transfer from the fusion power station
+generator to the primary coil of the step-up transformer.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+18
+
+*P67161A01824*
+
+--- Page 19 ---
+(ii) The fusion power station could supply the input coil of the step-up transformer
+with a current of 28 kA at a voltage of 21 kV.
+
+			
+
+The output coil of the transformer has a voltage of 330 kV.
+
+			
+
+Assume the transformer is 100% efficient.
+
+			
+
+Calculate the current in the output coil of the transformer.
+
+(3)
+
+current =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . kA
+(Total for Question 6 = 7 marks)
+
+*P67161A01924*
+
+19
+
+Turn over
+
+--- Page 20 ---
+7 The diagram shows two blocks at rest on a table, viewed from above.
+A spring is attached to the large block.
+The small block is attached by a piece of string to a fixed point on the table.
+A student pushes the two blocks together so that the spring is compressed.
+
+fixed point
+
+large block
+mass 75 g
+
+small block
+mass 17 g
+spring
+
+(a) The student releases the blocks.
+		
+
+The kinetic energy (KE) store of the small block is 0.29 J when the blocks are no
+longer in contact.
+
+		
+
+Show that the speed of the small block is about 6 m/s.
+
+20
+
+*P67161A02024*
+
+(3)
+
+--- Page 21 ---
+(b) Using ideas about momentum, show that the speed of the large block is
+about 1 m/s after the blocks are no longer in contact.
+
+(4)
+
+(c) The small block takes 0.11 s to reach 6 m/s.
+		
+
+Calculate the mean force exerted on the small block by the spring.
+
+(3)
+
+mean force =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+
+QUESTION 7 CONTINUES ON NEXT PAGE
+
+*P67161A02124*
+
+21
+
+Turn over
+
+--- Page 22 ---
+(d) The small block then moves around the fixed point on the table.
+		
+
+The block moves in a circular orbit of radius 17.6 cm at a constant orbital speed of 6 m/s.
+
+		
+
+The time period of the orbit can be found using the formula
+orbital speed =
+
+		
+
+2π × orbital radius
+time period
+
+Calculate the time period of the orbit.
+
+(3)
+
+time period =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
+(Total for Question 7 = 13 marks)
+TOTAL FOR PAPER = 70 MARKS
+
+22
+
+*P67161A02224*
+
+--- Page 23 ---
+BLANK PAGE
+
+*P67161A02324*
+
+23
+
+--- Page 24 ---
+BLANK PAGE
+
+24
+
+*P67161A02424*

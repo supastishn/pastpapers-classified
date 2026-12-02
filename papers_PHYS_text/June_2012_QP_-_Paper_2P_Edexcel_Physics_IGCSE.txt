@@ -1,0 +1,706 @@
+--- Page 1 ---
+PMT
+
+Write your name here
+Surname
+
+Other names
+
+Edexcel Certificate
+Edexcel
+International GCSE
+
+Centre Number
+
+Candidate Number
+
+Physics
+Unit: KPH0/4PH0
+Paper: 2P
+Wednesday 30 May 2012 – Afternoon
+Time: 1 hour
+
+Paper Reference
+
+KPH0/2P
+4PH0/2P
+
+Materials required for examination.
+Ruler, calculator
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+t Use
+in the boxes at the top of this page with your name,
+t Fill
+centre number and candidate number.
+all questions.
+t Answer
+the questions in the spaces provided
+t Answer
+– there may be more space than you need.
+all the steps in any calculations and state the units.
+t Show
+Some
+questions must be answered with a cross in a box . If you change
+t your mind
+about an answer, put a line through the box and then mark
+your new answer with a cross
+
+.
+
+Information
+
+The total mark for this paper is 60.
+t The
+for each question are shown in brackets
+t – usemarks
+this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+t Read
+Keep
+on the time.
+t Write anyoureyeanswers
+and in good English.
+t Try to answer everyneatly
+t Check your answersquestion.
+if you have time at the end.
+t
+
+P41543A
+©2012 Pearson Education Ltd.
+
+1/1/1/
+
+*P41543A0120*
+
+Turn over
+
+--- Page 2 ---
+PMT
+
+EQUATIONS
+You may find the following equations useful.
+energy transferred = current × voltage × time
+
+E=I×V×t
+
+pressure × volume = constant
+
+p 1 × V1 = p2 × V2
+
+frequency =
+
+1
+time period
+
+f =
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2× π× r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+pressure
+= constant
+temperature
+force =
+
+p1 p2
+=
+T1 T2
+
+change in momentum
+time taken
+
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P41543A0220*
+
+--- Page 3 ---
+PMT
+
+Answer ALL questions.
+1 The diagram shows the orbits of some objects in the Solar System.
+
+Sun
+
+X
+
+Y
+
+(a) (i) Path X is the orbit of a
+(1)
+A comet
+B galaxy
+C planet
+D star
+(ii) Path Y is the orbit of a
+(1)
+A comet
+B galaxy
+C planet
+D star
+(b) The objects are held in orbit by
+(1)
+A electrostatic force
+B frictional force
+C gravitational force
+D magnetic force
+(Total for Question 1 = 3 marks)
+
+*P41543A0320*
+
+3
+
+Turn over
+
+--- Page 4 ---
+PMT
+
+2 A microphone is connected to an oscilloscope to display a sound wave.
+The diagram shows the trace on the oscilloscope screen.
+
+The oscilloscope settings are:
+Y direction: 1 square = 1 V
+X direction: 1 square = 0.001 s
+(a) (i) How many time periods are shown on the trace?
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(ii) What is the frequency of the sound wave?
+(2)
+
+Frequency =  Hz
+
+4
+
+*P41543A0420*
+
+--- Page 5 ---
+PMT
+
+(b) On the grid below, sketch the trace of a sound wave with a smaller amplitude and
+a higher frequency than the wave shown by the dotted line.
+(2)
+
+(Total for Question 2 = 5 marks)
+
+*P41543A0520*
+
+5
+
+Turn over
+
+--- Page 6 ---
+PMT
+
+3 (a) State what is meant by the term magnetic field line.
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(b) The diagram shows a cross-section through a wire placed between two magnetic poles.
+The wire carries electric current into the page at X.
+The shape of the magnetic field is shown.
+
+S pole
+wire
+magnetic
+field line
+X
+
+N pole
+
+(i) Add arrows to any two lines to show the direction of the magnetic field.
+(1)
+(ii) Draw an arrow on the diagram to show the direction of the force on the wire.
+Label this arrow F.
+(2)
+(c) Describe the magnetic field in the region inside the dotted square.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 3 = 6 marks)
+
+6
+
+*P41543A0620*
+
+--- Page 7 ---
+PMT
+
+4 A student measures the diameter of a coin.
+She uses the digital caliper shown in the photograph.
+
+The digital caliper gives readings to the nearest 0.01 mm.
+(a) The student measures the diameter of the coin eight times.
+Her readings are shown below.
+
+(i) Circle the anomalous reading.
+(1)
+(ii) Calculate the average diameter of the coin.
+(3)
+
+Average =  mm
+
+*P41543A0720*
+
+7
+
+Turn over
+
+--- Page 8 ---
+PMT
+
+(b) The student wants to find the thickness of a coin.
+She takes several similar coins and measures them together as shown.
+
+She says:
+
+If I measure all the coins at once and
+divide this value by the number of coins
+it will be more accurate.
+
+Do you agree with the student?
+Explain why.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+8
+
+*P41543A0820*
+
+--- Page 9 ---
+PMT
+
+(c) The student wants to find the density of the coin.
+She uses her values for the diameter and thickness of the coin to calculate its volume.
+What else must she do to find the density of the coin?
+(3)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 4 = 9 marks)
+
+*P41543A0920*
+
+9
+
+Turn over
+
+--- Page 10 ---
+PMT
+
+5 A student uses a rectangular glass block to determine the refractive index of glass.
+The diagram shows a ray of red light in air as it enters the glass block at P.
+The normal at P is shown as a dotted line.
+
+P
+glass block
+
+(a) Complete the diagram by
+
+ drawing the ray that continues inside the block
+ labelling the angle of incidence (i) and the angle of refraction (r)
+ drawing the ray that leaves the block.
+(4)
+
+10
+
+*P41543A01020*
+
+--- Page 11 ---
+PMT
+
+(b) The student measures values for the angle of incidence (i) and the angle of refraction (r).
+i
+
+60°
+
+r
+
+34°
+
+sin i
+sin r
+(i) Complete the table by inserting values for sin i and sin r.
+(1)
+(ii) State the equation that links refractive index, angle of incidence (i) and angle
+of refraction (r).
+(1)
+
+(iii) Calculate the refractive index of the glass.
+(2)
+
+Refractive index = 
+(c) How should the student continue the investigation to obtain a more accurate value
+for the refractive index of glass?
+(3)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 5 = 11 marks)
+
+*P41543A01120*
+
+11
+
+Turn over
+
+--- Page 12 ---
+PMT
+
+6 A washing machine has an electric motor and an electric heater.
+
+The resistance of the heater is 22.
+The mains voltage is 230 V.
+(a) (i) State the equation linking voltage, current and resistance.
+(1)
+
+(ii) Show that the current in the heater is about 10 A when it is working.
+(2)
+
+12
+
+*P41543A01220*
+
+--- Page 13 ---
+PMT
+
+(b) The washing machine is fitted with a fuse rated at 13 A.
+(i) Explain why the washing machine is fitted with a fuse.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(ii) When the motor is working, the current in it is 1.74 A.
+Explain why it would not be sensible to replace the 13 A fuse with a 2 A fuse.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 7 marks)
+
+*P41543A01320*
+
+13
+
+Turn over
+
+--- Page 14 ---
+PMT
+
+7 Supermarkets use conveyer belts to move shopping at the till.
+The diagram shows a carton of milk being pulled along by a horizontal conveyer belt.
+
+belt
+milk
+
+movement of belt
+
+The horizontal force on the carton from the belt is 1.7 N.
+The carton moves a distance of 0.46 m.
+(a) (i) State the equation linking work done, force and distance.
+(1)
+
+(ii) Calculate the work done moving the carton.
+(2)
+
+Work done =  J
+(iii) State how much energy is transferred to the carton.
+(1)
+
+Energy transferred =  J
+
+14
+
+*P41543A01420*
+
+--- Page 15 ---
+PMT
+
+(b) The belt stops suddenly and the carton falls over.
+
+milk
+
+(i) How does this affect the kinetic energy of the carton?
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(ii) Why does falling over reduce the gravitational potential energy of the carton?
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 7 = 6 marks)
+
+*P41543A01520*
+
+15
+
+Turn over
+
+--- Page 16 ---
+PMT
+
+8 The table shows the nature of alpha and beta particles.
+Particle
+
+Nature
+
+alpha
+
+helium nucleus
+
+beta
+
+electron
+
+Explain why alpha particles and beta particles have different penetrating powers.
+(5)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 8 = 5 marks)
+
+16
+
+*P41543A01620*
+
+--- Page 17 ---
+PMT
+
+9 A student is playing a game with some empty tins.
+
+1
+
+2
+
+4
+
+3
+
+5
+
+6
+
+(a) He throws a wet cloth of mass 0.15 kg at the tins.
+The wet cloth moves at a velocity of 6.0 m/s.
+(i) State the equation linking momentum, mass and velocity.
+(1)
+
+(ii) Calculate the momentum of the wet cloth and give the unit.
+(3)
+
+Momentum =  unit
+
+*P41543A01720*
+
+17
+
+Turn over
+
+--- Page 18 ---
+PMT
+
+(iii) The wet cloth sticks to tin 1.
+
+wet cloth
+
+2
+
+4
+
+3
+
+5
+
+6
+
+The mass of tin 1 is 0.050 kg.
+The cloth and tin 1 move away together.
+Calculate their velocity.
+(2)
+
+Velocity =  m/s
+
+18
+
+*P41543A01820*
+
+--- Page 19 ---
+PMT
+
+(b) The student throws a bigger wet cloth at the remaining tins.
+This wet cloth sticks to tins 2 and 3 and they move away together.
+
+wet cloth
+
+4
+
+5
+
+6
+
+The student concludes
+
+I threw the cloth the same way, so the
+velocity of tins 2 and 3 is the same as the
+velocity of tin 1.
+
+Do you agree with this conclusion?
+Explain why.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 9 = 8 marks)
+TOTAL FOR PAPER = 60 MARKS
+
+*P41543A01920*
+
+19
+
+--- Page 20 ---
+PMT
+
+BLANK PAGE
+
+20
+
+*P41543A02020*

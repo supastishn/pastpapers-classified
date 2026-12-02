@@ -1,0 +1,694 @@
+--- Page 1 ---
+PMT
+
+Write your name here
+Surname
+
+Other names
+
+Centre Number
+
+Pearson Edexcel Certificate
+Pearson Edexcel
+International GCSE
+
+Candidate Number
+
+Physics
+Unit: KPH0/4PH0
+Paper: 2P
+Tuesday 14 January 2014 – Afternoon
+Time: 1 hour
+
+Paper Reference
+
+KPH0/2P
+4PH0/2P
+
+You must have:
+Ruler, calculator
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+t Use
+in the boxes at the top of this page with your name,
+t Fill
+centre number and candidate number.
+all questions.
+t Answer
+the questions in the spaces provided
+t Answer
+– there may be more space than you need.
+all the steps in any calculations and state the units.
+t Show
+Some
+questions must be answered with a cross in a box . If you change
+t your mind
+about an answer, put a line through the box and then mark
+your new answer with a cross
+
+.
+
+Information
+
+The total mark for this paper is 60.
+t The
+for each question are shown in brackets
+t – usemarks
+this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+t Read
+Keep
+on the time.
+t Write anyoureyeanswers
+and in good English.
+t Try to answer everyneatly
+t Check your answersquestion.
+if you have time at the end.
+t
+
+P42877A
+©2014 Pearson Education Ltd.
+
+1/1/1/1/
+
+*P42877A0120*
+
+Turn over
+
+--- Page 2 ---
+PMT
+
+EQUATIONS
+You may find the following equations useful.
+energy transferred = current × voltage × time
+
+E=I×V×t
+
+pressure × volume = constant
+
+p1 × V1 = p2 × V2
+
+frequency =
+
+1
+time period
+
+f =
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2× π× r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+pressure
+= constant
+temperature
+force =
+
+p1 p2
+=
+T1 T2
+
+change in momentum
+time taken
+
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P42877A0220*
+
+--- Page 3 ---
+PMT
+
+BLANK PAGE
+
+*P42877A0320*
+
+3
+
+Turn over
+
+--- Page 4 ---
+PMT
+
+Answer ALL questions.
+1 Iodine-131 is a radioactive isotope that emits beta particles.
+(a) The equation for this decay is
+
+I oAZXe + –10e
+
+131
+53
+
+(i) The atomic (proton) number for iodine-131 is
+(1)
+A 0
+B 53
+C 78
+D 131
+
+(ii) The mass (nucleon) number for Xe is
+(1)
+A –1
+B 0
+C 53
+D 131
+(b) Iodine-131 is used to treat thyroid cancer.
+This radioactive isotope is allowed to enter the tumour.
+Explain why iodine-131 is suitable for this treatment.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 1 = 4 marks)
+
+4
+
+*P42877A0420*
+
+--- Page 5 ---
+PMT
+
+2 (a) State the similarity and the difference between scalars and vectors.
+(2)
+similarity  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+difference  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+(b) Complete the table by ticking (3) the correct boxes to show whether each quantity
+is a scalar or a vector.
+The first one has been done for you.
+(3)
+
+Quantity
+
+Scalar
+
+density
+
+3
+
+Vector
+
+energy
+force
+momentum
+speed
+velocity
+(Total for Question 2 = 5 marks)
+
+*P42877A0520*
+
+5
+
+Turn over
+
+--- Page 6 ---
+PMT
+
+3 The properties of materials can be explained using particle theory.
+Brownian motion provides evidence to support particle theory.
+(a) (i) Give an example of Brownian motion.
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+(ii) Explain how Brownian motion supports the idea that matter is made from tiny
+particles in continuous motion.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+(b) These are some observations about samples of ice, water and steam.
+
+Shape
+
+6
+
+Size
+
+ice
+
+keeps a fixed shape
+
+keeps a fixed size
+
+water
+
+takes the shape
+of the container
+
+keeps a fixed size
+
+steam
+
+takes the shape
+of the container
+
+fills the container
+
+*P42877A0620*
+
+--- Page 7 ---
+PMT
+
+Explain each of the observations in terms of the arrangement and motion of the particles.
+You may use diagrams to help your answer.
+(6)
+
+particles in ice  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+particles in water . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   . . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+particles in steam . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   . . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 3 = 9 marks)
+
+*P42877A0720*
+
+7
+
+Turn over
+
+--- Page 8 ---
+PMT
+
+4 A student investigates how the voltage across a thermistor varies with temperature.
+The student keeps the current in the thermistor constant, but varies the temperatures
+between 20 °C and 100 °C.
+(a) The diagram shows how the student sets up his apparatus.
+
+thermometer
+
+water
+
+thermistor
+
+heat
+Suggest three changes to this set up that would improve the accuracy of the
+measurement of the thermistor temperature.
+(3)
+1 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . .. . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+2 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . .. . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+3 . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . .. . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+(b) What instrument should the student use to measure the current in the thermistor?
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+8
+
+*P42877A0820*
+
+--- Page 9 ---
+PMT
+
+(c) The table shows the student’s results.
+Temperature
+in °C
+
+Voltage
+in V
+
+20
+
+6.0
+
+40
+
+2.2
+
+60
+
+1.1
+
+80
+
+0.2
+
+100
+
+0.4
+
+(i) Plot a graph of voltage against temperature and draw the line of best fit.
+(5)
+
+(ii) Circle the anomalous point on your graph.
+(1)
+
+*P42877A0920*
+
+9
+
+Turn over
+
+--- Page 10 ---
+PMT
+
+(d) (i) State the equation linking voltage, current and resistance.
+(1)
+
+(ii) At room temperature the thermistor has a resistance of 680 Ω.
+The voltage across it is 5.9 V.
+Show that the current in the thermistor is about 8.5 mA.
+(3)
+
+(Total for Question 4 = 14 marks)
+
+10
+
+*P42877A01020*
+
+--- Page 11 ---
+PMT
+
+5 Some cars have a pedestrian airbag for safety.
+If a pedestrian is hit and lands on the front of the car, the airbag inflates.
+
+pedestrian
+airbag
+
+©volvocars
+
+Use ideas about momentum to explain how this airbag can reduce injuries to pedestrians.
+(4)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 5 = 4 marks)
+
+*P42877A01120*
+
+11
+
+Turn over
+
+--- Page 12 ---
+PMT
+
+6 (a) A student wants to find the refractive index of a glass block.
+(i) Draw a diagram to show how the student should set up the apparatus needed
+to find the refractive index of a glass block.
+Label your diagram.
+(2)
+
+(ii) What measurements should the student take to find the refractive index of
+the glass block?
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+(iii) Describe how the student should use these measurements to find the
+refractive index of the glass block.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+12
+
+*P42877A01220*
+
+--- Page 13 ---
+PMT
+
+(b) The diagram shows a section through a bicycle reflector.
+A ray of light is incident on the flat surface of the reflector.
+air
+
+plastic
+
+air
+
+incident ray
+
+flat surface
+of reflector
+
+jagged surface
+of reflector
+
+(i) The critical angle for the plastic of the reflector is less than 45°.
+Continue the incident ray on the diagram to show the path of the ray until it
+emerges from the plastic.
+(2)
+(ii) What happens to the incident ray as it enters the plastic?
+(1)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 9 marks)
+
+*P42877A01320*
+
+13
+
+Turn over
+
+--- Page 14 ---
+PMT
+
+7 The diagram shows two identical metal rods placed inside a coil of wire.
+
+coil of wire
+
+d.c. supply
+
+metal rods
+(a) When a direct current is supplied to the coil, a magnetic field forms and the metal rods
+move apart.
+Explain why the metal rods move apart.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+(b) When the current is switched off, the metal rods return to their starting places.
+Suggest what material the metal rods are made from.
+Explain your answer.
+(3)
+. . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+14
+
+*P42877A01420*
+
+--- Page 15 ---
+PMT
+
+(c) The direct current in the coil is replaced by an alternating current.
+Explain what will happen to the magnetic field.
+(2)
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 7 = 7 marks)
+
+*P42877A01520*
+
+15
+
+Turn over
+
+--- Page 16 ---
+PMT
+
+8 A man uses a uniform plank to lift a block.
+He holds the plank horizontal.
+
+block
+
+200 N
+
+0.75 m
+1200 N
+
+length of plank
+3m
+The arrows on the diagram represent three forces on the plank.
+(a) Complete the table to identify the missing force.
+(1)
+Force
+F
+
+Name of force
+force of man pushing down on the plank
+
+1200 N
+
+weight of block
+
+200 N
+
+(b) (i) State the equation linking moment, force and perpendicular distance from the pivot.
+(1)
+
+16
+
+*P42877A01620*
+
+--- Page 17 ---
+PMT
+
+(ii) Calculate the clockwise moment of the block about the pivot.
+(2)
+
+moment =  Nm
+(c) Calculate the force of the man pushing down on the plank.
+(4)
+
+force =  N
+(Total for Question 8 = 8 marks)
+TOTAL FOR PAPER = 60 MARKS
+
+*P42877A01720*
+
+17
+
+--- Page 18 ---
+PMT
+
+BLANK PAGE
+
+18
+
+*P42877A01820*
+
+--- Page 19 ---
+PMT
+
+BLANK PAGE
+
+*P42877A01920*
+
+19
+
+--- Page 20 ---
+PMT
+
+BLANK PAGE
+
+20
+
+*P42877A02020*

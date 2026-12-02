@@ -1,0 +1,1115 @@
+--- Page 1 ---
+Please check the examination details below before entering your candidate information
+Candidate surname
+
+Other names
+
+Pearson Edexcel
+International GCSE (9–1)
+
+Centre Number
+
+Candidate Number
+
+Thursday 16 January 2020
+Afternoon (Time: 1 hour 15 minutes)
+
+Paper Reference 4PH1/2PR
+
+Physics
+Unit: 4PH1
+Paper: 2PR
+You must have:
+Ruler, calculator
+
+Total Marks
+
+Instructions
+
+black ink or ball‑point pen.
+• Use
+Fill in the boxes at the top of this page with your name,
+• centre
+number and candidate number.
+Answer
+• Answer allthequestions.
+in the spaces provided
+• – there may bequestions
+more space than you need.
+all steps in any calculations and state the units.
+• Show
+Some
+questions must be answered with a cross in a box . If you change
+• your mind
+about an answer, put a line through the box and then mark
+your new answer with a cross
+
+.
+
+Information
+
+total mark for this paper is 70.
+• The
+marks for each question are shown in brackets
+• The
+– use this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+• Read
+Write
+answers neatly and in good English.
+• Try toyour
+every question.
+• Checkanswer
+• your answers if you have time at the end.
+Turn over
+
+P62044A
+©2020 Pearson Education Ltd.
+
+1/1/1/1/1/
+
+*P62044A0120*
+
+--- Page 2 ---
+1
+time period
+
+f=
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2×π×r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+p1 × V1 = p2 × V2
+
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1
+T2
+
+force =
+
+change in momentum
+time taken
+
+change of wavelength velocity of a galaxy
+=
+wavelength
+speed of light
+
+F=
+
+( mv − mu )
+t
+
+λ − λ0 Δ λ v
+=
+=
+λ0
+λ0
+c
+
+DO NOT WRITE IN THIS AREA
+
+pressure × volume = constant
+
+DO NOT WRITE IN THIS AREA
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		
+v2 = u2 + (2 × a × s)
+
+DO NOT WRITE IN THIS AREA
+
+frequency =
+
+E = I×V×t
+
+DO NOT WRITE IN THIS AREA
+
+energy transferred = current × voltage × time
+
+DO NOT WRITE IN THIS AREA
+
+You may find the following formulae useful.
+
+DO NOT WRITE IN THIS AREA
+
+FORMULAE
+
+change in thermal energy = mass × specific heat capacity × change in temperature
+		
+ΔQ = m × c × ΔT
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P62044A0220*
+
+--- Page 3 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+Answer ALL questions.
+1 This question is about electromagnetic (EM) waves.
+(a) The boxes show some EM waves and their uses.
+		
+
+Draw one straight line from each EM wave to its correct use.
+
+		
+
+One has been done for you.
+
+(3)
+
+EM wave
+
+Use
+
+gamma
+
+long range communication
+
+infrared
+
+cooking
+
+radio waves
+
+sterilising food
+
+ultraviolet
+
+observing internal structures
+
+x-rays
+
+fluorescent lamps
+
+(b) Which of these is a hazard of microwave radiation?
+
+(1)
+
+		A blindness
+		B cell mutation
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		C internal heating of tissue
+		D skin burns
+(c) State the name of an electromagnetic wave with a wavelength longer than
+microwave radiation.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 1 = 5 marks)
+
+*P62044A0320*
+
+3
+
+Turn over
+
+--- Page 4 ---
+DO NOT WRITE IN THIS AREA
+
+The diagram shows some of the forces acting on the table.
+wall
+0.84 m
+
+force S
+
+weight
+
+State the name of point G.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) State the formula linking moment, force and perpendicular distance from the pivot.
+(1)
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+(a) The weight of the table acts through point G.
+
+DO NOT WRITE IN THIS AREA
+
+hinge
+
+table
+
+DO NOT WRITE IN THIS AREA
+
+G
+
+DO NOT WRITE IN THIS AREA
+
+2 This question is about a folding table.
+
+(c) The moment of the weight force of the table about the hinge is 92 N m.
+		
+
+By using the principle of moments, calculate the force S that a person applies to
+keep the table in equilibrium.
+
+(3)
+
+force S =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+4
+
+*P62044A0420*
+
+--- Page 5 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(d) State Newton’s third law.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(e) State the magnitude and the direction of the force that the table applies to the
+person holding the table.
+
+(2)
+
+magnitude =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+direction =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(Total for Question 2 = 8 marks)
+
+*P62044A0520*
+
+5
+
+Turn over
+
+--- Page 6 ---
+DO NOT WRITE IN THIS AREA
+
+Diagram 1 shows a neutron approaching a uranium-235 nucleus.
+before collision
+
+10 m / s
+
+2200 m / s
+neutron
+uranium-235
+
+DO NOT WRITE IN THIS AREA
+
+3 This question is about momentum.
+
+Diagram 1
+
+Give a unit with your answer.
+
+		
+
+[mass of neutron = 1.67 × 10–27 kg]
+
+(3)
+
+momentum =  unit  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(c) State what is meant by the term conservation of momentum.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+6
+
+*P62044A0620*
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+(b) Calculate the momentum of the neutron.
+
+DO NOT WRITE IN THIS AREA
+
+(1)
+
+DO NOT WRITE IN THIS AREA
+
+(a) State the formula linking momentum, mass and velocity.
+
+--- Page 7 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(d) Diagram 2 shows that when the neutron collides with the uranium-235 nucleus,
+they combine to give a uranium-236 nucleus.
+After collision
+v
+
+uranium-236
+Diagram 2
+		
+
+Use conservation of momentum to calculate the velocity, v, of the uranium-236 nucleus.
+
+		
+
+[mass of uranium-235 nucleus = 3.99 × 10–25 kg]
+
+		
+
+[mass of uranium-236 nucleus = 4.01 × 10–25 kg]
+
+(4)
+
+v =  . . . . . . . . . . . . . . . . . . . . . . . . . m/s
+(Total for Question 3 = 9 marks)
+
+*P62044A0720*
+
+7
+
+Turn over
+
+--- Page 8 ---
+DO NOT WRITE IN THIS AREA
+
+hammer
+
+0.95 m
+metal
+
+DO NOT WRITE IN THIS AREA
+
+4 A metalworker uses a hammer of mass 1.8 kg to deform a piece of metal on an anvil.
+
+(2)
+
+DO NOT WRITE IN THIS AREA
+
+[GPE gained = mass × gravitational field strength × height]
+
+DO NOT WRITE IN THIS AREA
+
+			
+
+DO NOT WRITE IN THIS AREA
+
+(a) (i) Calculate the increase in the hammer’s gravitational potential energy (GPE)
+store when the hammer is raised through a height of 0.95 m above the metal.
+
+DO NOT WRITE IN THIS AREA
+
+anvil
+
+GPE increase =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . J
+		
+
+(ii) The metalworker moves the hammer down to strike the metal.
+
+			
+
+The hammer must have at least 21 J of energy in its kinetic energy (KE) store as
+it hits the metal to deform it.
+
+			
+
+Explain why the metalworker must do at least 4 J of mechanical work on the
+hammer to deform the metal.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+8
+
+*P62044A0820*
+
+--- Page 9 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) (i) Calculate the velocity of the hammer just before it strikes the metal.
+			
+
+[KE of hammer = 21 J]
+
+(4)
+
+velocity =  . . . . . . . . . . . . . . . . . . . . . . . . . m/s
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(ii) When the hammer hits the metal, the hammer comes to rest without rebounding.
+
+			
+
+Calculate the mean (average) force needed to bring the hammer to rest in a
+time of 0.12 s.
+
+(2)
+
+mean force =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(Total for Question 4 = 10 marks)
+
+*P62044A0920*
+
+9
+
+Turn over
+
+--- Page 10 ---
+DO NOT WRITE IN THIS AREA
+
+The diagram shows the student’s apparatus.
+
+12 V supply
+
+lid
+beaker
+
+DO NOT WRITE IN THIS AREA
+
+5 A student does an investigation to determine the temperature-time graph for water as it
+changes state from ice to liquid water.
+
+insulating
+material
+
+After 5 minutes, the ice begins to melt.
+After a further 6 minutes, all the ice has melted.
+The investigation continues for a total time of 20 minutes.
+(a) (i) Sketch a graph on the axes to show how the temperature changes with time.
+			
+
+Assume that the rate of energy transfer from the heater to the ice cubes is constant.
+
+Temperature
+in °C
+
+0
+Time in
+minutes
+–17
+
+10
+
+*P62044A01020*
+
+DO NOT WRITE IN THIS AREA
+
+The ice has an initial temperature of –17 °C.
+
+DO NOT WRITE IN THIS AREA
+
+electrical heater
+
+DO NOT WRITE IN THIS AREA
+
+thermometer
+
+DO NOT WRITE IN THIS AREA
+
+ice cubes
+
+(3)
+
+--- Page 11 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(ii) Suggest a precaution the student should take to obtain high quality data.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) During the experiment the heater transfers 2500 J of energy to the beaker.
+		
+
+The beaker has a specific heat capacity of 880 J / kg °C and a mass of 48 g.
+
+		
+
+Calculate the increase in the temperature of the beaker.
+
+(3)
+
+temperature increase =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . °C
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(Total for Question 5 = 7 marks)
+
+*P62044A01120*
+
+11
+
+Turn over
+
+--- Page 12 ---
+DO NOT WRITE IN THIS AREA
+
+pylon
+power station
+
+step-up
+transformer
+
+DO NOT WRITE IN THIS AREA
+
+6 The diagram shows the first stages in a method of transferring energy electrically through
+long distances.
+
+15
+
+output voltage in kV
+
+330
+
+(a) (i) State the formula linking input voltage, output voltage, number of primary turns
+and number of secondary turns for a transformer.
+(1)
+
+		
+
+(ii) Calculate the number of turns on the secondary coil.
+
+(3)
+
+number of turns =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+12
+
+*P62044A01220*
+
+DO NOT WRITE IN THIS AREA
+
+input voltage in kV
+
+DO NOT WRITE IN THIS AREA
+
+2600
+
+DO NOT WRITE IN THIS AREA
+
+number of turns in primary coil
+
+DO NOT WRITE IN THIS AREA
+
+The table shows data about the step-up transformer.
+
+--- Page 13 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) Explain why step-up and step-down transformers are used in the large-scale transmission
+of electricity.
+		
+
+You may draw a diagram to support your answer.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 8 marks)
+
+*P62044A01320*
+
+13
+
+Turn over
+
+--- Page 14 ---
+You may draw a diagram to support your answer.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+(a) Describe how to use two permanent magnets to produce a uniform magnetic field.
+
+DO NOT WRITE IN THIS AREA
+
+7 This question is about a proton moving in a uniform magnetic field.
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+direction of proton
+movement
+
+DO NOT WRITE IN THIS AREA
+
+This motion is similar to the movement of a planet in the Solar System.
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+(b) The diagram shows a proton moving in a circular path at constant speed in a
+uniform magnetic field.
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+proton
+
+		
+
+(i) Draw an arrow to show the direction of the force on the proton.
+
+		
+
+(ii) Accurately measure the diameter of the proton’s path.
+
+(1)
+(2)
+
+diameter =  . . . . . . . . . . . . . . . . . . . . . . . . . . . cm
+14
+
+*P62044A01420*
+
+--- Page 15 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(iii) The proton completes one orbit of its circular path in a time period
+of 8.7 × 10–6 seconds.
+
+			
+
+Calculate the orbital speed of the proton.
+
+(3)
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+orbital speed =  . . . . . . . . . . . . . . . . . . . . . . . . . m/s
+(Total for Question 7 = 8 marks)
+
+*P62044A01520*
+
+15
+
+Turn over
+
+--- Page 16 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+*P62044A01620*
+
+16
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+--- Page 17 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+8 Diagram 1 shows two identical buzzers connected with springs.
+post
+microphone
+
+spring A
+
+spring B
+buzzer A
+
+buzzer B
+
+force
+
+Diagram 1
+Spring A is connected to a post.
+A force acts on the apparatus for a short period of time, pulling both buzzers to the right.
+During this time, buzzer A moves 2 cm and buzzer B moves 4 cm.
+(a) (i) Explain why buzzer B travels with twice the average speed of buzzer A.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) A student connects the microphone to an oscilloscope to measure the frequency of
+sound from the two buzzers while the force acts on the arrangement.
+
+			
+
+Explain the difference in the measured frequencies of sound from buzzer A
+compared to buzzer B.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+*P62044A01720*
+
+17
+
+Turn over
+
+--- Page 18 ---
+The trace represents the sound wave received by the microphone from buzzer A.
+
+Oscilloscope settings
+y direction: 1 square = 0.1 V
+x direction: 1 square = 2 ms
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+(b) Diagram 2 shows an oscilloscope trace.
+
+Diagram 2
+		
+
+Measure the period of the sound waves from buzzer A.
+
+		
+
+Give your answer in standard form.
+
+Galaxy P
+
+Galaxy Q
+
+DO NOT WRITE IN THIS AREA
+
+Earth
+
+DO NOT WRITE IN THIS AREA
+
+(c) Diagram 3 shows two distant galaxies and the Earth.
+
+DO NOT WRITE IN THIS AREA
+
+period =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
+
+DO NOT WRITE IN THIS AREA
+
+(3)
+
+Not to scale
+150 million light years
+300 million light years
+Diagram 3
+		
+
+Light emitted from a nearby star has a wavelength of 590 nm.
+
+		
+
+The light from an identical star in galaxy P arrives at the Earth.
+
+		
+
+The wavelength of the light from the star in galaxy P is 600 nm.
+
+		
+
+(i) Calculate the change in wavelength for light from the star in galaxy P.
+
+(1)
+
+change in wavelength =  . . . . . . . . . . . . . . . . . . . . . . . . . . nm
+
+18
+
+*P62044A01820*
+
+--- Page 19 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(ii) Galaxy Q is twice as far away from the Earth as galaxy P.
+
+			
+
+Suggest how the speed of galaxy Q relates to the speed of galaxy P.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(iii) Suggest a value for the change in wavelength of light from an identical star in
+galaxy Q when the light arrives at the Earth.
+
+(1)
+
+change in wavelength =  . . . . . . . . . . . . . . . . . . . . . . . . . . nm
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(iv) Explain how comparing the speeds of the two galaxies provides evidence for
+the Big Bang theory.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 8 = 15 marks)
+TOTAL FOR PAPER = 70 MARKS
+
+*P62044A01920*
+
+19
+
+--- Page 20 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+*P62044A02020*
+
+20
+
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE

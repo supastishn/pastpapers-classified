@@ -1,0 +1,1037 @@
+--- Page 1 ---
+Please check the examination details below before entering your candidate information
+Candidate surname
+
+Other names
+
+Pearson Edexcel
+International GCSE (9–1)
+
+Centre Number
+
+Candidate Number
+
+Friday 14 June 2019
+Morning (Time: 1 hour 15 minutes)
+
+Paper Reference 4PH1/2P
+
+Physics
+Unit: 4PH1
+Paper 2P
+
+You must have:
+Calculator, ruler
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+• Use
+Fill in the boxes at the top of this page with your name,
+• centre
+number and candidate number.
+Answer
+• Answer allthequestions.
+in the spaces provided
+• – there may bequestions
+more space than you need.
+all the steps in any calculations and state the units.
+• Show
+Some
+questions must be answered with a cross in a box . If you change your
+• mind about
+an answer, put a line through the box and then mark your new
+answer with a cross
+
+.
+
+Information
+
+total mark for this paper is 70.
+• The
+marks for each question are shown in brackets
+• The
+– use this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+• Read
+your answers neatly and in good English.
+• Write
+to answer every question.
+• Try
+Check
+• your answers if you have time at the end.
+Turn over
+
+P58374A
+©2019 Pearson Education Ltd.
+
+1/1/1/1/1/1/1/1/C2
+
+*P58374A0120*
+
+--- Page 2 ---
+1
+time period
+
+f=
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2×π×r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+p1 × V1 = p2 × V2
+
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1
+T2
+
+force =
+
+change in momentum
+time taken
+
+change of wavelength velocity of a galaxy
+=
+wavelength
+speed of light
+
+F=
+
+( mv − mu )
+t
+
+λ − λ0 Δ λ v
+=
+=
+λ0
+λ0
+c
+
+DO NOT WRITE IN THIS AREA
+
+pressure × volume = constant
+
+DO NOT WRITE IN THIS AREA
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		
+v2 = u2 + (2 × a × s)
+
+DO NOT WRITE IN THIS AREA
+
+frequency =
+
+E = I×V×t
+
+DO NOT WRITE IN THIS AREA
+
+energy transferred = current × voltage × time
+
+DO NOT WRITE IN THIS AREA
+
+You may find the following formulae useful.
+
+DO NOT WRITE IN THIS AREA
+
+FORMULAE
+
+change in thermal energy = mass × specific heat capacity × change in temperature
+		
+ΔQ = m × c × ΔT
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P58374A0220*
+
+--- Page 3 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+Answer ALL questions.
+1 (a) Which force is responsible for keeping satellites in orbit?
+		A electrostatic
+
+(1)
+
+		B gravitational
+		C magnetic
+		D nuclear
+(b) Which of these is the largest?
+
+(1)
+
+		A galaxy
+		B planet
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		C star
+		D universe
+(c) Which of these represents the brightness of stars at a standard distance?
+		A absolute magnitude
+
+(1)
+
+		B colour
+		C diameter
+		D temperature
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(Total for Question 1 = 3 marks)
+
+*P58374A0320*
+
+3
+
+Turn over
+
+--- Page 4 ---
+● connect the primary coil to a constant maximum input voltage
+		● measure the output voltage across the secondary coil
+		● repeat using an increasing number of turns on the primary coil
+The table shows the student’s results.
+
+10
+
+39.6
+
+20
+
+19.7
+
+40
+
+9.9
+
+60
+
+6.6
+
+80
+
+5.0
+
+100
+
+4.0
+
+(a) (i) Plot a graph of the student’s results on the grid.
+		
+
+(1)
+
+(ii) Draw a curve of best fit.
+
+(1)
+
+DO NOT WRITE IN THIS AREA
+
+Output voltage
+in V
+
+DO NOT WRITE IN THIS AREA
+
+Number of turns
+on primary coil
+
+DO NOT WRITE IN THIS AREA
+
+		● use a primary coil with 10 turns
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+This is the student’s method.
+
+DO NOT WRITE IN THIS AREA
+
+2 A student investigates a transformer.
+
+40
+
+30
+Output voltage
+in V
+
+20
+
+10
+
+0
+0
+
+20
+
+40
+
+60
+
+80
+
+Number of turns on primary coil
+4
+
+*P58374A0420*
+
+100
+
+--- Page 5 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(iii) Describe the relationship between the output voltage and the number of
+turns on the primary coil.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) (i) State the formula linking input and output voltages and the turns ratio for the
+transformer.
+
+		
+
+(1)
+
+(ii) The input voltage of the transformer is 6.8 V.
+
+			
+
+Calculate the number of turns on the secondary coil.
+
+(2)
+
+number of turns =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(Total for Question 2 = 7 marks)
+
+*P58374A0520*
+
+5
+
+Turn over
+
+--- Page 6 ---
+(5)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+You may draw a diagram to help your answer.
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+(a) Describe an experiment to measure the speed of sound in air.
+
+DO NOT WRITE IN THIS AREA
+
+3 This question is about sound waves.
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+6
+
+*P58374A0620*
+
+--- Page 7 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) An oscilloscope can be used to determine the frequency of a sound wave.
+		
+
+The diagram shows an oscilloscope trace of a sound wave.
+
+Oscilloscope settings
+y direction: 1 square = 1 V
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+x direction: 1 square = 0.25 ms
+
+		
+
+(i) Calculate the period of this sound wave.
+
+(3)
+
+period =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
+		
+
+(ii) Calculate the frequency of this sound wave.
+
+(2)
+
+frequency =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Hz
+(Total for Question 3 = 10 marks)
+
+*P58374A0720*
+
+7
+
+Turn over
+
+--- Page 8 ---
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The diagram shows the path of an alpha particle as it passes close to a nucleus.
+
+DO NOT WRITE IN THIS AREA
+
+(a) Describe the nature of an alpha particle.
+
+DO NOT WRITE IN THIS AREA
+
+4 This is a question about alpha particles.
+
+			Label this force Y.
+		
+
+(2)
+
+(ii) Draw an arrow to show the force on the nucleus due to the alpha particle.
+
+			
+		
+
+Label this force Z.
+
+(2)
+
+(iii) Explain how the path of the alpha particle shows whether the nucleus is
+positive, negative or neutral.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+8
+
+DO NOT WRITE IN THIS AREA
+
+(i) Draw an arrow from point X to show the force on the alpha particle due to the nucleus.
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+nucleus
+
+DO NOT WRITE IN THIS AREA
+
+X
+
+*P58374A0820*
+
+--- Page 9 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(c) The alpha particle experiences a resultant force of 3.6 N and has a mass of 6.6 × 10–27 kg.
+		
+
+Calculate the acceleration of the alpha particle.
+
+(3)
+
+acceleration =  . . . . . . . . . . . . . . . . . . . . . m/ s 2
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(Total for Question 4 = 11 marks)
+
+*P58374A0920*
+
+9
+
+Turn over
+
+--- Page 10 ---
+DO NOT WRITE IN THIS AREA
+
+The waves spread out as circular wavefronts.
+Diagram 1 shows the wavefronts produced when the toy is not moving, as viewed
+from above.
+toy
+
+DO NOT WRITE IN THIS AREA
+
+5 A toy produces continuous waves when floating on the surface of a pool of water.
+
+Diagram 1
+
+(a) Draw an arrow on diagram 2 to show the direction the toy is moving.
+
+10
+
+*P58374A01020*
+
+(1)
+
+DO NOT WRITE IN THIS AREA
+
+Diagram 2
+
+DO NOT WRITE IN THIS AREA
+
+A
+
+DO NOT WRITE IN THIS AREA
+
+toy
+
+B
+
+DO NOT WRITE IN THIS AREA
+
+Diagram 2 shows the wavefronts produced when the toy is moving across the surface
+of the pool of water.
+
+--- Page 11 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) Explain how the frequency of the waves at point A is different to the frequency of
+the waves at point B.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 5 = 5 marks)
+
+*P58374A01120*
+
+11
+
+Turn over
+
+--- Page 12 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+6 A dog sits on a water‑filled bag to keep cool.
+
+water-filled bag
+
+75
+
+specific heat capacity of water in J/kg °C
+
+4200
+
+initial temperature of water in °C
+
+16
+
+		
+
+The dog sits on the bag for 22 minutes.
+
+		
+
+(i) Calculate the energy transferred from the dog to the water by heating
+in 22 minutes.
+
+(3)
+
+energy =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . J
+		
+
+(ii) State an assumption you have made when calculating the energy transferred.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+12
+
+*P58374A01220*
+
+DO NOT WRITE IN THIS AREA
+
+power output of dog by heating in W
+
+DO NOT WRITE IN THIS AREA
+
+8.7
+
+DO NOT WRITE IN THIS AREA
+
+mass of water in kg
+
+DO NOT WRITE IN THIS AREA
+
+(a) The table shows some data about the dog and the water in the bag.
+
+--- Page 13 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+(iii) Calculate the temperature of the water after 22 minutes.
+
+temperature =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . °C
+(b) Discuss why conduction is the main way that thermal energy is transferred from
+the dog to the water.
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(4)
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 11 marks)
+
+*P58374A01320*
+
+13
+
+Turn over
+
+--- Page 14 ---
+7 (a) Give two pieces of evidence for the Big Bang theory.
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) Explain how this evidence supports the Big Bang theory.
+
+(4)
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 7 = 6 marks)
+
+14
+
+*P58374A01420*
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+--- Page 15 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+8 The diagram shows a bottle supported by a finger.
+force from finger = 2.1 N
+
+not to
+scale
+
+3.2 cm
+
+28 cm
+Z
+
+floor
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+weight of bottle
+(a) State the name of point Z.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) (i) State the formula linking moment, force and perpendicular distance from the pivot.
+(1)
+
+		
+
+(ii) The bottle does not move.
+Calculate the weight of the bottle.
+
+(4)
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+			
+
+weight of bottle =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+(Total for Question 8 = 6 marks)
+
+*P58374A01520*
+
+15
+
+Turn over
+
+--- Page 16 ---
+DO NOT WRITE IN THIS AREA
+
+(a) The diagram shows an ice cube placed on the ground.
+ice cube
+ground
+
+(i) The mass of the ice cube is 3.7 g and its area of contact with the ground
+is 2.6 × 10–4 m2.
+Calculate the pressure the ice cube exerts on the ground.
+
+(4)
+
+(ii) The ice cube melts and becomes a puddle with a larger cross‑sectional area.
+
+			
+
+Explain how the pressure of the ice cube on the ground changes when it melts.
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+pressure =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Pa
+
+DO NOT WRITE IN THIS AREA
+
+			
+
+DO NOT WRITE IN THIS AREA
+
+		
+
+DO NOT WRITE IN THIS AREA
+
+9 This is a question about a melting ice cube.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+16
+
+*P58374A01620*
+
+--- Page 17 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+(b) Ice melts at a temperature of 0 °C.
+		
+
+On the axes, sketch how the temperature of the ice cube changes as it rises from
+a temperature of –10 °C to a temperature of 20 °C.
+
+(3)
+
+20
+Temperature
+in °C
+
+0
+
+Time
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+–10
+
+(c) Explain the changes that occur when a solid melts.
+		
+
+Refer to particles in your answer.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 9 = 11 marks)
+TOTAL FOR PAPER = 70 MARKS
+
+*P58374A01720*
+
+17
+
+--- Page 18 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+*P58374A01820*
+
+18
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+--- Page 19 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE
+
+*P58374A01920*
+
+19
+
+--- Page 20 ---
+DO NOT WRITE IN THIS AREA
+
+DO NOT WRITE IN THIS AREA
+
+*P58374A02020*
+
+20
+
+DO NOT WRITE IN THIS AREA
+
+BLANK PAGE

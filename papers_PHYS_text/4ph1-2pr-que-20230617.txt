@@ -1,0 +1,1338 @@
+--- Page 1 ---
+Please check the examination details below before entering your candidate information
+Candidate surname
+
+Centre Number
+
+Other names
+
+Candidate Number
+
+Pearson Edexcel International GCSE (9–1)
+
+Friday 16 June 2023
+Morning (Time: 1 hour 15 minutes)
+
+Paper
+reference
+
+Physics
+
+4PH1/2PR
+ 
+
+UNIT: 4PH1
+PAPER: 2PR
+
+You must have:
+Ruler, calculator, Equation Booklet (enclosed)
+
+Total Marks
+
+Instructions
+
+black ink or ball-point pen.
+• Use
+is used for diagrams/sketches/graphs it must be dark (HB or B).
+• IfFillpencil
+boxes at the top of this page with your name,
+• centrein the
+number and candidate number.
+all questions.
+• Answer
+the questions in the spaces provided
+• Answer
+– there may be more space than you need.
+• Show all the steps in any calculations and state the units.
+
+Information
+
+total mark for this paper is 70.
+• The
+marks for each question are shown in brackets
+• The
+– use this as a guide as to how much time to spend on each question.
+
+Advice
+
+each question carefully before you start to answer it.
+• Read
+your answers neatly and in good English.
+• Write
+to answer every question.
+• Try
+Check
+• your answers if you have time at the end.
+Turn over
+
+P71958RA
+©2023 Pearson Education Ltd.
+
+N:1/1/1/1/1/
+
+*P71958RA0124*
+
+--- Page 2 ---
+FORMULAE
+You may find the following formulae useful.
+energy transferred = current × voltage × time
+frequency =
+
+1
+time period
+
+E = I×V×t
+f=
+
+1
+T
+
+power =
+
+work done
+time taken
+
+P=
+
+W
+t
+
+power =
+
+energy transferred
+time taken
+
+P=
+
+W
+t
+
+v=
+
+2×π×r
+T
+
+orbital speed =
+
+2π × orbital radius
+time period
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		
+v2 = u2 + (2 × a × s)
+pressure × volume = constant
+
+p1 × V1 = p2 × V2
+
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1
+T2
+
+force =
+
+change in momentum
+time taken
+
+change of wavelength velocity of a galaxy
+=
+wavelength
+speed of light
+
+F=
+
+( mv − mu )
+t
+
+λ − λ0 Δ λ v
+=
+=
+λ0
+λ0
+c
+
+change in thermal energy = mass × specific heat capacity × change in temperature
+		
+ΔQ = m × c × ΔT
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+2
+
+*P71958RA0224*
+
+
+
+--- Page 3 ---
+Answer ALL questions.
+1 (a) The boxes show some physical quantities and their units.
+		
+
+Draw a straight line from each physical quantity to its correct unit.
+
+		
+
+One has been done for you.
+
+(3)
+
+Physical quantity
+
+Unit
+
+velocity
+
+metre per second squared (m / s2)
+
+force
+
+watt (W)
+
+power
+
+newton (N)
+
+moment
+
+metre per second (m / s)
+
+acceleration
+
+newton metre (N m)
+
+(b) Some physical quantities are scalars and other physical quantities are vectors.
+		
+
+(i) State the difference between a scalar quantity and a vector quantity.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) Give an example of a scalar quantity.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 1 = 5 marks)
+
+
+
+*P71958RA0324*
+
+3
+
+Turn over
+
+--- Page 4 ---
+2 This question is about different methods of generating electricity.
+(a) Natural gas can be burned to generate electricity.
+		
+
+Name the energy store that decreases when natural gas is burned.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) Burning natural gas and the movement of water waves can both be used to
+generate electricity.
+		
+
+Discuss the advantages and disadvantages of these two methods of
+generating electricity.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 2 = 5 marks)
+
+4
+
+*P71958RA0424*
+
+
+
+--- Page 5 ---
+BLANK PAGE
+
+
+
+*P71958RA0524*
+
+5
+
+Turn over
+
+--- Page 6 ---
+3 A cleaning product is applied to a car using a sponge pad.
+The sponge pad is rubbed against the car to apply the cleaning product.
+
+(Source: © Nor Gal/Shutterstock)
+
+(a) Some parts of the car are made of metal and other parts are made of plastic.
+		
+
+The metal parts of the car are earthed.
+
+		
+
+Explain why the pad becomes charged when rubbing the plastic parts, but not
+when rubbing the metal parts.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+6
+
+*P71958RA0624*
+
+
+
+--- Page 7 ---
+(b) The sponge pad is held near a metal post that is connected to the ground.
+		
+
+The sponge pad discharges with a small spark through the air to the metal post.
+
+		
+
+(i) The sponge pad stores 5.0 mJ of energy in its electrostatic store.
+
+			
+
+The voltage between the sponge pad and the metal post is 6000 V.
+
+			
+
+Calculate the charge transferred by the spark.
+
+(3)
+
+charge transferred =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . C
+		
+
+(ii) The small spark between the sponge pad and the metal post demonstrates
+that the sponge pad is charged.
+
+			
+
+Describe a different experiment that could demonstrate that the sponge pad
+is charged.
+
+			
+
+You may draw a diagram to support your answer.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 3 = 8 marks)
+
+
+
+*P71958RA0724*
+
+7
+
+Turn over
+
+--- Page 8 ---
+4 The photograph shows a dummy during a test of the safety features of a car in
+a collision.
+
+(Source: © fStop Images GmbH/Alamy Stock Photo)
+
+Before the collision, the dummy in the car is travelling at a velocity of 14 m / s.
+The dummy has a momentum of 1100 kg m / s.
+(a) (i) State the formula linking momentum, mass and velocity.
+
+		
+
+8
+
+(ii) Show that the mass of the dummy is approximately 80 kg.
+
+*P71958RA0824*
+
+(1)
+
+(3)
+
+
+
+--- Page 9 ---
+(b) The dummy is brought to rest during the collision by a mean force of 15 kN.
+		
+
+Calculate the time taken for the dummy to be brought to rest in the collision.
+
+(3)
+
+time taken =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
+(c) The car being tested is fitted with airbags.
+		
+
+Using ideas about momentum, explain how an airbag reduces the force
+experienced by the dummy in the collision.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 4 = 9 marks)
+
+
+
+*P71958RA0924*
+
+9
+
+Turn over
+
+--- Page 10 ---
+5 This question is about specific heat capacity.
+(a) State what is meant by the term specific heat capacity.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) The diagram shows a sample of solid stearic acid being heated in a boiling tube
+using a water bath.
+thermometer
+
+support
+
+boiling tube containing
+stearic acid
+
+water bath
+
+10
+
+*P71958RA01024*
+
+
+
+--- Page 11 ---
+The mass of stearic acid in the boiling tube is 58 g.
+
+		
+
+When the boiling tube is placed in the water bath, the temperature of the stearic
+acid increases from 21 °C to 37 °C. The stearic acid does not melt.
+
+		
+
+As the temperature of the stearic acid increases, an additional 3500 J of energy
+needs to be transferred electrically to the water bath.
+
+		
+
+(i) Using this data, show that the specific heat capacity of the solid stearic acid is
+approximately 4 J / g °C.
+
+		
+
+(3)
+
+(ii) The true value for the specific heat capacity of solid stearic acid is 2.3 J / g °C.
+
+			
+
+Give a reason for the difference between the value in (i) and the true value.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 5 = 7 marks)
+
+
+
+*P71958RA01124*
+
+11
+
+Turn over
+
+--- Page 12 ---
+BLANK PAGE
+
+12
+
+*P71958RA01224*
+
+
+
+--- Page 13 ---
+6 This question is about electromagnetism.
+(a) Diagram 1 shows the magnetic field around a straight section of copper wire.
+
+copper wire
+
+Diagram 1
+		
+
+Explain why the copper wire has the magnetic field shown in the diagram.
+
+(2)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(b) A student investigates how the strength of an electromagnet varies with the
+current in the electromagnet.
+		
+
+The diagram shows their apparatus.
+A
+
+electromagnet
+
+load
+
+
+
+*P71958RA01324*
+
+13
+
+Turn over
+
+--- Page 14 ---
+This is the student’s method.
+•
+
+switch on the electromagnet at its maximum current
+
+•
+
+place a load of 100 g so that it is held above the floor by the electromagnet
+
+•
+
+slowly reduce the current in the electromagnet until the load falls from
+the electromagnet
+
+•
+
+record the current at which the load falls
+
+•
+
+record the current at which the same load falls two more times
+
+		
+
+Repeat the method for loads of different masses.
+
+		
+
+(i) Suggest a suitable safety precaution for the student’s investigation.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) The table shows the student’s results.
+Mass of load
+in g
+
+Current at which the load falls in A
+1
+
+2
+
+3
+
+Mean
+
+100
+
+0.28
+
+0.31
+
+0.31
+
+0.30
+
+200
+
+0.60
+
+0.57
+
+0.57
+
+0.58
+
+300
+
+0.91
+
+0.90
+
+0.86
+
+0.89
+
+400
+
+1.19
+
+1.23
+
+1.27
+
+1.23
+
+500
+
+1.45
+
+1.57
+
+1.48
+
+1.50
+
+600
+
+1.79
+
+1.84
+
+1.87
+
+			
+
+Calculate the mean current when the mass of the load was 600 g.
+
+			
+
+Give your answer to a suitable number of significant figures.
+
+(2)
+
+mean current =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . A
+
+14
+
+*P71958RA01424*
+
+
+
+--- Page 15 ---
+(iii) On the grid, plot a graph of the mean current against the mass of the load.
+
+			
+		
+
+The scale for the mass axis has been done for you.
+
+(3)
+
+(iv) Draw the line of best fit.
+
+0
+
+100
+
+(1)
+
+200
+
+300
+
+400
+
+500
+
+600
+
+Mass in g
+		
+
+(v) The student predicts that a load of 1.0 kg will fall when the current in the
+electromagnet is 3.0 A.
+
+			
+
+Comment on the student’s prediction.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 6 = 12 marks)
+
+
+
+*P71958RA01524*
+
+15
+
+Turn over
+
+--- Page 16 ---
+7 This question is about sound waves.
+(a) The table gives the frequencies of some different sound waves.
+		
+
+Place ticks () in the table to show which sound waves can be heard by humans.
+
+Sound wave
+
+Frequency
+in Hz
+
+A
+
+10
+
+B
+
+30
+
+C
+
+500
+
+D
+
+2000
+
+E
+
+10 000
+
+F
+
+25 000
+
+(2)
+
+Can be heard by humans
+
+(b) The diagram shows the screen of an oscilloscope when a sound wave is detected.
+		
+
+16
+
+Add to the diagram by drawing the trace of another sound wave that has a lower
+pitch and is quieter than the sound wave shown.
+
+*P71958RA01624*
+
+(2)
+
+
+
+--- Page 17 ---
+(c) The speed of sound in air varies with temperature.
+		
+
+A student finds a formula in a textbook that links the speed of sound waves in air
+to the temperature of the air, measured in kelvin.
+speed of sound in air = (0.606 × temperature in kelvin) + 166
+
+		
+
+(i) Calculate the speed of sound when the air temperature is 46 °C.
+
+(2)
+
+speed of sound =  . . . . . . . . . . . . . . . . . . . . . . . m / s
+		
+
+(ii) Calculate the wavelength of a sound wave with a frequency of 15 000 Hz when
+the air temperature is 46 °C.
+
+(3)
+
+wavelength =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
+(Total for Question 7 = 9 marks)
+
+
+
+*P71958RA01724*
+
+17
+
+Turn over
+
+--- Page 18 ---
+8 This question is about stars.
+(a) The table gives some information about four stars.
+
+		
+
+Star
+
+Mass
+in solar masses
+
+Colour
+
+Absolute
+magnitude
+
+A
+
+0.7
+
+orange
+
++7.5
+
+B
+
+1.0
+
+yellow
+
++4.8
+
+C
+
+2.0
+
+blue
+
++1.4
+
+D
+
+17.1
+
+blue
+
+–16.8
+
+(i) Star C is much more powerful than star A.
+
+			
+
+Stars A and C appear to have the same brightness when viewed from Earth.
+
+			
+
+Suggest how this is possible.
+
+(1)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+		
+
+(ii) Using information from the table, explain which star is in the supernova stage
+of its evolution.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+18
+
+*P71958RA01824*
+
+
+
+--- Page 19 ---
+(b) Explain how a main sequence star evolves into a supernova.
+
+(3)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+*P71958RA01924*
+
+19
+
+Turn over
+
+--- Page 20 ---
+(c) Astronomers have used supernovas in distant galaxies to investigate the
+expansion of the universe.
+		
+
+(i) Light emitted from a supernova at a wavelength of 7.774 × 10–7 m was
+detected at Earth with a wavelength of 7.780 × 10–7 m.
+
+			
+
+Calculate the speed at which the galaxy containing this supernova was
+moving away from the Earth.
+
+			
+
+[speed of light = 3.0 × 108 m / s]
+
+(4)
+
+speed =  . . . . . . . . . . . . . . . . . . . . . . . m / s
+
+20
+
+*P71958RA02024*
+
+
+
+--- Page 21 ---
+(ii) The astronomers investigated supernovas that showed a red-shift in the
+wavelengths detected in different galaxies.
+
+			
+
+The astronomers discovered that the red-shifted light detected from
+supernovas in nearby galaxies had shorter wavelengths than the red-shifted
+light detected from supernovas in galaxies further away.
+
+			
+
+Explain how this discovery supports the Big Bang theory.
+
+(4)
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+(Total for Question 8 = 15 marks)
+TOTAL FOR PAPER = 70 MARKS
+
+
+
+*P71958RA02124*
+
+21
+
+--- Page 22 ---
+BLANK PAGE
+
+22
+
+*P71958RA02224*
+
+
+
+--- Page 23 ---
+BLANK PAGE
+
+
+
+*P71958RA02324*
+
+23
+
+--- Page 24 ---
+BLANK PAGE
+
+24
+
+*P71958RA02424*
+
+
+
+--- Page 25 ---
+Pearson Edexcel International GCSE (9–1)
+
+Friday 16 June 2023
+Morning (Time: 1 hour 15 minutes)
+
+Paper
+reference
+
+4PH1/2PR
+
+Physics
+
+ 
+
+UNIT: 4PH1
+PAPER: 2PR
+Equation Booklet
+Do not return this Booklet with the question paper.
+
+Turn over
+
+P71958RA
+©2023 Pearson Education Ltd.
+
+N:1/1/1/1/1/
+
+*P71958RA*
+
+--- Page 26 ---
+These equations may be required for both International GCSE Physics (4PH1) and
+International GCSE Combined Science (4SD0) papers.
+1. Forces and Motion
+average speed =
+
+distance moved
+time taken
+
+acceleration = change in velocity
+time taken
+
+a
+
+v  u 
+t
+
+(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+v2  u 2   2  a  s 
+force = mass × acceleration
+
+F=m×a
+
+weight = mass × gravitational field strength
+
+W=m×g
+
+2. Electricity
+power = current × voltage
+
+P=I×V
+
+energy transferred = current × voltage × time
+
+E=I×V×t
+
+voltage = current × resistance
+
+V=I×R
+
+charge = current × time
+
+Q=I×t
+
+energy transferred = charge × voltage
+
+E=Q×V
+
+3. Waves
+wave speed = frequency × wavelength
+
+v=f×λ
+
+1
+time period
+
+f =
+
+1
+T
+
+sin angle of incidence 
+sin angle of refraction
+
+n=
+
+sin i
+sin r
+
+1
+refractive index
+
+sin c =
+
+frequency =
+
+refractive index =
+
+sin critical angle  
+
+2
+
+1
+n
+
+P71958RA
+
+
+--- Page 27 ---
+4. Energy resources and energy transfers
+efficiency =
+
+useful energy output
+×100%
+total energy output
+
+work done = force × distance moved
+
+W=F×d
+
+gravitational potential energy = mass × gravitational field strength × height
+GPE = m × g × h
+kinetic energy =
+power =
+
+1
+× mass × speed2
+2
+
+1
+KE   m  v 2
+2
+P=
+
+W
+t
+
+mass
+volume
+
+
+
+m
+V
+
+force
+area
+
+p=
+
+F
+A
+
+work done
+time taken
+
+5. Solids, liquids and gases
+density =
+
+pressure =
+
+pressure difference = height × density × gravitational field strength
+p=h×ρ×g
+pressure
+= constant
+temperature
+
+p1 p2
+=
+T1 T2
+
+pressure × volume = constant
+
+p 1 × V1 = p 2 × V2
+
+8. Astrophysics
+orbital speed =
+
+2   orbital radius
+time period
+
+v
+
+2  r
+T
+
+The equations on the following page will only be required for International GCSE Physics.
+
+P71958RA
+
+
+3
+
+Turn over
+
+--- Page 28 ---
+These additional equations may be required in International GCSE Physics papers 2P
+and 2PR.
+1. Forces and Motion
+momentum = mass × velocity
+force =
+
+change in momentum
+time taken
+
+p=m×v
+F
+
+ mv  mu 
+t
+
+moment = force × perpendicular distance from the pivot
+5. Solids, liquids and gases
+change in thermal energy = mass × specific heat capacity × change in temperature
+ΔQ = m × c × ΔT
+6. Magnetism and electromagnetism
+relationship between input and output voltages for a transformer
+input (primary) voltage
+primary turns
+=
+output (secondary) voltage secondary turns
+input power = output power
+
+Vp Ip = Vs Is
+for 100% efficiency
+
+8. Astrophysics
+change in wavelength velocity of a galaxy
+=
+reference wavelength
+speed of light
+
+  0  v
+
+
+0
+0 c
+
+END OF EQUATION LIST
+
+4
+
+P71958RA
+
