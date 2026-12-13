@@ -112,8 +112,7 @@ def _validate_input(subject_root, review_path):
     return validated
 
 
-def publish(root, review_paths):
-    """Validate all six subject reviews before backing up or writing any CSV."""
+def _validated_inputs(root, review_paths):
     root = Path(root)
     validated = []
     for subject in SUBJECTS:
@@ -121,6 +120,18 @@ def publish(root, review_paths):
             raise ValueError(f"missing review input for {subject}")
         subject_root = root / f"papers_{subject}_text"
         validated.extend((subject, item) for item in _validate_input(subject_root, review_paths[subject]))
+    return root, validated
+
+
+def validate_only(root, review_paths):
+    """Validate all six subject reviews without writing output files."""
+    _, validated = _validated_inputs(root, review_paths)
+    return len(validated)
+
+
+def publish(root, review_paths):
+    """Validate all six subject reviews before backing up or writing any CSV."""
+    root, validated = _validated_inputs(root, review_paths)
     timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     existing = [(subject, path, sha256_file(path)) for subject, (path, _, _) in validated if path.exists()]
     backups = root / ".page_csv_backups" / timestamp
@@ -149,9 +160,22 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parent)
     parser.add_argument("--review", action="append", metavar="SUBJECT=PATH", required=True)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--validate-only", action="store_true")
+    mode.add_argument("--publish", action="store_true")
     args = parser.parse_args()
-    reviews = dict(item.split("=", 1) for item in args.review)
-    print(publish(args.root, reviews))
+    reviews = {}
+    for item in args.review:
+        if "=" not in item:
+            parser.error(f"invalid --review value {item!r}; expected SUBJECT=PATH")
+        subject, path = item.split("=", 1)
+        if subject in reviews:
+            parser.error(f"duplicate --review input for {subject}")
+        reviews[subject] = path
+    if args.validate_only:
+        print(f"Validated {validate_only(args.root, reviews)} chapter mappings")
+    else:
+        print(publish(args.root, reviews))
 
 
 if __name__ == "__main__":

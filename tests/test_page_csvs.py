@@ -6,6 +6,7 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from build_page_csvs import read_page_csv, write_page_csv, publish
 from verify_page_csvs import validate_page, verify
@@ -122,6 +123,33 @@ if (unresolvedPhysics.viewerPdfUrl !== 'https://www.physicsandmathstutor.com/pas
                 publish(root, reviews)
             self.assertEqual(list(root.glob("papers_*_text/**/chapter1.csv")), [])
 
+    def test_validate_only_validates_all_subjects_without_creating_outputs(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            command = ["python", str(Path(__file__).parents[1] / "build_page_csvs.py"), "--root", str(root)]
+            for subject in ("BIO", "BUS", "CHEM", "ISL", "MATH", "PHYS"):
+                subject_root = root / f"papers_{subject}_text"
+                chapter = subject_root / "paper1/CLASSIFIED/chapter1.txt"
+                chapter.parent.mkdir(parents=True)
+                chapter.write_text("Chapter 1: Example\nQ1\n", encoding="utf-8")
+                review = root / f"{subject}.json"
+                review.write_text(json.dumps({"chapters": {"paper1/CLASSIFIED/chapter1.txt": [
+                    {"question": "Q1", "page": None, "source_pdf": "", "evidence": "",
+                     "source_sha256": "", "limitation": "page unavailable"}
+                ]}}), encoding="utf-8")
+                command.extend(("--review", f"{subject}={review}"))
+            command.append("--validate-only")
+            result = subprocess.run(command, capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertEqual(list(root.glob("papers_*_text/**/*.csv")), [])
+            self.assertFalse((root / "page_csv_manifest.json").exists())
+            self.assertFalse((root / ".page_csv_backups").exists())
+            command[-1] = "--publish"
+            result = subprocess.run(command, capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertTrue((root / "page_csv_manifest.json").is_file())
+            self.assertEqual(len(list(root.glob("papers_*_text/**/*.csv"))), 6)
+
     def test_publishes_and_verifies_all_six_subjects(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -159,6 +187,36 @@ if (unresolvedPhysics.viewerPdfUrl !== 'https://www.physicsandmathstutor.com/pas
                 {"question": "Q1", "page": None},
                 {"question": "Q1", "page": 1},
             ])
+
+    def test_verifier_queries_repeated_pdf_once_and_rejects_out_of_range_page(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            reviews = {}
+            source_paths = []
+            for subject in ("BIO", "BUS", "CHEM", "ISL", "MATH", "PHYS"):
+                subject_root = root / f"papers_{subject}_text"
+                source_pdf = subject_root / "paper1/source.pdf"
+                source_pdf.parent.mkdir(parents=True)
+                source_pdf.write_bytes(b"fixture PDF source")
+                source_paths.append(source_pdf.resolve())
+                digest = hashlib.sha256(source_pdf.read_bytes()).hexdigest()
+                chapter = subject_root / "paper1/CLASSIFIED/chapter1.txt"
+                chapter.parent.mkdir(parents=True)
+                chapter.write_text("Chapter 1: Example\nQ1\nQ2\n", encoding="utf-8")
+                review = subject_root / "audit/page_mapping/review.json"
+                review.parent.mkdir(parents=True)
+                rows = [{"question": question, "page": page,
+                         "source_pdf": str(source_pdf.relative_to(root)), "evidence": f"PDF page {page}",
+                         "source_sha256": digest, "limitation": ""}
+                        for question, page in (("Q1", 1), ("Q2", 2))]
+                review.write_text(json.dumps({"chapters": {"paper1/CLASSIFIED/chapter1.txt": rows}}), encoding="utf-8")
+                reviews[subject] = review
+            publish(root, reviews)
+            with patch("verify_page_csvs.pdf_page_count", return_value=1) as page_count:
+                with self.assertRaisesRegex(ValueError, "outside PDF page count 1"):
+                    verify(root)
+            self.assertEqual(page_count.call_count, 6)
+            self.assertEqual({Path(call.args[0]).resolve() for call in page_count.call_args_list}, set(source_paths))
 
     def test_publisher_rejects_missing_mapped_row_provenance(self):
         for missing_field in ("source_pdf", "source_sha256", "evidence"):

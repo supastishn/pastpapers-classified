@@ -32,6 +32,7 @@ def verify(root, manifest_path=None, page_counts=None):
     manifest_path = Path(manifest_path or root / "page_csv_manifest.json")
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     errors = []
+    resolved_page_counts = {}
     for chapter in manifest.get("chapters", []):
         chapter_path = root / chapter["chapter"]
         csv_path = root / chapter["csv"]
@@ -73,7 +74,10 @@ def verify(root, manifest_path=None, page_counts=None):
                         if not source_path.is_absolute():
                             source_path = root / source_path
                         if source_path.is_file():
-                            count = pdf_page_count(source_path)
+                            source_path = source_path.resolve()
+                            if source_path not in resolved_page_counts:
+                                resolved_page_counts[source_path] = pdf_page_count(source_path)
+                            count = resolved_page_counts[source_path]
                     try:
                         validate_page(row["page"], count)
                     except ValueError as error:
