@@ -3,19 +3,19 @@
     "paper1/CLASSIFIED/chapter1.txt": [
       {
         "question": "0493/11/M/J/26 Q1(a)(i)",
-        "page": null,
+        "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_11.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_s26_qp_11.txt has no identifiable standalone printed Question 1 heading.",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following passages from the Qurʾan.\n(a) Briefly explain the main theme(s) in each passage.",
         "source_sha256": "236f9b7f799d56a30eb85788cf3003d15df1ef9fae6ffc2ec81bce7f017e0604",
-        "limitation": "No standalone printed Question 1 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/11/M/J/26 Q1(b)(i)",
-        "page": null,
+        "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_11.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_s26_qp_11.txt has no identifiable standalone printed Question 1 heading.",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following passages from the Qurʾan.\n(a) Briefly explain the main theme(s) in each passage.",
         "source_sha256": "236f9b7f799d56a30eb85788cf3003d15df1ef9fae6ffc2ec81bce7f017e0604",
-        "limitation": "No standalone printed Question 1 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/11/O/N/25 Q1(a)(i)",
@@ -917,35 +917,35 @@
     "paper1/CLASSIFIED/chapter2.txt": [
       {
         "question": "0493/11/M/J/26 Q1(a)(ii)",
-        "page": null,
+        "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_11.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_s26_qp_11.txt has no identifiable standalone printed Question 1 heading.",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following passages from the Qurʾan.\n(a) Briefly explain the main theme(s) in each passage.",
         "source_sha256": "236f9b7f799d56a30eb85788cf3003d15df1ef9fae6ffc2ec81bce7f017e0604",
-        "limitation": "No standalone printed Question 1 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/11/M/J/26 Q1(a)(iii)",
-        "page": null,
+        "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_11.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_s26_qp_11.txt has no identifiable standalone printed Question 1 heading.",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following passages from the Qurʾan.\n(a) Briefly explain the main theme(s) in each passage.",
         "source_sha256": "236f9b7f799d56a30eb85788cf3003d15df1ef9fae6ffc2ec81bce7f017e0604",
-        "limitation": "No standalone printed Question 1 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/11/M/J/26 Q1(b)(ii)",
-        "page": null,
+        "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_11.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_s26_qp_11.txt has no identifiable standalone printed Question 1 heading.",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following passages from the Qurʾan.\n(a) Briefly explain the main theme(s) in each passage.",
         "source_sha256": "236f9b7f799d56a30eb85788cf3003d15df1ef9fae6ffc2ec81bce7f017e0604",
-        "limitation": "No standalone printed Question 1 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/11/M/J/26 Q1(b)(iii)",
-        "page": null,
+        "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_11.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_s26_qp_11.txt has no identifiable standalone printed Question 1 heading.",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following passages from the Qurʾan.\n(a) Briefly explain the main theme(s) in each passage.",
         "source_sha256": "236f9b7f799d56a30eb85788cf3003d15df1ef9fae6ffc2ec81bce7f017e0604",
-        "limitation": "No standalone printed Question 1 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/12/M/J/26 Q1(a)(i)",
@@ -2971,7 +2971,7 @@
         "question": "0493/11/M/J/26 Q2(a)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_11.pdf",
-        "evidence": "Physical page 2: printed Question 2 heading; 2\n,\u0001\u0001\u0001\u0001\nDO NOT WRITE IN THIS MARGIN\n* 0000800000002 *\n1. Say: He is Allah, the one and only; 2. Allah, the eternal, absolute; 3. He does not\nbeget, nor is He begotten; 4. And there is none like Him.\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following passages from the Qurʾan.\n(a) Briefly explain the main theme(s) in each passage.",
         "source_sha256": "236f9b7f799d56a30eb85788cf3003d15df1ef9fae6ffc2ec81bce7f017e0604",
         "limitation": ""
       },
@@ -2979,7 +2979,7 @@
         "question": "0493/11/M/J/26 Q2(b)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_11.pdf",
-        "evidence": "Physical page 2: printed Question 2 heading; 2\n,\u0001\u0001\u0001\u0001\nDO NOT WRITE IN THIS MARGIN\n* 0000800000002 *\n1. Say: He is Allah, the one and only; 2. Allah, the eternal, absolute; 3. He does not\nbeget, nor is He begotten; 4. And there is none like Him.\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following passages from the Qurʾan.\n(a) Briefly explain the main theme(s) in each passage.",
         "source_sha256": "236f9b7f799d56a30eb85788cf3003d15df1ef9fae6ffc2ec81bce7f017e0604",
         "limitation": ""
       },
@@ -3597,7 +3597,7 @@
         "question": "0493/11/M/J/26 Q3(a)",
         "page": 9,
         "source_pdf": "papers_ISL/0493_s26_qp_11.pdf",
-        "evidence": "Physical page 9: printed Question 3 heading; 3\n\u0001\u0001\u0001\u0001\u0001\u0001\u0001\n,\n(a) Choose two qualities of the Prophet’s character and describe how he showed them in\nhis life.\n[10]\n(b) To what extent can Muslims today develop these qualities in their own lives? Give reasons to",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following passages from the Qurʾan.\n(a) Briefly explain the main theme(s) in each passage.",
         "source_sha256": "236f9b7f799d56a30eb85788cf3003d15df1ef9fae6ffc2ec81bce7f017e0604",
         "limitation": ""
       },
@@ -3605,7 +3605,7 @@
         "question": "0493/11/M/J/26 Q3(b)",
         "page": 9,
         "source_pdf": "papers_ISL/0493_s26_qp_11.pdf",
-        "evidence": "Physical page 9: printed Question 3 heading; 3\n\u0001\u0001\u0001\u0001\u0001\u0001\u0001\n,\n(a) Choose two qualities of the Prophet’s character and describe how he showed them in\nhis life.\n[10]\n(b) To what extent can Muslims today develop these qualities in their own lives? Give reasons to",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following passages from the Qurʾan.\n(a) Briefly explain the main theme(s) in each passage.",
         "source_sha256": "236f9b7f799d56a30eb85788cf3003d15df1ef9fae6ffc2ec81bce7f017e0604",
         "limitation": ""
       },
@@ -3613,7 +3613,7 @@
         "question": "0493/11/M/J/26 Q4(a)",
         "page": 12,
         "source_pdf": "papers_ISL/0493_s26_qp_11.pdf",
-        "evidence": "Physical page 12: printed Question 4 heading; 4\n\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0003,\n(a) Describe the events of the Battle of the Trench (Khandaq).\n[10]\n(b) What lessons can Muslims learn from the Prophet’s conduct in this battle?\n[4]",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following passages from the Qurʾan.\n(a) Briefly explain the main theme(s) in each passage.",
         "source_sha256": "236f9b7f799d56a30eb85788cf3003d15df1ef9fae6ffc2ec81bce7f017e0604",
         "limitation": ""
       },
@@ -3621,7 +3621,7 @@
         "question": "0493/11/M/J/26 Q4(b)",
         "page": 12,
         "source_pdf": "papers_ISL/0493_s26_qp_11.pdf",
-        "evidence": "Physical page 12: printed Question 4 heading; 4\n\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0003,\n(a) Describe the events of the Battle of the Trench (Khandaq).\n[10]\n(b) What lessons can Muslims learn from the Prophet’s conduct in this battle?\n[4]",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following passages from the Qurʾan.\n(a) Briefly explain the main theme(s) in each passage.",
         "source_sha256": "236f9b7f799d56a30eb85788cf3003d15df1ef9fae6ffc2ec81bce7f017e0604",
         "limitation": ""
       },
@@ -5111,7 +5111,7 @@
         "question": "0493/11/M/J/26 Q5(a)",
         "page": 15,
         "source_pdf": "papers_ISL/0493_s26_qp_11.pdf",
-        "evidence": "Physical page 15: printed Question 5 heading; 5\n\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0006,\n(a) Give an account of the lives of Abu Talib and Abu Sufyan during the life of the\nProphet (pbuh).\n[10]\n(b) What lessons can Muslims learn from the lives of Abu Talib and Abu Sufyan about\nrelationships with non-Muslims?",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following passages from the Qurʾan.\n(a) Briefly explain the main theme(s) in each passage.",
         "source_sha256": "236f9b7f799d56a30eb85788cf3003d15df1ef9fae6ffc2ec81bce7f017e0604",
         "limitation": ""
       },
@@ -5119,7 +5119,7 @@
         "question": "0493/11/M/J/26 Q5(b)",
         "page": 15,
         "source_pdf": "papers_ISL/0493_s26_qp_11.pdf",
-        "evidence": "Physical page 15: printed Question 5 heading; 5\n\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0006,\n(a) Give an account of the lives of Abu Talib and Abu Sufyan during the life of the\nProphet (pbuh).\n[10]\n(b) What lessons can Muslims learn from the lives of Abu Talib and Abu Sufyan about\nrelationships with non-Muslims?",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following passages from the Qurʾan.\n(a) Briefly explain the main theme(s) in each passage.",
         "source_sha256": "236f9b7f799d56a30eb85788cf3003d15df1ef9fae6ffc2ec81bce7f017e0604",
         "limitation": ""
       },
@@ -6321,7 +6321,7 @@
         "question": "0493/22/M/J/26 Q1(a)(i)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
         "limitation": ""
       },
@@ -6329,7 +6329,7 @@
         "question": "0493/22/M/J/26 Q1(a)(ii)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
         "limitation": ""
       },
@@ -6337,7 +6337,7 @@
         "question": "0493/22/M/J/26 Q1(a)(iii)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
         "limitation": ""
       },
@@ -6345,7 +6345,7 @@
         "question": "0493/22/M/J/26 Q1(a)(iv)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
         "limitation": ""
       },
@@ -6353,7 +6353,7 @@
         "question": "0493/22/M/J/26 Q1(b)(i)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
         "limitation": ""
       },
@@ -6361,7 +6361,7 @@
         "question": "0493/22/M/J/26 Q1(b)(ii)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
         "limitation": ""
       },
@@ -6369,7 +6369,7 @@
         "question": "0493/22/M/J/26 Q1(b)(iii)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
         "limitation": ""
       },
@@ -6377,7 +6377,7 @@
         "question": "0493/22/M/J/26 Q1(b)(iv)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
         "limitation": ""
       },
@@ -6449,7 +6449,7 @@
         "question": "0493/22/O/N/25 Q1(a)(i)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about and give the importance of the following three elements of the annual pilgrimage (Hajj).",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
         "limitation": ""
       },
@@ -6457,7 +6457,7 @@
         "question": "0493/22/O/N/25 Q1(a)(ii)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about and give the importance of the following three elements of the annual pilgrimage (Hajj).",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
         "limitation": ""
       },
@@ -6465,7 +6465,7 @@
         "question": "0493/22/O/N/25 Q1(a)(iii)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about how the four sources of Islamic law are used in law making.",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
         "limitation": ""
       },
@@ -6473,7 +6473,7 @@
         "question": "0493/22/O/N/25 Q1(a)(iv)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about how the four sources of Islamic law are used in law making.",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
         "limitation": ""
       },
@@ -6481,7 +6481,7 @@
         "question": "0493/22/O/N/25 Q1(b)(i)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about how the four sources of Islamic law are used in law making.",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
         "limitation": ""
       },
@@ -6489,7 +6489,7 @@
         "question": "0493/22/O/N/25 Q1(b)(ii)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about how the four sources of Islamic law are used in law making.",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
         "limitation": ""
       },
@@ -6497,7 +6497,7 @@
         "question": "0493/22/O/N/25 Q1(b)(iii)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about how the four sources of Islamic law are used in law making.",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
         "limitation": ""
       },
@@ -6505,7 +6505,7 @@
         "question": "0493/22/O/N/25 Q1(b)(iv)",
         "page": 2,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths.\n(a) Describe their teachings about what Muslims believe.\n[4]\n(b) Explain how Muslims can put these teachings into action.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about how the four sources of Islamic law are used in law making.",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
         "limitation": ""
       },
@@ -8471,67 +8471,67 @@
       },
       {
         "question": "0493/21/O/N/17 Q1(a)(i)",
-        "page": null,
+        "page": 2,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_w17_qp_21.txt has no identifiable standalone printed Question 1 heading.",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
-        "limitation": "No standalone printed Question 1 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/21/O/N/17 Q1(a)(ii)",
-        "page": null,
+        "page": 2,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_w17_qp_21.txt has no identifiable standalone printed Question 1 heading.",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
-        "limitation": "No standalone printed Question 1 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/21/O/N/17 Q1(a)(iii)",
-        "page": null,
+        "page": 2,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_w17_qp_21.txt has no identifiable standalone printed Question 1 heading.",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
-        "limitation": "No standalone printed Question 1 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/21/O/N/17 Q1(a)(iv)",
-        "page": null,
+        "page": 2,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_w17_qp_21.txt has no identifiable standalone printed Question 1 heading.",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
-        "limitation": "No standalone printed Question 1 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/21/O/N/17 Q1(b)(i)",
-        "page": null,
+        "page": 2,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_w17_qp_21.txt has no identifiable standalone printed Question 1 heading.",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
-        "limitation": "No standalone printed Question 1 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/21/O/N/17 Q1(b)(ii)",
-        "page": null,
+        "page": 2,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_w17_qp_21.txt has no identifiable standalone printed Question 1 heading.",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
-        "limitation": "No standalone printed Question 1 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/21/O/N/17 Q1(b)(iii)",
-        "page": null,
+        "page": 2,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_w17_qp_21.txt has no identifiable standalone printed Question 1 heading.",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
-        "limitation": "No standalone printed Question 1 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/21/O/N/17 Q1(b)(iv)",
-        "page": null,
+        "page": 2,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_w17_qp_21.txt has no identifiable standalone printed Question 1 heading.",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
-        "limitation": "No standalone printed Question 1 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/22/O/N/17 Q1(a)(i)",
@@ -9763,7 +9763,7 @@
         "question": "0493/22/M/J/26 Q2(a)",
         "page": 5,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page 5: printed Question 2 heading; 2\n\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0006,\n(a) Outline the two parts of a Hadith and the different categories of Hadith.\n[10]\n(b) Discuss why so much importance is given to classifying authentic Hadiths. Give two reasons\nfor your answer.\n[4]",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
         "limitation": ""
       },
@@ -9771,7 +9771,7 @@
         "question": "0493/22/M/J/26 Q2(b)",
         "page": 5,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page 5: printed Question 2 heading; 2\n\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0006,\n(a) Outline the two parts of a Hadith and the different categories of Hadith.\n[10]\n(b) Discuss why so much importance is given to classifying authentic Hadiths. Give two reasons\nfor your answer.\n[4]",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
         "limitation": ""
       },
@@ -9795,7 +9795,7 @@
         "question": "0493/22/O/N/25 Q2(a)",
         "page": 5,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page 5: printed Question 2 heading; 2\n\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0006,\n(a) Write about how the four sources of Islamic law are used in law making.\n[10]\n(b) Why do you think the Prophet (pbuh) allowed the exercise of personal reasoning (qiyas)?\n[4]",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about how the four sources of Islamic law are used in law making.",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
         "limitation": ""
       },
@@ -9803,7 +9803,7 @@
         "question": "0493/22/O/N/25 Q2(b)",
         "page": 5,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page 5: printed Question 2 heading; 2\n\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0006,\n(a) Write about how the four sources of Islamic law are used in law making.\n[10]\n(b) Why do you think the Prophet (pbuh) allowed the exercise of personal reasoning (qiyas)?\n[4]",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about how the four sources of Islamic law are used in law making.",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
         "limitation": ""
       },
@@ -10259,7 +10259,7 @@
         "question": "0493/21/O/N/17 Q2(a)",
         "page": 5,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page 5: printed Question 2 heading; 2\n(a) Write an account of how the Hadiths of the Prophet stress upon the unity of the Islamic\ncommunity. Use at least four set Hadiths from the syllabus to develop your answer.\n[10]\n(b) Why do you think Islam gives so much importance to maintaining unity within the Islamic\ncommunity?\n[4]\n© UCLES 2017\n0493/21/O/N/17",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
         "limitation": ""
       },
@@ -10267,7 +10267,7 @@
         "question": "0493/21/O/N/17 Q2(b)",
         "page": 5,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page 5: printed Question 2 heading; 2\n(a) Write an account of how the Hadiths of the Prophet stress upon the unity of the Islamic\ncommunity. Use at least four set Hadiths from the syllabus to develop your answer.\n[10]\n(b) Why do you think Islam gives so much importance to maintaining unity within the Islamic\ncommunity?\n[4]\n© UCLES 2017\n0493/21/O/N/17",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
         "limitation": ""
       },
@@ -10603,19 +10603,19 @@
       },
       {
         "question": "0493/22/M/J/26 Q3(a)",
-        "page": null,
+        "page": 8,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_s26_qp_22.txt has no identifiable standalone printed Question 3 heading.",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
-        "limitation": "No standalone printed Question 3 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/22/M/J/26 Q3(b)",
-        "page": null,
+        "page": 8,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_s26_qp_22.txt has no identifiable standalone printed Question 3 heading.",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
-        "limitation": "No standalone printed Question 3 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/21/O/N/25 Q3(a)",
@@ -10653,7 +10653,7 @@
         "question": "0493/22/O/N/25 Q3(a)",
         "page": 8,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page 8: printed Question 3 heading; 3\n\u0001\u0001\u0001\u0001\u0001\u0001\u0001\n,\n(a) Write about the way in which the lives of ordinary people improved during ͑ Umar’s caliphate.\nRefer to his administrative policies.\n[10]\n(b) What were the effects of ͑ Umar’s military successes on Muslims living under his caliphate?\n[4]",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about how the four sources of Islamic law are used in law making.",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
         "limitation": ""
       },
@@ -10661,7 +10661,7 @@
         "question": "0493/22/O/N/25 Q3(b)",
         "page": 8,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page 8: printed Question 3 heading; 3\n\u0001\u0001\u0001\u0001\u0001\u0001\u0001\n,\n(a) Write about the way in which the lives of ordinary people improved during ͑ Umar’s caliphate.\nRefer to his administrative policies.\n[10]\n(b) What were the effects of ͑ Umar’s military successes on Muslims living under his caliphate?\n[4]",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about how the four sources of Islamic law are used in law making.",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
         "limitation": ""
       },
@@ -10669,7 +10669,7 @@
         "question": "0493/22/O/N/25 Q4(a)",
         "page": 11,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page 11: printed Question 4 heading; 4\n\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0002,\n(a) Write about the leadership qualities of the fourth caliph ͑ Ali.\n[10]\n(b) Which in your opinion was ͑ Ali’s single most outstanding quality? Give reasons for your\nchoice.\n[4]",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about how the four sources of Islamic law are used in law making.",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
         "limitation": ""
       },
@@ -10677,7 +10677,7 @@
         "question": "0493/22/O/N/25 Q4(b)",
         "page": 11,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page 11: printed Question 4 heading; 4\n\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0002,\n(a) Write about the leadership qualities of the fourth caliph ͑ Ali.\n[10]\n(b) Which in your opinion was ͑ Ali’s single most outstanding quality? Give reasons for your\nchoice.\n[4]",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about how the four sources of Islamic law are used in law making.",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
         "limitation": ""
       },
@@ -11341,7 +11341,7 @@
         "question": "0493/21/O/N/17 Q3(a)",
         "page": 8,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Outline the reasons why the caliphs Abu Bakr and ‘Uthman thought it necessary to compile\nthe Qur’an and describe how they went about completing this task.\n[10]\n(b) In your opinion, how important was it to have a compiled copy of the Qur’an and what could\nhave been the dangers of not having one?\n[4]\n© UCLES 2017\n0493/21/O/N/17",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
         "limitation": ""
       },
@@ -11349,7 +11349,7 @@
         "question": "0493/21/O/N/17 Q3(b)",
         "page": 8,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Outline the reasons why the caliphs Abu Bakr and ‘Uthman thought it necessary to compile\nthe Qur’an and describe how they went about completing this task.\n[10]\n(b) In your opinion, how important was it to have a compiled copy of the Qur’an and what could\nhave been the dangers of not having one?\n[4]\n© UCLES 2017\n0493/21/O/N/17",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
         "limitation": ""
       },
@@ -11751,7 +11751,7 @@
         "question": "0493/22/M/J/26 Q4(a)",
         "page": 11,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page 11: printed Question 4 heading; 4\n\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0002,\n(a) Write an account of Muslim belief in the Oneness of God (tawhid) and what this\nbelief includes.\n[10]\n(b) Discuss the importance of tawhid being at the heart of Islam.\n[4]",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
         "limitation": ""
       },
@@ -11759,7 +11759,7 @@
         "question": "0493/22/M/J/26 Q4(b)",
         "page": 11,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page 11: printed Question 4 heading; 4\n\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0002,\n(a) Write an account of Muslim belief in the Oneness of God (tawhid) and what this\nbelief includes.\n[10]\n(b) Discuss the importance of tawhid being at the heart of Islam.\n[4]",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
         "limitation": ""
       },
@@ -12031,7 +12031,7 @@
         "question": "0493/21/O/N/17 Q5(a)",
         "page": 14,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write an account about the relationship between belief in God’s divine decree and human\nresponsibility.\n[10]\n(b) How does this belief in God’s divine decree affect the day-to-day life of Muslims?\n[4]\n© UCLES 2017\n0493/21/O/N/17",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
         "limitation": ""
       },
@@ -12039,7 +12039,7 @@
         "question": "0493/21/O/N/17 Q5(b)",
         "page": 14,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write an account about the relationship between belief in God’s divine decree and human\nresponsibility.\n[10]\n(b) How does this belief in God’s divine decree affect the day-to-day life of Muslims?\n[4]\n© UCLES 2017\n0493/21/O/N/17",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
         "limitation": ""
       },
@@ -12209,7 +12209,7 @@
         "question": "0493/22/M/J/26 Q5(a)",
         "page": 14,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page 14: printed Question 5 heading; 5\n\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0005,\n(a) Write a detailed account of the two main festivals of Islam and how they are celebrated by\nMuslims across the world.\n[10]\n(b) Why are Islamic festivals important to celebrate? Give reasons for your answer.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
         "limitation": ""
       },
@@ -12217,7 +12217,7 @@
         "question": "0493/22/M/J/26 Q5(b)",
         "page": 14,
         "source_pdf": "papers_ISL/0493_s26_qp_22.pdf",
-        "evidence": "Physical page 14: printed Question 5 heading; 5\n\u0001\u0001\u0001\u0001\u0001\u0001\u0002\u0005,\n(a) Write a detailed account of the two main festivals of Islam and how they are celebrated by\nMuslims across the world.\n[10]\n(b) Why are Islamic festivals important to celebrate? Give reasons for your answer.\n[4]\nDO NOT WRITE IN THIS MARGIN",
+        "evidence": "Physical page 8: printed Question 3 heading; 3\n(a) Give an account of the martyrdom of two of the following Rightly Guided Caliphs:",
         "source_sha256": "8b2a3d2995dc7ce28325fc4657742b34c47fc4633fa9b74cb28cc1b6a86ed392",
         "limitation": ""
       },
@@ -12239,19 +12239,19 @@
       },
       {
         "question": "0493/22/O/N/25 Q5(a)",
-        "page": null,
+        "page": 14,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_w25_qp_22.txt has no identifiable standalone printed Question 5 heading.",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about and give the importance of the following three elements of the annual pilgrimage (Hajj).",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
-        "limitation": "No standalone printed Question 5 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/22/O/N/25 Q5(b)",
-        "page": null,
+        "page": 14,
         "source_pdf": "papers_ISL/0493_w25_qp_22.pdf",
-        "evidence": "Physical page-bounded TXT for papers_ISL_text/0493_w25_qp_22.txt has no identifiable standalone printed Question 5 heading.",
+        "evidence": "Physical page 14: printed Question 5 heading; 5\n(a) Write about and give the importance of the following three elements of the annual pilgrimage (Hajj).",
         "source_sha256": "e3a31782d76dd658cc600ad8e50c96579d2ce5165462fb0c4402965d6c238bdd",
-        "limitation": "No standalone printed Question 5 heading could be established in the page-bounded source TXT."
+        "limitation": ""
       },
       {
         "question": "0493/21/M/J/25 Q5(a)",
@@ -12729,7 +12729,7 @@
         "question": "0493/21/O/N/17 Q4(a)",
         "page": 11,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page 11: printed Question 4 heading; 4\n(a) Outline the various kinds of circumambulations (tawaf) around the Ka’ba required during the\nannual pilgrimage (hajj) and describe the conditions of performing them.\n[10]\n(b) Why in your opinion is it desirable that the pilgrims should visit Madina after the performance\nof hajj or umra?\n[4]\n© UCLES 2017\n0493/21/O/N/17",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
         "limitation": ""
       },
@@ -12737,7 +12737,7 @@
         "question": "0493/21/O/N/17 Q4(b)",
         "page": 11,
         "source_pdf": "papers_ISL/0493_w17_qp_21.pdf",
-        "evidence": "Physical page 11: printed Question 4 heading; 4\n(a) Outline the various kinds of circumambulations (tawaf) around the Ka’ba required during the\nannual pilgrimage (hajj) and describe the conditions of performing them.\n[10]\n(b) Why in your opinion is it desirable that the pilgrims should visit Madina after the performance\nof hajj or umra?\n[4]\n© UCLES 2017\n0493/21/O/N/17",
+        "evidence": "Physical page 2: printed Question 1 heading; 1\nChoose any two of the following Hadiths, and:",
         "source_sha256": "5c71c89633675a9b9799170f072276bb8348c17b8cfff6bc34332a96b74a218a",
         "limitation": ""
       },
