@@ -1,0 +1,2442 @@
+{
+  "status": "complete_with_explicit_identity_gap",
+  "sources": [
+    {
+      "source": "0493_s13_qp_1.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "01",
+      "cover_session_year": "May/June 2013",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [
+        "June 2013 original paper; cover includes security-breach/resit notice."
+      ],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s13_qp_2.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "02",
+      "cover_session_year": "May/June 2013",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [
+        "June 2013 original paper; cover includes security-breach/resit notice."
+      ],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s14_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "May/June 2014",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s14_qp_13.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "13",
+      "cover_session_year": "May/June 2014",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s14_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "May/June 2014",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s14_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "May/June 2014",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 17,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 17
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s14_qp_23.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "23",
+      "cover_session_year": "May/June 2014",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s15_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "May/June 2015",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s15_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "May/June 2015",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s15_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "May/June 2015",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s15_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "May/June 2015",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s16_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "May/June 2016",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s16_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "May/June 2016",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s16_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "May/June 2016",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 17,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 17
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s16_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "May/June 2016",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s17_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "May/June 2017",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 17,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 17
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s17_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "May/June 2017",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s17_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "May/June 2017",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s17_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "May/June 2017",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s18_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "May/June 2018",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s18_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "May/June 2018",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s18_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "May/June 2018",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s18_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "May/June 2018",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s19_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "May/June 2019",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s19_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "May/June 2019",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s19_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "May/June 2019",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s19_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "May/June 2019",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s20_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "May/June 2020",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s20_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "May/June 2020",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s20_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "May/June 2020",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s20_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "May/June 2020",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s21_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "May/June 2021",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s21_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "May/June 2021",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s21_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "May/June 2021",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s21_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "May/June 2021",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s22_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "May/June 2022",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s22_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "May/June 2022",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_s22_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "May/June 2022",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_s22_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "May/June 2022",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w13_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "October/November 2013",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w13_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "October/November 2013",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w13_qp_13.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "13",
+      "cover_session_year": "October/November 2013",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w13_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "October/November 2013",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w13_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "October/November 2013",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w13_qp_23.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "23",
+      "cover_session_year": "October/November 2013",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w14_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "October/November 2014",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w14_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "October/November 2014",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w14_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "October/November 2014",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w14_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "October/November 2014",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 17,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 17
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w15_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "October/November 2015",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w15_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "October/November 2015",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w15_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "October/November 2015",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 17,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 17
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w15_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "October/November 2015",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 17,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 17
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w16_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "October/November 2016",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w16_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "October/November 2016",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w16_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "October/November 2016",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 19,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 19
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w17_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "October/November 2017",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [
+        "Q1 interleaved with appendix extracts; printed option mapping reviewed."
+      ],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w17_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "October/November 2017",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w17_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "October/November 2017",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [
+        "Q1 interleaved with appendix extracts; printed option mapping reviewed."
+      ],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w17_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "October/November 2017",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w18_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "October/November 2018",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w18_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "October/November 2018",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w18_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "October/November 2018",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w18_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "October/November 2018",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w19_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "October/November 2019",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w19_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "October/November 2019",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w19_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "October/November 2019",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w19_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "October/November 2019",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w20_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "October/November 2020",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w20_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "October/November 2020",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w20_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "October/November 2020",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w20_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "October/November 2020",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w21_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "October/November 2021",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w21_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "October/November 2021",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w21_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "October/November 2021",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w21_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "October/November 2021",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w22_qp_11.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "11",
+      "cover_session_year": "October/November 2022",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [
+        "Q2(a)(ii) prescribed identity unresolved: 114 versus Ikhlas."
+      ],
+      "status_counts": {
+        "classified": 15,
+        "unresolved": 1
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w22_qp_12.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "12",
+      "cover_session_year": "October/November 2022",
+      "paper": 1,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 3,
+      "records": 14,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 14
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 6
+    },
+    {
+      "source": "0493_w22_qp_21.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "21",
+      "cover_session_year": "October/November 2022",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    },
+    {
+      "source": "0493_w22_qp_22.txt",
+      "qualification": "Cambridge IGCSE 0493",
+      "cover_verified": true,
+      "cover_component": "22",
+      "cover_session_year": "October/November 2022",
+      "paper": 2,
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_offered_options": 4,
+      "records": 16,
+      "status": "reviewed",
+      "notes": [],
+      "status_counts": {
+        "classified": 16
+      },
+      "accounted_questions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q1_records": 8
+    }
+  ],
+  "records": 1213,
+  "source_count": 80,
+  "status_counts": {
+    "classified": 1212,
+    "unresolved": 1
+  },
+  "question_count": 400,
+  "scope": "All 80 available exact-0493 TXT source files dated 2013–2022; both untiered papers; review uses extracted TXT only.",
+  "method": "Cover/component/session/year read from source TXT. Actual essay wording reviewed and subparts mapped individually to current objectives; all three Quran or four Hadith Q1 options recorded separately for (a) and (b). Explicitly numbered essay (i)/(ii)/(iii) preserved. Q2(a) June 2017 Paper 11 enumerates four Quran choices, each recorded. source_page is the extracted document page marker, which includes the preliminary notice in June 2013.",
+  "research_basis": [
+    "CLASSIFICATION_RULES.md",
+    "papers_ISL_text/RESEARCH.md",
+    "papers_ISL_text/research/0493_2026_2027.txt"
+  ],
+  "limitations": [
+    "Coverage concerns available TXT inventory, not proof that every historical variant or resit has been acquired. November 2016 Paper 22 is absent from this inventory.",
+    "Pre-2014 syllabus continuity is not independently verified by historical syllabus copies; actual 2013 offered texts match current prescribed texts and essay demands match retained objectives.",
+    "November 2017 Paper 11 and Paper 21 Q1 extraction interleaves appendix text. Classifications follow printed option labels and matching translations, not all incidental appendix passages.",
+    "November 2022 Paper 11 Q2(a)(ii) prints Sura 114 (Ikhlas). Numerical identity and title conflict; this record is unresolved. Q2(b) retains both relevant themes with a note."
+  ],
+  "gaps": [
+    {
+      "ref": "0493/11/O/N/22 Q2(a)(ii)",
+      "reason": "Source explicitly prints “Sura 114 (Ikhlas)”: 114 is al-Nas, whereas Ikhlas is 112. Cannot choose the prescribed identity without correcting the source; no PDF consulted."
+    }
+  ]
+}

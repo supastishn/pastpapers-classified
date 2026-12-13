@@ -1,0 +1,2335 @@
+   SYLLABUS
+   Cambridge IGCSE®
+   Chemistry
+
+   0620
+   For examination in June and November 2015
+
+
+
+
+   This syllabus is approved for use in England, Wales and Northern Ireland as a Cambridge International
+   Level 1/Level 2 Certificate (QN: ###/###/#).
+
+
+
+
+Cambridge Secondary 2
+   Changes to syllabus for 2015
+
+   This syllabus has been updated, but there are no significant changes.
+
+
+
+
+Cambridge International Examinations retains the copyright on all its publications. Registered Centres are
+permitted to copy material from this booklet for their own internal use. However, we cannot give permission
+to Centres to photocopy any material that is acknowledged to a third party even for internal use within a
+Centre.
+
+® IGCSE is the registered trademark of Cambridge International Examinations.
+
+© Cambridge International Examinations 2013
+Contents
+
+1. Introduction .................................................................................................................... 2
+     1.1 Why choose Cambridge?
+     1.2 Why choose Cambridge IGCSE?
+     1.3 Why choose Cambridge IGCSE Chemistry?
+     1.4 Cambridge ICE (International Certificate of Education)
+     1.5 How can I find out more?
+
+2. Teacher support.............................................................................................................. 5
+     2.1 Support materials
+     2.2 Resource lists
+     2.3 Training
+
+3. Syllabus content at a glance ........................................................................................... 6
+
+4. Assessment at a glance ................................................................................................. 7
+
+5. Syllabus aims and asessment objectives ....................................................................... 9
+     5.1 Aims
+     5.2 Assessment objectives
+     5.3 Scheme of assessment
+     5.4 Weightings
+     3.5 Conventions (e.g. signs, symbols, terminology and nomenclature)
+
+6. Curriculum content ....................................................................................................... 14
+
+7. Practical assessment ................................................................................................... 27
+     7.1 Paper 4: Coursework
+     7.2 Paper 5: Practical Test
+     7.3 Paper 6: Alternative to Practical
+
+8. Appendix A ................................................................................................................... 35
+     8.1 Grade descriptions
+     8.3 Notes for use in qualitative analysis
+     8.2 The Periodic Table of the Elements
+     8.4 Safety in the laboratory
+     8.5 Glossary of terms used in science papers
+     8.6 Mathematical requirements
+     8.7 Forms
+
+9. Other information ......................................................................................................... 47
+
+10. Additional information for England, Wales and Northern Ireland.................................. 48
+Introduction
+
+
+
+
+        1.         Introduction
+
+        1.1 Why choose Cambridge?
+        Recognition
+        Cambridge International Examinations is the world’s largest provider of international education programmes
+        and qualifications for learners aged 5 to 19. We are part of Cambridge Assessment, a department of the
+        University of Cambridge, trusted for excellence in education. Our qualifications are recognised by the
+        world’s universities and employers.
+
+        Cambridge IGCSE® (International General Certificate of Secondary Education) is internationally
+        recognised by schools, universities and employers as equivalent in demand to UK GCSEs. Learn more at
+        www.cie.org.uk/recognition
+
+
+        Excellence in education
+        Our mission is to deliver world-class international education through the provision of high-quality curricula,
+        assessment and services.
+
+        More than 9000 schools are part of our Cambridge learning community. We support teachers in over 160
+        countries who offer their learners an international education based on our curricula and leading to our
+        qualifications. Every year, thousands of learners use Cambridge qualifications to gain places at universities
+        around the world.
+
+        Our syllabuses are reviewed and updated regularly so that they reflect the latest thinking of international
+        experts and practitioners and take account of the different national contexts in which they are taught.
+
+        Cambridge programmes and qualifications are designed to support learners in becoming:
+        •      confident in working with information and ideas – their own and those of others
+        •      responsible for themselves, responsive to and respectful of others
+        •      reflective as learners, developing their ability to learn
+        •      innovative and equipped for new and future challenges
+        •      engaged intellectually and socially, ready to make a difference.
+
+
+        Support for teachers
+        A wide range of materials and resources is available to support teachers and learners in Cambridge schools.
+        Resources suit a variety of teaching methods in different international contexts. Through subject discussion
+        forums and training, teachers can access the expert advice they need for teaching our qualifications. More
+        details can be found in Section 2 of this syllabus and at www.cie.org.uk/teachers
+
+
+        Support for exams officers
+        Exams officers can trust in reliable, efficient administration of exams entries and excellent personal support
+        from our customer services. Learn more at www.cie.org.uk/examsofficers
+
+
+
+
+2       Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                               Introduction
+
+
+
+
+Not-for-profit, part of the University of Cambridge
+We are a not-for-profit organisation where the needs of the teachers and learners are at the core of what we
+do. We continually invest in educational research and respond to feedback from our customers in order to
+improve our qualifications, products and services.
+
+Our systems for managing the provision of international qualifications and education programmes for
+learners aged 5 to 19 are certified as meeting the internationally recognised standard for quality
+management, ISO 9001:2008. Learn more at www.cie.org.uk/ISO9001
+
+
+
+1.2 Why choose Cambridge IGCSE?
+Cambridge IGCSEs are international in outlook, but retain a local relevance. The syllabuses provide
+opportunities for contextualised learning and the content has been created to suit a wide variety of schools,
+avoid cultural bias and develop essential lifelong skills, including creative thinking and problem-solving.
+
+Our aim is to balance knowledge, understanding and skills in our programmes and qualifications to enable
+candidates to become effective learners and to provide a solid foundation for their continuing educational
+journey.
+
+Through our professional development courses and our support materials for Cambridge IGCSEs, we
+provide the tools to enable teachers to prepare students to the best of their ability and work with us in the
+pursuit of excellence in education.
+
+Cambridge IGCSEs are considered to be an excellent preparation for Cambridge International AS and
+A Levels, the Cambridge AICE (Advanced International Certificate of Education) Group Award,
+Cambridge Pre-U, and other education programmes, such as the US Advanced Placement program
+and the International Baccalaureate Diploma programme. Learn more about Cambridge IGCSEs at
+www.cie.org.uk/cambridgesecondary2
+
+
+Guided learning hours
+Cambridge IGCSE syllabuses are designed on the assumption that candidates have about 130 guided
+learning hours per subject over the duration of the course, but this is for guidance only. The number of
+hours required to gain the qualification may vary according to local curricular practice and the learners’ prior
+experience of the subject.
+
+
+
+1.3 Why choose Cambridge IGCSE Chemistry?
+Cambridge IGCSE Chemistry is accepted by universities and employers as proof of essential chemistry
+knowledge and ability. As well as a subject focus, the chemistry syllabus enables students to:
+•   better understand the technological world in which they live, and take an informed interest in science
+    and scientific developments
+•   learn about the basic principles of Chemistry through a mix of theoretical and practical studies
+•   develop an understanding of the scientific skills essential for further study at Cambridge International
+    A Level, skills which are useful in everyday life
+•   learn how science is studied and practised, and become aware that the results of scientific research can
+    have both good and bad effects on individuals, communities and the environment.
+
+
+
+
+                                         Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.               3
+Introduction
+
+
+
+
+        Prior learning
+        We recommend that candidates who are beginning this course should have previously studied a science
+        curriculum such as that of the Cambridge Lower Secondary Programme or equivalent national educational
+        frameworks. Candidates should also have adequate mathematical skills for the content contained in this
+        syllabus.
+
+
+        Progression
+        Cambridge IGCSE Certificates are general qualifications that enable candidates to progress either directly to
+        employment, or to proceed to further qualifications.
+
+        Candidates who are awarded grades C to A* in Cambridge IGCSE Chemistry are well prepared to follow
+        courses leading to Cambridge International AS and A Level Chemistry, or the equivalent.
+
+
+
+        1.4 Cambridge ICE (International Certificate of Education)
+        Cambridge ICE is a group award for Cambridge IGCSE. It gives schools the opportunity to benefit
+        from offering a broad and balanced curriculum by recognising the achievements of learners who pass
+        examinations in at least seven subjects. To qualify for the Cambridge ICE award learners are required to
+        have studied subjects from five groups: two languages from Group I, and one subject from each of the
+        remaining four groups. The seventh subject can be taken from any of the five subject groups.
+
+        Chemistry falls into Group III, Science.
+
+        Learn more about Cambridge ICE at www.cie.org.uk/cambridgesecondary2
+
+        The Cambridge ICE is awarded from examinations administered in the June and November series each year.
+
+        Detailed timetables are available from www.cie.org.uk/examsofficers
+
+
+
+        1.5 How can I find out more?
+        If you are already a Cambridge school
+        You can make entries for this qualification through your usual channels. If you have any questions, please
+        contact us at info@cie.org.uk
+
+
+        If you are not yet a Cambridge school
+        Learn about the benefits of becoming a Cambridge school at www.cie.org.uk/startcambridge. Email us at
+        info@cie.org.uk to find out how your organisation can register to become a Cambridge school.
+
+
+
+
+4       Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                      Teacher support
+
+
+
+
+2.      Teacher support
+
+2.1 Support materials
+Cambridge syllabuses, past question papers and examiner reports to cover the last examination series are
+on the Syllabus and Support Materials DVD, which we send to all Cambridge schools.
+
+You can also go to our public website at www.cie.org.uk/igcse to download current and future syllabuses
+together with specimen papers or past question papers and examiner reports from one series.
+
+For teachers at registered Cambridge schools a range of additional support materials for specific syllabuses
+is available online. For Teacher Support go to http://teachers.cie.org.uk (username and password required).
+
+
+
+2.2 Resource lists
+We work with publishers providing a range of resources for our syllabuses including textbooks, websites,
+CDs etc. Any endorsed, recommended and suggested resources are listed on both our public website and
+on Teacher Support.
+
+The resource lists can be filtered to show all resources or just those which are endorsed or recommended
+by Cambridge. Resources endorsed by Cambridge go through a detailed quality assurance process and are
+written to align closely with the Cambridge syllabus they support.
+
+
+
+2.3 Training
+We offer a range of support activities for teachers to ensure they have the relevant knowledge and skills to
+deliver our qualifications. See www.cie.org.uk/events for further information.
+
+
+
+
+                                        Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.          5
+Syllabus content at a glance
+
+
+
+
+        3.       Syllabus content at a glance
+
+        1. The particulate nature of matter                   9. The Periodic Table
+        2. Experimental techniques                                9.1 Periodic trends
+             2.1 Measurement                                      9.2 Group properties
+             2.2 (a) Criteria of purity                           9.3 Transition elements
+             2.2 (b) Methods of purification                      9.4 Noble gases
+        3. Atoms, elements and compounds                      10. Metals
+             3.1 Atomic structure and the Periodic Table          10.1 Properties of metals
+             3.2 Bonding the structure of matter                  10.2 Reactivity series
+             3.2 (a) Ions and ionic bonds                         10.3 (a) Extraction of metals
+             3.2 (b) Molecules and covalent bonds                 10.3 (b) Uses of metals
+             3.2 (c) Macromolecules                           11. Air and water
+             3.2 (d) Metallic bonding                         12. Sulfur
+        4. Stoichiometry                                      13. Carbonates
+             4.1 The mole concept                             14. Organic chemistry
+        5. Electricity and chemistry                              14.1 Names of compounts
+        6. Chemical energetics                                    14.2 Fuels#
+             6.1 Energetics of a reaction                         14.3 Homologous series
+             6.2 Production of energy                             14.4 Alkanes
+        7. Chemical reactions                                     14.5 Alkenes
+             7.1 Rate (speed) of reaction                         14.6 Alcohols
+             7.2 Reversible reactions                             14.7 Acids
+             7.3 Redox                                            14.8 Macromolecules
+        8. Acids, bases and salts                                 14.8 (a) Synthetic polymers
+             8.1 The characteristic properties of acids and       14.9 (b) Natural macromolecules
+                 bases
+             8.2 Types of oxides
+             8.3 Preparation of salts
+             8.4 Identification of ions and gases
+
+
+
+
+6       Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                 Assessment at a glance
+
+
+
+
+4.       Assessment at a glance
+
+Cambridge IGCSE Chemistry candidates are awarded grades ranging from A* to G.
+
+Candidates expected to achieve grades D, E, F or G, study the Core Curriculum only and are eligible for
+grades C to G.
+
+Candidates expected to achieve grade C or higher should study the Extended Curriculum, which comprises
+the Core and Supplement Curriculums; these candidates are eligible for all grades from A* to G.
+
+All candidates must enter for three papers.
+
+
+     All candidates take:
+
+     Paper 1                                                                                     45 minutes
+     Multiple choice question paper
+     weighted at 30% of total available marks
+
+     and either:                                             or:
+
+     Paper 2                     1 hour 15 minutes           Paper 3                       1 hour 15 minutes
+     Core theory paper                                       Extended theory paper
+     weighted at 50% of total available marks                weighted at 50% of total available marks
+
+     and either:                       or:                                    or:
+
+     Paper 4                           Paper 5      1 hour 15 minutes         Paper 6                  1 hour
+     Coursework                        Practical Test                         Alternative to Practical
+     weighted at 20% of total          weighted at 20% of total               weighted at 20% of total
+     available marks                   available marks                        available marks
+
+
+Availability
+This syllabus is examined in the May/June examination series and the October/November examination
+series.
+
+Detailed timetables are available from www.cie.org.uk/examsofficers
+
+This syllabus is available to private candidates.
+
+
+
+
+                                             Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.       7
+Assessment at a glance
+
+
+
+
+        Combining this with other syllabuses
+        Candidates can combine this syllabus in an examination series with any other Cambridge syllabus, except:
+        •   syllabuses with the same title at the same level
+        •   0652 Cambridge IGCSE Physical Science
+        •   0653 Cambridge IGCSE Combined Science
+        •   0654 Cambridge IGCSE Co-ordinated Sciences (Double Award)
+        •   5129 Cambridge O Level Combined Science
+
+        Please note that Cambridge IGCSE, Cambridge International Level 1/Level 2 Certificates and Cambridge
+        O Level syllabuses are at the same level.
+
+
+
+
+8       Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                Syllabus aims and asessment objectives
+
+
+
+
+5.       Syllabus aims and asessment objectives
+
+5.1 Aims
+The aims of the syllabus listed below describe the educational purposes of this examination. The aims of the
+syllabus are the same for all students and are not listed in order of priority.
+
+The aims are:
+1. to provide a worthwhile educational experience for all candidates, through well-designed studies of
+   experimental and practical science, whether or not they go on to study science beyond this level
+2. to enable candidates to acquire sufficient understanding and knowledge to
+     •   become confident citizens in a technological world, able to take an informed interest in scientific
+         matters
+     •   recognise both the usefulness and the limitations of scientific method, and appreciate its applicability
+         in other disciplines and in everyday life
+     •   be suitably prepared for studies beyond Cambridge IGCSE in pure sciences, in applied sciences or in
+         science-dependent vocational courses
+3. to develop abilities and skills that
+     •   are relevant to the study and practice of Chemistry
+     •   are useful in everyday life
+     •   encourage efficient and safe practice
+     •   encourage effective communication
+4. to develop attitudes relevant to Chemistry such as
+     •   concern for accuracy and precision
+     •   objectivity
+     •   integrity
+     •   enquiry
+     •   initiative
+     •   inventiveness
+5. to stimulate interest in the environment and caring for it
+6. to promote an awareness that
+     •   scientific theories and methods have developed, and continue to do so, as a result of co-operative
+         activities of groups and individuals
+     •   the study and practice of science are subject to social, economic, technological, ethical and cultural
+         influences and limitations
+     •   the applications of science may be both beneficial and detrimental to the individual, the community
+         and the environment
+     •   science transcends national boundaries and that the language of science, correctly and rigorously
+         applied, is universal.
+
+
+
+
+                                          Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.         9
+Syllabus aims and asessment objectives
+
+
+
+
+        5.2 Assessment objectives
+        The three assessment objectives in Cambridge IGCSE Chemistry are:
+        A    Knowledge with understanding
+        B    Handling information and problem solving
+        C    Experimental skills and investigations
+
+        A description of each assessment objective follows.
+
+
+        A:      Knowledge with understanding
+        Students should be able to demonstrate knowledge and understanding in relation to:
+        1. scientific phenomena, facts, laws, definitions, concepts and theories
+        2. scientific vocabulary, terminology and conventions (including symbols, quantities and units)
+        3. scientific instruments and apparatus, including techniques of operation and aspects of safety
+        4. scientific quantities and their determination
+        5. scientific and technological applications with their social, economic and environmental implications.
+
+        Curriculum content defines the factual material that candidates may be required to recall and explain.
+
+        Candidates will also be asked questions which require them to apply this material to unfamiliar contexts and
+        to apply knowledge from one area of the syllabus to knowledge of a different syllabus area.
+
+        Questions testing these objectives will often begin with one of the following words: define, state, describe,
+        explain or outline (see Glossary of Terms).
+
+
+        B:      Handling information and problem solving
+        Students should be able, in words or using other written forms of presentation (i.e. symbolic, graphical and
+        numerical), to:
+        1. locate, select, organise and present information from a variety of sources
+        2. translate information from one form to another
+        3. manipulate numerical and other data
+        4. use information to identify patterns, report trends and draw inferences
+        5. present reasoned explanations for phenomena, patterns and relationships
+        6. make predictions and hypotheses
+        7. solve problems, including some of a quantitative nature.
+
+        Questions testing these skills may be based on information that is unfamiliar to candidates, requiring them
+        to apply the principles and concepts from the syllabus to a new situation, in a logical, deductive way.
+
+        Questions testing these skills will often begin with one of the following words: predict, suggest, calculate or
+        determine. (See the Glossary of Terms.)
+
+
+
+
+10      Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                              Syllabus aims and asessment objectives
+
+
+
+
+C:     Experimental skills and investigations
+Students should be able to:
+1. know how to use techniques, apparatus and materials (including following a sequence of instructions
+   where appropriate)
+2. make and record observations, measurements and estimates
+3. interpret and evaluate experimental observations and data
+4. plan investigations, evaluate methods and suggest possible improvements (including the selection of
+   techniques, apparatus and materials).
+
+
+
+5.3 Scheme of assessment
+All candidates must enter for three papers: Paper 1; either Paper 2 or Paper 3; and one from Papers 4, 5
+or 6.
+
+Candidates who have only studied the Core curriculum, or who are expected to achieve a grade D or below,
+should normally be entered for Paper 2.
+
+Candidates who have studied the Extended curriculum, and who are expected to achieve a grade C or
+above, should be entered for Paper 3.
+
+All candidates must take a practical paper, chosen from: Paper 4 (Coursework), Paper 5 (Practical Test), or
+Paper 6 (Alternative to Practical).
+
+
+
+
+                                        Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.        11
+Syllabus aims and asessment objectives
+
+
+
+
+               All candidates take:
+
+               Paper 1                                                                                      45 minutes
+               A multiple-choice paper consisting of 40 items of the four-choice type.
+               This paper will test skills mainly in Assessment Objectives A and B.
+               Questions will be based on the Core curriculum and will be of a difficulty appropriate to grades C to G.
+               This paper will be weighted at 30% of the final total available marks.
+
+               and either:                                             or:
+
+               Paper 2                        1 hour 15 minutes        Paper 3                        1 hour 15 minutes
+               Written paper consisting of short-answer and            Written paper consisting of short-answer and
+               structured questions.                                   structured questions.
+               Questions will be based on the Core curriculum          Questions will be based on the Extended
+               and will be of a difficulty appropriate to grades       curriculum and will be of a difficulty appropriate
+               C to G.                                                 to the higher grades.
+               Questions will test skills mainly in Assessment         Questions will test skills mainly in Assessment
+               Objectives A and B.                                     Objectives A and B.
+                                                                       A quarter of the marks available will be based
+                                                                       on Core material and the remainder on the
+                                                                       Supplement.
+
+               80 marks                                                80 marks
+               This paper will be weighted at 50% of the final         This paper will be weighted at 50% of the final
+               total available marks.                                  total available marks.
+
+               and either:                          or:                                   or:
+
+               Paper 4*                             Paper 5* 1 hour 15 minutes            Paper 6*                   1 hour
+               Coursework                           Practical Test                        Alternative to Practical
+               School-based assessment of           Questions covering                    Written paper designed to
+               practical skills.**                  experimental and                      test familiarity with laboratory
+                                                    observational skills.                 based procedures.
+
+
+               weighted at 20% of the final         weighted at 20% of the final          weighted at 20% of the final
+               total available marks                total available marks                 total available marks
+
+
+        *   This component tests appropriate skills in Assessment Objective C. Candidates will not be required to
+            use knowledge outside the Core curriculum.
+        ** Teachers may not undertake school-based assessment without the written approval of Cambridge.
+           This is only given to teachers who satisfy Cambridge requirements concerning moderation and who
+           have undergone special training in assessment. Cambridge offers schools in-service training in the
+           form of occasional face-to-face courses held in countries where there is a need, and also through the
+           Coursework Training Handbook, available from Cambridge Publications.
+
+
+
+
+12      Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                Syllabus aims and asessment objectives
+
+
+
+
+5.4 Weightings
+   Assessment objective                                                Approximate weighting
+
+   A: Knowledge with understanding                                     50% (not more than 25% recall)
+
+   B: Handling information and problem solving                         30%
+
+   C: Experimental skills and investigations                           20%
+
+
+Teachers should take note that there is an equal weighting of 50% for skills (including handling information,
+problem solving, practical, experimental and investigative skills) and for knowledge and understanding.
+Teachers’ schemes of work and the sequence of learning activities should reflect this balance, so that the
+aims of the syllabus may be met, and the candidates fully prepared for the assessment.
+
+
+   Assessment objective                                 Paper 1        Papers        Papers          Whole
+                                                        (marks)        2 or 3       4, 5 or 6      assessment
+                                                                      (marks)       (marks)            (%)
+
+   A: Knowledge with understanding                       25–30         48–52            0            47–54
+
+   B: Handling information and problem solving           10–15         28–32            0            26–33
+
+   C: Experimental skills and investigations                0             0            40              20
+
+
+
+
+3.5 Conventions (e.g. signs, symbols, terminology and
+    nomenclature)
+Syllabuses and question papers conform with generally accepted international practice. In particular, the
+following documents, published in the UK, should be used as guidelines:
+Reports produced by the Association for Science Education (ASE):
+SI Units, Signs, Symbols and Abbreviations (1981)
+Chemical Nomenclature, Symbols and Terminology for use in School Science (1985)
+Signs, Symbols and Systematics: The ASE Companion to 16–19 Science (2000).
+
+Litre/dm3
+To avoid any confusion concerning the symbol for litre, dm3 will be used in place of l or litre.
+
+
+
+
+                                         Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.         13
+Curriculum content
+
+
+
+
+        6.          Curriculum content
+
+        The Curriculum content below is a guide to the areas on which candidates are assessed.
+
+        It is important that, throughout this course, teachers should make candidates aware of the relevance of the
+        concepts studied to everyday life, and to the natural and man-made worlds.
+
+        In particular, attention should be drawn to:
+        •       the finite life of the world’s resources and the need for recycling and conservation
+        •       economic considerations in the chemical industry, such as the availability and cost of raw materials and
+                energy
+        •       the importance of chemicals in both industry and everyday life.
+
+        Specific content has been limited in order to encourage this approach, and to allow flexibility in the design
+        of teaching programmes. Cambridge provides schemes of work, which can be found on the Cambridge
+        Teacher Support website.
+
+        Candidates may follow the Core curriculum only or they may follow the Extended curriculum, which
+        includes both the Core and the Supplement.
+
+
+            1. The particulate nature of matter
+
+            Core                                                           Supplement
+            •    Describe the states of matter and explain their           •   Describe dependence of rate of diffusion
+                 interconversion in terms of the kinetic particle theory       on molecular mass (treated qualitatively)
+            •    Describe and explain diffusion
+            •    Describe evidence for the movement of particles in
+                 gases and liquids (a treatment of Brownian motion is
+                 not required)
+
+            2. Experimental techniques
+            2.1 Measurement
+            Core
+            •    Name appropriate apparatus for the measurement
+                 of time, temperature, mass and volume, including
+                 burettes, pipettes and measuring cylinders
+            2.2 (a) Criteria of purity
+            Core                                                           Supplement
+            •    Describe paper chromatography                             •   Interpret simple chromatograms, including
+            •    Interpret simple chromatograms                                the use of Rf values
+            •    Identify substances and assess their purity from          •   Outline how chromatography techniques
+                 melting point and boiling point information                   can be applied to colourless substances
+                                                                               by exposing chromatograms to
+            •    Understand the importance of purity in substances
+                                                                               substances called locating agents
+                 in everyday life, e.g. foodstuffs and drugs
+                                                                               (knowledge of specific locating agents is
+                                                                               not required)
+
+
+
+
+14      Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                       Curriculum content
+
+
+
+
+2.2 (b) Methods of purification
+Core
+•   Describe methods of purification by the use of a
+    suitable solvent, filtration, crystallisation, distillation
+    (including use of fractionating column). (Refer to the
+    fractional distillation of crude oil in section 14.2 and
+    products of fermentation in section 14.6.)
+•   Suggest suitable purification techniques, given
+    information about the substances involved
+
+3. Atoms, elements and compounds
+3.1 Atomic structure and the Periodic Table
+Core
+•   State the relative charges and approximate relative
+    masses of protons, neutrons and electrons
+•   Define proton number and nucleon number
+•   Use proton number and the simple structure of
+    atoms to explain the basis of the Periodic Table (see
+    section 9), with special reference to the elements of
+    proton number 1 to 20
+•   Define isotopes
+•   State the two types of isotopes as being radioactive
+    and non-radioactive
+•   State one medical and one industrial use of
+    radioactive isotopes
+•   Describe the build-up of electrons in ‘shells’ and
+    understand the significance of the noble gas
+    electronic structures and of valency electrons (the
+    ideas of the distribution of electrons in s and p
+    orbitals and in d block elements are not required.)
+    (Note: a copy of the Periodic Table, as shown in the
+    Appendix, will be available in Papers 1, 2 and 3)
+3.2 Bonding: the structure of matter
+Core
+•   Describe the differences between elements,
+    mixtures and compounds, and between metals and
+    non-metals
+•   Describe an alloy, such as brass, as a mixture of a
+    metal with other elements
+3.2 (a) Ions and ionic bonds
+Core                                                              Supplement
+•   Describe the formation of ions by electron loss               •   Describe the formation of ionic bonds
+    or gain                                                           between metallic and non-metallic
+•   Describe the formation of ionic bonds between                     elements
+    elements from Groups I and VII                                •   Describe the lattice structure of ionic
+                                                                      compounds as a regular arrangement of
+                                                                      alternating positive and negative ions
+
+
+
+
+                                           Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.          15
+Curriculum content
+
+
+
+
+         3.2 (b) Molecules and covalent bonds
+         Core                                                         Supplement
+         •   Describe the formation of single covalent bonds in       •   Describe the electron arrangement in
+             H2, Cl2, H2O, CH4 and HCl as the sharing of pairs of         more complex covalent molecules such
+             electrons leading to the noble gas configuration             as N2, C2H4, CH3OH and CO2
+         •   Describe the differences in volatility, solubility and
+             electrical conductivity between ionic and covalent
+             compounds
+         3.2 (c) Macromolecules
+         Core                                                         Supplement
+         •   Describe the giant covalent structures of graphite and   •   Describe the macromolecular structure of
+             diamond                                                      silicon(IV) oxide (silicon dioxide)
+         •   Relate their structures to the use of graphite as a      •   Describe the similarity in properties
+             lubricant and of diamond in cutting                          between diamond and silicon(IV) oxide,
+                                                                          related to their structures
+         3.2 (d) Metallic bonding
+                                                                      Supplement
+                                                                      •   Describe metallic bonding as a lattice
+                                                                          of positive ions in a ‘sea of electrons’
+                                                                          and use this to describe the electrical
+                                                                          conductivity and malleability of metals
+
+         4. Stoichiometry
+
+         Core                                                         Supplement
+         •   Use the symbols of the elements and write the            •   Determine the formula of an ionic
+             formulae of simple compounds                                 compound from the charges on the ions
+         •   Deduce the formula of a simple compound from the             present
+             relative numbers of atoms present                        •   Construct equations with state symbols,
+         •   Deduce the formula of a simple compound from a               including ionic equations
+             model or a diagrammatic representation                   •   Deduce the balanced equation for
+         •   Construct word equations and simple balanced                 a chemical reaction, given relevant
+             chemical equations                                           information
+         •   Define relative atomic mass, Ar
+         •   Define relative molecular mass, Mr , as the sum of
+             the relative atomic masses (relative formula mass or
+             Mr will be used for ionic compounds)
+             (Calculations involving reacting masses in simple
+             proportions may be set. Calculations will not involve
+             the mole concept.)
+
+
+
+
+16      Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                     Curriculum content
+
+
+
+
+4.1 The mole concept
+                                                              Supplement
+                                                              •   Define the mole and the Avogadro
+                                                                  constant
+                                                              •   Use the molar gas volume, taken as
+                                                                  24 dm3 at room temperature and pressure
+                                                              •   Calculate stoichiometric reacting masses
+                                                                  and volumes of gases and solutions,
+                                                                  solution concentrations expressed in
+                                                                  g/dm3 and mol/dm3. (Calculations involving
+                                                                  the idea of limiting reactants may be
+                                                                  set. Questions on the gas laws and
+                                                                  the conversion of gaseous volumes to
+                                                                  different temperatures and pressures will
+                                                                  not be set.)
+                                                              •   Calculate empirical formulae and
+                                                                  molecular formulae
+                                                              •   Calculate % yield and % purity
+
+5. Electricity and chemistry
+
+Core                                                          Supplement
+•   Describe the electrode products in the                    •   Relate the products of electrolysis to
+    electrolysis of:                                              the electrolyte and electrodes used,
+    – molten lead(II) bromide                                     exemplified by the specific examples in
+                                                                  the Core together with aqueous copper(II)
+    – concentrated hydrochloric acid
+                                                                  sulfate using carbon electrodes and using
+    – concentrated aqueous sodium chloride                        copper electrodes (as used in the refining
+    between inert electrodes (platinum or carbon)                 of copper)
+•   State the general principle that metals or hydrogen       •   Describe electrolysis in terms of the ions
+    are formed at the negative electrode (cathode), and           present and reactions at the electrodes in
+    that non-metals (other than hydrogen) are formed at           the examples given
+    the positive electrode (anode)
+•   Predict the products of the electrolysis of a specified   •   Predict the products of electrolysis of a
+    binary compound in the molten state                           specified halide in dilute or concentrated
+•   Describe the electroplating of metals                         aqueous solution
+•   Name the uses of electroplating                           •   Describe, in outline, the manufacture of
+•   Describe the reasons for the use of copper and                – aluminium from pure aluminium oxide
+    (steel-cored) aluminium in cables, and why plastics             in molten cryolite
+    and ceramics are used as insulators                           – chlorine and sodium hydroxide from
+                                                                     concentrated aqueous sodium chloride
+                                                              (Starting materials and essential conditions
+                                                              should be given but not technical details or
+                                                              diagrams.)
+
+
+
+
+                                        Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.           17
+Curriculum content
+
+
+
+
+         6. Chemical energetics
+         6.1 Energetics of a reaction
+         Core                                                         Supplement
+         •   Describe the meaning of exothermic and                   •   Describe bond breaking as endothermic
+             endothermic reactions                                        and bond forming as exothermic
+         6.2 Production of energy
+         Core                                                         Supplement
+         •   Describe the production of heat energy by burning        •   Describe the production of electrical
+             fuels                                                        energy from simple cells, i.e. two
+         •   Describe hydrogen as a fuel                                  electrodes in an electrolyte. (This should
+                                                                          be linked with the reactivity series in
+         •   Describe radioactive isotopes, such as 235U, as a
+                                                                          section 10.2 and redox in section 7.3.)
+             source of energy
+                                                                      •   Describe the use of hydrogen as a
+                                                                          potential fuel reacting with oxygen to
+                                                                          generate electricity in a fuel cell (details
+                                                                          of the construction and operation of a fuel
+                                                                          cell are not required)
+
+         7. Chemical reactions
+         7.1 Rate (speed) of reaction
+         Core                                                         Supplement
+         •   Describe the effect of concentration, particle size,     •   Devise a suitable method for investigating
+             catalysts (including enzymes) and temperature on             the effect of a given variable on the rate
+             the rate (speed) of reactions                                (speed) of a reaction
+         •   Describe a practical method for investigating the rate   •   Interpret data obtained from experiments
+             (speed) of a reaction involving gas evolution                concerned with rate (speed) of reaction
+         •   Describe the application of the above factors to the     •   Describe and explain the effects of
+             danger of explosive combustion with fine powders             temperature and concentration in terms of
+             (e.g. flour mills) and gases (e.g. mines)                    collisions between reacting particles
+                                                                      •   Describe the role of light in photochemical
+         Note: Candidates should be encouraged to use the term            reactions and the effect of light on the
+         rate rather than speed.                                          rate (speed) of these reactions
+                                                                      •   Describe the use of silver salts in
+                                                                          photography as a process of reduction of
+                                                                          silver ions to silver; and photosynthesis as
+                                                                          the reaction between carbon dioxide and
+                                                                          water in the presence of chlorophyll and
+                                                                          sunlight (energy) to produce glucose and
+                                                                          oxygen
+         7.2 Reversible reactions
+         Core                                                         Supplement
+         •   Describe the idea that some chemical reactions can       •   Predict the effect of changing the
+             be reversed by changing the reaction conditions              conditions (concentration, temperature
+             (Limited to the effects of heat on hydrated salts.           and pressure) on other reversible
+             Concept of equilibrium is not required.) including           reactions
+             hydrated copper(II) sulfate and hydrated cobalt(II)      •   Concept of equilibrium
+             chloride.
+
+
+
+
+18      Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                      Curriculum content
+
+
+
+
+7.3 Redox
+Core                                                           Supplement
+•    Define oxidation and reduction in terms of oxygen         •   Define redox in terms of electron transfer
+     loss/gain. (Oxidation state limited to its use            •   Identify redox reactions by changes in
+     to name ions, e.g. iron(II), iron(III), copper(II),           oxidation state and by the colour changes
+     manganate(VII).)                                              involved when using acidified potassium
+                                                                   manganate(VII), and potassium iodide.
+                                                                   (Recall of equations involving KMnO4 is
+                                                                   not required.)
+
+8.     Acids, bases and salts
+8.1 The characteristic properties of acids and bases
+Core                                                           Supplement
+•    Describe the characteristic properties of acids as        •   Define acids and bases in terms of proton
+     reactions with metals, bases, carbonates and effect           transfer, limited to aqueous solutions
+     on litmus                                                 •   Describe the meaning of weak and strong
+•    Describe the characteristic properties of bases as            acids and bases
+     reactions with acids and with ammonium salts and
+     effect on litmus
+•    Describe neutrality and relative acidity and alkalinity
+     in terms of pH (whole numbers only) measured
+     using Universal Indicator paper
+•    Describe and explain the importance of controlling
+     acidity in soil
+8.2 Types of oxides
+Core                                                           Supplement
+•    Classify oxides as either acidic or basic, related to     •   Further classify other oxides as neutral or
+     metallic and non-metallic character                           amphoteric
+8.3 Preparation of salts
+Core                                                           Supplement
+•    Describe the preparation, separation and purification     •   Describe the preparation of insoluble salts
+     of salts as examples of some of the techniques                by precipitation
+     specified in section 2.2(b) and the reactions specified   •   Suggest a method of making a given
+     in section 8.1                                                salt from suitable starting material, given
+                                                                   appropriate information
+
+
+
+
+                                          Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.          19
+Curriculum content
+
+
+
+
+         8.4 Identification of ions and gases
+         Core
+         •    Describe the following tests to identify:
+              aqueous cations:
+              aluminium, ammonium, calcium, copper(II), iron(II),
+              iron(III) and zinc (using aqueous sodium hydroxide
+              and aqueous ammonia as appropriate) (Formulae of
+              complex ions are not required.)
+              anions:
+              carbonate (by reaction with dilute acid and then
+              limewater), chloride (by reaction under acidic
+              conditions with aqueous silver nitrate), iodide (by
+              reaction under acidic conditions with aqueous silver
+              nitrate), nitrate (by reduction with aluminium), sulfate
+              (by reaction under acidic conditions with aqueous
+              barium ions)
+              gases:
+              ammonia (using damp red litmus paper), carbon
+              dioxide (using limewater), chlorine (using damp
+              litmus paper), hydrogen (using lighted splint), oxygen
+              (using a glowing splint).
+
+         9.     The Periodic Table
+
+         Core
+         •    Describe the Periodic Table as a method of
+              classifying elements and its use to predict properties
+              of elements
+         9.1 Periodic trends
+         Core                                                            Supplement
+         •    Describe the change from metallic to non-metallic          •   Describe the relationship between Group
+              character across a period                                      number, number of valency electrons and
+                                                                             metallic/non-metallic character
+         9.2 Group properties
+         Core                                                            Supplement
+         •    Describe lithium, sodium and potassium in Group I          •   Identify trends in other Groups, given
+              as a collection of relatively soft metals showing a            information about the elements concerned
+              trend in melting point, density and reaction with
+              water
+         •    Predict the properties of other elements in Group I,
+              given data, where appropriate
+         •    Describe chlorine, bromine and iodine in Group VII as
+              a collection of diatomic non-metals showing a trend in
+              colour, and state their reaction with other halide ions
+         •    Predict the properties of other elements in Group
+              VII, given data where appropriate
+
+
+
+
+20      Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                     Curriculum content
+
+
+
+
+9.3 Transition elements
+Core
+•     Describe the transition elements as a collection of
+      metals having high densities, high melting points
+      and forming coloured compounds, and which, as
+      elements and compounds, often act as catalysts
+9.4 Noble gases
+Core
+•     Describe the noble gases as being unreactive
+•     Describe the uses of the noble gases in providing
+      an inert atmosphere, i.e. argon in lamps, helium for
+      filling balloons
+
+10.       Metals
+10.1 Properties of metals
+Core
+•     Describe the general physical and chemical
+      properties of metals
+•     Explain why metals are often used in the form of
+      alloys
+•     Identify representations of alloys from diagrams of
+      structure
+10.2 Reactivity series
+Core                                                          Supplement
+•     Place in order of reactivity: potassium, sodium,        •   Describe the reactivity series as related
+      calcium, magnesium, zinc, iron, (hydrogen) and              to the tendency of a metal to form its
+      copper, by reference to the reactions, if any, of the       positive ion, illustrated by its reaction,
+      metals with                                                 if any, with
+      –    water or steam                                         –   the aqueous ions
+      –    dilute hydrochloric acid                               –   the oxides
+      and the reduction of their oxides with carbon               of the other listed metals
+                                                              •   Describe the action of heat on the
+                                                                  hydroxides and nitrates of the listed
+                                                                  metals
+                                                              •   Account for the apparent unreactivity of
+                                                                  aluminium in terms of the oxide layer
+                                                                  which adheres to the metal
+•     Deduce an order of reactivity from a given set of
+      experimental results
+
+
+
+
+                                          Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.         21
+Curriculum content
+
+
+
+
+         10.3 (a) Extraction of metals
+         Core                                                            Supplement
+         •     Describe the ease in obtaining metals from their          •   Describe in outline, the extraction of zinc
+               ores by relating the elements to the reactivity series        from zinc blende
+         •     Describe the essential reactions in the extraction of     •   Name the main ore of aluminium as
+               iron from hematite                                            bauxite (see section 5)
+         •     Describe the conversion of iron into steel using basic
+               oxides and oxygen
+         10.3 (b) Uses of metals
+         Core                                                            Supplement
+         •     Name the uses of aluminium:                               •   Name the uses of zinc for galvanising and
+               –    in the manufacture of aircraft because of its            for making brass
+                    strength and low density                             •   Name the uses of copper related to its
+               –    in food containers because of its resistance to          properties (electrical wiring and in cooking
+                    corrosion                                                utensils)
+         •     Describe the idea of changing the properties of iron
+               by the controlled use of additives to form steel alloys
+         •     Name the uses of mild steel (car bodies and
+               machinery) and stainless steel (chemical plant and
+               cutlery)
+
+         11.       Air and water
+
+         Core                                                            Supplement
+         •     Describe chemical tests for water using cobalt(II)
+               chloride and copper(II) sulfate
+         •     Describe, in outline, the treatment of the water
+               supply in terms of filtration and chlorination
+         •     Name some of the uses of water in industry and in
+               the home                                                  •   Describe the separation of oxygen and
+         •     Describe the composition of clean air as being                nitrogen from liquid air by fractional
+               approximately 79 % nitrogen, 20 % oxygen and the              distillation
+               remainder as being a mixture of noble gases, water
+               vapour and carbon dioxide
+         •     Name the common pollutants in the air as being
+               carbon monoxide, sulfur dioxide, oxides of nitrogen
+               and lead compounds                                        •   Describe and explain the presence of
+         •     State the source of each of these pollutants:                 oxides of nitrogen in car exhausts and
+               –    carbon monoxide from the incomplete                      their catalytic removal
+                    combustion of carbon-containing substances
+               –    sulfur dioxide from the combustion of fossil fuels
+                    which contain sulfur compounds (leading to ‘acid
+                    rain’ – see section 13)
+               –    oxides of nitrogen from car exhausts
+         •     State the adverse effect of common pollutants on
+               buildings and on health
+
+
+
+
+22      Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                       Curriculum content
+
+
+
+
+•     Describe methods of rust prevention, specifically         •   Describe sacrificial protection in terms
+      paint and other coatings to exclude oxygen                    of the reactivity series of metals and
+•     Describe the need for nitrogen-, phosphorus- and              galvanising as a method of rust prevention
+      potassium-containing fertilisers                          •   Describe the essential conditions for the
+•     Describe the displacement of ammonia from its salts           manufacture of ammonia by the Haber
+                                                                    process including the sources of the
+•     State that carbon dioxide and methane are
+                                                                    hydrogen and nitrogen, i.e. hydrocarbons
+      greenhouse gases and may contribute to climate
+                                                                    or steam and air
+      change
+
+•     Describe the formation of carbon dioxide:                 •   Describe the carbon cycle, in simple
+      –    as a product of complete combustion of carbon-           terms, to include the processes
+           containing substances                                    of combustion, respiration and
+                                                                    photosynthesis
+      –    as a product of respiration
+      –    as a product of the reaction between an acid and
+           a carbonate
+      –    from the thermal decomposition of a carbonate
+•     State the sources of methane, including
+      decomposition of vegetation and waste gases from
+      digestion in animals
+
+12.       Sulfur
+
+                                                                Supplement
+                                                                •   Name some sources of sulfur
+                                                                •   Name the use of sulfur in the manufacture
+                                                                    of sulfuric acid
+                                                                •   Name the uses of sulfur dioxide as a
+                                                                    bleach in the manufacture of wood pulp
+                                                                    for paper and as a food preservative (by
+                                                                    killing bacteria)
+                                                                •   Describe the manufacture of sulfuric
+                                                                    acid by the Contact process, including
+                                                                    essential conditions
+                                                                •   Describe the properties of dilute sulfuric
+                                                                    acid as a typical acid
+
+13.       Carbonates
+
+Core
+•     Describe the manufacture of lime (calcium oxide)
+      from calcium carbonate (limestone) in terms of
+      thermal decomposition
+•     Name some uses of lime and slaked lime as in
+      treating acidic soil and neutralising acidic industrial
+      waste products, e.g. flue gas desulfurisation
+•     Name the uses of calcium carbonate in the
+      manufacture of iron and of cement
+
+
+
+
+                                            Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.         23
+Curriculum content
+
+
+
+
+         14.       Organic chemistry
+         14.1 Names of compounds
+         Core                                                           Supplement
+         •     Name and draw the structures of methane, ethane,         •   Name and draw the structures of the
+               ethene, ethanol, ethanoic acid and the products of           unbranched alkanes, alkenes (not cis-
+               the reactions stated in sections 14.4–14.6                   trans), alcohols and acids containing up to
+         •     State the type of compound present, given a                  four carbon atoms per molecule
+               chemical name ending in -ane, -ene, -ol, or -oic acid,
+               or a molecular structure
+         14.2 Fuels
+         Core
+         •     Name the fuels coal, natural gas and petroleum
+         •     Name methane as the main constituent of natural
+               gas
+         •     Describe petroleum as a mixture of hydrocarbons
+               and its separation into useful fractions by fractional
+               distillation
+         •     Name the uses of the fractions as:
+               –    refinery gas for bottled gas for heating and
+                    cooking
+               –    gasoline fraction for fuel (petrol) in cars
+               –    naphtha fraction for making chemicals
+               –    kerosene/paraffin fraction for jet fuel
+               –    diesel oil/gas oil for fuel in diesel engines
+               –    fuel oil fraction for fuel for ships and home
+                    heating systems
+               –    lubricating fraction for lubricants, waxes and
+                    polishes
+               –    bitumen for making roads
+         14.3 Homologous series
+         Core                                                           Supplement
+         •     Describe the concept of homologous series as a           •   Describe the general characteristics of an
+               ‘family’ of similar compounds with similar properties        homologous series
+               due to the presence of the same functional group         •   Describe and identify structural isomerism
+         14.4 Alkanes
+         Core                                                           Supplement
+         •     Describe the properties of alkanes (exemplified by       •   Describe substitution reactions of alkanes
+               methane) as being generally unreactive, except in            with chlorine
+               terms of burning
+         •     Describe the bonding in alkanes
+
+
+
+
+24      Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                Curriculum content
+
+
+
+
+14.5 Alkenes
+Core                                                      Supplement
+•   Describe the manufacture of alkenes and of            •   Describe the properties of alkenes in
+    hydrogen by cracking                                      terms of addition reactions with bromine,
+•   Distinguish between saturated and unsaturated             hydrogen and steam
+    hydrocarbons
+    –   from molecular structures
+    –   by reaction with aqueous bromine
+•   Describe the formation of poly(ethene) as an
+    example of addition polymerisation of monomer
+    units
+14.6 Alcohols
+Core
+•   Describe the formation of ethanol by fermentation
+    and by the catalytic addition of steam to ethene
+•   Describe the properties of ethanol in terms of
+    burning
+•   Name the uses of ethanol as a solvent and as a fuel
+14.7 Acids
+Core                                                      Supplement
+•   Describe the physical properties of aqueous           •   Describe the formation of ethanoic
+    ethanoic acid                                             acid by the oxidation of ethanol by
+                                                              fermentation and with acidified potassium
+                                                              manganate(VII)
+                                                          •   Describe ethanoic acid as a typical weak
+                                                              acid
+                                                          •   Describe the reaction of ethanoic acid
+                                                              with ethanol to give an ester (ethyl
+                                                              ethanoate)
+14.8 Macromolecules                                       Supplement
+                                                          •   Describe macromolecules in terms of
+                                                              large molecules built up from small units
+                                                              (monomers), different macromolecules
+                                                              having different units and/or different
+                                                              linkages
+
+
+
+
+                                       Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.       25
+Curriculum content
+
+
+
+
+         14.8 (a) Synthetic polymers       Supplement
+                                           •   Name some typical uses of plastics and of man-made fibres
+                                           •   Describe the pollution problems caused by non-biodegradable
+                                               plastics
+                                           •   Deduce the structure of the polymer product from a given alkene
+                                               and vice versa
+                                           •   Describe the formation of nylon (a polyamide) and Terylene
+                                               (a polyester) by condensation polymerisation, the structure of
+                                               nylon being represented as:
+                                                 O         O                 O          O                O
+
+                                                 C         C   N         N   C          C   N        N   C
+
+                                                               H         H                  H        H
+
+                                               and the structure of Terylene as:
+                                                 O         O                 O          O
+
+                                                 C         C   O         O   C          C   O       O
+
+                                               (Details of manufacture and mechanisms of these
+                                               polymerisations are not required.)
+         14.8 (b) Natural macromolecules   Supplement
+                                           •   Name proteins, fats and carbohydrates as the main constituents
+                                               of food
+                                           •   Describe proteins as possessing the same (amide) linkages as
+                                               nylon but with different units
+                                           •   Describe the structure of proteins as:
+
+
+
+
+                                           •   Describe the hydrolysis of proteins to amino acids (Structures and
+                                               names are not required.)
+                                           •   Describe fats as esters possessing the same linkage as Terylene
+                                               but with different units
+                                           •   Describe soap as a product of hydrolysis of fats
+                                           •   Describe complex carbohydrates in terms of
+                                               a large number of sugar units, considered as
+                                               HO         OH, joined together by condensation polymerisation,
+                                               e.g. O           O        O         O
+                                           •   Describe the acid hydrolysis of complex carbohydrates
+                                               (e.g. starch) to give simple sugars
+                                           •   Describe the fermentation of simple sugars to produce ethanol
+                                               (and carbon dioxide) (Candidates will not be expected to give the
+                                               molecular formulae of sugars.)
+                                           •   Describe, in outline, the usefulness of chromatography
+                                               in separating and identifying the products of hydrolysis of
+                                               carbohydrates and proteins
+
+
+
+
+26      Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                       Curriculum content
+
+
+
+
+7.       Practical assessment
+
+Scientific subjects are, by their nature, experimental. So it is important that an assessment of a candidate’s
+knowledge and understanding of Chemistry should contain a practical component (see Assessment
+Objective C).
+
+Schools’ circumstances (e.g. the availability of resources) differ greatly, so three alternative ways of
+examining the practical component are provided. The three alternatives are:
+•    Paper 4 – Coursework (school-based assessment)
+•    Paper 5 – Practical Test
+•    Paper 6 – Alternative to Practical (written paper).
+
+Whichever practical assessment route is chosen, the following points should be noted:
+•    the same assessment objectives apply
+•    the same practical skills are to be learned and developed
+•    the same benefits to theoretical understanding come from all practical work
+•    the same motivational effect, enthusiasm and enjoyment should be experienced
+•    the same sequence of practical activities is appropriate.
+
+
+
+
+                                           Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.          27
+Curriculum content
+
+
+
+
+        7.1 Paper 4: Coursework
+        Teachers may not undertake school-based assessment without the written approval of Cambridge. This will
+        only be given to teachers who satisfy Cambridge requirements concerning moderation and they will have to
+        undergo special training in assessment before entering candidates.
+
+        Cambridge offers schools in-service training in the form of courses held at intervals in Cambridge and
+        elsewhere, and also via distance training manuals.
+
+        The experimental skills and abilities to be assessed are:
+        C1 Using and organising techniques, apparatus and materials
+        C2 Observing, measuring and recording
+        C3 Handling experimental observations and data
+        C4 Planning and evaluating investigations
+
+        The four skills carry equal weighting.
+
+        All assessments must be based on experimental work carried out by the candidates.
+
+        It is expected that the teaching and assessment of experimental skills and abilities will take place throughout
+        the course.
+
+        Teachers must ensure that they can make available to Cambridge evidence of two assessments of each
+        skill for each candidate. For skills C1 to C4 inclusive, information about the tasks set and how the marks
+        were awarded will be required. In addition, for skills C2, C3 and C4, the candidate’s written work will also be
+        required.
+
+        The assessment scores finally recorded for each skill must represent the candidate’s best performances.
+
+        For candidates who miss the assessment of a given skill through no fault of their own, for example because
+        of illness, and who cannot be assessed on another occasion, Cambridge procedure for special consideration
+        should be followed. However, candidates who for no good reason absent themselves from an assessment
+        of a given skill should be given a mark of zero for that assessment.
+
+
+        Criteria for assessment of experimental skills and abilities
+        Each skill must be assessed on a six-point scale, level 6 being the highest level of achievement. Each of the
+        skills is defined in terms of three levels of achievement at scores of 2, 4, and 6.
+
+        A score of 0 is available if there is no evidence of positive achievement for a skill.
+
+        For candidates who do not meet the criteria for a score of 2, a score of 1 is available if there is some
+        evidence of positive achievement.
+
+        A score of 3 is available for candidates who go beyond the level defined for 2, but who do not meet fully the
+        criteria for 4.
+
+        Similarly, a score of 5 is available for those who go beyond the level defined for 4, but do not meet fully the
+        criteria for 6.
+
+
+
+
+28      Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                  Curriculum content
+
+
+
+
+Score   Skill C1: Using and organising techniques, apparatus and materials
+ 0      No evidence of positive achievement for this skill.
+ 1      Some evidence of positive achievement, but the criteria for a score of 2 are not met.
+ 2      Follows written, diagrammatic or oral instructions to perform a single practical operation.
+        Uses familiar apparatus and materials adequately, needing reminders on points of safety.
+ 3      Is beyond the level defined for 2, but does not meet fully the criteria for 4.
+ 4      Follows written, diagrammatic or oral instructions to perform an experiment involving a series of
+        step-by-step practical operations.
+        Uses familiar apparatus, materials and techniques adequately and safely.
+ 5      Is beyond the level defined for 4, but does not meet fully the criteria for 6.
+ 6      Follows written, diagrammatic or oral instructions to perform an experiment involving a series of
+        practical operations where there may be a need to modify or adjust one step in the light of the
+        effect of a previous step.
+        Uses familiar apparatus, materials and techniques safely, correctly and methodically.
+
+Score   Skill C2: Observing, measuring and recording
+ 0      No evidence of positive achievement for this skill.
+ 1      Some evidence of positive achievement, but the criteria for a score of 2 are not met.
+ 2      Makes observations or readings given detailed instructions.
+        Records results in an appropriate manner given a detailed format.
+ 3      Is beyond the level defined for 2, but does not meet fully the criteria for 4.
+ 4      Makes relevant observations, measurements or estimates given an outline format or brief
+        guidelines.
+        Records results in an appropriate manner given an outline format.
+ 5      Is beyond the level defined for 4, but does not meet fully the criteria for 6.
+ 6      Makes relevant observations, measurements or estimates to a degree of accuracy appropriate
+        to the instruments or techniques used.
+        Records results in an appropriate manner given no format.
+
+
+
+
+                                       Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.         29
+Curriculum content
+
+
+
+
+         Score       Skill C3: Handling experimental observations and data
+            0        No evidence of positive achievement for this skill.
+            1        Some evidence of positive achievement, but the criteria for a score of 2 are not met.
+            2        Processes results in an appropriate manner given a detailed format.
+                     Draws an obvious qualitative conclusion from the results of an experiment.
+            3        Is beyond the level defined for 2, but does not meet fully the criteria for 4.
+            4        Processes results in an appropriate manner given an outline format.
+                     Recognises and comments on anomalous results.
+                     Draws qualitative conclusions which are consistent with obtained results and deduces patterns
+                     in data.
+            5        Is beyond the level defined for 4, but does not meet fully the criteria for 6.
+            6        Processes results in an appropriate manner given no format.
+                     Deals appropriately with anomalous or inconsistent results.
+                     Recognises and comments on possible sources of experimental error.
+                     Expresses conclusions as generalisations or patterns where appropriate.
+
+         Score       Skill C4: Planning and evaluating investigations
+            0        No evidence of positive achievement for this skill.
+            1        Some evidence of positive achievement, but the criteria for a score of 2 are not met.
+            2        Suggests a simple experimental strategy to investigate a given practical problem.
+                     Attempts ‘trial and error’ modification in the light of the experimental work carried out.
+            3        Is beyond the level defined for 2, but does not meet fully the criteria for 4.
+            4        Specifies a sequence of activities to investigate a given practical problem.
+                     In a situation where there are two variables, recognises the need to keep one of them constant
+                     while the other is being changed.
+                     Comments critically on the original plan, and implements appropriate changes in the light of the
+                     experimental work carried out.
+            5        Is beyond the level defined for 4, but does not meet fully the criteria for 6.
+            6        Analyses a practical problem systematically and produces a logical plan for an investigation.
+                     In a given situation, recognises that there are a number of variables and attempts to control them.
+                     Evaluates chosen procedures, suggests/implements modifications where appropriate and shows
+                     a systematic approach in dealing with unexpected results.
+
+
+
+
+30      Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                      Curriculum content
+
+
+
+
+Guidance on candidate assessment
+The following notes are designed to help teachers make valid and reliable assessments of the skills and
+abilities of their candidates.
+•   The assessments should be based on the principle of positive achievement: candidates should be given
+    opportunities to demonstrate what they understand and can do.
+•   It is expected that candidates will have had opportunities to acquire a given skill before assessment
+    takes place.
+•   It is not expected that all of the practical work undertaken by a candidate will be assessed.
+•   Assessments can be carried out at any time during the course. However, at whatever stage
+    assessments are done, the standards applied must be those expected at the end of the course, as
+    exemplified in the criteria for the skills.
+•   Assessments should normally be made by the person responsible for teaching the candidates.
+•   A given practical task is unlikely to provide opportunities for all aspects of the criteria at a given level
+    for a particular skill to be satisfied; for example, there may not be any anomalous results (Skill C3).
+    However, by using a range of practical work, teachers should ensure that opportunities are provided for
+    all aspects of the criteria to be satisfied during the course.
+•   Extended experimental investigations are of great educational value. If such investigations are used
+    for assessment purposes, teachers should make sure that the candidates have ample opportunity for
+    displaying the skills and abilities required by the scheme of assessment.
+•   It is not necessary for all candidates within a teaching group, or within a Centre, to be assessed on
+    exactly the same practical work, although teachers can use work that is undertaken by all of their
+    candidates.
+•   When assessing group work, teachers must ensure that each candidate’s individual contribution is
+    assessed.
+•   Skill C1 might not generate a written product from the candidates; it will often be assessed by watching
+    the candidates carrying out practical work.
+•   Skills C2, C3 and C4 will usually generate a written product from the candidates; this will provide
+    evidence for moderation.
+•   Raw scores for individual practical assessments should be recorded on the Individual Candidate Record
+    Card. The final, internally moderated total score should be recorded on the Coursework Assessment
+    Summary Form (examples of both forms, plus the Sciences Experiment Form, are at the back of this
+    syllabus).
+•   Raw scores for individual practical assessments may be given to candidates as part of the normal
+    feedback from the teacher. The final, internally moderated, total score should not be given to the
+    candidate.
+
+
+
+
+                                         Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.           31
+Curriculum content
+
+
+
+
+        Moderation
+        Internal moderation
+        When several teachers in a Centre are involved in internal assessment, arrangements must be made within
+        the Centre for all candidates to be assessed to the same standard. It is essential that the marks for each skill
+        assigned within different teaching groups (or classes) are moderated internally for the whole Centre entry.
+        The Centre assessments will then be moderated externally by Cambridge.
+
+        External moderation
+        External moderation of internal assessment is carried out by Cambridge. Centres must submit candidates’
+        internally assessed marks to Cambridge. The deadlines and methods for submitting internally assessed
+        marks are in the Cambridge Administrative Guide available on our website.
+
+        Once it has received the marks, Cambridge will draw up a list of sample candidates whose work will be
+        moderated (a further sample may also be requested), and will ask the Centre to send immediately every
+        piece of work that has contributed towards these candidates’ final marks. Individual Candidate Record
+        Cards and Coursework Assessment Summary Forms must also be sent with the coursework. All remaining
+        coursework and records should be kept by the Centre until results are published.
+
+        Ideally, Centres should use loose-leaf A4 file paper for practical written work, as this is cheaper to send by
+        post. Original work is preferred for moderation, but authenticated photocopies can be sent if absolutely
+        necessary.
+
+        Pieces of work for each skill should not be stapled together. Each piece of work should be clearly and
+        securely labelled with:
+        •   the skill being assessed
+        •   the Centre number
+        •   the candidate’s name and number
+        •   the title of the experiment
+        •   a copy of the mark scheme used
+        •   the mark awarded.
+
+
+
+
+32      Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                     Curriculum content
+
+
+
+
+7.2 Paper 5: Practical Test
+Candidates may be asked to carry out exercises involving:
+•   simple quantitative experiments involving the measurement of volumes
+•   rates (speeds) of reaction
+•   measurement of temperature based on a thermometer with 1 °C graduations
+•   problems of an investigatory nature, possibly including suitable organic compounds
+•   simple paper chromatography
+•   filtration
+•   identification of ions and gases as specified in the Core curriculum (the question papers will include
+    notes on qualitative analysis for the use of candidates in the examination).
+
+Candidates may be required to do the following:
+•   record readings from apparatus
+•   describe, explain or comment on experimental arrangements and techniques
+•   complete tables of data
+•   draw conclusions from observations and/or from information given
+•   interpret and evaluate observations and experimental data
+•   plot graphs and/or interpret graphical information
+•   identify sources of error and suggest possible improvements in procedures
+•   plan an investigation, including suggesting suitable techniques and apparatus.
+
+Candidates will not be required to carry out weighing for the practical test.
+
+Apparatus List
+This list below details the apparatus expected to be generally available for examination purposes. The list
+is not exhaustive: in particular, items that are commonly regarded as standard equipment in a chemical
+laboratory (such as Bunsen burners or tripods) are not included. The number of items stated is for each
+candidate:
+•   one burette, 50 cm3
+•   one pipette, 25 cm3
+•   a pipette filler
+•   two conical flasks within the range 150 cm3 to 250 cm3
+•   a measuring cylinder, 50 cm3 or 25 cm3
+•   a filter funnel
+•   a beaker, squat form with lip, 250 cm3
+•   a thermometer, –10 °C to +110 °C at 1 °C graduations
+•   a polystyrene or other plastic beaker of approximate capacity 150 cm3
+•   clocks (or wall-clock) to measure to an accuracy of about 1s (where clocks are specified, candidates may
+    use their own wristwatch if they prefer)
+•   wash bottle
+•   test-tubes (some of which should be Pyrex or hard glass), approximately 125 mm × 16 mm
+•   boiling tubes, approximately 150 mm × 25 mm
+•   stirring rod.
+
+
+
+
+                                         Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.          33
+Curriculum content
+
+
+
+
+        7.3 Paper 6: Alternative to Practical
+        This paper is designed to test candidates’ familiarity with laboratory practical procedure.
+
+        Questions may be set from the following experimental contexts:
+        •   simple quantitative experiments involving the measurement of volumes
+        •   rates (speeds) of reaction
+        •   measurement of temperature based on a thermometer with 1 °C graduations
+        •   problems of an investigatory nature, possibly including suitable organic compounds
+        •   simple paper chromatography
+        •   filtration
+        •   identification of ions and gases as specified in the Core curriculum.
+
+        Questions may be set requiring candidates to do the following:
+        •   record readings from diagrams of apparatus
+        •   describe, explain or comment on experimental arrangements and techniques
+        •   complete tables of data
+        •   draw conclusions from information given
+        •   interpret and evaluate observations and experimental data
+        •   describe tests for gases and ions, and/or draw conclusions from such tests
+        •   plot graphs and/or interpret graphical information
+        •   identify sources of error and suggest possible improvements in procedures
+        •   plan an investigation, including suggesting suitable techniques and apparatus.
+
+
+
+
+34      Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                           Appendix A
+
+
+
+
+8.        Appendix A
+
+8.1 Grade descriptions
+The scheme of assessment is intended to encourage positive achievement by all candidates.
+
+
+     Grade A         Candidate must show mastery of the Core curriculum and the Extended
+                     curriculum
+
+     A Grade A       •   relate facts to principles and theories and vice versa
+     candidate       •   state why particular techniques are preferred for a procedure or operation
+     will be able    •   select and collate information from a number of sources and present it in a
+     to:                 clear, logical form
+                     •   solve problems in situations which may involve a wide range of variables
+                     •   process data from a number of sources to identify any patterns or trends
+                     •   generate a hypothesis to explain facts, or find facts to support a hypothesis
+
+     Grade C         Candidate must show mastery of the Core curriculum plus some ability to
+                     answer questions which are pitched at a higher level
+
+     A Grade C       •   link facts to situations not specified in the syllabus
+     candidate       •   describe the correct procedure(s) for a multi-stage operation
+     will be able    •   select a range of information from a given source and present it in a clear,
+     to:                 logical form
+                     •   identify patterns or trends in given information
+                     •   solve a problem involving more than one step, but with a limited range of
+                         variables
+                     •   generate a hypothesis to explain a given set of facts or data
+
+     Grade F         Candidate must show competence in answering questions based on the Core
+                     curriculum
+
+     A Grade F       •   recall facts contained in the syllabus
+     candidate       •   indicate the correct procedure for a single operation
+     will be able    •   select and present a single piece of information from a given source
+     to:
+                     •   solve a problem involving one step, or more than one step if structured help is
+                         given
+                     •   identify a pattern or trend where only minor manipulation of data is needed
+                     •   recognise which of two given hypotheses explains a set of facts or data
+
+
+
+
+                                        Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.         35
+36
+
+
+                                                                                                                                                                                                                                                                                                                                                                        Appendix A
+
+
+
+
+Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                                                                                                        The Periodic Table of the Elements
+                                                                                                                                                                                                                       Group
+                                                                            I                  II                                                                                                                                                                             III              IV              V               VI             VII              0
+                                                                                                                                                                                                  1                                                                                                                                                             4
+                                                                                                                                                                                                  H                                                                                                                                                           He
+                                                                                                                                                                                               Hydrogen                                                                                                                                                      Helium
+                                                                                                                                                                                           1                                                                                                                                                            2
+                                                                           7                   9                                                                                                                                                                               11               12             14              16              19              20
+                                                                           Li                 Be                                                                                                                                                                               B                C              N               O                F             Ne
+                                                                         Lithium            Beryllium                                                                                                                                                                        Boron            Carbon         Nitrogen        Oxygen          Fluorine         Neon
+                                                                    3                   4                                                                                                                                                                              5                 6              7               8               9               10
+                                                                           23                  24                                                                                                                                                                              27               28             31              32             35.5             40
+                                                                          Na                  Mg                                                                                                                                                                              Al               Si              P               S               Cl             Ar
+                                                                         Sodium         Magnesium                                                                                                                                                                          Aluminium          Silicon   Phosphorus           Sulfur          Chlorine         Argon
+                                                                    11              12                                                                                                                                                                                 13                14             15              16              17              18
+                                                                           39                  40               45                 48              51            52                55             56              59             59             64             65              70               73             75              79              80              84
+                                                                           K                  Ca               Sc                  Ti              V             Cr               Mn             Fe              Co             Ni              Cu            Zn              Ga               Ge             As              Se               Br             Kr
+                                                                        Potassium           Calcium          Scandium            Titanium    Vanadium         Chromium      Manganese            Iron           Cobalt         Nickel          Copper         Zinc          Gallium      Germanium           Arsenic        Selenium         Bromine         Krypton
+                                                                    19              20                  21                  22              23              24              25             26              27             28              29            30             31                32             33              34              35              36
+                                                                           85                  88               89                 91              93            96                              101             103            106             108           112             115              119            122             128              127            131
+                                                                          Rb                  Sr                Y                  Zr             Nb             Mo               Tc             Ru              Rh             Pd              Ag            Cd              In               Sn             Sb              Te                I             Xe
+                                                                        Rubidium            Strontium         Yttrium        Zirconium           Niobium    Molybdenum      Technetium         Ruthenium    Rhodium           Palladium        Silver    Cadmium             Indium            Tin          Antimony        Tellurium         Iodine         Xenon
+                                                                    37              38                  39                  40              41              42              43             44              45             46              47            48             49                50             51              52              53              54
+                                                                          133                 137              139                 178            181            184              186            190             192            195             197           201             204              207            209
+                                                                          Cs                  Ba               La                  Hf             Ta             W                Re             Os               Ir            Pt              Au            Hg              Tl               Pb              Bi             Po               At             Rn
+                                                                        Caesium              Barium      Lanthanum               Hafnium     Tantalum         Tungsten       Rhenium            Osmium          Iridium       Platinum          Gold         Mercury        Thallium          Lead           Bismuth        Polonium         Astatine        Radon
+                                                                    55              56                  57              * 72                73              74              75             76              77             78              79            80             81                82             83              84              85              86
+                                                                                              226              227
+                                                                           Fr                 Ra               Ac
+                                                                        Francium            Radium           Actinium
+                                                                    87              88                  89              †
+
+                                                                    *58–71 Lanthanoid series
+                                                                    †90–103 Actinoid series
+
+                                                                                                                                                  140            141              144                            150            152             157           159             163              165            167             169              173            175
+                                                                                                                                                  Ce             Pr               Nd             Pm             Sm              Eu             Gd             Tb              Dy               Ho              Er             Tm              Yb              Lu
+                                                                                                                                                 Cerium     Praseodymium    Neodymium      Promethium       Samarium          Europium     Gadolinium        Terbium   Dysprosium            Holmium         Erbium          Thulium        Ytterbium        Lutetium
+                                                                                                                                            58              59              60             61              62             63              64            65             66                67             68              69              70              71
+                                                                                    a                                                             232                             238
+                                                                                                    a = relative atomic mass
+                                                                                                                                                  Th             Pa                U             Np              Pu            Am              Cm             Bk              Cf               Es             Fm              Md              No               Lr
+                                                                    Key             X               X = atomic symbol                            Thorium     Protactinium        Uranium       Neptunium    Plutonium         Americium        Curium    Berkelium         Californium   Einsteinium        Fermium     Mendelevium         Nobelium    Lawrencium
+                                                                                                    b = proton (atomic) number 90                           91              92             93              94             95              96            97             98                99             100             101             102             103
+                                                                                b
+                                                                                                                                                                                                                          3
+                                                                                                                                                        The volume of one mole of any gas is 24 dm at room temperature and pressure (r.t.p.).
+                                                                                                           Appendix A
+
+
+
+
+8.3 Notes for use in qualitative analysis
+Tests for anions
+anion                   test                                         test result
+                   2–
+carbonate (CO3 )        add dilute acid                              effervescence, carbon dioxide
+                                                                     produced
+chloride (Cl –)         acidify with dilute nitric acid, then add    white ppt.
+[in solution]           aqueous silver nitrate
+iodide (I –)            acidify with dilute nitric acid, then add    yellow ppt.
+[in solution]           aqueous silver nitrate
+nitrate (NO3–)          add aqueous sodium hydroxide, then           ammonia produced
+[in solution]           aluminium foil; warm carefully
+sulfate (SO42–)         acidify, then add aqueous barium nitrate     white ppt.
+[in solution]
+
+
+Tests for aqueous cations
+cation                  effect of aqueous sodium hydroxide           effect of aqueous ammonia
+aluminium (Al 3+)       white ppt., soluble in excess giving a       white ppt., insoluble in excess
+                        colourless solution
+ammonium (NH4+)         ammonia produced on warming                                    –
+              2+
+calcium (Ca )           white ppt., insoluble in excess              no ppt. or very slight white ppt.
+              2+
+copper (Cu )            light blue ppt., insoluble in excess         light blue ppt., soluble in excess,
+                                                                     giving a dark blue solution
+iron(II) (Fe2+)         green ppt., insoluble in excess              green ppt., insoluble in excess
+iron(III) (Fe3+)        red-brown ppt., insoluble in excess          red-brown ppt., insoluble in excess
+zinc (Zn2+)             white ppt., soluble in excess, giving a      white ppt., soluble in excess,
+                        colourless solution                          giving a colourless solution
+
+
+Tests for gases
+gas                     test and test result
+ammonia (NH3)           turns damp red litmus paper blue
+carbon dioxide (CO2)    turns limewater milky
+chlorine (Cl 2)         bleaches damp litmus paper
+hydrogen (H2)           ‘pops’ with a lighted splint
+oxygen (O2)             relights a glowing splint
+
+
+
+
+                                       Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.          37
+Appendix A
+
+
+
+
+       8.4 Safety in the laboratory
+       Responsibility for safety matters rests with Centres. Further information can be found in the following UK
+       associations, websites, publications and regulations.
+
+       Associations
+       CLEAPSS is an advisory service providing support in practical science and technology, primarily for UK
+       schools. International schools and post-16 colleges can apply for associate membership which includes
+       access to the CLEAPSS publications listed below.
+       http://www.cleapss.org.uk
+
+
+       Websites
+       http://www.chemsoc.org/networks/learnnet/Safety.htm
+       http://www.ncbe.reading.ac.uk/NCBE/SAFETY/menu.html
+       http://www.microbiologyonline.org.uk/safety.html
+
+
+       Publications
+       Safeguards in the School Laboratory, ASE, 11th Edition, 2006
+       Topics in Safety, ASE, 3rd Edition, 2001
+       CLEAPSS Laboratory Handbook, updated 2005 (available to CLEAPSS members only)
+       CLEAPSS Hazcards, 2005 update of 1995 edition (available to CLEAPSS members only)
+       Safety in Science Education, DfES, HMSO, 1996
+       Hazardous Chemicals Manual, SSERC, 1997
+       Hazardous Chemicals. An interactive manual for science education, SSERC, 2002 (CD)
+
+
+       UK Regulations
+       Control of Substances Hazardous to Health Regulations (COSHH) 2002
+       http://www.opsi.gov.uk/SI/si2002/20022677.htm, a brief guide may be found at
+       http://www.hse.gov.uk/pubns/indg136.pdf
+
+
+
+
+38     Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                              Appendix A
+
+
+
+
+8.5 Glossary of terms used in science papers
+The glossary (which is relevant only to Science subjects) will prove helpful to candidates as a guide, but it is
+neither exhaustive nor definitive. The glossary has been deliberately kept brief, not only with respect to the
+number of terms included, but also to the descriptions of their meanings. Candidates should appreciate that
+the meaning of a term must depend, in part, on its context.
+
+1. Define (the term(s) … ) is intended literally, only a formal statement or equivalent paraphrase being
+   required.
+2. What do you understand by/What is meant by (the term(s) … ) normally implies that a definition should
+   be given, together with some relevant comment on the significance or context of the term(s) concerned,
+   especially where two or more terms are included in the question. The amount of supplementary
+   comment intended should be interpreted in the light of the indicated mark value.
+3. State implies a concise answer with little or no supporting argument (e.g. a numerical answer that can
+   readily be obtained ‘by inspection’).
+4. List requires a number of points, generally each of one word, with no elaboration. Where a given
+   number of points is specified this should not be exceeded.
+5. Explain may imply reasoning or some reference to theory, depending on the context.
+6. Describe requires the candidate to state in words (using diagrams where appropriate) the main points
+   of the topic. It is often used with reference either to particular phenomena or to particular experiments.
+   In the former instance, the term usually implies that the answer should include reference to (visual)
+   observations associated with the phenomena.
+    In other contexts, describe should be interpreted more generally (i.e. the candidate has greater
+    discretion about the nature and the organisation of the material to be included in the answer). Describe
+    and explain may be coupled, as may state and explain.
+7. Discuss requires the candidate to give a critical account of the points involved in the topic.
+8. Outline implies brevity (i.e. restricting the answer to giving essentials).
+9. Predict implies that the candidate is not expected to produce the required answer by recall but by
+   making a logical connection between other pieces of information. Such information may be wholly given
+   in the question or may depend on answers extracted in an earlier part of the question.
+    Predict also implies a concise answer with no supporting statement required.
+10. Deduce is used in a similar way to predict except that some supporting statement is required,
+    e.g. reference to a law or principle, or the necessary reasoning is to be included in the answer.
+11. Suggest is used in two main contexts, i.e. either to imply that there is no unique answer (e.g. in
+    Chemistry, two or more substances may satisfy the given conditions describing an ‘unknown’), or to
+    imply that candidates are expected to apply their general knowledge of the subject to a ‘novel’ situation,
+    one that may be formally ‘not in the syllabus’ – many data response and problem solving questions are
+    of this type.
+12. Find is a general term that may variously be interpreted as calculate, measure, determine, etc.
+13. Calculate is used when a numerical answer is required. In general, working should be shown, especially
+    where two or more steps are involved.
+14. Measure implies that the quantity concerned can be directly obtained from a suitable measuring
+    instrument (e.g. length, using a rule, or mass, using a balance).
+15. Determine often implies that the quantity concerned cannot be measured directly but is obtained
+    by calculation, substituting measured or known values of other quantities into a standard formula
+    e.g. relative molecular mass.
+
+
+
+
+                                          Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.          39
+Appendix A
+
+
+
+
+       16. Estimate implies a reasoned order of magnitude statement or calculation of the quantity concerned,
+           making such simplifying assumptions as may be necessary about points of principle and about the
+           values of quantities not otherwise included in the question.
+       17. Sketch, when applied to graph work, implies that the shape and/or position of the curve need only be
+           qualitatively correct, but candidates should be aware that, depending on the context, some quantitative
+           aspects may be looked for (e.g. passing through the origin, having an intercept).
+             In diagrams, sketch implies that simple, freehand drawing is acceptable; nevertheless, care should be
+             taken over proportions and the clear exposition of important details.
+
+
+
+       8.6 Mathematical requirements
+       Calculators may be used in all parts of the examination.
+
+       Candidates should be able to:
+       •     add, subtract, multiply and divide
+       •     use averages, decimals, fractions, percentages, ratios and reciprocals
+       •     recognise and use standard notation
+       •     use direct and inverse proportion
+       •     use positive, whole number indices
+       •     draw charts and graphs from given data
+       •     interpret charts and graphs
+       •     select suitable scales and axes for graphs
+       •     make approximate evaluations of numerical expressions
+       •     recognise and use the relationship between length, surface area and volume and their units on metric
+             scales
+       •     use usual mathematical instruments (ruler, compasses, protractor, set square)
+       •     understand the meaning of angle, curve, circle, radius, diameter, square, parallelogram, rectangle and
+             diagonal
+       •     solve equations of the form x = yz for any one term when the other two are known.
+
+
+
+       8.7 Forms
+       This section contains copies of the following forms, together with instructions on how to complete them.
+       Sciences Experiment Form
+       Individual Candidate Record Card
+       Coursework Assessment Summary Form
+
+
+
+
+40     Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                            Appendix A
+
+
+
+
+SCIENCES
+Experiment Form
+IGCSE 2015
+
+Please read the instructions printed overleaf.
+
+Centre number                                         Centre name
+
+Syllabus code             0       6       2       0   Syllabus title    Chemistry
+
+Component number              0               4       Component title   Coursework
+
+June/November        2     0          1           5
+
+ Experiment                                                Experiment                                Skill(s)
+  number                                                                                            assessed
+
+
+
+
+WMS627                                                                           IGCSE/CHEMISTRY/CW/EX/
+
+
+
+
+                                              Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.    41
+Appendix A
+
+
+
+
+       Instructions for completing Sciences Experiment Form
+       1. Complete the information at the head of the form.
+       2. Use a separate form for each Syllabus.
+       3. Give a brief description of each of the experiments your students performed for assessment in the
+          Cambridge IGCSE Syllabus indicated. Use additional sheets as necessary.
+       4. Copies of the experiment forms and the corresponding worksheets/instructions and marking schemes
+          will be required for each assessed task sampled, for each of Skills C1 to C4 inclusive.
+
+
+
+
+        WMS627                                                                   IGCSE/CHEMISTRY/CW/EX/
+
+
+
+
+42     Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                    SCIENCES
+                                                                    Individual Candidate Record Card
+                                                                    IGCSE 2015
+
+                                                                    Please read the instructions printed on the previous page and the General Coursework Regulations before completing this form.
+                                                                    Centre number                                  Centre name                                                        June/November          2   0   1     5
+                                                                    Candidate number                               Candidate name                                                     Teaching group/set
+
+                                                                    Syllabus code                 0    6   2   0   Syllabus title       CHEMISTRY         Component number    0   4   Component title      COURSEWORK
+
+                                                                    Date of assessment   Experiment number from         Assess at least twice: ring highest two       Relevant comments (for example, if help was given)
+                                                                                           Sciences Experiment                   marks for each skill
+                                                                                                  Form                       (Max 6 each assessment)
+
+
+
+
+Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                                                                         C1           C2         C3          C4
+
+
+
+
+                                                                              Marks to be transferred to                                                                     TOTAL
+
+                                                                       Coursework Assessment Summary Form            (max 12)       (max 12)   (max 12)    (max 12)       (max 48)
+
+
+
+
+                                                                                                                                                                                                                               Appendix A
+                                                                    WMS626                                                                                                                    IGCSE/CHEMISTRY/CW/S/
+
+43
+44
+
+
+                                                                                                                                                                                                                                     Appendix A
+                                                                    Instructions for completing Individual Candidate Record Cards
+
+
+
+
+Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                    1. Complete the information at the head of the form.
+                                                                    2. Mark each item of Coursework for each candidate according to instructions given in the Syllabus and Training Manual.
+                                                                    3. Enter marks and total marks in the appropriate spaces. Complete any other sections of the form required.
+                                                                    4. Ensure that the addition of marks is independently checked.
+                                                                    5. It is essential that the marks of candidates from different teaching groups within each Centre are moderated internally. This means that the
+                                                                       marks awarded to all candidates within a Centre must be brought to a common standard by the teacher responsible for co-ordinating the internal
+                                                                       assessment (i.e. the internal moderator), and a single valid and reliable set of marks should be produced which reflects the relative attainment of all the
+                                                                       candidates in the Coursework component at the Centre.
+                                                                    6. Transfer the marks to the Coursework Assessment Summary Form in accordance with the instructions given on that document.
+                                                                    7. Retain all Individual Candidate Record Cards and Coursework which will be required for external moderation. The deadlines and methods for
+                                                                       submitting internally assessed marks are in the Cambridge Administrative Guide available on our website.
+
+
+                                                                       Note: These Record Cards are to be used by teachers only for students who have undertaken Coursework as part of their Cambridge IGCSE.
+
+
+
+
+                                                                     WMS626                                                                                                                          IGCSE/CHEMISTRY/CW/S/
+                                                                    SCIENCES
+                                                                    Coursework Assessment Summary Form
+                                                                    IGCSE 2015
+
+                                                                    Please read the instructions printed overleaf and the General Coursework Regulations before completing this form.
+                                                                    Centre number                                        Centre name                                                     June/November         2   0   1   5
+                                                                    Syllabus code                   0      6   2   0     Syllabus title       CHEMISTRY    Component number   0    4     Component title     COURSEWORK
+
+                                                                                                                       Teaching             C1            C2         C3             C4          Total mark      Internally
+                                                                    Candidate                                          group/set                                                                              moderated mark
+                                                                    number      Candidate name                                            (max 12)   (max 12)     (max 12)        (max 12)       (max 48)        (max 48)
+
+
+
+
+Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+
+
+
+                                                                    Name of teacher completing this form                                             Signature                                        Date
+
+
+
+                                                                                                                                                                                                                               Appendix A
+                                                                    Name of internal moderator                                                       Signature                                        Date
+
+                                                                    WMS626                                                                                                                        IGCSE/CHEMISTRY/CW/S/
+45
+46
+
+
+                                                                                                                                                                                                                                      Appendix A
+                                                                    A. Instructions for completing Coursework Assessment Summary Forms
+
+
+
+
+Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                                    1. Complete the information at the head of the form.
+                                                                    2. List the candidates in an order which will allow ease of transfer of information to a computer-printed Coursework mark sheet MS1 at a later stage (i.e. in
+                                                                       candidate index number order, where this is known; see item B.1 below). Show the teaching group or set for each candidate. The initials of the teacher
+                                                                       may be used to indicate group or set.
+                                                                    3. Transfer each candidate’s marks from his or her Individual Candidate Record Card to this form as follows:
+                                                                       (a) Where there are columns for individual skills or assignments, enter the marks initially awarded (i.e. before internal moderation took place).
+                                                                       (b) In the column headed ‘Total Mark’, enter the total mark awarded before internal moderation took place.
+                                                                       (c) In the column headed ‘Internally Moderated Mark’, enter the total mark awarded after internal moderation took place.
+                                                                    4. Both the teacher completing the form and the internal moderator (or moderators) should check the form and complete and sign the bottom portion.
+                                                                    B. Procedures for external moderation
+                                                                    1. University of Cambridge International Examinations sends a computer-printed Coursework mark sheet MS1 to each Centre (in late March for the June
+                                                                       examination and in early October for the November examination) showing the names and index numbers of each candidate. Transfer the total internally
+                                                                       moderated mark for each candidate from the Coursework Assessment Summary Form to the computer-printed Coursework mark sheet MS1.
+                                                                    2. The top copy of the computer-printed Coursework mark sheet MS1 must be despatched in the specially provided envelope. The deadlines and methods for
+                                                                       submitting internally assessed marks are in the Cambridge Administrative Guide available on our website.
+                                                                    3. Cambridge will select a list of candidates whose work is required for external moderation. As soon as this list is received, send candidates’ work, with the
+                                                                       corresponding Individual Candidate Record Cards, this summary form and the second copy of MS1, to Cambridge.
+                                                                    4. Experiment Forms, Work Sheets and Marking Schemes must be included for each task that has contributed to the final mark of these candidates.
+                                                                    5. Photocopies of the samples may be sent but candidates’ original work, with marks and comments from the teacher, is preferred.
+                                                                    6. (a) The pieces of work for each skill should not be stapled together, nor should individual sheets be enclosed in plastic wallets.
+                                                                       (b) Each piece of work should be clearly labelled with the skill being assessed, Centre name, candidate name and index number and the mark awarded. For
+                                                                           each task, supply the information requested in B.4 above.
+                                                                    7. Cambridge reserves the right to ask for further samples of Coursework.
+
+
+
+
+                                                                     WMS626                                                                                                                    IGCSE/CHEMISTRY/CW/S/
+                                                                                                     Other information
+
+
+
+
+9.      Other information
+
+Equality and inclusion
+Cambridge International Examinations has taken great care in the preparation of this syllabus and
+assessment materials to avoid bias of any kind. To comply with the UK Equality Act (2010), Cambridge has
+designed this qualification with the aim of avoiding direct and indirect discrimination.
+
+The standard assessment arrangements may present unnecessary barriers for candidates with disabilities
+or learning difficulties. Arrangements can be put in place for these candidates to enable them to access the
+assessments and receive recognition of their attainment. Access arrangements will not be agreed if they
+give candidates an unfair advantage over others or if they compromise the standards being assessed.
+
+Candidates who are unable to access the assessment of any component may be eligible to receive an
+award based on the parts of the assessment they have taken.
+
+Information on access arrangements is found in the Cambridge Handbook which can be downloaded from
+the website www.cie.org.uk
+
+
+Language
+This syllabus and the associated assessment materials are available in English only.
+
+
+Grading and reporting
+Cambridge IGCSE results are shown by one of the grades A*, A, B, C, D, E, F or G indicating the standard
+achieved, A* being the highest and G the lowest. ‘Ungraded’ indicates that the candidate’s performance fell
+short of the standard required for grade G. ‘Ungraded’ will be reported on the statement of results but not
+on the certificate. The letters Q (result pending); X (no results) and Y (to be issued) may also appear on the
+statement of results but not on the certificate.
+
+
+Entry codes
+To maintain the security of our examinations we produce question papers for different areas of the world,
+known as ‘administrative zones’. Where the component entry code has two digits, the first digit is the
+component number given in the syllabus. The second digit is the location code, specific to an administrative
+zone. Information about entry codes, examination timetables and administrative instructions can be found in
+the Cambridge Guide to Making Entries.
+
+
+
+
+                                        Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.         47
+Additional information for England, Wales and Northern Ireland
+
+
+
+
+        10. Additional information for England, Wales and
+            Northern Ireland
+
+        This syllabus appears on the Register of Regulated Qualifications (http://register.ofqual.gov.uk) as a
+        Cambridge International Level 1/Level 2 Certificate. In other contexts it is known as a Cambridge IGCSE..
+
+        Cambridge International Level 1/Level 2 Certificates are approved for regulation in England, Wales and
+        Northern Ireland and are eligible for inclusion in school and college performance tables.
+
+        For up-to-date information on the performance tables, including the list of qualifications which count
+        towards the English Baccalaureate, please go to the Department for Education website
+        (www.education.gov.uk/performancetables).
+
+        Candidates who are awarded grades D to G will have achieved an award at Level 1 of the National
+        Qualifications Framework. Candidates who are awarded grades A* to C will have achieved an award at
+        Level 2 of the National Qualifications Framework.
+
+
+        Prior learning
+        Candidates in England who are beginning this course should normally have followed the Key Stage 3
+        programme of study within the National Curriculum for England.
+
+        Other candidates beginning this course should have achieved an equivalent level of general education.
+
+
+        Progression
+        Cambridge International Level 1/Level 2 Certificates are general qualifications that enable candidates to
+        progress either directly to employment, or to proceed to further qualifications.
+
+        This syllabus provides a foundation for further study at levels 2 and 3 in the National Qualifications
+        Framework, including GCSE, Cambridge International AS and A Level GCE, and Cambridge Pre-U
+        qualifications.
+
+        Candidates who are awarded grades C to A* are well prepared to follow courses leading to Level 3
+        AS and A Level GCE Chemistry, Cambridge Pre-U Chemistry, IB Certificates in Chemistry or the Cambridge
+        International AS and A Level Chemistry.
+
+
+        Grading and reporting
+        Cambridge International Level 1/Level 2 Certificate results are shown by one of the grades A*, A, B, C, D,
+        E, F or G indicating the standard achieved, A* being the highest and G the lowest. ‘Ungraded’ indicates that
+        the candidate’s performance fell short of the standard required for grade G. ‘Ungraded’ will be reported on
+        the statement of results but not on the certificate. The letters Q (result pending); X (no results) and Y (to be
+        issued) may also appear on the statement of results but not on the certificate.
+
+
+        Overlapping qualifications
+        Every qualification is assigned to a national classification code indicating the subject area to which it belongs.
+        Candidates who enter for more than one qualification with the same classification code will only have one
+        grade (the highest) counted for the purpose of the school and college performance tables. Centres may
+
+
+
+
+48      Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+                                                          Additional information for England, Wales and Northern Ireland
+
+
+
+
+wish to advise candidates that, if they take two qualifications with the same classification code, colleges are
+very likely to take the view that they have achieved only one of the two qualifications. Candidates who have
+any doubts about their subject combinations should seek advice, either from their centre or the institution to
+which they wish to progress.
+
+
+Spiritual, moral, ethical, social, legislative, economic and cultural issues
+The syllabus provides a number of areas in which candidates may appreciate the moral, social, ethical,
+economic and cultural issues surrounding chemical industry, both on a local and on a global scale. It is
+expected that candidates will gain a deeper appreciation and understanding of the atomic and molecular
+workings of the world around them.
+
+While gaining experience of practical skills, candidates have the opportunity to develop their ability to work
+as a team, where appropriate, and to value the contribution of others’ ideas.
+
+
+Sustainable development, health and safety considerations and international
+developments
+This syllabus offers opportunities to develop ideas on sustainable development and environmental issues,
+health and safety, and the international dimension.
+•   Sustainable development and environmental issues
+    Aspects of environmental education and sustainable development occur in relation to reducing the
+    impact of chemical industry on the environment and improving efficiency of synthesis.
+    Aspects of environmental education and sustainable development are covered in topics 6.2, 7.2, 10.3,
+    11, 13, 14.2, 14.8(a).
+•   Health and safety
+    The following health and safety issues feature in this syllabus:
+    •   candidates are required to adhere to good health and safety practice in the laboratory
+    •   issues associated with the impact of electricity generation and chemical industry on the
+        environment.
+    Health and safety issues are covered in topics 6.2, 7.1, 11, 14.2.
+•   The international dimension
+    There are opportunities in this syllabus to investigate local, national and international contributions to the
+    subject field, and to appreciate the global significance of chemistry.
+    For example, fuel cells (topic 6.2), industrial processes (topics 10.3(a), 11 and 14.5), polymer chemistry
+    (topic 14.8(a)), and environmental chemistry (topic 13).
+
+
+
+
+                                          Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.          49
+Additional information for England, Wales and Northern Ireland
+
+
+
+
+        Key Skills
+        This syllabus provides opportunities for learners to develop the following Key Skills at Level 1 and/or Level 2:
+
+        •   Application of number
+        •   Communication
+        •   Information technology
+        •   Improving own learning and performance
+        •   Working with others
+        •   Problem solving.
+
+        The extent to which this evidence fulfulls the Key Skills criteria at these levels will be totally dependent on
+        the style of teaching and learning. Further information on Key Skills can be found on the Ofqual website
+        www.ofqual.gov.uk
+
+
+
+
+50      Cambridge IGCSE Chemistry 0620. Syllabus for examination in 2015.
+Cambridge International Examinations
+1 Hills Road, Cambridge, CB1 2EU, United Kingdom
+Tel: +44 (0)1223 553554 Fax: +44 (0)1223 553558
+Email: info@cie.org.uk www.cie.org.uk
+® IGCSE is the registered trademark of Cambridge International Examinations.
+
+© Cambridge International Examinations 2013
+
+
+
+
+ *9170428242*
+

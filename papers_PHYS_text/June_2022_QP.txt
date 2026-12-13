@@ -1,1717 +1,1677 @@
---- Page 1 ---
-PMT
-Please check the examination details below before entering your candidate information
-Candidate surname
+                                                                                                                                          PMT
 
-Centre Number
 
-Other names
+                                      Please check the examination details below before entering your candidate information
+                                Candidate surname                                            Other names
 
-Candidate Number
 
-Pearson Edexcel International GCSE (9–1)
-Paper
-reference
+                               Centre Number                  Candidate Number
 
-Time 2 hours
 
-4PH1/1P 4SD0/1P
 
-Physics
 
- 
+                               Pearson Edexcel International GCSE (9–1)
+                                                                              Paper
+                                Time 2 hours
+                                                                              reference       4PH1/1P 4SD0/1P
+                                Physics
+                                                                                                                               
 
-UNIT: 4PH1
 
-Science (Double Award) 4SD0
-PAPER: 1P
-You must have:
-Ruler, calculator, Equation Booklet (enclosed)
 
-Total Marks
+                                UNIT: 4PH1
+                                Science (Double Award) 4SD0
+                                PAPER: 1P
+                               You must have:                                                                         Total Marks
+                               Ruler, calculator, Equation Booklet (enclosed)
 
-Instructions
 
-black ink or ball-point pen.
-• Use
-Fill
-in
-boxes at the top of this page with your name,
-• centrethe
-number and candidate number.
-all questions.
-• Answer
-the questions in the spaces provided
-• Answer
-– there may be more space than you need.
-• Show all the steps in any calculations and state the units.
+                      Instructions
+                      • Use   black ink or ball-point pen.
+                      • centrethe
+                        Fill in     boxes at the top of this page with your name,
+                                number and candidate number.
+                      • Answer   all questions.
+                      • Answer   the questions in the spaces provided
+                        – there may be more space than you need.
+                      • Show all the steps in any calculations and state the units.
+                      Information
+                      • The total mark for this paper is 110.
+                      • The marks for each question are shown in brackets
+                        – use this as a guide as to how much time to spend on each question.
 
-Information
+                      Advice
+                      • Read  each question carefully before you start to answer it.
+                      • Write your answers neatly and in good English.
+                      • Try to answer every question.
+                      • your answers if you have time at the end.
+                        Check
 
-total mark for this paper is 110.
-• The
-marks for each question are shown in brackets
-• The
-– use this as a guide as to how much time to spend on each question.
 
-Advice
 
-each question carefully before you start to answer it.
-• Read
-your answers neatly and in good English.
-• Write
-to answer every question.
-• Try
-Check
-• your answers if you have time at the end.
 
-Turn over
+                                                                                                                              Turn over
 
+
+
+                                                *P70951A0132*
 P70951A
 ©2022 Pearson Education Ltd.
 
 Q:1/1/1/1/1/
+                                                                                             PMT
 
-*P70951A0132*
 
---- Page 2 ---
-PMT
 
-FORMULAE
+
+                                               FORMULAE
+
 You may find the following formulae useful.
-energy transferred = current × voltage × time
-frequency =
 
-1
-time period
+      energy transferred = current × voltage × time            E = I×V×t
 
-E = I×V×t
-f=
+                         1                                          1
+      frequency =                                              f=
+                    time period                                     T
+                work done                                           W
+      power =                                                  P=
+                time taken                                          t
+                energy transferred                                  W
+      power =                                                  P=
+                   time taken                                       t
+                        2π × orbital radius                         2×π×r
+      orbital speed =                                          v=
+                           time period                                T
 
-1
-T
+ (final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		                                                            v2 = u2 + (2 × a × s)
 
-power =
+      pressure × volume = constant                             p1 × V1 = p2 × V2
 
-work done
-time taken
+        pressure                                               p1 p2
+                  = constant                                      =
+      temperature                                              T1   T2
 
-P=
-
-W
-t
-
-power =
-
-energy transferred
-time taken
-
-P=
-
-W
-t
-
-v=
-
-2×π×r
-T
-
-orbital speed =
-
-2π × orbital radius
-time period
-
-(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
-		
-v2 = u2 + (2 × a × s)
-pressure × volume = constant
-
-p1 × V1 = p2 × V2
-
-pressure
-= constant
-temperature
-
-p1 p2
-=
-T1
-T2
 
 Where necessary, assume the acceleration of free fall, g = 10 m/s2.
 
-2
 
-*P70951A0232*
 
-
 
---- Page 3 ---
-PMT
+  2
+                                  *P70951A0232*                                       
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-Answer ALL questions.
-Some questions must be answered with a cross in a box . If you change your mind about an
-answer, put a line through the box and then mark your new answer with a cross .
+
+
+
+                                                                                                                                                  Answer ALL questions.
+       Some questions must be answered with a cross in a box . If you change your mind about an
+          answer, put a line through the box and then mark your new answer with a cross .
+
 1 The diagram shows a comet as it moves through part of its orbit around the Sun.
 
-comet
 
-(a) (i) Add an S to the diagram to show the position of the Sun.
-		
 
-(ii) Complete the diagram to show the orbit of the comet.
 
-		
+                                                                                                                                                                                                                                                                                                                                                        comet
 
-(iii) Add an X to the diagram to show the position where the comet is
-moving fastest.
 
-(b) Describe how the orbit of a comet compares with the orbit of a planet.
 
-(1)
-(2)
 
-(1)
-(3)
+             (a) (i) Add an S to the diagram to show the position of the Sun.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+		                         (ii) Complete the diagram to show the orbit of the comet.
+                                                                                                                                                                                                                                                                                                                                                    (2)
+		                         (iii) Add an X to the diagram to show the position where the comet is
+                                 moving fastest.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+             (b) Describe how the orbit of a comet compares with the orbit of a planet.
+                                                                                                                                                                                                                                                                                                                                                    (3)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 1 = 7 marks)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-
 
-*P70951A0332*
 
-3
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Turn over
 
---- Page 4 ---
-PMT
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                                (Total for Question 1 = 7 marks)
+
+                                                                                                                                                                                                                                                                                                                                                                                   3
+                                                                                                          *P70951A0332*                                                                                                                                                                                                                           Turn over
+                                                                                                PMT
+
+
+
 
 2 (a) Which statement describes the term atomic number for a nucleus?
+                                                                                   (1)
+               A number of electrons in the nucleus
 
-(1)
+               B number of neutrons in the nucleus
 
-A number of electrons in the nucleus
-B number of neutrons in the nucleus
-C number of protons in the nucleus
-D number of protons and neutrons in the nucleus
+               C number of protons in the nucleus
 
-(b) Which statement describes the term mass number for a nucleus?
+               D number of protons and neutrons in the nucleus
 
-(1)
 
-A number of electrons in the nucleus
-B number of neutrons in the nucleus
-C number of protons in the nucleus
-D number of protons and neutrons in the nucleus
+     (b) Which statement describes the term mass number for a nucleus?
+                                                                                   (1)
 
-(c) Which statement describes the term isotopes?
+               A number of electrons in the nucleus
 
-(1)
+               B number of neutrons in the nucleus
 
-A atoms with the same number of electrons but a different number
-of protons
-B atoms with the same number of neutrons but a different number
-of electrons
-C atoms with the same number of neutrons but a different number
-of protons
-D atoms with the same number of protons but a different number
-of neutrons
+               C number of protons in the nucleus
 
-4
+               D number of protons and neutrons in the nucleus
 
-*P70951A0432*
 
-
+     (c) Which statement describes the term isotopes?
+                                                                                   (1)
 
---- Page 5 ---
-PMT
+               A atoms with the same number of electrons but a different number
+                 of protons
 
-(d) An atom contains 8 protons, 8 neutrons and 8 electrons.
-		
+               B atoms with the same number of neutrons but a different number
+                  of electrons
 
-Which of these would result in a negatively charged ion of the same element?
+               C atoms with the same number of neutrons but a different number
+                 of protons
 
-(1)
+               D atoms with the same number of protons but a different number
+                 of neutrons
 
-A adding an electron
-B adding a proton
-C removing an electron
-D removing a proton
 
-(e) It is not possible to predict exactly when a radioactive nucleus will decay.
-		
 
-Which feature of radioactive decay best explains this observation?
 
-(1)
+ 4
+                             *P70951A0432*                                               
+                                                                                                      PMT
 
-A radioactive decay can change the structure of the nucleus
-B radioactive decay happens at random
-C radioactive decay is irreversible
-D radioactive decay makes a nucleus more stable
 
-(f ) Which of these is the correct unit for measuring the activity of a
-radioactive sample?
 
-(1)
 
-A becquerel (Bq)
-B coulomb (C)
-C joule (J)
-D watt (W)
+  (d) An atom contains 8 protons, 8 neutrons and 8 electrons.
+		     Which of these would result in a negatively charged ion of the same element?
+                                                                                          (1)
+            A adding an electron
 
-(Total for Question 2 = 6 marks)
+            B adding a proton
 
-
+            C removing an electron
 
-*P70951A0532*
+            D removing a proton
 
-5
 
-Turn over
+  (e) It is not possible to predict exactly when a radioactive nucleus will decay.
+		     Which feature of radioactive decay best explains this observation?
+                                                                                          (1)
 
---- Page 6 ---
-PMT
+            A radioactive decay can change the structure of the nucleus
+
+            B radioactive decay happens at random
+            C radioactive decay is irreversible
+
+            D radioactive decay makes a nucleus more stable
+
+
+  (f ) Which of these is the correct unit for measuring the activity of a
+       radioactive sample?
+                                                                                          (1)
+            A becquerel (Bq)
+            B coulomb (C)
+
+            C joule (J)
+
+            D watt (W)
+
+
+                                                             (Total for Question 2 = 6 marks)
+
+
+
+
+                                                                                                 5
+                         *P70951A0532*                                                Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
+
+
+
 
 3 An ultrasonic distance-measuring device can be used to measure the length of
-a room.
-The device emits a pulse of sound with a frequency of 40 kHz.
-The device also emits a bright beam of red visible light.
+  a room.
+             The device emits a pulse of sound with a frequency of 40 kHz.
+             The device also emits a bright beam of red visible light.
 
-dot of light
-from laser
 
-(a) Explain what is meant by a frequency of 40 kHz.
 
-ultrasonic
-distance‑measuring
-device
 
-(2)
+                                                                                       dot of light
+                                                                                       from laser                                                                                                                                                                                          ultrasonic
+                                                                                                                                                                                                                                                                                           distance‑measuring
+                                                                                                                                                                                                                                                                                           device
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+             (a) Explain what is meant by a frequency of 40 kHz.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
-6
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-*P70951A0632*
 
-
 
---- Page 7 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) A sound wave from the device travels at 345 m / s.
-		
 
-(i) State the formula linking wave speed, frequency and wavelength.
 
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(ii) Calculate the wavelength of the sound wave.
 
-(1)
 
-(3)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-wavelength =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
-		
 
-(iii) The device emits a sound wave.
 
-			
 
-The sound wave travels to the wall, reflects back to the device and is received
-by the device.
+       6
+                                                                                                              *P70951A0632*                                                                                                                                                                                                                                         
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-			
 
-The distance from the device to the wall is 2.35 m.
 
-			
 
-Calculate the time between the sound wave being emitted and received by
-the device.
+             (b) A sound wave from the device travels at 345 m / s.
+		                         (i) State the formula linking wave speed, frequency and wavelength.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(4)
 
-time =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
-(c) Suggest why the device emits visible light.
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		                         (ii) Calculate the wavelength of the sound wave.
+                                                                                                                                                                                                                                                                                                                                                    (3)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-
 
-*P70951A0732*
+                                                                                                                                                                                                                                         wavelength = ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
+		                         (iii) The device emits a sound wave.
+			                                      The sound wave travels to the wall, reflects back to the device and is received
+                                         by the device.
+			                                      The distance from the device to the wall is 2.35 m.
+			                                      Calculate the time between the sound wave being emitted and received by
+                                         the device.
+                                                                                                                                                                                                                                                                                                                                                    (4)
 
-7
 
-Turn over
 
---- Page 8 ---
-PMT
 
-(d) Sound waves and light waves can have different frequencies and wavelengths.
-		
+                                                                                                                                                                                                                                                                        time = ............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
+             (c) Suggest why the device emits visible light.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-Describe three other differences between sound waves and light waves.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-You may draw diagrams to support your answer.
 
-(3)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 3 = 14 marks)
+                                                                                                                                                                                                                                                                                                                                                                                   7
+                                                                                                          *P70951A0732*                                                                                                                                                                                                                           Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-8
 
-*P70951A0832*
 
-
 
---- Page 9 ---
-PMT
+             (d) Sound waves and light waves can have different frequencies and wavelengths.
+		                         Describe three other differences between sound waves and light waves.
+		                         You may draw diagrams to support your answer.
+                                                                                                                                                                                                                                                                                                                                                    (3)
 
-BLANK PAGE
 
-
 
-*P70951A0932*
 
-9
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Turn over
 
---- Page 10 ---
-PMT
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                           (Total for Question 3 = 14 marks)
+
+
+
+
+       8
+                                                                                                              *P70951A0832*                                                                                                                                                                                                                                         
+                                    PMT
+
+
+
+
+           BLANK PAGE
+
+
+
+
+                               9
+   *P70951A0932*    Turn over
+                                                                                                           PMT
+
+
+
 
 4 The table gives data for some of the planets in the solar system.
 
-Planet
+                            Gravitational field
+                                                        Orbital radius            Orbital speed
+             Planet         strength at surface
+                                                           in km                    in km / s
+                                 in N / kg
 
-Gravitational field
-strength at surface
-in N / kg
+             Mercury                 3.7                     57.9 × 106               47.4
 
-Orbital radius
-in km
+              Venus                  8.9                   108.2 × 106                35.0
 
-Orbital speed
-in km / s
+             Jupiter                23.1                   778.6 × 106                13.1
 
-Mercury
+             Saturn                  9.0                  1433.5 × 106                 9.7
 
-3.7
+             Uranus                  8.7                  2872.5 × 106                 6.8
 
-   57.9 × 106
+            Neptune                 12.7                  4495.1 × 106                 5.4
 
-47.4
 
-Venus
+      (a) Plot a bar chart of the gravitational field strength for each planet.
+                                                                                              (3)
 
-8.9
 
-108.2 × 106
 
-35.0
 
-Jupiter
+ 10
+                               *P70951A01032*                                                       
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-23.1
 
-778.6 × 106
 
-13.1
 
-Saturn
+             (b) Suggest why planets have different gravitational field strengths at their surface.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-9.0
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-1433.5 × 106
 
-9.7
 
-Uranus
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-8.7
 
-2872.5 × 106
 
-6.8
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Neptune
 
-12.7
+             (c) Give the relationship shown by the data in the table between the orbital radius
+                 and the orbital speed for the planets in the solar system.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-4495.1 × 106
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-5.4
 
-(a) Plot a bar chart of the gravitational field strength for each planet.
 
-10
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-*P70951A01032*
 
-(3)
 
-
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
---- Page 11 ---
-PMT
 
-(b) Suggest why planets have different gravitational field strengths at their surface.
+             (d) Calculate the time period of Mercury’s orbit around the Sun.
+                                                                                                                                                                                                                                                                                                                                                    (3)
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                                                             time period = ............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
 
-(c) Give the relationship shown by the data in the table between the orbital radius
-and the orbital speed for the planets in the solar system.
+                                                                                                                                                                                                                                (Total for Question 4 = 8 marks)
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                                                                                                                                                                                                 11
+                                                                                                    *P70951A01132*                                                                                                                                                                                                                                Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-(d) Calculate the time period of Mercury’s orbit around the Sun.
 
-(3)
 
-time period =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
-(Total for Question 4 = 8 marks)
-
-
-
-*P70951A01132*
-
-11
-
-Turn over
-
---- Page 12 ---
-PMT
 
 5 A material called granite is used as a work surface in a kitchen.
 
-(Source: Ksana_uk/Shutterstock)
 
-(a) Granite is formed naturally and contains radioactive isotopes.
-		
 
-The granite work surface contributes to the background radiation in the kitchen.
 
-		
+                                                                                                                                                                                                                                           (Source: Ksana_uk/Shutterstock)
 
-Give another naturally occurring source of background radiation.
+             (a) Granite is formed naturally and contains radioactive isotopes.
+		                         The granite work surface contributes to the background radiation in the kitchen.
+		                         Give another naturally occurring source of background radiation.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(1)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-12
 
-*P70951A01232*
 
-
+     12
+                                                                                                        *P70951A01232*                                                                                                                                                                                                                                              
+                                                                                                                                                                                                                                                                                                                                                                                               PMT
 
---- Page 13 ---
-PMT
 
-(b) Granite contains the isotope thorium‑232 (232
-Th).
-90
-		
 
-Thorium‑232 decays by a sequence of alpha decays and beta decays to form
-Rn).
-radon‑220 (220
-86
 
-		
+             (b) Granite contains the isotope thorium‑232 (232
+                                                            90
+                                                               Th).
+		                         Thorium‑232 decays by a sequence of alpha decays and beta decays to form
+                           radon‑220 (220
+                                       86
+                                          Rn).
+		                         (i) State two differences between alpha radiation and beta radiation.
+                                                                                                                                                                                                                                                                                                                                                   (2)
 
-(i) State two differences between alpha radiation and beta radiation.
+1.............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2)
+................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
+2.............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(ii) The incomplete nuclear decay equation summarises the decay sequence of
-thorium-232 into radon‑220.
+................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-232
-90
-			
 
-Th
+		                         (ii) The incomplete nuclear decay equation summarises the decay sequence of
+                                thorium-232 into radon‑220.
 
-220
-86
+                                                      232
+                                                       90
+                                                                      Th                                                                    220
+                                                                                                                                             86
+                                                                                                                                                            Rn +                                                                        4
+                                                                                                                                                                                                                                        2
+                                                                                                                                                                                                                                               α +                                                                 0
+                                                                                                                                                                                                                                                                                                                  −1
+                                                                                                                                                                                                                                                                                                                              β
+			                                      Calculate the number of alpha particles and the number of beta particles
+                                         emitted in this decay sequence.
+                                                                                                                                                                                                                                                                                                                                                   (3)
 
-Rn +
 
-4
-2
 
-α +
 
-0
-−1
+                                                                                                                                                                                              number of alpha particles = ......................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Calculate the number of alpha particles and the number of beta particles
-emitted in this decay sequence.
+                                                                                                                                                                                                  number of beta particles = ......................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-β
-(3)
 
-number of alpha particles =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-number of beta particles =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-
 
-*P70951A01332*
+                                                                                                                                                                                                                                                                                                                                                                                13
+                                                                                                   *P70951A01332*                                                                                                                                                                                                                                Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-13
 
-Turn over
 
---- Page 14 ---
-PMT
 
-(c) Thorium‑232 is a solid and remains in the work surface.
-		
+             (c) Thorium‑232 is a solid and remains in the work surface.
+		                         Radon‑220 is a gas and is emitted from the work surface.
+		                         Thorium‑232 and radon‑220 both emit alpha radiation.
+		                         Discuss the hazards due to the granite work surface when a person is working in
+                           the kitchen.
+		                         Refer to contamination and irradiation in your answer.
+                                                                                                                                                                                                                                                                                                                                                    (3)
 
-Radon‑220 is a gas and is emitted from the work surface.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-Thorium‑232 and radon‑220 both emit alpha radiation.
 
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Discuss the hazards due to the granite work surface when a person is working in
-the kitchen.
 
-		
 
-Refer to contamination and irradiation in your answer.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(3)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 5 = 9 marks)
 
-14
 
-*P70951A01432*
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-
 
---- Page 15 ---
-PMT
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                                (Total for Question 5 = 9 marks)
+
+
+
+
+     14
+                                                                                                        *P70951A01432*                                                                                                                                                                                                                                              
+                                                                                                                                                                                                                                                                                                                                                                                                 PMT
+
+
+
 
 6 The diagram shows a child on a zip-line ride.
-During the ride the child slides along a metal wire with the velocity in the direction
-shown in the diagram.
+             During the ride the child slides along a metal wire with the velocity in the direction
+             shown in the diagram.
 
-tension
 
-velocity
 
-The diagram also shows the tension force acting on the safety harness the child
-is wearing.
-(a) Force and velocity are examples of vector quantities.
-		
 
-State what is meant by the term vector quantity.
+                                                                                                                                                          tension
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) Draw labelled arrows on the diagram to show two other forces that act on
-the child.
+                                                                                                                                                                                                                                                            velocity
 
-(4)
 
-(Total for Question 6 = 5 marks)
 
-
 
-*P70951A01532*
+             The diagram also shows the tension force acting on the safety harness the child
+             is wearing.
+             (a) Force and velocity are examples of vector quantities.
+		                         State what is meant by the term vector quantity.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-15
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Turn over
 
---- Page 16 ---
-PMT
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+             (b) Draw labelled arrows on the diagram to show two other forces that act on
+                 the child.
+                                                                                                                                                                                                                                                                                                                                                    (4)
+
+                                                                                                                                                                                                                                 (Total for Question 6 = 5 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                  15
+                                                                                                    *P70951A01532*                                                                                                                                                                                                                                 Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
+
+
+
 
 7 (a) State what is meant by the term electric current.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(1)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) Diagram 1 shows an electric circuit used to test a fuse.
-d.c. power supply
-+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-−
 
-fuse
+             (b) Diagram 1 shows an electric circuit used to test a fuse.
 
-LED
-Diagram 1
+                                                                                                                                                                 d.c. power supply
+                                                                                                                                                                                       +               −
 
-		
 
-(i) Give a reason why an LED is included in the circuit.
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                     fuse                                                                                                          LED
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                          Diagram 1
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		                         (i) Give a reason why an LED is included in the circuit.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-16
 
-(ii) Add another component to the circuit in diagram 1 to measure the current in
-the fuse.
 
-*P70951A01632*
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1)
 
-
 
---- Page 17 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(c) Diagram 2 shows a different electric circuit containing three different lamps.
-+
 
-0.6 A
+		                         (ii) Add another component to the circuit in diagram 1 to measure the current in
+                                the fuse.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-−
 
-I2
 
-lamp 1
-0.2 A
-lamp 2
-I1
-lamp 3
-0.3 A
-Diagram 2
 
-		
+     16
+                                                                                                        *P70951A01632*                                                                                                                                                                                                                                              
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-(i) Calculate the current I1 .
 
-(1)
-I1 =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . A
 
-		
 
-(ii) State the current I2 .
+             (c) Diagram 2 shows a different electric circuit containing three different lamps.
 
-(1)
-I2 =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . A
+                                                                                                                                                                                          +               −
 
-		
 
-(iii) Explain which lamp is the brightest.
+                                                                                            0.6 A                                                                                                                                                                                            I2
+                                                                                                                                                                                        lamp 1
 
-(3)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                               0.2 A
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                        lamp 2
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                     I1
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                        lamp 3
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 7 = 8 marks)
+                                                                                                                                               0.3 A
 
-
+                                                                                                                                                                          Diagram 2
 
-*P70951A01732*
+		                         (i) Calculate the current I1 .
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-17
+                                                                                                                                                                                                                                                                                   I1 = ............................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . A
+		                         (ii) State the current I2 .
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-Turn over
+                                                                                                                                                                                                                                                                                   I2 = ............................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . A
+		                         (iii) Explain which lamp is the brightest.
+                                                                                                                                                                                                                                                                                                                                                    (3)
 
---- Page 18 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                                (Total for Question 7 = 8 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                 17
+                                                                                                    *P70951A01732*                                                                                                                                                                                                                                Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
+
+
+
 
 8 The photograph shows a toy car. When the toy car is pulled backwards, energy is
-stored in the elastic store as the rubber band is twisted.
-metal can
+  stored in the elastic store as the rubber band is twisted.
 
-rubber band
 
-(Source: Mama Belle and the kids/Shutterstock)
+                                                                                                                                                                                                                                                                                                                  metal can
 
-When the car is released, some of the energy from the elastic store is transferred to
-the kinetic store of the car.
-The remaining energy is transferred into the thermal store of the surroundings.
-(a) State what is meant by the principle of conservation of energy.
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                                                                                                                                  rubber band
 
-(b) The car is pulled backwards so that there is 165 J of energy in its elastic store.
-		
 
-When the car is released, this energy is transferred to the car’s kinetic energy store
-with an efficiency of 15 %.
 
-		
 
-(i) State the formula linking efficiency, useful energy output and
-total energy output.
+                                                                                                                                                                                            (Source: Mama Belle and the kids/Shutterstock)
 
-18
+             When the car is released, some of the energy from the elastic store is transferred to
+             the kinetic store of the car.
+             The remaining energy is transferred into the thermal store of the surroundings.
+             (a) State what is meant by the principle of conservation of energy.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-*P70951A01832*
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1)
 
-
 
---- Page 19 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-(ii) Calculate the energy transferred into the thermal store of the surroundings.
+             (b) The car is pulled backwards so that there is 165 J of energy in its elastic store.
+		                         When the car is released, this energy is transferred to the car’s kinetic energy store
+                           with an efficiency of 15 %.
+		                         (i) State the formula linking efficiency, useful energy output and
+                               total energy output.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(4)
 
-energy transferred to thermal store =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . J
-		
 
-
 
-(iii) Draw a labelled Sankey diagram for this energy transfer.
+     18
+                                                                                                        *P70951A01832*                                                                                                                                                                                                                                              
+                                                                                                                                                                                   PMT
 
-*P70951A01932*
 
-(3)
 
-19
 
-Turn over
+		     (ii) Calculate the energy transferred into the thermal store of the surroundings.
+                                                                                                                                                       (4)
 
---- Page 20 ---
-PMT
 
-(c) The car is pulled backwards again.
-		
 
-When released, 45 J of energy transfers into the car’s kinetic store.
 
-		
+                                         energy transferred to thermal store = ............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . J
+		     (iii) Draw a labelled Sankey diagram for this energy transfer.
+                                                                                                                                                       (3)
 
-The car travels a distance of 7.5 m during this energy transfer.
 
-		
 
-(i) State the useful work done on the car.
 
-(1)
-work done =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . J
+                                                                                                                                                                        19
+                        *P70951A01932*                                                                                                              Turn over
+                                                                                                                                                                                               PMT
 
-		
 
-(ii) Calculate the mean accelerating force acting on the car.
 
-(3)
 
-accelerating force =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
-(Total for Question 8 = 13 marks)
+     (c) The car is pulled backwards again.
+		      When released, 45 J of energy transfers into the car’s kinetic store.
+		      The car travels a distance of 7.5 m during this energy transfer.
+		      (i) State the useful work done on the car.
+                                                                                                                                                          (1)
+
+                                                                               work done = ............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . J
+		      (ii) Calculate the mean accelerating force acting on the car.
+                                                                                                                                                          (3)
+
+
+
+
+                                                            accelerating force = ............................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+
+                                                                (Total for Question 8 = 13 marks)
+
+
+
 
 20
+                             *P70951A02032*                                                                                                                            
+                                                                                                                                                                          PMT
 
-*P70951A02032*
 
-
 
---- Page 21 ---
-PMT
 
 9 (a) Diagram 1 shows a plastic bottle containing water.
-hole in cap
 
-air
-water
+                                                             hole in cap
 
-Diagram 1
-		
 
-		
 
-(i) State the formula linking pressure difference, height, density and
-gravitational field strength, g.
+                                                  air
+                                                water
 
-(1)
 
-(ii) The pressure difference between the surface of the water and the water at the
-bottom of the bottle is 2300 Pa.
 
-			
 
-Calculate the depth of water in the bottle.
+                                              Diagram 1
 
-			
-			
+		     (i) State the formula linking pressure difference, height, density and
+           gravitational field strength, g.
+                                                                                                                                      (1)
 
-Give your answer in cm.
-[density of water = 1000 kg / m3]
 
-(3)
 
-depth =  . . . . . . . . . . . . . . . . . . . . . . . . . . . cm
 
-
+		     (ii) The pressure difference between the surface of the water and the water at the
+            bottom of the bottle is 2300 Pa.
+			       Calculate the depth of water in the bottle.
+			       Give your answer in cm.
+			       [density of water = 1000 kg / m3]
+                                                                                                                                      (3)
 
-*P70951A02132*
 
-21
 
-Turn over
 
---- Page 22 ---
-PMT
+                                                                   depth = ................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . cm
 
-(b) Three holes are made in the bottle at positions A, B and C.
-		
 
-Diagram 2 shows the path of the water leaving the bottle from hole B.
-hole in cap
+                                                                                                                                                            21
+                       *P70951A02132*                                                                                               Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-air
-water
 
-C
 
-A
 
-B
+             (b) Three holes are made in the bottle at positions A, B and C.
+		                         Diagram 2 shows the path of the water leaving the bottle from hole B.
 
-Diagram 2
-		
+                                                                                                                                                                                                                                    hole in cap
 
-		
 
-(i) Draw a line on diagram 2 to show the path of the water leaving the bottle
-from hole A.
-(ii) Explain the path of the water leaving the bottle from hole A.
 
-(1)
-(2)
+                                                                                                                                                                                           air
+                                                                                                                                                                                     water
+                                                                                                                                                                                                                A
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                         C                                      B
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-22
 
-*P70951A02232*
+                                                                                                                                                                          Diagram 2
 
-
+		                         (i) Draw a line on diagram 2 to show the path of the water leaving the bottle
+                               from hole A.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+		                         (ii) Explain the path of the water leaving the bottle from hole A.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
---- Page 23 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-(iii) Hole C is at the same depth in the bottle as hole B but on the opposite side of
-the bottle.
 
-			
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Explain the shape of the path of the water leaving the bottle from hole C.
 
-(3)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(iv) Suggest why there is a hole in the cap of the bottle.
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+     22
+                                                                                                        *P70951A02232*                                                                                                                                                                                                                                              
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 9 = 11 marks)
 
-
 
-*P70951A02332*
+		                         (iii) Hole C is at the same depth in the bottle as hole B but on the opposite side of
+                                 the bottle.
+			                                      Explain the shape of the path of the water leaving the bottle from hole C.
+                                                                                                                                                                                                                                                                                                                                                    (3)
 
-23
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Turn over
 
---- Page 24 ---
-PMT
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+		                         (iv) Suggest why there is a hole in the cap of the bottle.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                           (Total for Question 9 = 11 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                 23
+                                                                                                    *P70951A02332*                                                                                                                                                                                                                                Turn over
+                                                                                                                                                                              PMT
+
+
+
 
 10 The photograph shows a vertical drop ride at an amusement park.
 
-passenger
 
-car
 
-vertical shaft
 
-(Source: Kenneth Sponsler/Shutterstock)
+                                                                                                                           passenger
 
-The car is pulled to the top of a vertical shaft and then released from rest.
-The car then falls freely because of the force of gravity.
-(a) Calculate the speed of the car when it has fallen 18 m.
 
-(3)
 
-speed =  . . . . . . . . . . . . . . . . . . . . . . . m / s
+                                                                                                                           car
+         vertical shaft
 
-24
 
-*P70951A02432*
 
-
 
---- Page 25 ---
-PMT
+                                                             (Source: Kenneth Sponsler/Shutterstock)
 
-(b) (i) State the formula linking kinetic energy, mass and speed.
+      The car is pulled to the top of a vertical shaft and then released from rest.
+      The car then falls freely because of the force of gravity.
+      (a) Calculate the speed of the car when it has fallen 18 m.
+                                                                                                                                            (3)
 
-		
 
-(1)
 
-(ii) The mass of the car and its passengers is 2.1 tonnes.
 
-			
+                                                                        speed = ....................................... . . . . . . . . . . . . . . . . . . . . . . . m / s
 
-Calculate the kinetic energy of the car when it has fallen 18 m.
 
-			
 
-[1 tonne = 1000 kg]
 
-(2)
+ 24
+                               *P70951A02432*                                                                                                          
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-kinetic energy =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . J
-(c) The actual speed of the car when it has fallen 18 m is lower than the value
-calculated in (a).
-		
 
-Describe the energy transfers occurring from immediately before the car was
-released to when the car has fallen 18 m.
 
-		
 
-Refer to stores and transfers in your answer.
+             (b) (i) State the formula linking kinetic energy, mass and speed.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(4)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		                         (ii) The mass of the car and its passengers is 2.1 tonnes.
+			                                      Calculate the kinetic energy of the car when it has fallen 18 m.
+			                                      [1 tonne = 1000 kg]
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                                                    kinetic energy = ............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . J
+             (c) The actual speed of the car when it has fallen 18 m is lower than the value
+                 calculated in (a).
+		                         Describe the energy transfers occurring from immediately before the car was
+                           released to when the car has fallen 18 m.
+		                         Refer to stores and transfers in your answer.
+                                                                                                                                                                                                                                                                                                                                                    (4)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 10 = 10 marks)
 
-
 
-*P70951A02532*
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-25
 
-Turn over
 
---- Page 26 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                      (Total for Question 10 = 10 marks)
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                 25
+                                                                                                    *P70951A02532*                                                                                                                                                                                                                                Turn over
+                                                                                                    PMT
+
+
+
 
 11 A steel ball is fired from a launcher on an adjustable table.
-A student investigates how the range of the steel ball varies with the height of
-the table.
-launcher
+      A student investigates how the range of the steel ball varies with the height of
+      the table.
 
-steel ball
+              launcher
+                               steel ball
 
-path of steel ball
-table
 
-height
 
-floor
-range
 
-26
+                                                                     path of steel ball
+              table            height
 
-*P70951A02632*
 
-
 
---- Page 27 ---
-PMT
+                                                                                          floor
 
-(a) Describe a method for the student’s investigation.
-		
+                                                    range
 
-Your answer should include details of
-•
 
-the variables in the investigation
 
-•
 
-how the investigation will be valid (a fair test)
+ 26
+                              *P70951A02632*                                                 
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-•
 
-how the range will be measured accurately
 
-(6)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+             (a) Describe a method for the student’s investigation.
+		                         Your answer should include details of
+                                         •             the variables in the investigation
+                                         •             how the investigation will be valid (a fair test)
+                                         •             how the range will be measured accurately
+                                                                                                                                                                                                                                                                                                                                                    (6)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-
 
-*P70951A02732*
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-27
 
-Turn over
 
---- Page 28 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) The graph shows the student’s results.
-2.00
 
-1.50
 
-Range
-1.00
-in m
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-0.50
 
-0
 
-0
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-0.4
 
-0.8
 
-1.2
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-1.6
 
-2.0
 
-Table height in m
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(i) Draw the curve of best fit.
 
-		
 
-(ii) Estimate what the height of the table would be when the range of the
-projectile is 0.60 m.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1)
 
-(1)
 
-height =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(iii) Justify why the student has plotted a line graph rather than a bar chart.
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-28
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-*P70951A02832*
 
-
 
---- Page 29 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-(iv) The range of the projectile is related to the table height by this formula
-range = launch speed ×
 
-			
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-table height
-5
 
-Using data from the graph, show that the launch speed of the projectile is
-approximately 3 m / s.
 
-(4)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-launch speed =  . . . . . . . . . . . . . . . . . . . . . . . m / s
-(Total for Question 11 = 13 marks)
 
-
 
-*P70951A02932*
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-29
 
-Turn over
 
---- Page 30 ---
-PMT
+
+                                                                                                                                                                                                                                                                                                                                                                                 27
+                                                                                                    *P70951A02732*                                                                                                                                                                                                                                Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
+
+
+
+
+             (b) The graph shows the student’s results.
+
+                                                                                        2.00
+
+
+
+                                                                                        1.50
+
+
+
+                                                        Range
+                                                              1.00
+                                                         in m
+
+
+
+                                                                                        0.50
+
+
+
+                                                                                                   0
+                                                                                                        0                                       0.4                                       0.8                                        1.2                                       1.6                                        2.0
+                                                                                                                                                                                    Table height in m
+
+		                         (i) Draw the curve of best fit.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+		                         (ii) Estimate what the height of the table would be when the range of the
+                                projectile is 0.60 m.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+
+                                                                                                                                                                                                                                                             height = ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
+		                         (iii) Justify why the student has plotted a line graph rather than a bar chart.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+     28
+                                                                                                        *P70951A02832*                                                                                                                                                                                                                                              
+                                                                                                                                                                         PMT
+
+
+
+
+		     (iv) The range of the projectile is related to the table height by this formula
+
+                                                            table height
+                                range = launch speed ×
+                                                                  5
+
+			       Using data from the graph, show that the launch speed of the projectile is
+          approximately 3 m / s.
+                                                                                                                                          (4)
+
+
+
+
+                                                            launch speed = ....................................... . . . . . . . . . . . . . . . . . . . . . . . m / s
+
+                                                           (Total for Question 11 = 13 marks)
+
+
+
+
+                                                                                                                                                             29
+                        *P70951A02932*                                                                                                 Turn over
+                                                                                                                                                                             PMT
+
+
+
 
 12 (a) Photograph 1 shows part of an ammeter that can measure very small currents.
 
-Photograph 1
-		
 
-A student moves a wire between the poles of a strong magnet and uses the
-ammeter to measure the induced current.
 
-		
 
-Determine the current reading shown by the ammeter in photograph 1.
+                                              Photograph 1
 
-(1)
+		       A student moves a wire between the poles of a strong magnet and uses the
+         ammeter to measure the induced current.
+		       Determine the current reading shown by the ammeter in photograph 1.
+                                                                                                                                          (1)
 
-current =  . . . . . . . . . . . . . . . . . . . . . . . . . . mA
-(b) (i) Predict a value for the current if the movement of the wire was repeated with
-the poles of the magnet reversed.
+                                                                     current = .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . mA
+      (b) (i) Predict a value for the current if the movement of the wire was repeated with
+              the poles of the magnet reversed.
+                                                                                                                                          (1)
 
-(1)
+                                                                     current = .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . mA
+		       (ii) Predict a value for the current if the wire is moved faster between the poles of
+              the magnet.
+                                                                                                                                          (1)
 
-current =  . . . . . . . . . . . . . . . . . . . . . . . . . . mA
-		
+                                                                     current = .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . mA
 
-(ii) Predict a value for the current if the wire is moved faster between the poles of
-the magnet.
 
-(1)
 
-current =  . . . . . . . . . . . . . . . . . . . . . . . . . . mA
 
-30
+ 30
+                              *P70951A03032*                                                                                                          
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-*P70951A03032*
 
-
 
---- Page 31 ---
-PMT
 
-(c) Photograph 2 shows the structure of the ammeter.
-The ammeter has a needle attached to a coil of wire which can move freely
-around a magnet.
-When there is a current in the coil, the needle moves.
-The larger the current, the more the coil turns.
+             (c) Photograph 2 shows the structure of the ammeter.
+                 The ammeter has a needle attached to a coil of wire which can move freely
+                 around a magnet.
+                 When there is a current in the coil, the needle moves.
+                 The larger the current, the more the coil turns.
 
-needle
-coil of wire
-magnet
 
-Photograph 2
-		
 
-Suggest how the design of the ammeter could be modified to increase
-its sensitivity.
 
-(1)
+                                                                                                                                                                                                                                                                                     needle
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                                                                                                     coil of wire
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                                                                                                     magnet
 
-QUESTION 12 CONTINUES ON NEXT PAGE
 
-
 
-*P70951A03132*
 
-31
+                                                                                                                                                                   Photograph 2
 
-Turn over
+		                         Suggest how the design of the ammeter could be modified to increase
+                           its sensitivity.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
---- Page 32 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(d) Photograph 3 shows part of the ammeter after a student has adjusted the
-ammeter in error.
-		
 
-The needle on the ammeter does not point to zero when there is no current.
 
-Photograph 3
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(i) Which of these factors has been decreased by the student’s adjustment?
 
-(1)
 
-A accuracy
-B precision
-C reliability
-D resolution
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(ii) Suggest how the student could correct the readings taken from this ammeter
-due to this error without adjusting the ammeter.
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                             QUESTION 12 CONTINUES ON NEXT PAGE
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 12 = 6 marks)
-TOTAL FOR PAPER = 110 MARKS
 
-32
 
-*P70951A03232*
+                                                                                                                                                                                                                                                                                                                                                                                 31
+                                                                                                    *P70951A03132*                                                                                                                                                                                                                                Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-
 
---- Page 33 ---
-PMT
 
-Pearson Edexcel International GCSE (9–1)
-May–June 2022 Assessment Window
-Paper
-reference
 
-4PH1/1P 4SD0/1P
+             (d) Photograph 3 shows part of the ammeter after a student has adjusted the
+                 ammeter in error.
+		                         The needle on the ammeter does not point to zero when there is no current.
 
-Physics
 
- 
 
-UNIT: 4PH1
 
-Science (Double Award) 4SD0
-PAPER: 1P
-Equation Booklet
-Do not return this Booklet with the question paper.
+                                                                                                                                                                   Photograph 3
 
-Turn over
+		                         (i) Which of these factors has been decreased by the student’s adjustment?
+                                                                                                                                                                                                                                                                                                                                                    (1)
+                                                                 A accuracy
+                                                                 B precision
 
+                                                                 C reliability
+
+                                                                 D resolution
+
+
+		                         (ii) Suggest how the student could correct the readings taken from this ammeter
+                                due to this error without adjusting the ammeter.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                           (Total for Question 12 = 6 marks)
+
+                                                                                                                                                                                                                            TOTAL FOR PAPER = 110 MARKS
+
+
+
+
+     32
+                                                                                                        *P70951A03232*                                                                                                                                                                                                                                              
+                                                                                                      PMT
+
+
+
+
+                               Pearson Edexcel International GCSE (9–1)
+                               May–June 2022 Assessment Window
+                                                                  Paper
+                                                                  reference   4PH1/1P 4SD0/1P
+                               Physics
+                                                                                           
+
+
+
+                               UNIT: 4PH1
+                               Science (Double Award) 4SD0
+                               PAPER: 1P
+                               Equation Booklet
+                               Do not return this Booklet with the question paper.
+
+
+
+
+                                                                                          Turn over
+
+
+
+                                                 *P70951A*
 P70951A
 ©2022 Pearson Education Ltd.
 
 Q:1/1/1/1/1/
+                                                                                           PMT
 
-*P70951A*
 
---- Page 34 ---
-PMT
 
 These equations may be required for both International GCSE Physics (4PH1) and
 International GCSE Combined Science (4SD0) papers.
-1. Forces and Motion
-average speed =
 
-distance moved
-time taken
+ 1. Forces and Motion
 
-acceleration = change in velocity
-time taken
+                      distance moved
+ average speed =
+                         time taken
 
-a
+ acceleration = change in velocity                  a
+                                                          v  u 
+                   time taken                                  t
+ (final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+                                                    v2  u 2   2  a  s 
 
-v  u 
-t
+ force = mass × acceleration                        F=m×a
 
-(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
-v2  u 2   2  a  s 
-force = mass × acceleration
+ weight = mass × gravitational field strength       W=m×g
 
-F=m×a
+ 2. Electricity
 
-weight = mass × gravitational field strength
+ power = current × voltage                          P=I×V
 
-W=m×g
+ energy transferred = current × voltage × time      E=I×V×t
 
-2. Electricity
-power = current × voltage
+ voltage = current × resistance                     V=I×R
 
-P=I×V
+ charge = current × time                            Q=I×t
 
-energy transferred = current × voltage × time
+ energy transferred = charge × voltage              E=Q×V
 
-E=I×V×t
+ 3. Waves
 
-voltage = current × resistance
+ wave speed = frequency × wavelength                v=f×λ
 
-V=I×R
+                       1                                   1
+ frequency =                                         f =
+                  time period                              T
 
-charge = current × time
+                       sin angle of incidence            sin i
+ refractive index =                                  n=
+                       sin angle of refraction           sin r
 
-Q=I×t
+                                   1                               1
+ sin critical angle                               sin c =
+                           refractive index                        n
 
-energy transferred = charge × voltage
 
-E=Q×V
 
-3. Waves
-wave speed = frequency × wavelength
 
-v=f×λ
+  2                                                                              P70951A
+                                                                                 
+                                                                                                        PMT
 
-1
-time period
 
-f =
 
-1
-T
 
-sin angle of incidence 
-sin angle of refraction
+ 4. Energy resources and energy transfers
 
-n=
+                useful energy output
+ efficiency =                        ×100%
+                 total energy output
 
-sin i
-sin r
+ work done = force × distance moved                 W=F×d
 
-1
-refractive index
+ gravitational potential energy = mass × gravitational field strength × height
+                                                    GPE = m × g × h
 
-sin c =
+                        1                               1
+ kinetic energy =         × mass × speed2           KE   m  v 2
+                        2                               2
 
-frequency =
+             work done                                   W
+ power =                                            P=
+             time taken                                  t
 
-refractive index =
+ 5. Solids, liquids and gases
 
-sin critical angle  
+              mass                                       m
+ density =                                          
+             volume                                      V
 
-2
+                force                                    F
+ pressure =                                         p=
+                 area                                    A
+ pressure difference = height × density × gravitational field strength
+                                                    p=h×ρ×g
 
-1
-n
+    pressure                                        p1 p2
+              = constant                              =
+  temperature                                       T1 T2
 
-P70951A
-
+ pressure × volume = constant                       p 1 × V1 = p 2 × V2
 
---- Page 35 ---
-PMT
+ 8. Astrophysics
 
-4. Energy resources and energy transfers
-efficiency =
-
-useful energy output
-×100%
-total energy output
-
-work done = force × distance moved
-
-W=F×d
-
-gravitational potential energy = mass × gravitational field strength × height
-GPE = m × g × h
-kinetic energy =
-power =
-
-1
-× mass × speed2
-2
-
-1
-KE   m  v 2
-2
-P=
-
-W
-t
-
-mass
-volume
-
-
-
-m
-V
-
-force
-area
-
-p=
-
-F
-A
-
-work done
-time taken
-
-5. Solids, liquids and gases
-density =
-
-pressure =
-
-pressure difference = height × density × gravitational field strength
-p=h×ρ×g
-pressure
-= constant
-temperature
-
-p1 p2
-=
-T1 T2
-
-pressure × volume = constant
-
-p 1 × V1 = p 2 × V2
-
-8. Astrophysics
-orbital speed =
-
-2   orbital radius
-time period
-
-v
-
-2  r
-T
+                    2   orbital radius                2  r
+ orbital speed =                                    v
+                        time period                        T
 
 The equations on the following page will only be required for International GCSE Physics.
 
-P70951A
-
 
-3
 
-Turn over
 
---- Page 36 ---
-PMT
+P70951A                                                                                          3
+                                                                                        Turn over
+                                                                                                   PMT
+
+
 
 These additional equations may be required in International GCSE Physics papers 2P
 and 2PR.
-1. Forces and Motion
-momentum = mass × velocity
-force =
 
-change in momentum
-time taken
+ 1. Forces and Motion
 
-p=m×v
-F
+ momentum = mass × velocity                      p=m×v
 
- mv  mu 
-t
 
-moment = force × perpendicular distance from the pivot
-5. Solids, liquids and gases
-change in thermal energy = mass × specific heat capacity × change in temperature
-ΔQ = m × c × ΔT
-6. Magnetism and electromagnetism
-relationship between input and output voltages for a transformer
-input (primary) voltage
-primary turns
-=
-output (secondary) voltage secondary turns
-input power = output power
+ force =
+           change in momentum
+                                                  F
+                                                        mv  mu 
+                time taken                                  t
 
-Vp Ip = Vs Is
-for 100% efficiency
+ moment = force × perpendicular distance from the pivot
 
-8. Astrophysics
-change in wavelength velocity of a galaxy
-=
-reference wavelength
-speed of light
+ 5. Solids, liquids and gases
 
-  0  v
-
-
-0
-0 c
+ change in thermal energy = mass × specific heat capacity × change in temperature
+                                                 ΔQ = m × c × ΔT
+
+ 6. Magnetism and electromagnetism
+
+ relationship between input and output voltages for a transformer
+                                                    input (primary) voltage   primary turns
+                                                                            =
+                                                  output (secondary) voltage secondary turns
+
+ input power = output power                      Vp Ip = Vs Is
+                                                 for 100% efficiency
+
+ 8. Astrophysics
+
+ change in wavelength velocity of a galaxy          0  v
+                      =                                    
+ reference wavelength    speed of light             0    0 c
 
 END OF EQUATION LIST
 
-4
 
-P70951A
-
+
+
+  4                                                                                      P70951A
+                                                                                         
+

@@ -1,0 +1,670 @@
+                                                                                                    Surname                    Initial(s)
+Centre
+                                                                        Paper Reference
+No.
+
+
+Candidate
+                                                                                                    Signature
+No.
+
+                                        Paper Reference(s)
+
+
+                                        4420/03               4437/09                                                  Examiner’s use only
+
+
+
+                                        London Examinations IGCSE                                                     Team Leader’s use only
+
+
+                                        Physics – 4420
+                                        Paper 3                                                                              Question Leave
+                                                                                                                             Number Blank
+
+                                        Science (Double Award) – 4437                                                           1
+                                        Paper 9                                                                                 2
+                                        Foundation and Higher Tiers                                                             3
+
+                                        Wednesday 10 June 2009 – Afternoon                                                      4
+
+                                        Time: 1 hour 15 minutes
+                                        Materials required for examination      Items included with question papers
+                                        Ruler, protractor, compasses, pencil    Nil
+                                        and calculator
+
+
+
+
+Instructions to Candidates
+In the boxes above, write your centre number, candidate number, your surname, initial(s) and signature.
+The paper reference is shown at the top of this page. Write the one for which you have been entered.
+Check that you have the correct question paper.
+Some questions must be answered with a cross in a box ( ). If you change your mind about an
+answer, put a line through the box ( ) and then mark your new answer with a cross ( ).
+Answer ALL the questions. Write your answers in the spaces provided in this question paper.
+Show all the steps in any calculations and state the units.
+Calculators may be used.
+
+Information for Candidates
+The total mark for this paper is 50. The marks for individual questions and the parts of questions are
+shown in round brackets: e.g. (2).
+There are 16 pages in this question paper. Any blank pages are indicated.
+
+Advice to Candidates
+Write your answers neatly and in good English.
+
+
+
+                                                                                                                             Total
+This publication may be reproduced only in accordance with
+Edexcel Limited copyright policy.
+©2009 Edexcel Limited.                                                                                                      Turn over
+ Printer’s Log. No.
+
+ M34026A
+W850/U4420/57570 5/7/7/3/
+                                                             *M34026A0116*
+                                                                                                                                              Leave
+                                                                                                                                              blank
+1.   A student wants to measure her friend’s reaction time.
+
+     (a) She gives her friend a stopwatch.
+
+         (i) He starts and stops the stopwatch. The display shows the following reading.
+
+
+                                                      0:01.12
+
+             Record this reading.
+
+                                                                                       ...................................... seconds
+                                                                                                                                  (1)
+
+         (ii) She tells him to switch the stopwatch on and off as quickly as possible to measure
+              his reaction time. He does this six times and records the following readings:
+
+              0:00.22        0:00.19            0:00.17            0:00.16           0:00.16            0:00.15
+
+             1.   Describe the trend that these readings show.
+
+                  .........................................................................................................................
+
+                  .........................................................................................................................
+                                                                                                                                       (1)
+
+             2.   State why this is an unsuitable method for measuring reaction time.
+
+                  .........................................................................................................................
+
+                  .........................................................................................................................
+
+                  .........................................................................................................................
+                                                                                                                                       (1)
+
+
+
+
+2
+                                 *M34026A0216*
+                                                                                                            Leave
+                                                                                                            blank
+(b) The student tries another method for measuring reaction time. The rule is released
+    by the student and is then caught by her friend. Figure 1 shows the rule before it is
+    released. Her friend’s hand is opposite the 30 cm mark on the rule.
+
+
+
+
+                                                                  student
+
+
+
+
+                                                       rule
+            friend
+
+
+
+
+                                     Figure 1
+
+
+    Figure 2 shows the position of her friend’s thumb when he has caught the rule.
+
+
+
+
+                                     Figure 2
+
+    Calculate the distance in cm through which the rule has fallen.
+
+
+
+
+                                                 Distance = ..................................... cm
+                                                                                                  (3)
+
+                                                                                                             3
+                       *M34026A0316*                                                                    Turn over
+                                                                                                                                                Leave
+                                                                                                                                                blank
+    (c) The student needs to find the time taken for the rule to fall this distance. She uses a
+        tickertape timer and the rule as shown in Figure 3.
+        The rule is released and the timer makes a dot on the tickertape every 0.020
+        seconds.
+
+                                                                                                            timer
+
+
+
+
+             tickertape
+
+
+                      rule
+
+
+                                                           Figure 3
+
+        Part of the tape is shown in Figure 4.
+
+
+
+
+                                                           Figure 4
+
+        (i) Record the number of spaces between the dots.
+
+             ................................................................................................................................
+                                                                                                                                         (1)
+
+        (ii) Calculate the time in seconds represented by this part of the tape.
+
+             ................................................................................................................................
+
+                                                                                                   Time = ........................... s
+                                                                                                                                   (2)
+
+        (iii) How can you tell from the tape that the rule is accelerating?
+
+             ................................................................................................................................
+
+             ................................................................................................................................
+                                                                                                                                         (1)
+
+
+
+
+4
+                                   *M34026A0416*
+                                                                                                                                    Leave
+                                                                                                                                    blank
+                     (iv) Using the whole tape, the student measures the distance from the first dot to each
+                          of the other dots. She then plots the graph of distance against time as shown
+                          below.
+
+                 50.0 ±
+
+
+
+                 40.0 ±
+
+
+
+
+mc ni ecnatsiD
+                 30.0 ±
+
+
+
+                 20.0 ±
+
+
+
+                 10.0 ±
+
+
+
+                  0.0 ±
+                    ±            ±           ±           ±          ±               ±                ±                ±
+                       0         0.05         0.1        0.15         0.2            0.25              0.3             0.35
+
+                                                         Time in seconds
+
+
+                           1.   Write down your calculated distance from (b).
+
+                                                                            Distance = ............................... cm
+
+                           2.   Use the graph and this distance to find the reaction time, in seconds, of the
+                                student’s friend.
+
+
+
+
+                                                                            Time = ........................................ s
+                                                                                                                         (1)        Q1
+
+                                                                                                   (Total 11 marks)
+
+
+
+
+                                                                                                                                     5
+                                          *M34026A0516*                                                                         Turn over
+                                                                                                                                                              Leave
+                                                                                                                                                              blank
+2.        (a) After typing on his computer keyboard for several hours, a student experiences a pain
+              in one of his fingers. He decides to calculate the pressure exerted by his finger when
+              typing. He uses a balance to find the force exerted by his finger. He presses a key on
+              the keyboard and then presses the top of a balance with the same force.
+
+
+
+           Q       W       E
+
+Caps           A       S
+Lock
+
+                   Z       X
+
+                                                                                     00 8
+       Shift
+
+
+
+                               finger pressing                                                6 . 73
+                                     key                                                                   g
+
+
+                                                                                                         finger pressing
+                                                                                                             balance
+
+
+                   (i) Record the reading on the balance to the nearest gram.
+
+                                                                                                     Reading = ................................... g
+                                                                                                                                                (1)
+
+                   (ii) State two reasons why the reading will not be the same as the force of the finger
+                        on the key.
+
+                           1 ..............................................................................................................................
+
+                           ................................................................................................................................
+
+                           2 ..............................................................................................................................
+
+                           ................................................................................................................................
+                                                                                                                                                       (2)
+
+
+
+
+6
+                                                  *M34026A0616*
+                                                                                                                                                Leave
+                                                                                                                                                blank
+(b) From the Internet, the student finds that a force of 0.73 N is needed to press a key on
+    his keyboard.
+
+    The diagram below shows one of the square keys. It is drawn full-scale.
+
+
+
+
+                                                           A
+    (i) Measure the key and calculate its area in cm2.
+
+
+
+
+                                                                             Area of key = ............................... cm2
+                                                                                                                            (2)
+
+    (ii) Calculate the pressure in N/cm2 exerted by the student’s finger on this key.
+         Give your answer to an appropriate number of significant figures.
+
+                                                                   force
+                                                pressure =
+                                                                    area
+
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+
+                                                                             Pressure =................................. N/cm2
+                                                                                                                            (3)
+
+    (iii) Explain why your number of significant figures is appropriate.
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+                                                                                                                                     (1)       Q2
+
+                                                                                                              (Total 9 marks)
+
+
+
+
+                                                                                                                                                 7
+                               *M34026A0716*                                                                                                Turn over
+       BLANK PAGE
+
+
+
+
+8
+    *M34026A0816*
+                                                                                                                                                       Leave
+                                                                                                                                                       blank
+3.    A teacher demonstrates how the count rate detected by a Geiger-Müller tube and counter
+      depends on the separation of the front of the tube and the radioactive source.
+      The source emits alpha particles only.
+
+
+
+
+                                                                               separation
+     cable to
+     counter
+
+
+                Geiger-Müller                                                              radioactive
+                    tube                                                                     source
+
+      (a) Measure the separation of the detector and the source.
+
+                                                                                          Separation = ............................ cm
+                                                                                                                                    (1)
+
+      (b) (i) Before the source is put in place, the teacher takes three readings of background
+              count rate in counts per minute.
+
+                                                             28, 25, 28
+
+                Calculate the average background count rate in counts per minute.
+
+                ................................................................................................................................
+
+                               Average background count rate = ............................ counts per minute
+                                                                                                          (1)
+
+          (ii) A student takes three further readings of the background count rate.
+
+                                                             29, 52, 28
+
+                State what is wrong with the student’s data and suggest what might have caused
+                this.
+
+                ................................................................................................................................
+
+                ................................................................................................................................
+
+                ................................................................................................................................
+                                                                                                                                            (2)
+
+
+
+
+                                                                                                                                                        9
+                                      *M34026A0916*                                                                                                Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+     (c) The graph shows the results of the experiment.
+
+
+                          2000 ±
+       Count rate
+       in counts
+       per minute
+                          1000 ±
+
+
+
+                                0±
+                                ±                  ±                  ±                  ±                  ±
+                                 0                     2                  4                  6                  8
+                                          Separation of GM tube and source in cm
+
+
+         (i) State the range in cm of these alpha particles.
+
+                                                                                        Range = ................................... cm
+                                                                                                                                    (1)
+
+         (ii) Describe how you would use the apparatus to get these results.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (5)
+
+
+
+
+10
+                                  *M34026A01016*
+                                                                                                                                               Leave
+                                                                                                                                               blank
+(d) (i) Which one of the following is a sensible safety precaution in this experiment?
+        Put a cross ( ) in the correct box.
+
+              performing the experiment in a darkroom
+
+              placing the students behind a lead screen
+
+              switching off all fans
+
+              using tweezers to handle the radioactive source
+                                                                                                                                    (1)
+
+    (ii) Explain why each of the other three is not a sensible safety precaution in this
+         experiment.
+
+        ................................................................................................................................
+
+        ................................................................................................................................
+
+        ................................................................................................................................
+
+        ................................................................................................................................
+
+        ................................................................................................................................
+
+        ................................................................................................................................
+
+        ................................................................................................................................
+                                                                                                                                    (2)        Q3
+
+                                                                                                           (Total 13 marks)
+
+
+
+
+                                                                                                                                               11
+                            *M34026A01116*                                                                                                 Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+4.   The diagram shows a rheostat (variable resistor) together with its circuit symbol.
+
+       slider
+
+
+
+
+                                           L
+
+
+
+
+     The slider can be moved. When the distance L is changed, the resistance of the rheostat
+     is changed. The maximum value of L is 19 cm.
+     A student investigates how the current I in the rheostat depends on the length L.
+
+     (a) In the space below draw a circuit diagram for this investigation.
+
+
+
+
+                                                                                                                                            (2)
+
+     (b) (i) State one extra item of equipment, not shown on your diagram, that the student
+             would need.
+
+                ................................................................................................................................
+                                                                                                                                            (1)
+
+         (ii) Describe how this investigation would be carried out.
+
+                ................................................................................................................................
+
+                ................................................................................................................................
+
+                ................................................................................................................................
+
+                ................................................................................................................................
+                                                                                                                                            (3)
+
+
+
+
+12
+                                    *M34026A01216*
+                                                                                                               Leave
+                                                                                                               blank
+(c) During the investigation, the ammeter reading was as shown below.
+
+                                   0.2             0.3
+                           0.1                              0.4
+
+               0                                                          0.5
+                                          A
+
+
+    Record this reading.
+
+                                                         Current = ................................... A
+                                                                                                     (1)
+
+(d) During the investigation the student recorded the following results.
+
+
+
+             19, 0.11                 10, 0.17                      7, 0.24
+
+              5, 0.33                    6, 0.14                   16, 0.12
+
+
+
+    (i) Put these results in a table with column headings and units.
+
+
+
+
+                                                                                                   (3)
+
+
+
+
+                                                                                                               13
+                        *M34026A01316*                                                                     Turn over
+                                                                                                                                                          Leave
+                                                                                                                                                          blank
+               (ii) Using the grid plot a graph of current against length. Label the axes.
+
+
+
+
+                             0.3 ±
+
+
+
+
+...............................
+
+                             0.2 ±
+
+
+
+
+                             0.1 ±±                                  ±                                     ±                                     ±
+                                  5                                     10                                    15                                   20
+
+                                                  .......................................................................................
+
+                                                                                                                                                   (3)
+
+               (iii) Circle the anomalous (unexpected) result.
+                                                                                                                                                   (1)
+
+               (iv) Draw the best-fit curve for the remaining points.
+                                                                                                                                                   (1)
+
+               (v) Suggest a reason for the anomalous result.
+
+                       ................................................................................................................................
+
+                       ................................................................................................................................
+
+                       ................................................................................................................................
+                                                                                                                                                   (1)
+
+
+
+
+  14
+                                           *M34026A01416*
+                                                                                                                                              Leave
+                                                                                                                                              blank
+(e) Suggest why the student did not use a value of 2 cm for L during the investigation.
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+                                                                                                                                       (1)    Q4
+
+                                                                                                              (Total 17 marks)
+
+                                                                                TOTAL FOR PAPER: 50 MARKS
+
+
+
+                                                            END
+
+
+
+
+                                                                                                                                              15
+                               *M34026A01516*
+        BLANK PAGE
+
+
+
+
+16
+     *M34026A01616*
+

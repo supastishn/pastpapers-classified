@@ -1,0 +1,1207 @@
+                                                                                                  Surname                    Initial(s)
+Centre
+                                                                      Paper Reference
+No.
+
+                                                                                                  Signature
+Candidate
+No.                                                           4 4 2 0                   1 F
+                                        Paper Reference(s)
+
+
+                                        4420/1F                                                                      Examiner’s use only
+
+
+
+                                        London Examinations IGCSE                                                   Team Leader’s use only
+
+
+                                        Physics
+                                        Paper 1F                                                                           Question Leave
+                                                                                                                           Number Blank
+
+
+
+                                        Foundation Tier                                                                       1
+                                                                                                                              2
+                                        Tuesday 9 November 2010 – Morning
+                                                                                                                              3
+                                        Time: 1 hour 30 minutes
+                                                                                                                              4
+
+                                        Materials required for examination    Items included with question papers             5
+                                        Nil                                   Nil
+                                                                                                                              6
+                                                                                                                              7
+                                                                                                                              8
+                                                                                                                              9
+
+Instructions to Candidates
+In the boxes above, write your centre number, candidate number, your surname, initial(s) and                                 10
+signature.
+The paper reference is shown at the top of this page. Check that you have the correct question paper.                        11
+Answer ALL the questions. Write your answers in the spaces provided in this question paper.
+Show all the steps in any calculations and state the units.                                                                  12
+Calculators may be used.
+                                                                                                                             13
+Information for Candidates                                                                                                   14
+The total mark for this paper is 100. The marks for individual questions and the parts of questions
+are shown in round brackets: e.g. (2). There are 17 questions in this question paper.
+                                                                                                                             15
+Any blank pages are indicated.                                                                                               16
+Useful formulae are given on page 2.
+                                                                                                                             17
+Advice to Candidates
+Write your answers neatly and in good English.
+
+
+
+
+                                                                                                                           Total
+This publication may be reproduced only in accordance with
+Edexcel Limited copyright policy.
+©2010 Edexcel Limited.                                                                                                    Turn over
+ Printer’s Log. No.
+
+ N37781A
+W850/U4420/57570 5/7/6/3/
+                                                             *N37781A0132*
+                                     FORMULAE
+
+You may find the following formulae useful.
+
+               work done                                                   W
+     power =                                                         P
+               time taken                                                  t
+
+               energy transferred                                          W
+     power =                                                         P
+                   time taken                                              t
+
+                        1                                                  1
+     frequency =                                                      f
+                   time period                                             T
+
+
+
+     Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+
+
+
+2
+                            *N37781A0232*
+                                                                                                                       Leave
+                                                                                                                       blank
+1.   (a) The nucleus of an atom of nitrogen-14 can be described by the symbol
+
+                                                           14
+                                                                 N
+                                                             7
+
+         Choose from the following numbers to complete the table:
+
+                                             7              14              21
+         Each number may be used once, more than once or not at all.
+
+
+               number of protons in the nucleus
+
+
+               number of electrons in the atom
+
+
+               number of neutrons in the nucleus
+
+                                                                                                             (3)
+
+     (b) Nitrogen-14 and nitrogen-15 are isotopes of nitrogen.
+
+         Complete the sentence.
+
+         Nitrogen-14 and nitrogen-15 both have the same number
+
+         of ................................................. in the nucleus but a different number
+
+         of .................................................................. in the nucleus.
+                                                                                                             (2)      Q1
+
+                                                                                                 (Total 5 marks)
+
+
+
+
+                                                                                                                        3
+                                    *N37781A0332*                                                                  Turn over
+                                                                                                                                                    Leave
+                                                                                                                                                    blank
+2.   A student hangs weights from a spring and notes the extension.
+
+     (a) The weight produces a force within the spring.
+
+         Use a word from the box to complete the sentence.
+
+
+                                curved             horizontal              straight            vertical
+
+
+
+         When Hooke’s Law is obeyed, the graph of extension against force is
+
+         a ......................................... line.
+                                                                                                                                             (1)
+
+     (b) Some of the student’s results are shown below.
+
+                    Weight / N                        0         0.1         0.2         0.3         0.4         0.5
+
+                    Extension / mm                    0           5          10                      20          25
+
+         Predict the value of the extension, in mm, when the weight is 0.3 N.
+
+
+
+                                                                       Extension = .............................................. mm
+                                                                                                                                   (1)
+
+     (c) Another student wanted to use the table of results in part (b) to predict the extension
+         of the spring when a weight of 200 N is hung from it.
+
+         Give two reasons why the table cannot be used to predict the extension in this case.
+
+         1 .....................................................................................................................................
+
+          .......................................................................................................................................
+
+         2 .....................................................................................................................................
+
+          .......................................................................................................................................
+                                                                                                                                             (2)
+
+
+
+
+4
+                                       *N37781A0432*
+                                                                                                                                               Leave
+                                                                                                                                               blank
+(d) The graph shows the force-extension graph obtained from another experiment.
+
+
+
+                     Force
+
+
+
+
+                                                                                           Extension
+
+
+    (i) How can you tell that this experiment did not involve a spring?
+
+        ................................................................................................................................
+
+        ................................................................................................................................
+                                                                                                                                    (1)
+
+    (ii) Suggest a material that would be used to produce the graph shown.
+
+        ................................................................................................................................
+                                                                                                                                    (1)       Q2
+
+                                                                                                             (Total 6 marks)
+
+
+
+
+                                                                                                                                                5
+                              *N37781A0532*                                                                                                Turn over
+                                                                                                                                                         Leave
+                                                                                                                                                         blank
+3.     The diagram shows a three-pin plug with the top removed.
+
+       The earth wire and the fuse are two of the safety features.
+
+                                                                                                                            Metal
+
+
+.................................                                                      L
+                                                                                                                     .................................
+
+
+
+                                                     N
+.................................
+
+                                                                           X                                         .................................
+
+
+
+
+                                                                                                 cable
+
+
+
+
+       (a) (i) Most of the plug is made from plastic.
+               Identify a part of the plug that must be made from metal.
+
+                     Draw a line between it and the box labelled ‘Metal’.
+                                                                                                                                                 (1)
+
+              (ii) Add the labels, earth wire and fuse, on the appropriate dotted lines on the
+                   diagram.
+                                                                                           (2)
+
+              (iii) State why some appliances do not need an earth wire.
+
+                     ................................................................................................................................
+
+                     ................................................................................................................................
+                                                                                                                                                 (1)
+
+              (iv) Explain what happens to a fuse when the current in it is too large.
+
+                     ................................................................................................................................
+
+                     ................................................................................................................................
+
+                     ................................................................................................................................
+                                                                                                                                                 (2)
+
+ 6
+                                           *N37781A0632*
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+    (v) What is the purpose of the part of the plug labelled X?
+
+          ................................................................................................................................
+
+          ................................................................................................................................
+                                                                                                                                      (1)
+
+(b) The top must be put back on before the plug is connected to a socket.
+
+    Suggest a reason why.
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+                                                                                                                                       (1)       Q3
+
+                                                                                                                (Total 8 marks)
+
+
+
+
+                                                                                                                                                   7
+                                 *N37781A0732*                                                                                                Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+4.   (a) A student pushing a trolley enters a shop.
+         The diagram shows a distance-time graph for the trolley.
+         The two sections of the graph are labelled A and B.
+
+                         Distance
+                         from                                                          B
+                         entrance
+                                                        A
+
+
+
+
+                                                                                               Time
+
+
+         (i) Describe the motion of the trolley in section A.
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+         (ii) Describe the motion of the trolley in section B.
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+
+
+
+8
+                                    *N37781A0832*
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+(b) The student continues to push the trolley in a straight line away from the entrance.
+    The diagram below shows another student’s attempt at drawing the complete
+    distance-time graph for the trolley.
+    It has five sections, labelled A to E.
+
+
+             Distance
+             from                                                   D
+             entrance
+                                                            C                                   E
+
+                                                        B
+                                   A
+
+                                                                                                      Time
+
+    Two sections are incorrect.
+
+    Identify each incorrect section and explain why it is incorrect.
+
+    Section.......................................
+
+    Explanation ...................................................................................................................
+
+    .......................................................................................................................................
+
+    Section .....................................
+
+    Explanation ...................................................................................................................
+
+    .......................................................................................................................................
+                                                                                                                                       (4)       Q4
+
+                                                                                                                (Total 6 marks)
+
+
+
+
+                                                                                                                                                   9
+                                 *N37781A0932*                                                                                                Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+5.   The diagram shows a wave and five measurements A, B, C, D and E.
+
+
+                                                              A
+
+                                                                                                E
+                       B         C
+                                                     D
+
+
+
+
+     (a) Complete the sentences by choosing the correct letters from A, B, C, D and E.
+
+
+         The amplitude is represented by ................. .
+
+
+         The wavelength is represented by ................. .
+                                                                                                                                         (2)
+
+     (b) The type of wave shown in the diagram is a transverse wave.
+
+         (i) Name another type of wave.
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+         (ii) Give an example of the type of wave you named in part (b)(i).
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+
+
+
+10
+                                  *N37781A01032*
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+(c) Ultrasonic signals with a frequency above 50 kHz are used for cleaning jewellery.
+
+    (i) Explain the term frequency.
+
+          ................................................................................................................................
+
+          ................................................................................................................................
+                                                                                                                                      (1)
+
+    (ii) State what the symbol kHz means.
+
+          ................................................................................................................................
+                                                                                                                                      (1)
+
+(d) State the equation which relates wave speed, frequency and wavelength.
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+                                                                                                                                       (1)       Q5
+
+                                                                                                                (Total 7 marks)
+
+
+
+
+                                                                                                                                                  11
+                               *N37781A01132*                                                                                                 Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+6.   (a) The diagram shows the airflow in a room heated by a convection heater.
+
+
+
+                                   A                                            B
+
+
+             heater                                                                                         room
+
+
+
+
+                                                                                                         floor
+
+         (i) At A hot air is rising.
+
+             Describe what is happening at B.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (2)
+
+         (ii) Convection is one method of heat energy transfer.
+
+             Name two other methods of heat energy transfer.
+
+             1 .............................................................................................................................
+
+             2 .............................................................................................................................
+                                                                                                                                        (2)
+
+
+
+
+12
+                                  *N37781A01232*
+                                                                                                                         Leave
+                                                                                                                         blank
+(b) Heat energy can escape through the external walls of a hot room.
+
+    Use words or terms from the box to complete the sentences.
+
+
+                             absorber                    conducting          copper
+
+                     fibre-glass                    insulator          non-conducting
+
+
+    To reduce the heat energy escaping through the walls, the walls are filled with
+
+    a ..................................................................... material known as an
+
+    ....................................................... .
+
+    An example of such a material is .................................................... .
+                                                                                                               (3)      Q6
+
+                                                                                                   (Total 7 marks)
+
+
+
+
+                                                                                                                         13
+                               *N37781A01332*                                                                        Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+7.   (a) State the equation which relates density, mass and volume.
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+                                                                                                                                            (1)
+
+     (b) A student wants to find the density of a solid metal cube of length 2 cm.
+
+
+
+
+                                                             2 cm
+
+         (i) State the equipment that she would need to measure the mass and the length of
+             the cube.
+
+               Mass .......................................................................................................................
+
+               Length ....................................................................................................................
+                                                                                                                                      (2)
+
+         (ii) The student finds that the density is 8.0 g/cm3.
+
+               State the density of a solid metal cube of the same material of length 4 cm.
+
+
+                                                                  Density = ................................................... g/cm3
+                                                                                                                                   (1)
+
+
+
+
+14
+                                    *N37781A01432*
+                                                                                                                                                Leave
+                                                                                                                                                blank
+(c) The student also wants to find the density of the stone shown below.
+
+
+
+
+                                                          2 cm
+
+    (i) State the equipment that she would need to find the volume of the stone.
+
+         ................................................................................................................................
+                                                                                                                                     (1)
+
+    (ii) The density of water is 1.0 g/cm3.
+
+        State the problem that would occur in trying to determine the volume of an object
+        if its density is less than 1.0 g/cm3.
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+                                                                                                                                     (1)       Q7
+
+                                                                                                              (Total 6 marks)
+
+
+
+
+                                                                                                                                                15
+                             *N37781A01532*                                                                                                 Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+8.   (a) An experiment is performed using a transformer.
+         The diagram shows the primary voltage VP and the secondary voltage VS.
+         Both voltages are drawn to the same scale.
+
+
+
+
+                                               VP                                     VS
+
+         (i) How can you tell that this transformer is acting as a step-up transformer?
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+         (ii) The value of VS is 24 V a.c.
+
+               What does the abbreviation a.c. stand for?
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+     (b) An equation relating VP and VS is:
+
+                                                              VP nP
+                                                                =
+                                                              VS nS
+
+         What does the term nP stand for?
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+                                                                                                                                            (2)
+
+     (c) State where a step-up transformer would be used in a large-scale electricity
+         transmission system.
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+                                                                                                                                            (1)    Q8
+
+                                                                                                                     (Total 5 marks)
+
+16
+                                    *N37781A01632*
+                                                                                                                                                        Leave
+                                                                                                                                                        blank
+9.   (a) A student is not sure if a signal is analogue or digital.
+         Part of the signal is shown below.
+
+
+
+
+         (i) Give a reason why this is a digital signal and not an analogue signal.
+
+                ................................................................................................................................
+
+                ................................................................................................................................
+                                                                                                                                            (1)
+
+         (ii) Continue drawing a possible digital signal in the box provided.
+                                                                                                                                             (3)
+
+     (b) Suggest one advantage of using digital signals rather than analogue signals.
+
+          .......................................................................................................................................
+
+          .......................................................................................................................................
+                                                                                                                                             (1)       Q9
+
+                                                                                                                      (Total 5 marks)
+
+
+
+
+                                                                                                                                                        17
+                                     *N37781A01732*                                                                                                 Turn over
+                                                                                                                                                    Leave
+                                                                                                                                                    blank
+10. (a) State an equation which relates voltage, current and resistance.
+
+          .......................................................................................................................................
+                                                                                                                                             (1)
+
+     (b) There is an electric current in a copper wire.
+
+         (i) Complete the sentence.
+
+                This electric current is the rate of flow of .............................................................
+                                                                                                                      (1)
+
+         (ii) The copper wire is replaced by an aluminium wire.
+              This wire has the same thickness and the same length but a greater resistance.
+
+                What effect, if any, does this have on the electric current?
+
+                ................................................................................................................................
+                                                                                                                                            (1)
+
+     (c) The following circuit diagram shows the places where a student measures the current
+         in a circuit.
+
+
+
+
+                component V                                      battery                        closed switch
+
+
+
+
+                                                                    A
+                                                            ammeter X
+                         A                                reading = 0.4A                                   A
+               ammeter W                                                                                ammeter Z
+             reading = 1.2A                                    A
+                                                            ammeter Y
+
+
+
+
+18
+                                     *N37781A01832*
+                                                                                                                                               Leave
+                                                                                                                                               blank
+    (i) Identify component V.
+
+        ................................................................................................................................
+                                                                                                                                    (1)
+
+    (ii) State the reading in amps on
+
+                                 ammeter Y                    reading = ........A
+
+                                 ammeter Z                    reading = ........A
+                                                                                                                                    (2)
+
+(d) The following circuit diagram shows how a toymaker connects the lights in a toy
+    house.
+
+
+
+
+    (i) Complete the sentence.
+
+        The lights in the toy house are connected in .........................................................
+                                                                                                          (1)
+
+    (ii) Suggest one advantage of connecting the lights in this way.
+
+        ................................................................................................................................
+
+        ................................................................................................................................
+                                                                                                                                    (1)       Q10
+
+                                                                                                             (Total 8 marks)
+
+
+
+
+                                                                                                                                               19
+                            *N37781A01932*                                                                                                 Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+11. (a) The box contains the names of seven parts of the electromagnetic spectrum.
+
+
+ radio waves microwaves infra-red visible light ultraviolet X-rays gamma rays
+
+
+         (i) Describe the order in which they have been written.
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+
+         (ii) The parts are all transverse waves.
+
+               State one other property which they all have in common.
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+
+     (b) Some of the radiation from parts of the electromagnetic spectrum can damage human
+         beings.
+
+         Draw lines connecting each of the four parts listed below with the damage caused.
+
+                        Part                                                                    Damage caused
+
+                  microwaves                                                    mutations and cancers
+
+
+             infra-red radiation                                                internal heating of body tissues
+
+
+            ultraviolet radiation                                               skin burns
+
+
+              gamma radiation                                                   damage to surface cells and blindness
+                                                                                                                                           (3)
+
+     (c) Microwaves can be used for cooking.
+
+         Give one other use for microwaves.
+
+         .......................................................................................................................................
+                                                                                                                                            (1)    Q11
+
+                                                                                                                     (Total 6 marks)
+
+
+
+
+20
+                                    *N37781A02032*
+      BLANK PAGE
+
+
+
+ Turn over for Question 12
+
+
+
+
+                                 21
+*N37781A02132*               Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+12. (a) A geologist has discovered a mineral which is radioactive.
+        The mineral is unstable. It emits ionising radiation in the form of alpha particles, beta
+        particles and gamma radiation.
+
+         (i) Describe the nature of beta particles.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+         (ii) The emissions are random.
+
+             What does random mean?
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+         (iii) Ionising radiations can be detected by using photographic film.
+
+             What else can be used to detect them?
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+
+
+
+22
+                                  *N37781A02232*
+                                                                                                          Leave
+                                                                                                          blank
+ (b) The graph shows how the activity of a radioactive source varies with time.
+     Use the graph to calculate the half-life of this radioactive source in millions of
+     years.
+
+      Show clearly on the graph how you do this.
+
+
+           20 –
+Activity
+in MBq
+           18 –
+
+
+           16 –
+
+
+           14 –
+
+
+           12 –
+
+
+           10 –
+
+
+            8–
+
+
+            6–
+
+
+            4–
+
+
+            2–
+
+
+            0–
+              0     100      200      300        400        500        600         700        800
+
+                                                       Time in millions of years
+
+
+                                      Half-life of source = ......................... million years
+                                                                                                (2)      Q12
+
+                                                                              (Total 5 marks)
+
+
+
+
+                                                                                                          23
+                      *N37781A02332*                                                                  Turn over
+                                                                                                                 Leave
+                                                                                                                 blank
+13. Energy transfers take place during running.
+
+
+
+
+     (a) The box contains the descriptions of nine different forms of energy.
+
+            chemical              electrical              kinetic              light             nuclear
+
+           elastic potential             gravitational potential                 sound           thermal
+
+         Use the best descriptions from the box to complete the following sentences.
+
+         (i) The food eaten and the oxygen breathed provide
+
+             the runner with ................................................................... energy.
+                                                                                                           (1)
+
+         (ii) This energy is used in the runner’s muscles to give
+
+             heat energy and ................................................................... energy.
+                                                                                                           (1)
+
+
+
+
+24
+                               *N37781A02432*
+                                                                                                                                                Leave
+                                                                                                                                                blank
+(b) In four minutes, a runner transfers 30 000 joules of useful energy output.
+
+    (i) Calculate the useful power output of the runner.
+        Show how you arrive at your answer and state the unit.
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+
+                                                             Useful power output = .......................................
+                                                                                                                     (3)
+
+    (ii) State the relationship between efficiency and useful energy output.
+
+         ................................................................................................................................
+                                                                                                                                     (1)       Q13
+
+                                                                                                              (Total 6 marks)
+
+
+
+
+                                                                                                                                                25
+                             *N37781A02532*                                                                                                 Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+14. A ticker timer is a device which makes dots on a paper tape.
+    A student fastens one end of the tape to a toy car and uses the ticker timer to record the
+    motion of the toy car.
+    Her investigation is shown below.
+
+
+
+
+     Part of the tape from the student’s investigation is shown in the following drawing.
+
+                   A                                                                    B
+
+
+
+     (a) (i) The ticker timer produces dots at a steady rate of 50 dots per second.
+
+             Calculate how long, in seconds, it took the toy car to travel from A to B.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+                                                                                               Time taken = ...................... s
+                                                                                                                                (2)
+
+         (ii) Distance A to B is 73 mm.
+
+             Calculate the average speed, in mm/s, of the car as it travelled this distance.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+                                                     Average speed = ................................................... mm/s
+                                                                                                                          (2)
+
+
+
+
+26
+                                  *N37781A02632*
+                                                                                                  Leave
+                                                                                                  blank
+(b) The diagram shows the toy car and the arrow shows where its weight acts.
+
+    Put an X on the diagram to show the position of the centre of gravity of the car.
+
+    The centre of the X should be at the centre of gravity.
+
+
+
+
+                          weight
+                                                                                        (1)      Q14
+
+                                                                         (Total 5 marks)
+
+
+
+
+                                                                                                  27
+                     *N37781A02732*                                                           Turn over
+                                                                                                    Leave
+                                                                                                    blank
+15. The diagram shows a magnetic pen holder.
+    There is a small magnet in the top of the pen holder and there is another small magnet in
+    the top of the pen.
+    The upward force from the magnets is greater than the weight of the pen.
+
+
+
+
+                     pen holder                               small magnets
+
+
+
+
+                                                           pen
+
+
+
+
+     There are two ways in which the magnets can be arranged.
+
+     Use the letters N and S to show, on the diagrams below, the magnetic poles in each of the
+     two arrangements.
+
+
+                           .............. pole                                .............. pole
+
+                           .............. pole                                .............. pole
+
+                           .............. pole                                .............. pole
+
+                           .............. pole                                .............. pole
+
+
+                                                                                                    Q15
+
+                                                                              (Total 2 marks)
+
+
+
+
+28
+                          *N37781A02832*
+                                                                                                                                                    Leave
+                                                                                                                                                    blank
+16. (a) There is a lowest possible temperature.
+        It is known as absolute zero.
+
+        (i) State this temperature, in degrees celsius, to the nearest whole number.
+
+
+
+                                                            Absolute zero of temperature = ........................ °C
+                                                                                                                    (1)
+
+        (ii) The air in a room is at 20 °C.
+             Calculate its temperature in kelvins.
+
+             ................................................................................................................................
+
+                                                                                        Temperature = ......................... K
+                                                                                                                              (2)
+
+    (b) Complete the sentences.
+
+        (i) Increasing the temperature of a gas results in an increase in the average
+
+            ................................................ of its molecules.
+                                                                                                                                         (1)
+
+        (ii) A metal cylinder contains hydrogen gas. The cylinder is sealed.
+
+            When the temperature of the cylinder increases the
+
+            pressure of the hydrogen gas ............................................................ and
+
+            the mass of the hydrogen gas ............................................................ .
+                                                                                                                                         (2)       Q16
+
+                                                                                                                  (Total 6 marks)
+
+
+
+
+                                                                                                                                                    29
+                                 *N37781A02932*                                                                                                 Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+17. A dockside crane is used to load containers onto a ship.
+
+
+                                                                                                        support
+       concrete block
+                                                                                                                jib
+
+
+
+
+                                                                                                                   container
+
+
+                                                                                   IGCSE
+                                                                                   LONDON
+
+
+
+
+     The jib is designed so that its weight is equally balanced on each side of the support.
+     The following diagram shows the other turning forces on the jib.
+     The jib is in equilibrium.
+
+                                                              support
+
+
+
+                                  8.0 m                               6.0 m
+
+
+
+                     weight of                                                              weight of container
+                     concrete block                                                         (= 24 kN)
+
+
+
+     (a) (i) State the principle of moments for a system which is in equilibrium.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+
+
+
+30
+                                  *N37781A03032*
+                                                                                                                                            Leave
+                                                                                                                                            blank
+    (ii) Use the principle of moments to calculate the weight, in kilonewtons, of the
+         concrete block.
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+
+                                            Weight of the concrete block = .................................... kN
+                                                                                                                (2)
+
+(b) Another container weighs 26 000 N.
+
+    (i) State the equation which relates weight, mass and the gravitational field
+        strength, g.
+
+         ................................................................................................................................
+                                                                                                                                     (1)
+
+    (ii) Calculate the mass of this container.
+
+        Show how you arrived at your answer and state the unit.
+        g = 10 N/kg
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+
+                                                       Mass of container = .................................................
+                                                                                                                       (3)                  Q17
+
+                                                                                                              (Total 7 marks)
+                                                                            TOTAL FOR PAPER: 100 MARKS
+
+                                                          END
+
+
+
+
+                                                                                                                                             31
+                             *N37781A03132*
+        BLANK PAGE
+
+
+
+
+32
+     *N37781A03232*
+

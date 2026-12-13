@@ -24,8 +24,20 @@ PAPER_CODES = [
     "61",
     "62",
     "63",
+    "11",
+    "12",
+    "13",
+    "31",
+    "32",
+    "33",
+    "51",
+    "52",
+    "53",
+    "1",
     "2",
+    "3",
     "4",
+    "5",
     "6",
     *[
         f"{paper}{variant}"
@@ -41,10 +53,20 @@ HEADERS = {
     ),
     "Referer": "https://pastpapers.papacambridge.com/",
 }
+
+def eligible_paper_codes(year: int):
+    """Keep historical shared papers and exclude the Core-only route."""
+    families = {1, 3, 5, 6} if year <= 15 else {2, 4, 5, 6}
+    return [code for code in dict.fromkeys(PAPER_CODES) if int(code[0]) in families]
+
 def download_paper(filename: str) -> str:
     dest = OUTPUT_DIR / filename
     if dest.exists() and dest.stat().st_size > 0:
-        return "exists"
+        with dest.open("rb") as existing:
+            if existing.read(5) == b"%PDF-":
+                return "exists"
+        # Preserve an existing unexpected file instead of replacing user data.
+        return "invalid_existing"
     file_url = (
         "https://pastpapers.papacambridge.com/"
         f"directories/CAIE/CAIE-pastpapers/upload/{filename}"
@@ -89,7 +111,7 @@ def main():
     downloaded_count = 0
     for year in range(START_YEAR, END_YEAR + 1):
         for sess in SESSIONS:
-            for paper_code in PAPER_CODES:
+            for paper_code in eligible_paper_codes(year):
                 filename = f"{SUBJECT_CODE}_{sess}{year:02d}_qp_{paper_code}.pdf"
                 status = download_paper(filename)
                 if status == "downloaded":
@@ -101,6 +123,8 @@ def main():
                 elif status == "missing":
                     print(f"[MISSING] {filename} (not available)")
                     time.sleep(DELAY_SECONDS)
+                elif status == "invalid_existing":
+                    print(f"[INVALID] {filename} (existing file preserved; not a PDF)")
                 elif status == "cloudflare_blocked":
                     print(f"\n[BLOCKED] Cloudflare blocked request at {filename}.")
                     if not USING_CLOUDSCRAPER:

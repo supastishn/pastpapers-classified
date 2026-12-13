@@ -1,0 +1,56 @@
+{
+  "status": "complete_with_identity_gaps",
+  "specification_text": "/tmp/opencode/physics-spec.txt",
+  "inventory_eligible_sources": 1,
+  "record_count": 47,
+  "sources": [
+    {
+      "paper_reference": "4PH1/1P/M/J/19",
+      "source": "papers_PHYS_text/audit/ocr/4PH1_1P__June19_QP-IGCSE-Edexcel-Physics.txt",
+      "inventory_status": "eligible",
+      "top_level_identifiers": ["Q1", "Q2", "Q3", "Q4", "Q5", "Q6", "Q7", "Q8", "Q9", "Q10", "Q11", "Q12"],
+      "reviewed_subparts": ["Q1(a)(i)", "Q1(a)(ii)", "Q1(b)(i)", "Q1(b)(ii)", "Q2(a)", "Q2(b)", "Q3(a)", "Q3(b)", "Q4(a)(i)", "Q4(a)(ii)", "Q4(a)(iii)", "Q4(b)", "Q5(a)(i)", "Q5(a)(ii)", "Q5(b)(i)", "Q5(b)(ii)", "Q6(a)(i)", "Q6(a)(ii)", "Q6(b)(i)", "Q6(b)(ii)", "Q6(b)(iii)", "Q7(a)", "Q7(b)(i)", "Q7(b)(ii)", "Q7(b)(iii)", "Q7(c)(i)", "Q7(c)(ii)", "Q7(c)(iii)", "Q7(c)(iv)", "Q8(a)(i)", "Q8(a)(ii)", "Q8(b)", "Q8(c)", "Q9(a)", "Q9(b)(i)", "Q9(b)(ii)", "Q9(b)(iii)", "Q9(b)(iv)", "Q10(a)", "Q10(b)(i)", "Q10(b)(ii)", "Q10(b)(iii)", "Q11(a)", "Q11(b)(i)", "Q11(b)(ii)", "Q12(a)", "Q12(b)"],
+      "reviewed_count": 47,
+      "identity_verified": true,
+      "printed_cover_date": null,
+      "date_verified": false,
+      "chronology_publication_hold": true,
+      "cover_evidence": "International GCSE (9-1) Afternoon (Time: 2 hours) Paper Reference 4PH1/1P 4SDO/1P Physics Unit: 4PH1 Science (Double Award) 4SDO Paper: 1P",
+      "limitations": [
+        "TXT-only review of this recovered OCR file; no PDF context used. Archive series June 2019 is supplied by the task and June19 filename; no printed sitting date survives. Copyright 2019 and P58372A survive but do not independently verify a sitting date. Qualification/component are explicit on cover.",
+        "19 inferred subpart references are unresolved: OCR renders (a) as (@) in Q1, Q3, Q4, Q5 and Q11; Q1(b)(i) has (); repeated (i) labels require inferred (ii) in Q1, Q4, Q5(b), Q6(a), Q7(b), Q7(c), Q8(a), Q9(b), Q10(b) and Q11(b). See individual reasons. These references need extraction correction or verification before publication.",
+        "Q1(a)(ii) wave/hazard layout is damaged. Q2(b) bar-magnet positions and poles are absent. Q4 velocity-time graph and Q5 force-extension graph are not recoverable reliably.",
+        "Q7 ray geometry, Q8(a)(i) spacecraft drawing and Q10(b) coil geometry are incomplete; topic is retained where explicit text identifies the assessed objective. No graphical answers or geometry are inferred.",
+        "Q10(a) resistor values/connections are absent and voltage is rendered 92V; Q11(a) density exponent and units are corrupted as 1.3 x 10*kg/m?; Q11(b)(ii) initial pressure exponent is rendered 10*. Numerical gaps are not repaired.",
+        "Q6 results include a power entry rendered 224. It is not silently corrected; the requested Q6(b)(ii) row and electrical-energy objective are explicit.",
+        "Q9(a) table blanks remain one labelled subpart. Q12(b) three energy stages remain one labelled subpart. Parent prompts are context, not additional overlapping records. All 12 top-level questions have disjoint leaf-task coverage."
+      ],
+      "status": "reviewed",
+      "status_counts": {"classified": 28, "unresolved": 19},
+      "top_level_count": 12,
+      "verified_identity": {
+        "qualification": "4PH1",
+        "component": "1P",
+        "date_status": "filename_fallback_unverified",
+        "date": null
+      }
+    }
+  ],
+  "status_counts": {"classified": 28, "unresolved": 19},
+  "top_level_question_count": 12,
+  "years_with_eligible_sources": [2019],
+  "years_without_eligible_sources_in_inventory": [],
+  "scope": "Single assigned recovered OCR TXT: archive June 2019 4PH1/1P. Classification only; main session merges outputs. No other papers or PDF context reviewed.",
+  "gaps": [
+    "Sitting date is absent from recovered cover; M/J/19 remains an archive/filename fallback with chronology publication hold.",
+    "19 subpart labels are inferred from damaged OCR and remain unresolved despite clear proposed topic assignments.",
+    "Graph, diagram, numerical exponent and circuit extraction gaps are detailed in source limitations and record reasons; no missing values or geometry are reconstructed."
+  ],
+  "validation": {
+    "unique_record_references": true,
+    "every_eligible_source_has_coverage": true,
+    "all_top_level_identifiers_have_records": true,
+    "all_records_have_evidence": true,
+    "all_topics_in_1_to_8": true
+  }
+}

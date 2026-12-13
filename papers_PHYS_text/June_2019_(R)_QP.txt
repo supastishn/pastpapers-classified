@@ -1,1944 +1,1822 @@
---- Page 1 ---
-PMT
+                                                                                                                                          PMT
 
-Please check the examination details below before entering your candidate information
-Candidate surname
 
-Other names
 
-Pearson Edexcel
-International GCSE (9–1)
 
-Centre Number
+                                      Please check the examination details below before entering your candidate information
+                                Candidate surname                                            Other names
 
-Candidate Number
 
-Wednesday 22 May 2019
-Paper Reference 4PH1/1PR 4SD0/1PR
+                                                                         Centre Number                     Candidate Number
+                               Pearson Edexcel
+                               International GCSE (9–1)
 
-Afternoon (Time: 2 hours)
+                                Wednesday 22 May 2019
+                                Afternoon (Time: 2 hours)                        Paper Reference 4PH1/1PR 4SD0/1PR
 
-Physics
+                                Physics
+                                Unit: 4PH1
+                                Science (Double Award) 4SD0
+                                Paper: 1PR
+                                You must have:                                                                        Total Marks
+                                Ruler, protractor, calculator
 
-Unit: 4PH1
-Science (Double Award) 4SD0
-Paper: 1PR
-You must have:
-Ruler, protractor, calculator
 
-Total Marks
 
-Instructions
+                        Instructions
+                        • Use   black ink or ball-point pen.
+                        • centre
+                          Fill in the boxes at the top of this page with your name,
+                                  number and candidate number.
+                        • Answer allthequestions.
+                          Answer
+                        • – there may bequestions   in the spaces provided
+                                            more space than you need.
+                        • Show    all the steps in any calculations and state the units.
+                        • your mind
+                          Some    questions must be answered with a cross in a box . If you change
+                                        about an answer, put a line through the box and then mark
+                               your new answer with a cross          .
 
-black ink or ball-point pen.
-• Use
-Fill in the boxes at the top of this page with your name,
-• centre
-number and candidate number.
-Answer
-• Answer allthequestions.
-in the spaces provided
-• – there may bequestions
-more space than you need.
-all the steps in any calculations and state the units.
-• Show
-Some
-questions must be answered with a cross in a box . If you change
-• your mind
-about an answer, put a line through the box and then mark
-your new answer with a cross
+                        Information
+                        • The  total mark for this paper is 110.
+                        • – usemarks
+                          
+                          T he         for each question are shown in brackets
+                                this as a guide as to how much time to spend on each question.
 
-.
+                        Advice
+                        • Read  each question carefully before you start to answer it.
+                        • Write  your answers neatly and in good English.
+                        • Checkanswer
+                          Try to         every question.
+                        • your answers if you have time at the end.
+                                                                                                                              Turn over
 
-Information
 
-total mark for this paper is 110.
-• The
-T
-
-he
-for each question are shown in brackets
-• – usemarks
-this as a guide as to how much time to spend on each question.
 
-Advice
-
-each question carefully before you start to answer it.
-• Read
-your answers neatly and in good English.
-• Write
-Try
-to
-every question.
-• Checkanswer
-• your answers if you have time at the end.
-Turn over
-
+                                               *P60184A0136*
 P60184A
 ©2019 Pearson Education Ltd.
 
 1/1/1/1/1/1/
+                                                                                                                  PMT
 
-*P60184A0136*
 
---- Page 2 ---
-PMT
 
-1
-time period
 
-f=
-
-1
-T
-
-power =
-
-work done
-time taken
-
-P=
-
-W
-t
-
-power =
-
-energy transferred
-time taken
-
-P=
-
-W
-t
-
-v=
-
-2×π×r
-T
-
-orbital speed =
-
-2π × orbital radius
-time period
-
-p1 × V1 = p2 × V2
-
-pressure
-= constant
-temperature
-
-p1 p2
-=
-T1
-T2
-
-Where necessary, assume the acceleration of free fall, g = 10 m/s2.
-
-2
-
-*P60184A0236*
-
-DO NOT WRITE IN THIS AREA
-
-pressure × volume = constant
-
-DO NOT WRITE IN THIS AREA
-
-(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
-		
-v2 = u2 + (2 × a × s)
-
-DO NOT WRITE IN THIS AREA
-
-frequency =
-
-E = I×V×t
-
-DO NOT WRITE IN THIS AREA
-
-energy transferred = current × voltage × time
-
-DO NOT WRITE IN THIS AREA
+                                               FORMULAE
 
 You may find the following formulae useful.
 
-DO NOT WRITE IN THIS AREA
 
-FORMULAE
 
---- Page 3 ---
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
+                                                                                      DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+   energy transferred = current × voltage × time               E = I×V×t
 
-DO NOT WRITE IN THIS AREA
+                      1                                             1
+   frequency =                                                 f=
+                 time period                                        T
+              work done                                             W
+   power =                                                     P=
+              time taken                                            t
+             energy transferred                                     W
+   power =                                                     P=
+                time taken                                          t
+                     2π × orbital radius                            2×π×r
+   orbital speed =                                             v=
+                        time period                                   T
 
-DO NOT WRITE IN THIS AREA
+ (final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		                                                            v2 = u2 + (2 × a × s)
 
-DO NOT WRITE IN THIS AREA
 
-BLANK PAGE
 
-DO NOT WRITE IN THIS AREA
 
-PMT
+                                                                                      DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+   pressure × volume = constant                                p1 × V1 = p2 × V2
 
-Turn over
+      pressure                                                 p1 p2
+                = constant                                        =
+    temperature                                                T1   T2
 
-*P60184A0336*
 
-3
+Where necessary, assume the acceleration of free fall, g = 10 m/s2.
 
---- Page 4 ---
-PMT
 
-(a) The diagram shows the orbits of two astronomical objects around a star.
 
-object A
-object B
 
-DO NOT WRITE IN THIS AREA
+                                                                                      DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+
+
+
+
+    2
+                               *P60184A0236*
+PMT
+                                                                                               Turn over
+
+                                                                                          3
+                                                                                          *P60184A0336*
+                                               BLANK PAGE
+      DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+      DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                                                           PMT
+
+
+
+
+                                        Answer ALL questions.
 
 1 This question is about stars.
 
-DO NOT WRITE IN THIS AREA
 
-Answer ALL questions.
 
-(1)
 
-			A a comet
-			B a galaxy
+                                                                                               DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+   (a) The diagram shows the orbits of two astronomical objects around a star.
 
-DO NOT WRITE IN THIS AREA
 
-(ii) What is object A?
 
-(2)
+                object A
 
-DO NOT WRITE IN THIS AREA
 
-		
+                                                                                    object B
 
-(i) Add a labelled arrow to the diagram to show the type of force from the star
-acting on object A.
 
-DO NOT WRITE IN THIS AREA
+                                 star
 
-		
 
-DO NOT WRITE IN THIS AREA
 
-star
 
-			C a moon
-			D a planet
-		
-
-(iii) What is object B?
-
-(1)
-
+                                                                                               DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+		     (i) Add a labelled arrow to the diagram to show the type of force from the star
+           acting on object A.
+                                                                                         (2)
+		     (ii) What is object A?
+                                                                                         (1)
 			A a comet
 			B a galaxy
 			C a moon
 			D a planet
 
-4
+		     (iii) What is object B?
+                                                                                         (1)
 
-*P60184A0436*
 
---- Page 5 ---
-PMT
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
+                                                                                               DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+			A a comet
+			B a galaxy
+			C a moon
+			D a planet
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-(b) State the name given to a large collection of billions of stars.
 
-(1)
+   4
+                                 *P60184A0436*
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        PMT
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(c) Physicists classify stars according to their colour.
-		
 
-Each group of stars of similar colour is called a spectral class.
 
-		
+                                                                     (b) State the name given to a large collection of billions of stars.
+                                                                                                                                                                                                                                                                                                                                                                                                            (1)
 
-The table gives information about colour and surface temperature for three
-spectral classes of stars.
 
-		
 
-The Sun belongs to spectral class G.
 
-		
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Spectral class
 
-Colour
 
-B
+                                                                     (c) Physicists classify stars according to their colour.
+                                                        		                         Each group of stars of similar colour is called a spectral class.
+                                                        		                         The table gives information about colour and surface temperature for three
+                                                                                   spectral classes of stars.
+                                                        		                         The Sun belongs to spectral class G.
 
-blue-white
+                                                                                                                                                                                                                                                                                                                        Surface temperature
+                                                                                                                 Spectral class                                                                                                           Colour
+                                                                                                                                                                                                                                                                                                                              in kelvin
 
-G
+                                                                                                                                          B                                                                                       blue-white
 
-yellow
+                                                                                                                                          G                                                                                                yellow                                                                                                       5600
 
-M
 
-orange-red
 
-Surface temperature
-in kelvin
 
-5600
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                                                                         M                                                                                        orange-red
 
-Complete the table by suggesting values for the missing surface temperatures.
 
-(2)
+                                                        		                         Complete the table by suggesting values for the missing surface temperatures.
+                                                                                                                                                                                                                                                                                                                                                                                                            (2)
 
-(d) There are stars in the universe with masses much greater than the mass of the Sun.
-		
+                                                                     (d) There are stars in the universe with masses much greater than the mass of the Sun.
+                                                        		                         Describe what happens to these high-mass stars when they leave the main sequence stage
+                                                                                   of their evolution.
+                                                                                                                                                                 (3)
 
-Describe what happens to these high-mass stars when they leave the main sequence stage
-of their evolution.
-(3)
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 1 = 10 marks)
 
-*P60184A0536*
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                         ............................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-5
 
-Turn over
 
---- Page 6 ---
-PMT
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-(i) State the role of the moderator in a nuclear fission power station.
 
-(1)
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
+                                                                                                                                                                                                                                                                                   (Total for Question 1 = 10 marks)
 
-(ii) Some of the daughter nuclei produced in nuclear fission are highly radioactive
-and emit high energy neutrons when they decay.
 
-			
 
-Explain which feature of a nuclear fission reactor reduces the risks from these
-high energy neutrons.
 
-DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                                                          5
+                                                                                                                                                                      *P60184A0536*                                                                                                                                                                                                                             Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                                            PMT
 
-(a) A nuclear fission power station generates electricity.
 
-DO NOT WRITE IN THIS AREA
+
 
 2 Some of the energy stored in the nuclei of atoms can be used to generate electricity.
+             (a) A nuclear fission power station generates electricity.
 
-(2)
 
-		
 
-(iii) The daughter nuclei can cause contamination and irradiation.
 
-			
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+		                         (i) State the role of the moderator in a nuclear fission power station.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-Describe the difference between contamination and irradiation.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		                         (ii) Some of the daughter nuclei produced in nuclear fission are highly radioactive
+                                and emit high energy neutrons when they decay.
+			                                      Explain which feature of a nuclear fission reactor reduces the risks from these
+                                         high energy neutrons.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
-DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-6
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-*P60184A0636*
 
---- Page 7 ---
-PMT
 
-DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-(b) Nuclear fusion is another process that could be used to generate electricity.
-		
 
-(i) Describe the process of nuclear fusion.
+		                         (iii) The daughter nuclei can cause contamination and irradiation.
+			                                      Describe the difference between contamination and irradiation.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
-(2)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-(ii) State where nuclear fusion occurs naturally.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-(iii) Generating electricity from nuclear fusion is very difficult as the conditions
-needed are hard to achieve and maintain.
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
 
-			
 
-Explain the conditions required for nuclear fusion.
 
-(3)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+              6
+                                                                                                              *P60184A0636*
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        PMT
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                     (b) Nuclear fusion is another process that could be used to generate electricity.
+                                                        		                         (i) Describe the process of nuclear fusion.
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 2 = 11 marks)
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                            (2)
 
-*P60184A0736*
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-7
 
-Turn over
 
---- Page 8 ---
-PMT
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Pb
 
-(a) State what is meant by the term isotope.
 
-(2)
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-210
-82
 
-DO NOT WRITE IN THIS AREA
+                                                        		                         (ii) State where nuclear fusion occurs naturally.
+                                                                                                                                                                                                                                                                                                                                                                                                            (1)
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        		                         (iii) Generating electricity from nuclear fusion is very difficult as the conditions
+                                                                                         needed are hard to achieve and maintain.
+                                                        			                                      Explain the conditions required for nuclear fusion.
+                                                                                                                                                                                                                                                                                                                                                                                                            (3)
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                                                                                   (Total for Question 2 = 11 marks)
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                          7
+                                                                                                                                                                      *P60184A0736*                                                                                                                                                                                                                             Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                                            PMT
+
+
+
 
 3 Lead-210 is a radioactive isotope of lead and is represented using this symbol.
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) How many protons are in the nucleus of lead-210?
 
-(c) (i) A sample of lead-210 has an initial activity of 240 Bq.
-			
 
-After 66 years, the activity of the sample is 30 Bq.
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                                                                                                              210
+                                                                                                                                                                               82            Pb
+             (a) State what is meant by the term isotope.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
-			
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Calculate the half-life of lead-210.
 
-(2)
 
-half-life =  . . . . . . . . . . . . . . . . . . . . . years
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-8
 
-DO NOT WRITE IN THIS AREA
 
-		D 292
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-		C 210
 
-DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		B 128
 
-DO NOT WRITE IN THIS AREA
 
-(1)
-
+             (b) How many protons are in the nucleus of lead-210?
+                                                                                                                                                                                                                                                                                                                                                    (1)
 		A	 82
 
-*P60184A0836*
 
---- Page 9 ---
-PMT
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+		B 128
+		C 210
+		D 292
 
-		
+             (c) (i) A sample of lead-210 has an initial activity of 240 Bq.
+			                                      After 66 years, the activity of the sample is 30 Bq.
+			                                      Calculate the half-life of lead-210.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
-(ii) Lead-210 decays into lead-206 through a number of stages.
 
-			
 
-This involves one alpha decay and a number of beta decays.
 
-			
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                              half-life = ............................. . . . . . . . . . . . . . . . . . . . . . years
 
-This incomplete equation summarises these stages.
 
-210
-82
 
-Pb →
 
-206
-82
+              8
+                                                                                                              *P60184A0836*
+                                                                                                                                                                               PMT
 
-Pb +
 
-α +
 
-			
 
-Complete the equation by giving the missing numbers.
+                                                        		   (ii) Lead-210 decays into lead-206 through a number of stages.
+                                                        			     This involves one alpha decay and a number of beta decays.
 
-			
 
-Write your answers in the spaces provided.
 
-0
- –1
 
-β
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        			     This incomplete equation summarises these stages.
 
-(2)
+                                                                           210              206                                                           0
+                                                                               Pb →             Pb +                             α +                          β
+                                                                                                             .................
 
-DO NOT WRITE IN THIS AREA
+                                                                            82               82              .................         ................. –1
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-(Total for Question 3 = 7 marks)
+                                                        			     Complete the equation by giving the missing numbers.
+                                                        			     Write your answers in the spaces provided.
+                                                                                                                                                                  (2)
 
-*P60184A0936*
+                                                                                                                           (Total for Question 3 = 7 marks)
 
-9
 
-Turn over
 
---- Page 10 ---
-PMT
 
-DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                         9
+                                                                                  *P60184A0936*                                                                    Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                                            PMT
+
+
+
 
 4 Photograph 1 shows an outdoor swimming pool.
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                   Photograph 1
+
+
+             (a) The water in the swimming pool is heated by the Sun during the day.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+		                         (i) State how energy is transferred from the Sun to the water.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+		                         (ii) State what happens to the average speed of the water molecules as the water
+                                is heated.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+
+
+
+
+            10
+                                                                                                        *P60184A01036*
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        PMT
+
+
+
+
+                                                                     (b) The water in the swimming pool cools down at night.
+                                                        		                         (i) Suggest why the water cools down at night.
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                            (1)
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        		                         (ii) Photograph 2 shows the swimming pool with a plastic cover over the water.
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                           Photograph 2
+
+
+                                                        			                                      Explain why the plastic cover reduces how much the water cools down at night.
+                                                                                                                                                                              (4)
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                         ............................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                                                                                        (Total for Question 4 = 7 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                        11
+                                                                                                                                                                *P60184A01136*                                                                                                                                                                                                                                  Turn over
+PMT   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+      DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                          *P60184A01236*
+                                               BLANK PAGE
+                                                                                          12
+                                                                                                                                                                                                                                PMT
+
+
+
+
+                                                        5 A student is given a type of putty that conducts electricity.
+                                                           He rolls the putty into cylinders of different cross-sectional area.
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                           The photograph shows the cylinders.
+
+
+
+
+                                                           The student investigates how the electrical resistance of the putty is affected by its
+                                                           cross-sectional area.
+                                                           (a) The diagram shows the cross-sectional area of one of the cylinders of putty.
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                                                                         drawn to scale
+
+
+
+
+                                                        		     (i) Use the diagram to determine the mean diameter of the cylinder of putty.
+                                                                                                                                                                                                 (2)
+
+
+
+
+                                                                                                                                mean diameter = .................... . . . . . . . . . . . . . . . . . . . . . . . . . . . cm
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        		     (ii) Calculate the cross-sectional area of the cylinder of putty in cm2.
+                                                        			        [area of a circle = π × radius2]
+                                                                                                                                                                                                 (2)
+
+
+
+
+                                                                                                                     cross-sectional area = ...................... . . . . . . . . . . . . . . . . . . . . . . . . . cm2
+
+
+
+
+                                                                                                                                                                                                                   13
+                                                                                     *P60184A01336*                                                                                                 Turn over
+                                                                                                                                                                                                  PMT
+
+
+
+
+ (b) The student connects a cylinder of putty to a battery.
+		    He measures the voltage of the cylinder and the current in the circuit.
+
+
+
+
+                                                                                                                                                                      DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+		    Complete the circuit diagram, adding suitable instruments to measure the voltage
+      of the cylinder and the current in the circuit.
+
+
+
+
+                                              putty cylinder
+
+
+
+
+                                                                                                                                                                      DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
 		
+                                                                                                                                  (3)
+ (c) The student uses his voltage and current measurements to calculate the
+     resistance of this cylinder.
+		    He repeats this for other cylinders.
+		    The table shows some of his results.
 
-(ii) State what happens to the average speed of the water molecules as the water
-is heated.
+            Cross-sectional
+                                  Voltage in V          Current in A          Resistance in Ω
+              area in cm2
+                   4.5                 4.56                    0.049                            91.2
 
-(1)
+                   6.2                 4.56                    0.059                            77.3
 
-DO NOT WRITE IN THIS AREA
+                   9.1                 4.56                    0.068                            67.1
 
-(i) State how energy is transferred from the Sun to the water.
+                  13.9                 4.56                    0.085                            53.6
 
-DO NOT WRITE IN THIS AREA
 
-		
 
-DO NOT WRITE IN THIS AREA
 
-(a) The water in the swimming pool is heated by the Sun during the day.
+                                                                                                                                                                      DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                  18.1                 4.56                    0.094                            48.5
 
-DO NOT WRITE IN THIS AREA
+                  24.6                 4.56                    0.107
 
-Photograph 1
+		    (i) Calculate the resistance of the cylinder when the cross-sectional area of the
+          cylinder is 24.6 cm2.
+			      Give your answer to 3 significant figures.
+                                                                                                                                  (2)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-10
+                                                                       resistance = ................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Ω
 
-*P60184A01036*
+ 14
+                           *P60184A01436*
+                                                                                                                                                                  PMT
 
---- Page 11 ---
-PMT
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
+                                                        		   (ii) Plot a graph of resistance on the y-axis and cross-sectional area on the x-axis.
+                                                                                                                                                     (3)
 
-DO NOT WRITE IN THIS AREA
 
-(b) The water in the swimming pool cools down at night.
-		
 
-(i) Suggest why the water cools down at night.
 
-(1)
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        		   (iii) Draw the curve of best fit.
+                                                                                                                                                     (1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-(ii) Photograph 2 shows the swimming pool with a plastic cover over the water.
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
 
-Photograph 2
-			
 
-Explain why the plastic cover reduces how much the water cools down at night.
-(4)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                            15
+                                                                                   *P60184A01536*                                                     Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                                            PMT
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+             (d) The student extends his investigation by connecting two new identical cylinders
+                 to a battery.
 
-(Total for Question 4 = 7 marks)
 
-*P60184A01136*
 
-11
 
-Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+		                         The diagram shows the circuit he uses.
 
---- Page 12 ---
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-*P60184A01236*
 
-12
+                                                                                                                                                                     putty cylinder
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
-DO NOT WRITE IN THIS AREA
+                                                                                                                                                                     putty cylinder
 
-BLANK PAGE
 
-DO NOT WRITE IN THIS AREA
 
-PMT
 
---- Page 13 ---
-PMT
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+		                         He measures the voltage of each cylinder and the total current in the circuit.
+		                         Discuss how his measurements of voltage and current compare with the measurements
+                           when only one of these cylinders is used.
+                                                                                                        (4)
 
-DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-5 A student is given a type of putty that conducts electricity.
-He rolls the putty into cylinders of different cross-sectional area.
-The photograph shows the cylinders.
 
-DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The student investigates how the electrical resistance of the putty is affected by its
-cross-sectional area.
-(a) The diagram shows the cross-sectional area of one of the cylinders of putty.
-drawn to scale
 
-		
 
-(i) Use the diagram to determine the mean diameter of the cylinder of putty.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2)
 
-mean diameter =  . . . . . . . . . . . . . . . . . . . . . . . . . . . cm
-		
 
-(ii) Calculate the cross-sectional area of the cylinder of putty in cm2.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-			
 
-[area of a circle = π × radius2]
 
-(2)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-cross-sectional area =  . . . . . . . . . . . . . . . . . . . . . . . . . cm2
 
-*P60184A01336*
 
-13
 
-Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
---- Page 14 ---
-PMT
 
-He measures the voltage of the cylinder and the current in the circuit.
 
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Complete the circuit diagram, adding suitable instruments to measure the voltage
-of the cylinder and the current in the circuit.
 
-DO NOT WRITE IN THIS AREA
 
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-(b) The student connects a cylinder of putty to a battery.
 
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-He repeats this for other cylinders.
 
-		
 
-The table shows some of his results.
+                                                                                                                                                                                                                           (Total for Question 5 = 17 marks)
 
-		
 
-Cross-sectional
-area in cm2
 
-Voltage in V
 
-Current in A
+            16
+                                                                                                        *P60184A01636*
+                                                                                                                                                                                                                                         PMT
 
-Resistance in Ω
 
-4.5
 
-4.56
 
-0.049
+                                                        6 The photograph shows a small glass ball used to investigate density and pressure.
 
-91.2
 
-6.2
 
-4.56
 
-0.059
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA      (a) The mass of the ball is 19 g.
+                                                        		     The density of the ball is 2.3 g/cm3.
+                                                        		     (i) State the formula linking density, mass and volume.
+                                                                                                                                                                                                       (1)
 
-77.3
 
-9.1
 
-4.56
 
-0.068
+                                                        		     (ii) Calculate the volume of the ball.
 
-67.1
 
-13.9
 
-4.56
 
-0.085
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                       (2)
 
-53.6
 
-18.1
 
-4.56
 
-0.094
+                                                                                                                                                 volume = ...................... . . . . . . . . . . . . . . . . . . . . . . . . . cm3
 
-48.5
+                                                           (b) The ball is dropped into deep water and sinks to a depth of 560 cm.
+                                                        		     (i) State the formula linking pressure difference, height, density and gravitational
+                                                                   field strength.
+                                                                                                                                                                                                       (1)
 
-24.6
 
-4.56
 
-0.107
 
-(i) Calculate the resistance of the cylinder when the cross-sectional area of the
-cylinder is 24.6 cm2.
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        		     (ii) Calculate the increase in pressure at this depth.
+                                                        			       [density of water = 1000 kg/m3]
+                                                                                                                                                                                                       (2)
 
-			
 
-Give your answer to 3 significant figures.
 
-(2)
 
-resistance =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Ω
-14
+                                                                                                                        increase in pressure = .................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Pa
 
-*P60184A01436*
+                                                                                                                         (Total for Question 6 = 6 marks)
 
-DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                           17
+                                                                                    *P60184A01736*                                                                                                        Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                                            PMT
 
-(c) The student uses his voltage and current measurements to calculate the
-resistance of this cylinder.
 
-DO NOT WRITE IN THIS AREA
 
-(3)
 
-DO NOT WRITE IN THIS AREA
+7 A student investigates how the surface material of a ramp affects the average speed
+  of a block sliding down the ramp.
 
-		
 
-DO NOT WRITE IN THIS AREA
 
-putty cylinder
 
---- Page 15 ---
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-PMT
-
-		
-
-(ii) Plot a graph of resistance on the y-axis and cross-sectional area on the x-axis.
-
-		
-
-(iii) Draw the curve of best fit.
-
-*P60184A01536*
-
-(3)
-(1)
-
-15
-
-Turn over
-
---- Page 16 ---
-PMT
-
-DO NOT WRITE IN THIS AREA
-
-		
-
-The diagram shows the circuit he uses.
-
-DO NOT WRITE IN THIS AREA
-
-(d) The student extends his investigation by connecting two new identical cylinders
-to a battery.
-
-		
-
-Discuss how his measurements of voltage and current compare with the measurements
-when only one of these cylinders is used.
-(4)
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-DO NOT WRITE IN THIS AREA
-
-He measures the voltage of each cylinder and the total current in the circuit.
-
-DO NOT WRITE IN THIS AREA
-
-		
-
-DO NOT WRITE IN THIS AREA
-
-putty cylinder
-
-DO NOT WRITE IN THIS AREA
-
-putty cylinder
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-(Total for Question 5 = 17 marks)
-
-16
-
-*P60184A01636*
-
---- Page 17 ---
-PMT
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-6 The photograph shows a small glass ball used to investigate density and pressure.
-
-(a) The mass of the ball is 19 g.
-		
-
-The density of the ball is 2.3 g/cm3.
-
-		
-
-(i) State the formula linking density, mass and volume.
-
-		
-
-(ii) Calculate the volume of the ball.
-
-(1)
-
-(2)
-
-volume =  . . . . . . . . . . . . . . . . . . . . . . . . . cm3
-(b) The ball is dropped into deep water and sinks to a depth of 560 cm.
-		
-
-		
-
-(i) State the formula linking pressure difference, height, density and gravitational
-field strength.
-
-(1)
-
-(ii) Calculate the increase in pressure at this depth.
-
-			
-
-[density of water = 1000 kg/m3]
-
-(2)
-
-increase in pressure =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Pa
-(Total for Question 6 = 6 marks)
-
-*P60184A01736*
-
-17
-
-Turn over
-
---- Page 18 ---
-PMT
-
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+             (a) Design a suitable method for the student’s investigation.
+		                         Your answer should include
 			● the measuring equipment needed
 			● details of the independent, dependent and control variables
 			● how the average speed will be determined
-		
+		                         You may include a diagram to help your answer.
+                                                                                                                                                                                                                                                                                                                                                    (6)
 
-You may include a diagram to help your answer.
 
-(6)
 
-DO NOT WRITE IN THIS AREA
-DO NOT WRITE IN THIS AREA
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-Your answer should include
 
-DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-DO NOT WRITE IN THIS AREA
 
-(a) Design a suitable method for the student’s investigation.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-7 A student investigates how the surface material of a ramp affects the average speed
-of a block sliding down the ramp.
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ ............................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-18
 
-*P60184A01836*
 
---- Page 19 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) Justify why the student should display their results as a bar chart.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+            18
+                                                                                                        *P60184A01836*
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        PMT
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 7 = 7 marks)
 
-*P60184A01936*
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-19
 
-Turn over
 
---- Page 20 ---
-PMT
 
-A
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-60 –
 
-B
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-40 –
-Velocity
-in m / s
-20 –
-C
-0–
-0
 
-20
 
-40
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-60
 
-80
 
-100
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                     (b) Justify why the student should display their results as a bar chart.
+                                                                                                                                                                                                                                                                                                                                                                                                            (1)
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                                                                                        (Total for Question 7 = 7 marks)
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                        19
+                                                                                                                                                                *P60184A01936*                                                                                                                                                                                                                                  Turn over
+                                                                                                                             PMT
+
+
+
 
 8 The graph shows how the velocity of a parachute jumper changes with time.
 
-120
 
+
+
+                                                                                                 DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                    60 –
+                                                   A      B
+
+
+                    40 –
+         Velocity
+         in m / s
+                    20 –
+
+                                                                         C
+
+                     0–
+                      0          20          40           60        80         100        120
+                                                       Time in s
+
+   (a) At point A, the parachute jumper is falling at terminal velocity and has not yet
+
+
+
+
+                                                                                                 DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+       opened her parachute.
+		      (i) Which statement is correct about the parachute jumper at point A?
+                                                                                           (1)
 			A acceleration and air resistance are equal
-
-(1)
-
 			B acceleration and velocity are equal
 			C weight and acceleration are equal
 			D weight and air resistance are equal
-		
 
-(ii) Which is the best estimate of the distance fallen by the parachute jumper
-from the start until point A?
 
+		      (ii) Which is the best estimate of the distance fallen by the parachute jumper
+             from the start until point A?
+                                                                                           (1)
 			A 50 m
 			B 1300 m
+
+
+
+
+                                                                                                 DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
 			C 2300 m
 			D 2700 m
 
-20
 
-*P60184A02036*
+
+
+   20
+                            *P60184A02036*
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        PMT
+
+
+
+
+                                                                     (b) The parachute jumper opens her parachute at point B.
+                                                        		                         Her velocity decreases until she reaches terminal velocity again at point C.
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        		                         Explain this change in velocity.
+                                                                                                                                                                                                                                                                                                                                                                                                            (4)
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                         ............................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                     (c) After point C, the parachute jumper continues to fall at a constant velocity.
+                                                        		                         As she falls, energy is transferred from a gravitational store.
+                                                        		                         Which store is the energy transferred into?
+                                                                                                                                                                                                                                                                                                                                                                                                            (1)
+                                                        			A chemical store
+                                                        			B gravitational store
+                                                        			C kinetic store
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        			D thermal store
+
+                                                                                                                                                                                                                                                                                        (Total for Question 8 = 7 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                        21
+                                                                                                                                                                *P60184A02136*                                                                                                                                                                                                                                  Turn over
+PMT   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+      DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                          *P60184A02236*
+                                               BLANK PAGE
+                                                                                          22
+                                                                                                                                                                                                                                                                                                                                                                                                                                                             PMT
+
+
+
+
+                                                        9 (a) A light ray travels from air into water.
+                                                        		                         Diagram 1 shows the direction of the light ray and the wavefronts in air.
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                                                          light ray                                                                                                                                     wavefront
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                              air
+                                                                                                                                                                                                                                                                                                                                                              water
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                    Diagram 1
+
+                                                        		                         The refractive index of water is greater than the refractive index of air.
+                                                        		                         (i) Complete diagram 1 by showing
+                                                        			● the wavefronts in the water
+                                                        			● the path of the light ray in the water
+                                                                                                                                                                                                                                                                                                                                                                                                                (3)
+                                                        		                         (ii) Explain what happens to the wavelength of light when it passes from air into water.
+                                                                                                                                                                      (2)
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                         .......................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                      23
+                                                                                                                                                          *P60184A02336*                                                                                                                                                                                                                                      Turn over
+                                                                                                                                                                                        PMT
+
+
+
+
+ (b) Diagram 2 shows what can happen when a light ray travelling in glass meets the
+     boundary with air.
+
+
+
+
+                                                                                                                                                            DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+		    The wavefronts are not shown in this diagram.
+
+
+
+
+                                                                                                                       air
+                                                                                                                     glass
+
+
+
+
+       light ray
+
+
+
+
+                                                                                                                                                            DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                Diagram 2
+
+		    (i) Add the normal to diagram 2.
+                                                                                                                                 (1)
+		    (ii) Measure the angle of incidence in diagram 2.
+                                                                                                                                 (1)
+
+
+                                                        angle of incidence = .................................. . . . . . . . . . . . . . . degrees
+		    (iii) The glass has a refractive index of 1.6
+			       Calculate the critical angle of the glass-air boundary.
+                                                                                                                                 (3)
+
+
+
+
+                                                                                                                                                            DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+
+
+
+                                                                   critical angle = ................................. . . . . . . . . . . . . . . degrees
+
+
+
+ 24
+                            *P60184A02436*
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        PMT
+
+
+
+
+                                                        		                         (iv) Explain the path of the light ray shown in diagram 2.
+                                                                                                                                                                                                                                                                                                                                                                                                            (3)
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                         ............................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                                                                                   (Total for Question 9 = 13 marks)
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                        25
+                                                                                                                                                                *P60184A02536*                                                                                                                                                                                                                                  Turn over
+PMT   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+      DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                          *P60184A02636*
+                                               BLANK PAGE
+                                                                                          26
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        PMT
+
+
+
+
+                                                        10 (a) Diagram 1 shows a van accelerating along a horizontal road.
+                                                        		                         The horizontal forces acting on the van are shown.
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                           force X
+
+
+
+                                                                                                   driving force = 2500 N
+
+
+                                                                                                                                                                                                                                  Diagram 1
+
+                                                        		                         (i) Force X opposes the motion of the van.
+                                                        			                                      State the name of force X.
+                                                                                                                                                                                                                                                                                                                                                                                                            (1)
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                            DO NOT WRITE IN THIS AREA
+                                                        		                         (ii) The resultant force acting on the van is 1500 N.
+
+
+
 
 DO NOT WRITE IN THIS AREA
+                                                        			                                      Calculate the magnitude of force X.
+                                                        			                                      [assume X is the only horizontal force opposing the motion of the van]
+                                                                                                                                                                                                                                                                                                                                                                                                            (1)
 
-(i) Which statement is correct about the parachute jumper at point A?
 
-DO NOT WRITE IN THIS AREA
 
-		
 
-DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                          force X = ................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
 
-(a) At point A, the parachute jumper is falling at terminal velocity and has not yet
-opened her parachute.
 
-DO NOT WRITE IN THIS AREA
 
-Time in s
 
-(1)
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
 
---- Page 21 ---
-PMT
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-(b) The parachute jumper opens her parachute at point B.
-		
+                                                                                                                                                                                                                                                                                                                                                                                                                                        27
+                                                                                                                                                                *P60184A02736*                                                                                                                                                                                                                                  Turn over
+                                                                                                                                                                                                                                        PMT
 
-Her velocity decreases until she reaches terminal velocity again at point C.
 
-		
 
-Explain this change in velocity.
 
-(4)
+  (b) Diagram 2 shows the resultant force acting on the van when it brakes.
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                            DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                                                              resultant
+                                                                                                                              force = 14 kN
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                              Diagram 2
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		     (i) State the formula linking resultant force, mass and acceleration.
+                                                                                                                                                                         (1)
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-(c) After point C, the parachute jumper continues to fall at a constant velocity.
-		
-
-As she falls, energy is transferred from a gravitational store.
-
-		
-
-Which store is the energy transferred into?
-
-(1)
-
-			A chemical store
-			B gravitational store
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-			C kinetic store
-			D thermal store
-(Total for Question 8 = 7 marks)
-
-*P60184A02136*
-
-21
-
-Turn over
-
---- Page 22 ---
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-*P60184A02236*
-
-22
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-DO NOT WRITE IN THIS AREA
-
-BLANK PAGE
-
-DO NOT WRITE IN THIS AREA
-
-PMT
-
---- Page 23 ---
-PMT
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-9 (a) A light ray travels from air into water.
-		
-
-Diagram 1 shows the direction of the light ray and the wavefronts in air.
-
-light ray
-
-wavefront
-
-air
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-water
-
-Diagram 1
-		
-
-The refractive index of water is greater than the refractive index of air.
-
-		
-
-(i) Complete diagram 1 by showing
-
-			● the wavefronts in the water
-			● the path of the light ray in the water
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-		
-
-(3)
-
-(ii) Explain what happens to the wavelength of light when it passes from air into water.
-(2)
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-*P60184A02336*
-
-23
-
-Turn over
-
---- Page 24 ---
-PMT
-
-DO NOT WRITE IN THIS AREA
-
-		
-
-The wavefronts are not shown in this diagram.
-
-air
-glass
-
-DO NOT WRITE IN THIS AREA
-
-(b) Diagram 2 shows what can happen when a light ray travelling in glass meets the
-boundary with air.
-
-		
-
-(ii) Measure the angle of incidence in diagram 2.
-
-(1)
-(1)
-
-DO NOT WRITE IN THIS AREA
-
-(i) Add the normal to diagram 2.
-
-DO NOT WRITE IN THIS AREA
-
-		
-
-DO NOT WRITE IN THIS AREA
-
-Diagram 2
-
-DO NOT WRITE IN THIS AREA
-
-light ray
-
-angle of incidence =  . . . . . . . . . . . . . . degrees
-		
-
-(iii) The glass has a refractive index of 1.6
-
-			
-
-Calculate the critical angle of the glass-air boundary.
-
-(3)
-
-critical angle =  . . . . . . . . . . . . . . degrees
-
-24
-
-*P60184A02436*
-
---- Page 25 ---
-PMT
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-		
-
-(iv) Explain the path of the light ray shown in diagram 2.
-
-(3)
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-(Total for Question 9 = 13 marks)
-
-*P60184A02536*
-
-25
-
-Turn over
-
---- Page 26 ---
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-*P60184A02636*
-
-26
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-DO NOT WRITE IN THIS AREA
-
-BLANK PAGE
-
-DO NOT WRITE IN THIS AREA
-
-PMT
-
---- Page 27 ---
-PMT
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-10 (a) Diagram 1 shows a van accelerating along a horizontal road.
-		
-
-The horizontal forces acting on the van are shown.
-force X
-
-driving force = 2500 N
-Diagram 1
-		
-
-(i) Force X opposes the motion of the van.
-
-			
-
-State the name of force X.
-
-(1)
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-		
-
-(ii) The resultant force acting on the van is 1500 N.
-
-			
-
-Calculate the magnitude of force X.
-
-			
-
-[assume X is the only horizontal force opposing the motion of the van]
-
-(1)
-
-force X =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
-
-*P60184A02736*
-
-27
-
-Turn over
-
---- Page 28 ---
-PMT
-
-Diagram 2
-		
-
-(i) State the formula linking resultant force, mass and acceleration.
-
-		
-
-(ii) The mass of the van is 1900 kg.
-
+		     (ii) The mass of the van is 1900 kg.
+			       Calculate the acceleration of the van when it brakes.
 			Give the unit.
+                                                                                                                                                                         (3)
 
-DO NOT WRITE IN THIS AREA
-DO NOT WRITE IN THIS AREA
 
-(3)
 
-DO NOT WRITE IN THIS AREA
 
-Calculate the acceleration of the van when it brakes.
+                                                                                                                                                                                                            DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-			
 
-(1)
 
-DO NOT WRITE IN THIS AREA
+                                                 acceleration = ............................................... unit .......... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		     (iii) The van was travelling at an initial speed of 18 m/s before braking and coming to rest.
+			       Calculate the distance travelled by the van while it is braking.
+			       [assume that the acceleration remains constant]
+                                                                                                                                                                         (3)
 
-resultant
-force = 14 kN
 
-DO NOT WRITE IN THIS AREA
 
-(b) Diagram 2 shows the resultant force acting on the van when it brakes.
 
-acceleration =  unit  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-		
+                                                                                                                                                                                                            DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
 
-(iii) The van was travelling at an initial speed of 18 m/s before braking and coming to rest.
 
-			
 
-Calculate the distance travelled by the van while it is braking.
 
-			
+                                                                                        distance travelled = ................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
 
-[assume that the acceleration remains constant]
+  28
+                            *P60184A02836*
+                                                                                                                                                                                                                                                                                                                                                                                                                                                         PMT
 
-(3)
 
-distance travelled =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
-28
 
-*P60184A02836*
 
---- Page 29 ---
-PMT
+                                                        		                         (iv) Describe two factors that would increase the braking distance.
+                                                                                                                                                                                                                                                                                                                                                                                                            (2)
 
-(iv) Describe two factors that would increase the braking distance.
 
-(2)
 
-1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        1............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(c) When the van is fully loaded its mass increases to 2500 kg.
-		
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Calculate the time taken to bring the fully loaded van to rest when it is travelling
-at an initial speed of 18 m/s.
 
-		
 
-[assume that the resultant force during braking remains at 14 kN]
+                                                        2............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-		
+                                                                     (c) When the van is fully loaded its mass increases to 2500 kg.
+                                                        		                         Calculate the time taken to bring the fully loaded van to rest when it is travelling
+                                                                                   at an initial speed of 18 m/s.
+                                                        		                         [assume that the resultant force during braking remains at 14 kN]
+                                                                                                                                                                                                                                                                                                                                                                                                            (4)
 
-(4)
 
-time =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
 
-(Total for Question 10 = 15 marks)
+                                                                                                                                                                                                                                                                                                                                                      time = .............. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
 
-*P60184A02936*
+                                                                                                                                                                                                                                                                               (Total for Question 10 = 15 marks)
 
-29
 
-Turn over
 
---- Page 30 ---
-PMT
 
-(3)
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                                                         29
+                                                                                                                                                                *P60184A02936*                                                                                                                                                                                                                                   Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                                            PMT
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-You may use a diagram to help your answer.
-
-DO NOT WRITE IN THIS AREA
-
-		
-
-DO NOT WRITE IN THIS AREA
-
-(a) Describe a method he could use to determine the shape and direction of the
-magnetic field produced by a bar magnet.
-
-DO NOT WRITE IN THIS AREA
 
 11 A student investigates the magnetic fields produced by magnets.
+             (a) Describe a method he could use to determine the shape and direction of the
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                 magnetic field produced by a bar magnet.
+		                         You may use a diagram to help your answer.
+                                                                                                                                                                                                                                                                                                                                                    (3)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-30
 
-*P60184A03036*
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
---- Page 31 ---
-PMT
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-(b) The diagram shows the shape of the magnetic field around the bar magnet.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-S
 
-N
 
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(i) Add two arrows to the diagram to show the direction of the magnetic field.
 
-		
 
-(ii) Explain how the diagram shows that the strength of the magnetic field changes.
-(2)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-*P60184A03136*
 
-31
 
-Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
---- Page 32 ---
-PMT
 
-A student uses a different magnet.
 
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The student measures the magnetic field strength at different distances from the
-north pole of this magnet.
 
-		
 
-The graph shows his results.
 
-DO NOT WRITE IN THIS AREA
+            30
+                                                                                                        *P60184A03036*
+                                                                                                                                                                                                                                                                                                                                                                                                                                                         PMT
 
-		
 
-6.0 –
 
-DO NOT WRITE IN THIS AREA
 
-(c) Magnetic field strength can be measured in units of milli-tesla (mT).
+                                                                     (b) The diagram shows the shape of the magnetic field around the bar magnet.
 
-5.0 –
 
-0.0 –
-10
 
-20
 
-30
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
 
-40
+                                                                                                                                                                                                                    S                                                               N
 
-50
 
-60
 
-70
 
-DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        		                         (i) Add two arrows to the diagram to show the direction of the magnetic field.
+                                                                                                                                                                                                                                                                                                                                                                                                            (1)
+                                                        		                         (ii) Explain how the diagram shows that the strength of the magnetic field changes.
+                                                                                                                                                                     (2)
 
-1.0 –
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-2.0 –
 
-DO NOT WRITE IN THIS AREA
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-3.0 –
 
-DO NOT WRITE IN THIS AREA
 
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                         31
+                                                                                                                                                                *P60184A03136*                                                                                                                                                                                                                                   Turn over
+                                                                                                                            PMT
+
+
+
+
+    (c) Magnetic field strength can be measured in units of milli-tesla (mT).
+		      A student uses a different magnet.
+
+
+
+
+                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+		      The student measures the magnetic field strength at different distances from the
+        north pole of this magnet.
+		      The graph shows his results.
+
+
+                 6.0 –
+
+
+
+                 5.0 –
+
+
+
+                 4.0 –
 Magnetic
 field strength
+
+
+
+
+                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
 in mT
+                 3.0 –
 
-4.0 –
 
-80
 
-Distance from magnet in mm
+                 2.0 –
 
-32
 
-*P60184A03236*
 
---- Page 33 ---
-PMT
+                 1.0 –
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-		
+                 0.0 –
+                     10        20         30          40          50            60    70   80
+                                               Distance from magnet in mm
 
-The student concludes that his results obey this relationship.
-magnetic field strength × distance2 = constant
 
-		
 
-Use data from the graph to deduce whether the student’s results support this conclusion.
-(4)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+   32
+                            *P60184A03236*
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        PMT
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                        		                         The student concludes that his results obey this relationship.
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                            magnetic field strength × distance2 = constant
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        		                         Use data from the graph to deduce whether the student’s results support this conclusion.
+                                                                                                                                                                     (4)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 11 = 10 marks)
-TOTAL FOR PAPER = 110 MARKS
 
-*P60184A03336*
 
-33
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
---- Page 34 ---
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-*P60184A03436*
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-34
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
-DO NOT WRITE IN THIS AREA
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-BLANK PAGE
 
-DO NOT WRITE IN THIS AREA
 
-PMT
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
---- Page 35 ---
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
 
-BLANK PAGE
 
-DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-PMT
 
-*P60184A03536*
 
-35
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
---- Page 36 ---
-PMT
 
-DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-*P60184A03636*
 
-36
 
-DO NOT WRITE IN THIS AREA
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-BLANK PAGE
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                        ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                                                                              (Total for Question 11 = 10 marks)
+
+                                                                                                                                                                                                                                                                                    TOTAL FOR PAPER = 110 MARKS
+
+
+
+
+DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                        33
+                                                                                                                                                                *P60184A03336*
+PMT   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+      DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                          *P60184A03436*
+                                               BLANK PAGE
+                                                                                          34
+PMT
+                                                                                          35
+                                                                                          *P60184A03536*
+                                               BLANK PAGE
+      DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+      DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+PMT
+      DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA
+                                                                                          *P60184A03636*
+                                              BLANK PAGE
+                                                                                          36
+

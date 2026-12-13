@@ -1,0 +1,1019 @@
+                                                                                                  Surname                    Initial(s)
+Centre
+                                                                      Paper Reference
+No.
+
+                                                                                                  Signature
+Candidate
+No.                                                           4 4 2 0                   1 F
+                                        Paper Reference(s)
+
+
+                                        4420/1F                                                                      Examiner’s use only
+
+
+
+                                        London Examinations IGCSE                                                   Team Leader’s use only
+
+
+                                        Physics
+                                        Paper 1F                                                                           Question Leave
+                                                                                                                           Number Blank
+
+
+
+                                        Foundation Tier                                                                       1
+                                                                                                                              2
+                                        Tuesday 4 November 2008 – Morning
+                                                                                                                              3
+                                        Time: 1 hour 30 minutes
+                                                                                                                              4
+
+                                        Materials required for examination    Items included with question papers             5
+                                        Nil                                   Nil
+                                                                                                                              6
+                                                                                                                              7
+                                                                                                                              8
+
+
+                                                                                                                              9
+Instructions to Candidates
+In the boxes above, write your centre number, candidate number, your surname, initial(s) and                                 10
+signature.
+The paper reference is shown at the top of this page. Check that you have the correct question paper.                        11
+Answer ALL the questions. Write your answers in the spaces provided in this question paper.
+Some questions must be answered with a cross in a box ( ). If you change your mind about an                                  12
+answer, put a line through the box ( ) and then mark your new answer with a cross ( ).
+Show all the steps in any calculations and state the units.                                                                  13
+Calculators may be used.                                                                                                     14
+
+Information for Candidates                                                                                                   15
+The total mark for this paper is 100. The marks for individual questions and the parts of questions
+are shown in round brackets: e.g. (2). There are 15 questions in this question paper.
+Any blank pages are indicated.
+Useful formulae are given on page 2.
+
+Advice to Candidates
+Write your answers neatly and in good English.
+
+
+                                                                                                                           Total
+This publication may be reproduced only in accordance with
+Edexcel Limited copyright policy.
+©2008 Edexcel Limited.                                                                                                    Turn over
+ Printer’s Log. No.
+
+ M31617A
+W850/U4420/57570 5/7/5/4/1
+                                                             *M31617A0128*
+                                     FORMULAE
+
+You may find the following formulae useful.
+
+               work done                                                   W
+     power =                                                         P
+               time taken                                                  t
+
+               energy transferred                                          W
+     power =                                                         P
+                   time taken                                              t
+
+                        1                                                  1
+     frequency =                                                      f
+                   time period                                             T
+
+
+
+     Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+
+
+
+2
+                            *M31617A0228*
+                                                                                                                                                       Leave
+                                                                                                                                                       blank
+1.   (a) The chart gives the names of different parts of the electromagnetic spectrum in order.
+         Add the missing name.
+
+            Radio            Micro-                                                           Ultra-                            Gamma
+                                                                           Visible                             X-rays
+            waves            waves                                                            violet                             rays
+                                                                                                                                           (1)
+
+     (b) Use words from the box to complete the sentences. You may use each word once,
+         more than once or not at all.
+
+
+                                      frequency                speed            wavelength
+
+
+         Microwaves have a longer .................................................. than ultraviolet
+
+         but a lower ...................................................
+
+         Both waves have the same .................................................. in free space.
+                                                                                                                                           (3)
+
+     (c) State a use for microwaves.
+
+         .......................................................................................................................................
+                                                                                                                                            (1)
+
+     (d) State a harmful effect of microwaves.
+
+         .......................................................................................................................................
+                                                                                                                                            (1)
+
+     (e) Name a part of the electromagnetic spectrum that does not usually have a harmful
+         effect on the human body.
+
+         .......................................................................................................................................
+                                                                                                                                            (1)       Q1
+
+                                                                                                                     (Total 7 marks)
+
+
+
+
+                                                                                                                                                        3
+                                      *M31617A0328*                                                                                                Turn over
+       BLANK PAGE
+
+
+
+
+4
+    *M31617A0428*
+                                                                                                                         Leave
+                                                                                                                         blank
+2.   (a) The distance–time graphs shown represent different types of motion.
+
+
+
+         ....................
+
+
+
+
+                                ....................
+
+
+                                 ...............         ...............                     ...............
+
+         (i) Label the axes of the first graph, on the dotted lines provided.
+                                                                                                               (1)
+
+         (ii) Four types of motion are listed.
+
+               A      acceleration
+
+               B      deceleration
+
+               C      constant speed
+
+               D      stationary
+
+               Label the three graphs A, B, C or D, on the dotted lines provided.
+                                                                                                               (3)
+
+     (b) The speed of light is 300 megametres per second.
+         How many metres (m) are there in a megametre (Mm)?
+
+                                                       1 Mm = ................................................. m
+
+                                                                                                               (1)      Q2
+
+                                                                                         (Total 5 marks)
+
+
+
+
+                                                                                                                          5
+                                   *M31617A0528*                                                                     Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+3.   (a) In the diagram, heat transfers from the hand to the ice by conduction.
+
+
+         large block of ice
+
+
+
+
+         Name two other methods of heat transfer.
+
+         ................................................................ and ................................................................
+                                                                                                                                          (2)
+
+     (b) After running a marathon, a runner is wrapped in a blanket made from a light shiny
+         material.
+
+         Use words from the box to complete the sentence.
+
+                         absorber               conduction                radiation              reflector
+
+
+         The blanket is a good ........................................................ of heat
+
+         and so reduces heat loss by ........................................................ .
+                                                                                                                                         (2)
+
+
+
+
+6
+                                       *M31617A0628*
+                                                                                                                                               Leave
+                                                                                                                                               blank
+(c) The diagram shows a building on a cold snowy day. Heat is lost from the building.
+
+
+
+
+    (i) Name two parts of a building through which heat might be lost.
+
+        1 .............................................................................................................................
+
+        2 .............................................................................................................................
+                                                                                                                                   (2)
+    (ii) Name an insulator that could be used to reduce heat loss from the house.
+
+        ................................................................................................................................
+                                                                                                                                    (1)       Q3
+
+                                                                                                             (Total 7 marks)
+
+
+
+
+                                                                                                                                                7
+                               *M31617A0728*                                                                                               Turn over
+       BLANK PAGE
+
+
+
+
+8
+    *M31617A0828*
+                                                                                                                                                       Leave
+                                                                                                                                                       blank
+4.   (a) The nucleus of a neutral carbon-14 atom can be represented by the symbol
+
+                                                                 14
+                                                                  6C
+
+         Put a cross ( ) in the correct two boxes to show which of the following are correct.
+
+         This information can be used to give the number of
+
+
+         A               electrons in the neutral atom
+
+         B              neutrons in the neutral atom
+
+         C               protons in the neutral atom
+                                                                                                                                            (2)
+
+                                      234
+     (b) The symbol for uranium-234 is 92U.
+
+         Calculate the number of neutrons in an atom of uranium-234.
+
+         .......................................................................................................................................
+
+         Number of neutrons = .......................
+                                                                                                                                            (2)
+
+     (c) (i) Complete the sentence.
+
+               Isotopes have the same number of ............................................. but a
+
+               different number of .............................................
+                                                                                                                                            (2)
+
+         (ii) Circle the pair of isotopes shown below.
+
+                           2                        3                          3                       6
+                           1H                       2He                        1H                      3Li
+                                                                                                                                            (1)       Q4
+
+                                                                                                                     (Total 7 marks)
+
+
+
+
+                                                                                                                                                        9
+                                      *M31617A0928*                                                                                                Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+5.   A student connects the series circuit shown.
+
+                       variable low-voltage
+                       power supply
+                                                           +              –
+
+
+
+
+                                      resistor
+
+     The diagram below shows the setting on the dial of the power supply.
+
+                                                         6.0 V 7.5 V
+                                                   4.5 V           9.0 V
+                                                3.0 V
+
+
+
+
+     (a) The student adds another resistor in series with the first one. This doubles the
+         resistance of the circuit. What happens to the value of the current in the circuit?
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+                                                                                                                                            (2)
+
+     (b) How can the student get back to the original value of the current without changing the
+         resistance of the circuit?
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+                                                                                                                                            (2)
+
+
+
+
+10
+                                    *M31617A01028*
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+(c) The student then connects the circuit shown below.
+
+                                                         +      –
+
+
+
+
+    The resistors in this circuit are connected in ............................................................... .
+                                                                                                               (1)
+
+(d) The student is given another circuit component. Its symbol is shown below.
+
+
+
+
+    (i) Name this component.
+
+          ................................................................................................................................
+                                                                                                                                      (1)
+
+    (ii) Draw this component connected into the circuit in (c) so that there is no current
+         anywhere in the circuit.
+                                                                                       (2)                                                      Q5
+
+                                                                                                               (Total 8 marks)
+
+
+
+
+                                                                                                                                                 11
+                              *M31617A01128*                                                                                                 Turn over
+                                                                                                                                                    Leave
+                                                                                                                                                    blank
+6.   The driver of a car needs to stop suddenly. She takes a short time to think and then applies
+     the brakes.
+     The diagram shows her total stopping distance of 12 m when she is driving at a speed of
+     10 m/s.
+                                                                  12 m
+
+
+          thinking distance                                                                             braking distance
+
+     (a) Tick (9) one of the following factors which affects her thinking time.
+
+
+                                                Road condition
+
+                                                Reaction time
+
+                                                Speed of car
+
+                                                                                                                                            (1)
+
+     (b) State the equation which relates average speed, distance moved and time.
+
+          .......................................................................................................................................
+                                                                                                                                             (1)
+
+     (c) Tick (9) each of the following factors that affect her braking distance.
+
+
+                                                Road condition
+
+                                                Reaction time
+
+                                                Speed of car
+
+                                                                                                                                            (2)
+
+     (d) Later on she is driving at a speed of 20 m/s and has to stop suddenly. The diagram
+         shows her total stopping distance of 36 m when she is driving at a speed of 20 m/s.
+
+                                                                  36 m
+
+
+thinking distance                                                                                                     braking distance
+
+         Why is her thinking distance greater for 20 m/s than for 10 m/s?
+
+          .......................................................................................................................................
+                                                                                                                                             (1)
+
+
+
+
+12
+                                     *M31617A01228*
+                                                                                                                                                Leave
+                                                                                                                                                blank
+(e) The table shows how thinking distance depends on speed.
+
+        speed in m/s                                   5            10            15            20            25
+        thinking distance in m                         3             6             9            12            15
+
+    (i) Plot the points on the grid. One point is already plotted. Draw the best straight
+        line for the plotted points.
+
+     Thinking distance
+     in metres
+               16
+
+
+
+                   12                                                                             ×
+
+
+                     8
+
+
+
+                     4
+
+
+
+                     0
+                         0                5            10          15        20                                     25
+                                                  Speed in metres per second
+                                                                                                                                     (3)
+
+    (ii) Use your graph to find the thinking distance for a speed of 12.5 m/s.
+
+         ................................................................................................................................
+                                                                                                                                     (1)
+
+    (iii) In the diagram opposite, the total stopping distance at a speed of 20 m/s is shown
+          to be 36 m. Use the shaded data from the table above to find the braking distance
+          in metres at a speed of 20 m/s.
+
+         ................................................................................................................................
+
+                                        Braking distance at a speed of 20 m/s = ............................ m
+                                                                                                            (2)                                 Q6
+
+                                                                                                            (Total 11 marks)
+
+
+
+
+                                                                                                                                                13
+                             *M31617A01328*                                                                                                 Turn over
+                                                                                                                       Leave
+                                                                                                                       blank
+7.   (a) The diagram shows part of a uniform magnetic field pattern.
+
+
+
+
+         Complete the sentence.
+
+         The lines represent a uniform magnetic field pattern because the lines
+
+         are ...................................................................... and
+
+         .......................................................................
+                                                                                                                 (2)
+
+     (b) The diagram shows two magnets with their poles marked.
+
+
+                                                            S               S
+                                                 N                                 N
+
+
+         In the space below, draw the arrangement of the magnets which produces the uniform
+         magnetic field pattern shown in (a).
+
+
+
+
+                                                                                                                 (2)
+
+     (c) An unmagnetised object is placed in the uniform magnetic field and becomes
+         magnetised as shown.
+
+
+                                                                S       N
+
+
+         Use a word from the box to complete the sentence.
+
+                             attracted               induced              reduced         repelled
+
+
+         Magnetism has been ............................................... in the metal object.
+                                                                                                                 (1)   Q7
+
+                                                                                                     (Total 5 marks)
+
+
+
+14
+                                    *M31617A01428*
+                                                                                                                                                        Leave
+                                                                                                                                                        blank
+8.   (a) A comb is charged by rubbing it with a cloth.
+
+         Choose words from the box to complete the sentence.
+
+                                   a conductor                 friction             an insulator
+
+
+         The comb is able to become charged because it is ........................................... .
+
+         This method of charging is called charging by ........................................... .
+                                                                                                                                             (2)
+
+     (b) A charged comb can pick up small pieces of paper. The diagram shows the charges
+         on the comb and on one piece of paper.
+
+
+
+
+         Explain why the comb picks up the piece of paper.
+
+          .......................................................................................................................................
+
+          .......................................................................................................................................
+                                                                                                                                             (2)
+
+     (c) State one use of electrostatic charges.
+
+          .......................................................................................................................................
+                                                                                                                                             (1)       Q8
+
+                                                                                                                      (Total 5 marks)
+
+
+
+
+                                                                                                                                                        15
+                                     *M31617A01528*                                                                                                 Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+9.   The diagram shows an electric circuit.
+                                                                                                                  C
+
+                                                                       B                                          M
+
+         A
+
+
+                                                                                                D
+
+     (a) What do the symbols, A, B, C and D, represent?
+
+         A    ................................................................................................................................
+                                                                                                                                          (1)
+
+         B    ................................................................................................................................
+                                                                                                                                          (1)
+
+         C    ................................................................................................................................
+                                                                                                                                          (1)
+
+         D    ................................................................................................................................
+                                                                                                                                          (1)
+
+     (b) A student connects two meters to M as shown.
+
+                                                                           V
+
+
+                                                     A                   M
+
+         Complete the table to name each meter and what it measures.
+
+              Meter                                     Name                                 What it measures
+
+                                                                                      This meter measures the
+                 V
+                                       ........................................       ........................................
+                                                                                      across M .
+
+                                                                                      This meter measures the
+                 A
+                                       ........................................       ........................................
+                                                                                      in M .
+
+                                                                                                                                         (2)     Q9
+
+                                                                                                                   (Total 6 marks)
+
+
+16
+                                  *M31617A01628*
+                                                                                                                                                      Leave
+                                                                                                                                                      blank
+10. The diagram shows a fisherman standing in water.
+
+
+
+
+    (a) In 8 seconds, 4 complete waves pass the fisherman.
+
+        Calculate the frequency of the waves and give the unit.
+
+        .......................................................................................................................................
+
+                                                                     Frequency =.....................................................
+                                                                                                                                 (2)
+
+    (b) These water waves are transverse waves.
+
+        Name one other example of a transverse wave.
+
+        .......................................................................................................................................
+                                                                                                                                           (1)
+
+    (c) Complete the sentence.
+
+        Waves can transfer energy and ........................................................ without
+        transferring matter.
+                                                                                                                                           (1)
+
+    (d) What is meant by the time period of a wave?
+
+        .......................................................................................................................................
+
+        .......................................................................................................................................
+
+        .......................................................................................................................................
+                                                                                                                                           (2)       Q10
+
+                                                                                                                    (Total 6 marks)
+
+
+
+
+                                                                                                                                                      17
+                                   *M31617A01728*                                                                                                 Turn over
+                                                                                                                                                    Leave
+                                                                                                                                                    blank
+11. The diagram shows an electric fan.
+
+
+
+
+     (a) Complete the sentences.
+
+         The useful energy output of the fan is .......................................... energy.
+
+         Energy is wasted as .......................................... energy and as
+
+         .......................................... energy.
+                                                                                                                                             (2)
+
+     (b) State the equation for efficiency.
+
+
+                       Efficiency =
+
+                                                                                                                                             (1)
+
+     (c) The useful power output of the fan is 50 watts.
+
+         Use the equation
+                                           power × time taken = work done
+
+         to calculate the useful work done by the fan in 15 minutes and give the unit.
+
+          .......................................................................................................................................
+
+          .......................................................................................................................................
+
+                                                                              Useful work = ..........................................
+                                                                                                                                  (3)               Q11
+
+                                                                                                                      (Total 6 marks)
+
+
+
+
+18
+                                     *M31617A01828*
+   BLANK PAGE
+
+
+
+
+                     19
+*M31617A01928*   Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+12. (a) Name one source of background radiation.
+
+         .......................................................................................................................................
+                                                                                                                                            (1)
+
+     (b) The diagram shows a Geiger-Muller detector connected to a count rate meter.
+         The count rate from a radioactive source is measured with different absorbers
+         present.
+
+
+                  source                               detector
+
+
+
+
+                           absorber
+                                                                                        meter
+
+
+
+
+        The table shows the results.
+
+                                                         Average count rate (counts per second)
+                     Absorber
+                                                        [after allowing for background radiation]
+        no absorber
+                                                                                          41
+        [apart from 10 mm of air]
+
+        card 1 mm thick                                                                   24
+
+        metal 3 mm thick                                                                    0
+
+
+
+
+20
+                                    *M31617A02028*
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+    Explain how the results show that the source
+
+    (i) emits alpha (α) radiation,
+
+          ................................................................................................................................
+
+          ................................................................................................................................
+                                                                                                                                      (1)
+
+    (ii) emits beta (β) radiation,
+
+          ................................................................................................................................
+
+          ................................................................................................................................
+                                                                                                                                      (1)
+
+    (iii) does not emit gamma (γ) radiation.
+
+          ................................................................................................................................
+
+          ................................................................................................................................
+                                                                                                                                      (1)
+
+(c) A source has a half-life of 15 minutes. When the activity of the source is measured it
+    is 400 megabecquerels (MBq).
+
+    Estimate the activity in MBq of the source after one hour.
+    Show your working.
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+
+                                                                                         Activity = ....................... MBq
+                                                                                                                             (2)                 Q12
+
+                                                                                                                (Total 6 marks)
+
+
+
+
+                                                                                                                                                  21
+                               *M31617A02128*                                                                                                 Turn over
+        BLANK PAGE
+
+
+
+
+22
+     *M31617A02228*
+                                                                                                                                                      Leave
+                                                                                                                                                      blank
+13. (a) Explain why it may be dangerous to switch on a light when your hands are wet.
+
+        .......................................................................................................................................
+
+        .......................................................................................................................................
+
+        .......................................................................................................................................
+                                                                                                                                           (2)
+
+    (b) Many electrical appliances have a metal casing.
+
+        A live wire comes into contact with the metal casing.
+        Explain how an earth wire and a fuse prevent the user receiving an electric shock.
+
+        Earth wire .....................................................................................................................
+
+        .......................................................................................................................................
+
+        Fuse ...............................................................................................................................
+
+        .......................................................................................................................................
+                                                                                                                                           (2)
+
+    (c) The resistance of a person’s body is 10 000 ohms.
+        A current of 0.020 amps will give the person a serious electric shock.
+
+        Use the equation
+                                            voltage = current × resistance
+
+        to calculate the minimum voltage in volts which will cause this.
+
+        .......................................................................................................................................
+
+        .......................................................................................................................................
+
+                                                                           Minimum voltage = ............................... V
+                                                                                                                           (2)                       Q13
+
+                                                                                                                    (Total 6 marks)
+
+
+
+
+                                                                                                                                                      23
+                                   *M31617A02328*                                                                                                 Turn over
+                                                                                                                                                    Leave
+                                                                                                                                                    blank
+14. The diagram shows a barrier at a car park. The barrier arm is usually in the position
+    shown. An iron sphere is attached to the barrier arm at A. The weight of the barrier arm
+    acts at B. When there is a current in the coil the barrier arm pivots at P and end E moves
+    upwards.
+
+              0.1 m
+                                           1.5 m
+
+
+
+                                                                                                           barrier arm
+                                pivot P                     B
+                                                                                                                              end E
+A
+
+                                           iron sphere
+                                                                      weight of
+                                           coil of                    barrier arm
+                                           insulated wire
+
+
+                                           electricity supply
+
+
+     (a) At which point, A, B, E or P, is the centre of gravity of the barrier arm?
+
+                                                                                                                      Point ................
+                                                                                                                                        (1)
+
+     (b) Complete the sentence.
+
+         The coil acts as an ......................................................
+                                                                                                                                             (1)
+
+     (c) Why is the coil made of insulated wire?
+
+          .......................................................................................................................................
+
+          .......................................................................................................................................
+                                                                                                                                             (1)
+
+     (d) What is the cause of the force on the barrier arm at A before the electricity is switched
+         on?
+
+          .......................................................................................................................................
+                                                                                                                                             (1)
+
+
+
+
+24
+                                     *M31617A02428*
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+(e) When the electricity is switched on the total force which acts at A is 900 newtons.
+    This force can just start to pull the iron sphere down.
+
+    Use the distances shown on the diagram to calculate the weight in newtons of the
+    barrier arm.
+
+    Show your working.
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+
+                                                                        Weight of barrier arm = ....................... N
+                                                                                                                       (3)                       Q14
+
+                                                                                                                (Total 7 marks)
+
+
+
+
+                                                                                                                                                  25
+                               *M31617A02528*                                                                                                 Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+15. (a) Use the relationship between area, force and pressure to explain why it is easier to cut
+        with a sharp knife than a blunt knife.
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+                                                                                                                                            (2)
+
+     (b) The diagram shows a point in a gas. Two arrows representing some of the pressure
+         at the point are shown.
+
+         (i) Add two more arrows to the diagram to show how pressure acts at the point.
+
+
+
+
+                                                                                                                                            (2)
+
+         (ii) What assumption did you make?
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+
+     (c) The density of some sea water is 1025 kg/m3.
+
+         Calculate the increase in pressure in pascals from the surface of the sea to the bottom
+         when the sea water is 25 metres deep.
+
+         Show your working.
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+
+                                                                                              Pressure = ........................... Pa
+                                                                                                                                     (3)           Q15
+
+                                                                                                                     (Total 8 marks)
+                                                                                   TOTAL FOR PAPER: 100 MARKS
+
+                                                                 END
+26
+                                    *M31617A02628*
+   BLANK PAGE
+
+
+
+
+                 27
+*M31617A02728*
+        BLANK PAGE
+
+
+
+
+28
+     *M31617A02828*
+

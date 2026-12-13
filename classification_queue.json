@@ -1,0 +1,210 @@
+{
+  "policy": {
+    "max_active_subagents": 5,
+    "nested_delegation": false,
+    "research_owner": "main",
+    "batch_years": 10,
+    "input": "txt"
+  },
+  "pending": [],
+  "note": "Preserve completed batches. Only the main agent acquires, researches and publishes.",
+  "completed": [
+    {
+      "subject": "ISL",
+      "years": [
+        2013,
+        2022
+      ],
+      "session": "ses_d929e9229ffeZibs1IVmnCO6zB",
+      "output": "papers_ISL_text/staging/review_2013_2022.json"
+    },
+    {
+      "subject": "PHYS",
+      "years": [
+        2019,
+        2026
+      ],
+      "session": "ses_d929ed487ffeHALC9B58nEjGj1",
+      "output": "papers_PHYS_text/review_2019_2026"
+    },
+    {
+      "subject": "ISL",
+      "years": [
+        2023,
+        2026
+      ],
+      "session": "ses_d9291503dffe3IyFEEr2jPrPkW",
+      "output": "papers_ISL_text/staging/review_2023_2026.json"
+    },
+    {
+      "subject": "CHEM",
+      "years": [
+        2002,
+        2011
+      ],
+      "session": "ses_d929fa778ffeI7GGzJC4yvEDyN",
+      "output": "papers_CHEM_text/audit/review_2002_2011"
+    },
+    {
+      "subject": "CHEM",
+      "years": [
+        2022,
+        2026
+      ],
+      "session": "ses_d929f16fcffeFNcX6XarEf4Tp7",
+      "output": "papers_CHEM_text/audit/review_2022_2026"
+    },
+    {
+      "subject": "MATH",
+      "years": [
+        2002,
+        2011
+      ],
+      "session": "ses_d92887811ffeNSFzEvmwugi2fW",
+      "output": "papers_MATH_research/staging/review_2002_2011.json"
+    },
+    {
+      "subject": "BUS",
+      "years": [
+        2002,
+        2011
+      ],
+      "session": "ses_d9098a216ffe9khSkWLGqtRVha",
+      "output": "papers_BUS_text/staging/review_2002_2011.json",
+      "previous_sessions": [
+        "ses_d92894aecffesmYU0HH66fBgL0"
+      ]
+    },
+    {
+      "subject": "BUS",
+      "years": [
+        2012,
+        2021
+      ],
+      "session": "ses_d90978d2dffeKrR1D4c240Bu1z",
+      "output": "papers_BUS_text/staging/review_2012_2021.json",
+      "previous_sessions": [
+        "ses_d928217a1ffe3KV6aSXtlrlN0M"
+      ]
+    },
+    {
+      "subject": "BUS",
+      "years": [
+        2022,
+        2026
+      ],
+      "session": "ses_d90901b91ffe9f0UxvIgMPxSgw",
+      "output": "papers_BUS_text/staging/review_2022_2026.json"
+    },
+    {
+      "subject": "PHYS",
+      "years": [
+        2019,
+        2019
+      ],
+      "session": "ses_d904d63f0ffesY6OHEAg1u4JYY",
+      "output": "papers_PHYS_text/audit/ocr",
+      "component": "1P"
+    },
+    {
+      "subject": "MATH",
+      "years": [
+        2022,
+        2026
+      ],
+      "session": "ses_d909407c5ffeDfqw0bAHEHzXeD",
+      "output": "papers_MATH_research/staging/review_2022_2026.json",
+      "previous_sessions": [
+        "ses_d925ef55affe9RuhM7InTFf0D2"
+      ]
+    },
+    {
+      "subject": "CHEM",
+      "years": [
+        2012,
+        2021
+      ],
+      "session": "ses_d909b111bffejNI3C0H9IzQ7aD",
+      "output": "papers_CHEM_text/audit/review_2012_2021",
+      "previous_sessions": [
+        "ses_d9268bcceffe46OZYh62yLjF7z"
+      ],
+      "state": "interrupted_checkpoint_preserved"
+    },
+    {
+      "subject": "MATH",
+      "years": [
+        2012,
+        2021
+      ],
+      "session": "ses_d90956e1fffe5kxPJF4sjdD4P5",
+      "output": "papers_MATH_research/staging/review_2012_2021.json",
+      "previous_sessions": [
+        "ses_d927cc8a0ffeh4MEu1zKunbrP7"
+      ],
+      "state": "interrupted_checkpoint_preserved"
+    },
+    {
+      "subject": "CHEM",
+      "years": [
+        2002,
+        2009
+      ],
+      "session": "ses_d9045d892ffeX5aDdlqvYQy2bh",
+      "output": "papers_CHEM_text/audit/early_2002_2009",
+      "state": "interrupted_checkpoint_preserved"
+    },
+    {
+      "subject": "CHEM",
+      "years": [
+        2002,
+        2009
+      ],
+      "session": "ses_d9036ee5affeZKHL5UlaZs6N9Q",
+      "output": "papers_CHEM_text/audit/finish_early",
+      "state": "completed"
+    },
+    {
+      "subject": "CHEM",
+      "years": [
+        2018,
+        2021
+      ],
+      "session": "ses_d903413b8ffeF1F3mlBI2LgOjQ",
+      "output": "papers_CHEM_text/audit/finish_theory_2018_2021",
+      "state": "completed"
+    },
+    {
+      "subject": "CHEM",
+      "years": [
+        2014,
+        2021
+      ],
+      "session": "ses_d9033b0dbffeN1f5RJUoY2Uya4",
+      "output": "papers_CHEM_text/audit/finish_practical",
+      "state": "completed"
+    },
+    {
+      "subject": "CHEM",
+      "years": [
+        2014,
+        2021
+      ],
+      "session": "ses_d9034efbeffeENtGhYI4rCfzlu",
+      "output": "papers_CHEM_text/audit/finish_mcq",
+      "state": "completed"
+    },
+    {
+      "subject": "CHEM",
+      "years": [
+        2014,
+        2017
+      ],
+      "session": "ses_d9034878effe1qXAf85m00Y46n",
+      "output": "papers_CHEM_text/audit/finish_theory_2014_2017",
+      "state": "completed"
+    }
+  ],
+  "active": [],
+  "scope": "Chemistry only; preserve all completed records; five classification workers maximum."
+}

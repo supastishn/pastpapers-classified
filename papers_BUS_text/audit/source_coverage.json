@@ -1,0 +1,7 @@
+{
+  "available_question_paper_texts": 249,
+  "reviewed_question_paper_texts": 249,
+  "missing_available_sources": [],
+  "bundled_variant_note": "Some historical PDFs contain two variants with identical printed component and question labels. Separate variant outcomes remain in reviewed_records.json; chapter references point to the bundled source and may occur in multiple topics.",
+  "source_gaps": "See the three staging coverage files for absent archive papers and the unreadable 2019 insert."
+}

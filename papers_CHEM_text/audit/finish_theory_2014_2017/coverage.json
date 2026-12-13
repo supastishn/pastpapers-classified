@@ -1,0 +1,1035 @@
+[
+  {
+    "stem": "0620_m15_qp_32",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "record_count": 7,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "32",
+      "paper": "Paper 3 (Extended)",
+      "session": "February/March",
+      "year": 2015
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "record_count": 15,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "42",
+      "paper": "Paper 4 Theory (Extended)",
+      "session": "February/March",
+      "year": 2016
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3(a)",
+      "3(b)",
+      "3(c)",
+      "3(d)(i)",
+      "3(d)(ii)",
+      "3(d)(iii)",
+      "4",
+      "5",
+      "6(a)",
+      "6(b)",
+      "6(c)(i)",
+      "6(c)(ii)",
+      "7"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_m17_qp_42",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "record_count": 14,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "42",
+      "paper": "Paper 4 Theory (Extended)",
+      "session": "February/March",
+      "year": 2017
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5(a)",
+      "5(b)",
+      "5(c)(i)",
+      "5(d)(ii)",
+      "5(d)(iii)",
+      "5(d)(iv)",
+      "6",
+      "7",
+      "5(c)(ii)",
+      "5(d)(i)"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_s14_qp_31",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "record_count": 13,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "31",
+      "paper": "Paper 3 (Extended)",
+      "session": "May/June",
+      "year": 2014
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2(a)(i)",
+      "2(a)(ii)",
+      "2(a)(iii)",
+      "2(b)",
+      "3",
+      "4",
+      "5(a)",
+      "5(b)",
+      "6",
+      "7(a)",
+      "7(b)",
+      "8"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_s14_qp_32",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "record_count": 9,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "32",
+      "paper": "Paper 3 (Extended)",
+      "session": "May/June",
+      "year": 2014
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3(a)",
+      "3(b)(i)",
+      "3(b)(ii)",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "record_count": 17,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "33",
+      "paper": "Paper 3 (Extended)",
+      "session": "May/June",
+      "year": 2014
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1(a)",
+      "1(b)",
+      "1(c)",
+      "1(d)",
+      "1(e)",
+      "1(f)",
+      "1(g)",
+      "2",
+      "3(a)",
+      "3(b)",
+      "3(c)",
+      "4(a)(i)",
+      "4(a)(ii)",
+      "4(b)",
+      "5",
+      "6",
+      "7"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_s15_qp_31",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "record_count": 11,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "31",
+      "paper": "Paper 3 (Extended)",
+      "session": "May/June",
+      "year": 2015
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2(a)",
+      "2(b)",
+      "3",
+      "4(a)",
+      "4(b)",
+      "4(c)(i)",
+      "4(c)(ii)",
+      "4(c)(iii)",
+      "5",
+      "6"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "record_count": 19,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "32",
+      "paper": "Paper 3 (Extended)",
+      "session": "May/June",
+      "year": 2015
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6(a)",
+      "6(b)(i)",
+      "6(b)(ii)",
+      "6(b)(iii)",
+      "6(c)",
+      "7(a)(i)",
+      "7(a)(ii)",
+      "7(a)(iii)",
+      "7(a)(iv)",
+      "7(b)(i)",
+      "7(b)(ii)",
+      "7(b)(iii)",
+      "7(c)",
+      "7(d)"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "record_count": 20,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "33",
+      "paper": "Paper 3 (Extended)",
+      "session": "May/June",
+      "year": 2015
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2(a)",
+      "2(b)",
+      "2(c)",
+      "2(d)",
+      "2(e)",
+      "2(f)",
+      "3(a)",
+      "3(b)",
+      "3(c)",
+      "3(d)(i)",
+      "3(d)(ii)",
+      "3(d)(iii)",
+      "4",
+      "5",
+      "6(a)",
+      "6(b)",
+      "6(c)",
+      "6(d)",
+      "7"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_s16_qp_41",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "record_count": 10,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "41",
+      "paper": "Paper 4 Theory (Extended)",
+      "session": "May/June",
+      "year": 2016
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5(a)",
+      "5(b)",
+      "5(c)",
+      "5(d)",
+      "5(e)",
+      "6"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_s16_qp_42",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "record_count": 12,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "42",
+      "paper": "Paper 4 Theory (Extended)",
+      "session": "May/June",
+      "year": 2016
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6(a)(i)",
+      "6(a)(ii)",
+      "6(b)(i)",
+      "6(b)(ii)",
+      "6(b)(iii)",
+      "6(c)",
+      "6(d)"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "record_count": 15,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "43",
+      "paper": "Paper 4 Theory (Extended)",
+      "session": "May/June",
+      "year": 2016
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1(a)",
+      "1(b)",
+      "1(c)(i)",
+      "1(c)(ii)",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6(a)",
+      "6(b)",
+      "6(c)",
+      "6(d)(i)",
+      "6(d)(ii)",
+      "6(d)(iii)",
+      "6(e)"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_s17_qp_41",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "record_count": 8,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "41",
+      "paper": "Paper 4 Theory (Extended)",
+      "session": "May/June",
+      "year": 2017
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4(a)",
+      "4(b)",
+      "4(c)",
+      "5",
+      "6"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_s17_qp_42",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "record_count": 8,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "42",
+      "paper": "Paper 4 Theory (Extended)",
+      "session": "May/June",
+      "year": 2017
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4(a)",
+      "4(b)",
+      "4(c)",
+      "5",
+      "6"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_s17_qp_43",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "record_count": 14,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "43",
+      "paper": "Paper 4 Theory (Extended)",
+      "session": "May/June",
+      "year": 2017
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5(a)(i)",
+      "5(a)(ii)",
+      "5(a)(iii)",
+      "5(b)",
+      "5(c)",
+      "6(a)(i)",
+      "6(a)(ii)",
+      "6(a)(iii)",
+      "6(b)",
+      "6(c)"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "record_count": 16,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "31",
+      "paper": "Paper 3 (Extended)",
+      "session": "October/November",
+      "year": 2014
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3(a)",
+      "3(b)",
+      "3(c)",
+      "3(d)",
+      "4",
+      "5(a)",
+      "5(b)",
+      "5(c)",
+      "6(a)",
+      "6(b)",
+      "6(c)(i)",
+      "6(c)(ii)",
+      "6(c)(iii)",
+      "7"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "record_count": 17,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "32",
+      "paper": "Paper 3 (Extended)",
+      "session": "October/November",
+      "year": 2014
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4(a)",
+      "4(b)(i)",
+      "4(b)(ii)",
+      "4(c)",
+      "4(d)(i)",
+      "4(d)(ii)",
+      "4(d)(iii)",
+      "5(a)",
+      "5(b)",
+      "5(c)",
+      "6(a)",
+      "6(b)",
+      "6(c)(i)",
+      "6(c)(ii)"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_w14_qp_33",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "record_count": 10,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "33",
+      "paper": "Paper 3 (Extended)",
+      "session": "October/November",
+      "year": 2014
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6(a)",
+      "6(b)",
+      "6(c)",
+      "7",
+      "8"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "record_count": 22,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "31",
+      "paper": "Paper 3 (Extended)",
+      "session": "October/November",
+      "year": 2015
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1(a)",
+      "1(b)",
+      "1(c)(i)",
+      "1(c)(ii)",
+      "1(c)(iii)",
+      "2",
+      "3(a)",
+      "3(b)",
+      "3(c)",
+      "3(d)",
+      "3(e)",
+      "3(f)",
+      "3(g)",
+      "4",
+      "5",
+      "6",
+      "7(a)",
+      "7(b)",
+      "7(c)(i)",
+      "7(c)(ii)",
+      "7(c)(iii)",
+      "7(c)(iv)"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "record_count": 18,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "32",
+      "paper": "Paper 3 (Extended)",
+      "session": "October/November",
+      "year": 2015
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3(a)",
+      "3(b)",
+      "3(c)",
+      "3(d)",
+      "3(e)",
+      "4(a)",
+      "4(b)",
+      "4(c)(i)",
+      "4(c)(ii)",
+      "4(c)(iii)",
+      "4(d)",
+      "5(a)",
+      "5(b)",
+      "5(c)",
+      "5(d)",
+      "6"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "record_count": 22,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "33",
+      "paper": "Paper 3 (Extended)",
+      "session": "October/November",
+      "year": 2015
+    },
+    "extraction_limitations": [
+      "Corrupted font encoding obscures 3(a)(ii) and 3(b)(i): separate unresolved records. Some context in 5(b) and 7(b) is corrupted, but readable demands, equations and surrounding context establish their objectives."
+    ],
+    "review_complete": true,
+    "record_identifiers": [
+      "1(a)",
+      "1(b)",
+      "1(c)",
+      "1(d)",
+      "2(a)",
+      "2(b)",
+      "2(c)",
+      "2(d)",
+      "2(e)",
+      "2(f)",
+      "3(a)(i)",
+      "3(a)(ii)",
+      "3(a)(iii)",
+      "3(b)(i)",
+      "3(b)(ii)",
+      "3(b)(iii)",
+      "3(b)(iv)",
+      "3(c)",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_w16_qp_41",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "record_count": 12,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "41",
+      "paper": "Paper 4 Theory (Extended)",
+      "session": "October/November",
+      "year": 2016
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6(a)",
+      "6(b)(i)",
+      "6(b)(ii)",
+      "6(b)(iii)",
+      "6(c)",
+      "7",
+      "8"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "record_count": 15,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "42",
+      "paper": "Paper 4 Theory (Extended)",
+      "session": "October/November",
+      "year": 2016
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2(a)",
+      "2(b)",
+      "2(c)",
+      "2(d)",
+      "2(e)",
+      "2(f)",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7(a)",
+      "7(b)",
+      "7(c)",
+      "7(d)"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "record_count": 15,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "43",
+      "paper": "Paper 4 Theory (Extended)",
+      "session": "October/November",
+      "year": 2016
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5(a)",
+      "5(b)",
+      "5(c)(i)",
+      "5(c)(ii)",
+      "5(d)",
+      "5(e)",
+      "5(f)",
+      "6(a)",
+      "6(b)",
+      "6(c)(i)",
+      "6(c)(ii)"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_w17_qp_41",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "record_count": 10,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "41",
+      "paper": "Paper 4 Theory (Extended)",
+      "session": "October/November",
+      "year": 2017
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2(a)",
+      "2(b)",
+      "2(c)",
+      "2(d)",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_w17_qp_42",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "record_count": 6,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "42",
+      "paper": "Paper 4 Theory (Extended)",
+      "session": "October/November",
+      "year": 2017
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1(a)",
+      "1(b)",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "exclusion_reason": null
+  },
+  {
+    "stem": "0620_w17_qp_43",
+    "question_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "record_count": 10,
+    "verified_cover_identity": {
+      "qualification": "Cambridge IGCSE Chemistry 0620",
+      "component": "43",
+      "paper": "Paper 4 Theory (Extended)",
+      "session": "October/November",
+      "year": 2017
+    },
+    "extraction_limitations": [],
+    "review_complete": true,
+    "record_identifiers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5(a)(i)",
+      "5(a)(ii)",
+      "5(b)",
+      "6",
+      "7(a)",
+      "7(b)"
+    ],
+    "exclusion_reason": null
+  }
+]

@@ -9,6 +9,9 @@ FOLDER_MAPPINGS = [
     (Path("papers_BIO"), Path("papers_BIO_text")),
     (Path("papers_CHEM"), Path("papers_CHEM_text")),
     (Path("papers_PHYS"), Path("papers_PHYS_text")),
+    (Path("papers_BUS"), Path("papers_BUS_text")),
+    (Path("papers_ISL"), Path("papers_ISL_text")),
+    (Path("papers_MATH"), Path("papers_MATH_text")),
 ]
 STRIP_DOTTED_LINES = True
 

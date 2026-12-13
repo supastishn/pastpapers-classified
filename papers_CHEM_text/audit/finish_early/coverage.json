@@ -1,0 +1,3428 @@
+[
+  {
+    "stem": "0620_w03_qp_3",
+    "record_count": 24,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "03",
+        "question": "1"
+      },
+      {
+        "cover_component": "03",
+        "question": "2(a)"
+      },
+      {
+        "cover_component": "03",
+        "question": "2(b)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "2(b)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "2(c)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "2(c)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "3(a)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "3(a)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "3(a)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "3(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "3(c)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(a)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(b)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(b)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(c)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(d)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(d)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(d)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(d)(iv)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(a)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(a)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(c)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(d)"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "03"
+      ],
+      "assessment": "Historical Extended theory",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_s04_qp_1",
+    "record_count": 40,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "01",
+        "question": "1"
+      },
+      {
+        "cover_component": "01",
+        "question": "2"
+      },
+      {
+        "cover_component": "01",
+        "question": "3"
+      },
+      {
+        "cover_component": "01",
+        "question": "4"
+      },
+      {
+        "cover_component": "01",
+        "question": "5"
+      },
+      {
+        "cover_component": "01",
+        "question": "6"
+      },
+      {
+        "cover_component": "01",
+        "question": "7"
+      },
+      {
+        "cover_component": "01",
+        "question": "8"
+      },
+      {
+        "cover_component": "01",
+        "question": "9"
+      },
+      {
+        "cover_component": "01",
+        "question": "10"
+      },
+      {
+        "cover_component": "01",
+        "question": "11"
+      },
+      {
+        "cover_component": "01",
+        "question": "12"
+      },
+      {
+        "cover_component": "01",
+        "question": "13"
+      },
+      {
+        "cover_component": "01",
+        "question": "14"
+      },
+      {
+        "cover_component": "01",
+        "question": "15"
+      },
+      {
+        "cover_component": "01",
+        "question": "16"
+      },
+      {
+        "cover_component": "01",
+        "question": "17"
+      },
+      {
+        "cover_component": "01",
+        "question": "18"
+      },
+      {
+        "cover_component": "01",
+        "question": "19"
+      },
+      {
+        "cover_component": "01",
+        "question": "20"
+      },
+      {
+        "cover_component": "01",
+        "question": "21"
+      },
+      {
+        "cover_component": "01",
+        "question": "22"
+      },
+      {
+        "cover_component": "01",
+        "question": "23"
+      },
+      {
+        "cover_component": "01",
+        "question": "24"
+      },
+      {
+        "cover_component": "01",
+        "question": "25"
+      },
+      {
+        "cover_component": "01",
+        "question": "26"
+      },
+      {
+        "cover_component": "01",
+        "question": "27"
+      },
+      {
+        "cover_component": "01",
+        "question": "28"
+      },
+      {
+        "cover_component": "01",
+        "question": "29"
+      },
+      {
+        "cover_component": "01",
+        "question": "30"
+      },
+      {
+        "cover_component": "01",
+        "question": "31"
+      },
+      {
+        "cover_component": "01",
+        "question": "32"
+      },
+      {
+        "cover_component": "01",
+        "question": "33"
+      },
+      {
+        "cover_component": "01",
+        "question": "34"
+      },
+      {
+        "cover_component": "01",
+        "question": "35"
+      },
+      {
+        "cover_component": "01",
+        "question": "36"
+      },
+      {
+        "cover_component": "01",
+        "question": "37"
+      },
+      {
+        "cover_component": "01",
+        "question": "38"
+      },
+      {
+        "cover_component": "01",
+        "question": "39"
+      },
+      {
+        "cover_component": "01",
+        "question": "40"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "01"
+      ],
+      "assessment": "Shared MCQ",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_s04_qp_3",
+    "record_count": 21,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "03",
+        "question": "1(a)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "1(a)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "1(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "1(c)"
+      },
+      {
+        "cover_component": "03",
+        "question": "2(a)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "2(a)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "2(a)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "2(a)(iv)"
+      },
+      {
+        "cover_component": "03",
+        "question": "2(a)(v)"
+      },
+      {
+        "cover_component": "03",
+        "question": "2(a)(vi)"
+      },
+      {
+        "cover_component": "03",
+        "question": "2(a)(vii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "2(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "3"
+      },
+      {
+        "cover_component": "03",
+        "question": "4"
+      },
+      {
+        "cover_component": "03",
+        "question": "5"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(a)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(a)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(a)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(c)"
+      },
+      {
+        "cover_component": "03",
+        "question": "7"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "03"
+      ],
+      "assessment": "Historical Extended theory",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels.",
+      "Cover omits printed code in extraction; internal footer 0620/03/M/J/04 and production identifier verify component 03."
+    ]
+  },
+  {
+    "stem": "0620_w04_qp_1",
+    "record_count": 40,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "01",
+        "question": "1"
+      },
+      {
+        "cover_component": "01",
+        "question": "2"
+      },
+      {
+        "cover_component": "01",
+        "question": "3"
+      },
+      {
+        "cover_component": "01",
+        "question": "4"
+      },
+      {
+        "cover_component": "01",
+        "question": "5"
+      },
+      {
+        "cover_component": "01",
+        "question": "6"
+      },
+      {
+        "cover_component": "01",
+        "question": "7"
+      },
+      {
+        "cover_component": "01",
+        "question": "8"
+      },
+      {
+        "cover_component": "01",
+        "question": "9"
+      },
+      {
+        "cover_component": "01",
+        "question": "10"
+      },
+      {
+        "cover_component": "01",
+        "question": "11"
+      },
+      {
+        "cover_component": "01",
+        "question": "12"
+      },
+      {
+        "cover_component": "01",
+        "question": "13"
+      },
+      {
+        "cover_component": "01",
+        "question": "14"
+      },
+      {
+        "cover_component": "01",
+        "question": "15"
+      },
+      {
+        "cover_component": "01",
+        "question": "16"
+      },
+      {
+        "cover_component": "01",
+        "question": "17"
+      },
+      {
+        "cover_component": "01",
+        "question": "18"
+      },
+      {
+        "cover_component": "01",
+        "question": "19"
+      },
+      {
+        "cover_component": "01",
+        "question": "20"
+      },
+      {
+        "cover_component": "01",
+        "question": "21"
+      },
+      {
+        "cover_component": "01",
+        "question": "22"
+      },
+      {
+        "cover_component": "01",
+        "question": "23"
+      },
+      {
+        "cover_component": "01",
+        "question": "24"
+      },
+      {
+        "cover_component": "01",
+        "question": "25"
+      },
+      {
+        "cover_component": "01",
+        "question": "26"
+      },
+      {
+        "cover_component": "01",
+        "question": "27"
+      },
+      {
+        "cover_component": "01",
+        "question": "28"
+      },
+      {
+        "cover_component": "01",
+        "question": "29"
+      },
+      {
+        "cover_component": "01",
+        "question": "30"
+      },
+      {
+        "cover_component": "01",
+        "question": "31"
+      },
+      {
+        "cover_component": "01",
+        "question": "32"
+      },
+      {
+        "cover_component": "01",
+        "question": "33"
+      },
+      {
+        "cover_component": "01",
+        "question": "34"
+      },
+      {
+        "cover_component": "01",
+        "question": "35"
+      },
+      {
+        "cover_component": "01",
+        "question": "36"
+      },
+      {
+        "cover_component": "01",
+        "question": "37"
+      },
+      {
+        "cover_component": "01",
+        "question": "38"
+      },
+      {
+        "cover_component": "01",
+        "question": "39"
+      },
+      {
+        "cover_component": "01",
+        "question": "40"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "01"
+      ],
+      "assessment": "Shared MCQ",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_w04_qp_3",
+    "record_count": 26,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "03",
+        "question": "1(a)"
+      },
+      {
+        "cover_component": "03",
+        "question": "1(c)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "1(c)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "1(d)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "1(d)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "1(d)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "2"
+      },
+      {
+        "cover_component": "03",
+        "question": "3"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(a)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(a)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(b)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(b)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(b)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(c)"
+      },
+      {
+        "cover_component": "03",
+        "question": "7(a)"
+      },
+      {
+        "cover_component": "03",
+        "question": "7(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "7(c)"
+      },
+      {
+        "cover_component": "03",
+        "question": "1(b)",
+        "scope": "sulphur dioxide row"
+      },
+      {
+        "cover_component": "03",
+        "question": "1(b)",
+        "scope": "lead compounds row"
+      },
+      {
+        "cover_component": "03",
+        "question": "8(a)"
+      },
+      {
+        "cover_component": "03",
+        "question": "8(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "8(c)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "8(c)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "8(c)(iii)"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "03"
+      ],
+      "assessment": "Historical Extended theory",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels.",
+      "Question 1(b) has two unnumbered pollutant rows; identical standard label retained with disjoint scope fields."
+    ]
+  },
+  {
+    "stem": "0620_s05_qp_1",
+    "record_count": 40,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "01",
+        "question": "1"
+      },
+      {
+        "cover_component": "01",
+        "question": "2"
+      },
+      {
+        "cover_component": "01",
+        "question": "3"
+      },
+      {
+        "cover_component": "01",
+        "question": "4"
+      },
+      {
+        "cover_component": "01",
+        "question": "5"
+      },
+      {
+        "cover_component": "01",
+        "question": "6"
+      },
+      {
+        "cover_component": "01",
+        "question": "7"
+      },
+      {
+        "cover_component": "01",
+        "question": "8"
+      },
+      {
+        "cover_component": "01",
+        "question": "9"
+      },
+      {
+        "cover_component": "01",
+        "question": "10"
+      },
+      {
+        "cover_component": "01",
+        "question": "11"
+      },
+      {
+        "cover_component": "01",
+        "question": "12"
+      },
+      {
+        "cover_component": "01",
+        "question": "13"
+      },
+      {
+        "cover_component": "01",
+        "question": "14"
+      },
+      {
+        "cover_component": "01",
+        "question": "15"
+      },
+      {
+        "cover_component": "01",
+        "question": "16"
+      },
+      {
+        "cover_component": "01",
+        "question": "17"
+      },
+      {
+        "cover_component": "01",
+        "question": "18"
+      },
+      {
+        "cover_component": "01",
+        "question": "19"
+      },
+      {
+        "cover_component": "01",
+        "question": "20"
+      },
+      {
+        "cover_component": "01",
+        "question": "21"
+      },
+      {
+        "cover_component": "01",
+        "question": "22"
+      },
+      {
+        "cover_component": "01",
+        "question": "23"
+      },
+      {
+        "cover_component": "01",
+        "question": "24"
+      },
+      {
+        "cover_component": "01",
+        "question": "25"
+      },
+      {
+        "cover_component": "01",
+        "question": "26"
+      },
+      {
+        "cover_component": "01",
+        "question": "27"
+      },
+      {
+        "cover_component": "01",
+        "question": "28"
+      },
+      {
+        "cover_component": "01",
+        "question": "29"
+      },
+      {
+        "cover_component": "01",
+        "question": "30"
+      },
+      {
+        "cover_component": "01",
+        "question": "31"
+      },
+      {
+        "cover_component": "01",
+        "question": "32"
+      },
+      {
+        "cover_component": "01",
+        "question": "33"
+      },
+      {
+        "cover_component": "01",
+        "question": "34"
+      },
+      {
+        "cover_component": "01",
+        "question": "35"
+      },
+      {
+        "cover_component": "01",
+        "question": "36"
+      },
+      {
+        "cover_component": "01",
+        "question": "37"
+      },
+      {
+        "cover_component": "01",
+        "question": "38"
+      },
+      {
+        "cover_component": "01",
+        "question": "39"
+      },
+      {
+        "cover_component": "01",
+        "question": "40"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "01"
+      ],
+      "assessment": "Shared MCQ",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_s05_qp_3",
+    "record_count": 22,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "03",
+        "question": "1"
+      },
+      {
+        "cover_component": "03",
+        "question": "2"
+      },
+      {
+        "cover_component": "03",
+        "question": "3(a)"
+      },
+      {
+        "cover_component": "03",
+        "question": "3(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "3(c)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "3(c)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "3(d)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(a)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(a)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(a)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(a)(iv)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(c)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(c)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(c)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(c)(iv)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(c)(v)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(a)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(c)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(d)"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "03"
+      ],
+      "assessment": "Historical Extended theory",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_w05_qp_1",
+    "record_count": 40,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "01",
+        "question": "1"
+      },
+      {
+        "cover_component": "01",
+        "question": "2"
+      },
+      {
+        "cover_component": "01",
+        "question": "3"
+      },
+      {
+        "cover_component": "01",
+        "question": "4"
+      },
+      {
+        "cover_component": "01",
+        "question": "5"
+      },
+      {
+        "cover_component": "01",
+        "question": "6"
+      },
+      {
+        "cover_component": "01",
+        "question": "7"
+      },
+      {
+        "cover_component": "01",
+        "question": "8"
+      },
+      {
+        "cover_component": "01",
+        "question": "9"
+      },
+      {
+        "cover_component": "01",
+        "question": "10"
+      },
+      {
+        "cover_component": "01",
+        "question": "11"
+      },
+      {
+        "cover_component": "01",
+        "question": "12"
+      },
+      {
+        "cover_component": "01",
+        "question": "13"
+      },
+      {
+        "cover_component": "01",
+        "question": "14"
+      },
+      {
+        "cover_component": "01",
+        "question": "15"
+      },
+      {
+        "cover_component": "01",
+        "question": "16"
+      },
+      {
+        "cover_component": "01",
+        "question": "17"
+      },
+      {
+        "cover_component": "01",
+        "question": "18"
+      },
+      {
+        "cover_component": "01",
+        "question": "19"
+      },
+      {
+        "cover_component": "01",
+        "question": "20"
+      },
+      {
+        "cover_component": "01",
+        "question": "21"
+      },
+      {
+        "cover_component": "01",
+        "question": "22"
+      },
+      {
+        "cover_component": "01",
+        "question": "23"
+      },
+      {
+        "cover_component": "01",
+        "question": "24"
+      },
+      {
+        "cover_component": "01",
+        "question": "25"
+      },
+      {
+        "cover_component": "01",
+        "question": "26"
+      },
+      {
+        "cover_component": "01",
+        "question": "27"
+      },
+      {
+        "cover_component": "01",
+        "question": "28"
+      },
+      {
+        "cover_component": "01",
+        "question": "29"
+      },
+      {
+        "cover_component": "01",
+        "question": "30"
+      },
+      {
+        "cover_component": "01",
+        "question": "31"
+      },
+      {
+        "cover_component": "01",
+        "question": "32"
+      },
+      {
+        "cover_component": "01",
+        "question": "33"
+      },
+      {
+        "cover_component": "01",
+        "question": "34"
+      },
+      {
+        "cover_component": "01",
+        "question": "35"
+      },
+      {
+        "cover_component": "01",
+        "question": "36"
+      },
+      {
+        "cover_component": "01",
+        "question": "37"
+      },
+      {
+        "cover_component": "01",
+        "question": "38"
+      },
+      {
+        "cover_component": "01",
+        "question": "39"
+      },
+      {
+        "cover_component": "01",
+        "question": "40"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "01"
+      ],
+      "assessment": "Shared MCQ",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_w05_qp_3",
+    "record_count": 16,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "03",
+        "question": "1"
+      },
+      {
+        "cover_component": "03",
+        "question": "2"
+      },
+      {
+        "cover_component": "03",
+        "question": "3"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(a)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(a)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(a)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(b)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(b)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(c)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(d)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6"
+      },
+      {
+        "cover_component": "03",
+        "question": "7"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(a)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(c)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(c)(ii)"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "03"
+      ],
+      "assessment": "Historical Extended theory",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_s06_qp_1",
+    "record_count": 40,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "01",
+        "question": "1"
+      },
+      {
+        "cover_component": "01",
+        "question": "2"
+      },
+      {
+        "cover_component": "01",
+        "question": "3"
+      },
+      {
+        "cover_component": "01",
+        "question": "4"
+      },
+      {
+        "cover_component": "01",
+        "question": "5"
+      },
+      {
+        "cover_component": "01",
+        "question": "6"
+      },
+      {
+        "cover_component": "01",
+        "question": "7"
+      },
+      {
+        "cover_component": "01",
+        "question": "8"
+      },
+      {
+        "cover_component": "01",
+        "question": "9"
+      },
+      {
+        "cover_component": "01",
+        "question": "10"
+      },
+      {
+        "cover_component": "01",
+        "question": "11"
+      },
+      {
+        "cover_component": "01",
+        "question": "12"
+      },
+      {
+        "cover_component": "01",
+        "question": "13"
+      },
+      {
+        "cover_component": "01",
+        "question": "14"
+      },
+      {
+        "cover_component": "01",
+        "question": "15"
+      },
+      {
+        "cover_component": "01",
+        "question": "16"
+      },
+      {
+        "cover_component": "01",
+        "question": "17"
+      },
+      {
+        "cover_component": "01",
+        "question": "18"
+      },
+      {
+        "cover_component": "01",
+        "question": "19"
+      },
+      {
+        "cover_component": "01",
+        "question": "20"
+      },
+      {
+        "cover_component": "01",
+        "question": "21"
+      },
+      {
+        "cover_component": "01",
+        "question": "22"
+      },
+      {
+        "cover_component": "01",
+        "question": "23"
+      },
+      {
+        "cover_component": "01",
+        "question": "24"
+      },
+      {
+        "cover_component": "01",
+        "question": "25"
+      },
+      {
+        "cover_component": "01",
+        "question": "26"
+      },
+      {
+        "cover_component": "01",
+        "question": "27"
+      },
+      {
+        "cover_component": "01",
+        "question": "28"
+      },
+      {
+        "cover_component": "01",
+        "question": "29"
+      },
+      {
+        "cover_component": "01",
+        "question": "30"
+      },
+      {
+        "cover_component": "01",
+        "question": "31"
+      },
+      {
+        "cover_component": "01",
+        "question": "32"
+      },
+      {
+        "cover_component": "01",
+        "question": "33"
+      },
+      {
+        "cover_component": "01",
+        "question": "34"
+      },
+      {
+        "cover_component": "01",
+        "question": "35"
+      },
+      {
+        "cover_component": "01",
+        "question": "36"
+      },
+      {
+        "cover_component": "01",
+        "question": "37"
+      },
+      {
+        "cover_component": "01",
+        "question": "38"
+      },
+      {
+        "cover_component": "01",
+        "question": "39"
+      },
+      {
+        "cover_component": "01",
+        "question": "40"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "01"
+      ],
+      "assessment": "Shared MCQ",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_s06_qp_3",
+    "record_count": 18,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "03",
+        "question": "1"
+      },
+      {
+        "cover_component": "03",
+        "question": "2"
+      },
+      {
+        "cover_component": "03",
+        "question": "3"
+      },
+      {
+        "cover_component": "03",
+        "question": "4"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(a)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(a)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(a)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(a)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(c)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(c)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(c)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(d)"
+      },
+      {
+        "cover_component": "03",
+        "question": "7(a)"
+      },
+      {
+        "cover_component": "03",
+        "question": "7(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "7(c)"
+      },
+      {
+        "cover_component": "03",
+        "question": "7(d)"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "03"
+      ],
+      "assessment": "Historical Extended theory",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_w06_qp_1",
+    "record_count": 40,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "01",
+        "question": "1"
+      },
+      {
+        "cover_component": "01",
+        "question": "2"
+      },
+      {
+        "cover_component": "01",
+        "question": "3"
+      },
+      {
+        "cover_component": "01",
+        "question": "4"
+      },
+      {
+        "cover_component": "01",
+        "question": "5"
+      },
+      {
+        "cover_component": "01",
+        "question": "6"
+      },
+      {
+        "cover_component": "01",
+        "question": "7"
+      },
+      {
+        "cover_component": "01",
+        "question": "8"
+      },
+      {
+        "cover_component": "01",
+        "question": "9"
+      },
+      {
+        "cover_component": "01",
+        "question": "10"
+      },
+      {
+        "cover_component": "01",
+        "question": "11"
+      },
+      {
+        "cover_component": "01",
+        "question": "12"
+      },
+      {
+        "cover_component": "01",
+        "question": "13"
+      },
+      {
+        "cover_component": "01",
+        "question": "14"
+      },
+      {
+        "cover_component": "01",
+        "question": "15"
+      },
+      {
+        "cover_component": "01",
+        "question": "16"
+      },
+      {
+        "cover_component": "01",
+        "question": "17"
+      },
+      {
+        "cover_component": "01",
+        "question": "18"
+      },
+      {
+        "cover_component": "01",
+        "question": "19"
+      },
+      {
+        "cover_component": "01",
+        "question": "20"
+      },
+      {
+        "cover_component": "01",
+        "question": "21"
+      },
+      {
+        "cover_component": "01",
+        "question": "22"
+      },
+      {
+        "cover_component": "01",
+        "question": "23"
+      },
+      {
+        "cover_component": "01",
+        "question": "24"
+      },
+      {
+        "cover_component": "01",
+        "question": "25"
+      },
+      {
+        "cover_component": "01",
+        "question": "26"
+      },
+      {
+        "cover_component": "01",
+        "question": "27"
+      },
+      {
+        "cover_component": "01",
+        "question": "28"
+      },
+      {
+        "cover_component": "01",
+        "question": "29"
+      },
+      {
+        "cover_component": "01",
+        "question": "30"
+      },
+      {
+        "cover_component": "01",
+        "question": "31"
+      },
+      {
+        "cover_component": "01",
+        "question": "32"
+      },
+      {
+        "cover_component": "01",
+        "question": "33"
+      },
+      {
+        "cover_component": "01",
+        "question": "34"
+      },
+      {
+        "cover_component": "01",
+        "question": "35"
+      },
+      {
+        "cover_component": "01",
+        "question": "36"
+      },
+      {
+        "cover_component": "01",
+        "question": "37"
+      },
+      {
+        "cover_component": "01",
+        "question": "38"
+      },
+      {
+        "cover_component": "01",
+        "question": "39"
+      },
+      {
+        "cover_component": "01",
+        "question": "40"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "01"
+      ],
+      "assessment": "Shared MCQ",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_w06_qp_3",
+    "record_count": 20,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "03",
+        "question": "1"
+      },
+      {
+        "cover_component": "03",
+        "question": "2"
+      },
+      {
+        "cover_component": "03",
+        "question": "3(a)"
+      },
+      {
+        "cover_component": "03",
+        "question": "3(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "3(c)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "3(c)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "3(c)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4"
+      },
+      {
+        "cover_component": "03",
+        "question": "5"
+      },
+      {
+        "cover_component": "03",
+        "question": "6"
+      },
+      {
+        "cover_component": "03",
+        "question": "7"
+      },
+      {
+        "cover_component": "03",
+        "question": "8(a)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "8(a)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "8(a)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "8(b)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "8(b)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "8(c)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "8(c)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "8(c)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "8(c)(iv)"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "03"
+      ],
+      "assessment": "Historical Extended theory",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_s07_qp_1",
+    "record_count": 40,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "01",
+        "question": "1"
+      },
+      {
+        "cover_component": "01",
+        "question": "2"
+      },
+      {
+        "cover_component": "01",
+        "question": "3"
+      },
+      {
+        "cover_component": "01",
+        "question": "4"
+      },
+      {
+        "cover_component": "01",
+        "question": "5"
+      },
+      {
+        "cover_component": "01",
+        "question": "6"
+      },
+      {
+        "cover_component": "01",
+        "question": "7"
+      },
+      {
+        "cover_component": "01",
+        "question": "8"
+      },
+      {
+        "cover_component": "01",
+        "question": "9"
+      },
+      {
+        "cover_component": "01",
+        "question": "10"
+      },
+      {
+        "cover_component": "01",
+        "question": "11"
+      },
+      {
+        "cover_component": "01",
+        "question": "12"
+      },
+      {
+        "cover_component": "01",
+        "question": "13"
+      },
+      {
+        "cover_component": "01",
+        "question": "14"
+      },
+      {
+        "cover_component": "01",
+        "question": "15"
+      },
+      {
+        "cover_component": "01",
+        "question": "16"
+      },
+      {
+        "cover_component": "01",
+        "question": "17"
+      },
+      {
+        "cover_component": "01",
+        "question": "18"
+      },
+      {
+        "cover_component": "01",
+        "question": "19"
+      },
+      {
+        "cover_component": "01",
+        "question": "20"
+      },
+      {
+        "cover_component": "01",
+        "question": "21"
+      },
+      {
+        "cover_component": "01",
+        "question": "22"
+      },
+      {
+        "cover_component": "01",
+        "question": "23"
+      },
+      {
+        "cover_component": "01",
+        "question": "24"
+      },
+      {
+        "cover_component": "01",
+        "question": "25"
+      },
+      {
+        "cover_component": "01",
+        "question": "26"
+      },
+      {
+        "cover_component": "01",
+        "question": "27"
+      },
+      {
+        "cover_component": "01",
+        "question": "28"
+      },
+      {
+        "cover_component": "01",
+        "question": "29"
+      },
+      {
+        "cover_component": "01",
+        "question": "30"
+      },
+      {
+        "cover_component": "01",
+        "question": "31"
+      },
+      {
+        "cover_component": "01",
+        "question": "32"
+      },
+      {
+        "cover_component": "01",
+        "question": "33"
+      },
+      {
+        "cover_component": "01",
+        "question": "34"
+      },
+      {
+        "cover_component": "01",
+        "question": "35"
+      },
+      {
+        "cover_component": "01",
+        "question": "36"
+      },
+      {
+        "cover_component": "01",
+        "question": "37"
+      },
+      {
+        "cover_component": "01",
+        "question": "38"
+      },
+      {
+        "cover_component": "01",
+        "question": "39"
+      },
+      {
+        "cover_component": "01",
+        "question": "40"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "01"
+      ],
+      "assessment": "Shared MCQ",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_s07_qp_3",
+    "record_count": 12,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "03",
+        "question": "1"
+      },
+      {
+        "cover_component": "03",
+        "question": "2"
+      },
+      {
+        "cover_component": "03",
+        "question": "3"
+      },
+      {
+        "cover_component": "03",
+        "question": "4"
+      },
+      {
+        "cover_component": "03",
+        "question": "5"
+      },
+      {
+        "cover_component": "03",
+        "question": "6"
+      },
+      {
+        "cover_component": "03",
+        "question": "7(a)"
+      },
+      {
+        "cover_component": "03",
+        "question": "7(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "7(c)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "7(c)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "7(c)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "7(d)"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "03"
+      ],
+      "assessment": "Historical Extended theory",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_w07_qp_1",
+    "record_count": 40,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "01",
+        "question": "1"
+      },
+      {
+        "cover_component": "01",
+        "question": "2"
+      },
+      {
+        "cover_component": "01",
+        "question": "3"
+      },
+      {
+        "cover_component": "01",
+        "question": "4"
+      },
+      {
+        "cover_component": "01",
+        "question": "5"
+      },
+      {
+        "cover_component": "01",
+        "question": "6"
+      },
+      {
+        "cover_component": "01",
+        "question": "7"
+      },
+      {
+        "cover_component": "01",
+        "question": "8"
+      },
+      {
+        "cover_component": "01",
+        "question": "9"
+      },
+      {
+        "cover_component": "01",
+        "question": "10"
+      },
+      {
+        "cover_component": "01",
+        "question": "11"
+      },
+      {
+        "cover_component": "01",
+        "question": "12"
+      },
+      {
+        "cover_component": "01",
+        "question": "13"
+      },
+      {
+        "cover_component": "01",
+        "question": "14"
+      },
+      {
+        "cover_component": "01",
+        "question": "15"
+      },
+      {
+        "cover_component": "01",
+        "question": "16"
+      },
+      {
+        "cover_component": "01",
+        "question": "17"
+      },
+      {
+        "cover_component": "01",
+        "question": "18"
+      },
+      {
+        "cover_component": "01",
+        "question": "19"
+      },
+      {
+        "cover_component": "01",
+        "question": "20"
+      },
+      {
+        "cover_component": "01",
+        "question": "21"
+      },
+      {
+        "cover_component": "01",
+        "question": "22"
+      },
+      {
+        "cover_component": "01",
+        "question": "23"
+      },
+      {
+        "cover_component": "01",
+        "question": "24"
+      },
+      {
+        "cover_component": "01",
+        "question": "25"
+      },
+      {
+        "cover_component": "01",
+        "question": "26"
+      },
+      {
+        "cover_component": "01",
+        "question": "27"
+      },
+      {
+        "cover_component": "01",
+        "question": "28"
+      },
+      {
+        "cover_component": "01",
+        "question": "29"
+      },
+      {
+        "cover_component": "01",
+        "question": "30"
+      },
+      {
+        "cover_component": "01",
+        "question": "31"
+      },
+      {
+        "cover_component": "01",
+        "question": "32"
+      },
+      {
+        "cover_component": "01",
+        "question": "33"
+      },
+      {
+        "cover_component": "01",
+        "question": "34"
+      },
+      {
+        "cover_component": "01",
+        "question": "35"
+      },
+      {
+        "cover_component": "01",
+        "question": "36"
+      },
+      {
+        "cover_component": "01",
+        "question": "37"
+      },
+      {
+        "cover_component": "01",
+        "question": "38"
+      },
+      {
+        "cover_component": "01",
+        "question": "39"
+      },
+      {
+        "cover_component": "01",
+        "question": "40"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "01"
+      ],
+      "assessment": "Shared MCQ",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_w07_qp_3",
+    "record_count": 20,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "03",
+        "question": "1"
+      },
+      {
+        "cover_component": "03",
+        "question": "2"
+      },
+      {
+        "cover_component": "03",
+        "question": "3"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(a)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(a)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(a)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(b)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(b)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(c)"
+      },
+      {
+        "cover_component": "03",
+        "question": "4(d)"
+      },
+      {
+        "cover_component": "03",
+        "question": "5"
+      },
+      {
+        "cover_component": "03",
+        "question": "7"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(a)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(b)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(c)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(c)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(c)(iii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(d)(i)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(d)(ii)"
+      },
+      {
+        "cover_component": "03",
+        "question": "6(d)(iii)"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "03"
+      ],
+      "assessment": "Historical Extended theory",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_s08_qp_1",
+    "record_count": 40,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "01",
+        "question": "1"
+      },
+      {
+        "cover_component": "01",
+        "question": "2"
+      },
+      {
+        "cover_component": "01",
+        "question": "3"
+      },
+      {
+        "cover_component": "01",
+        "question": "4"
+      },
+      {
+        "cover_component": "01",
+        "question": "5"
+      },
+      {
+        "cover_component": "01",
+        "question": "6"
+      },
+      {
+        "cover_component": "01",
+        "question": "7"
+      },
+      {
+        "cover_component": "01",
+        "question": "8"
+      },
+      {
+        "cover_component": "01",
+        "question": "9"
+      },
+      {
+        "cover_component": "01",
+        "question": "10"
+      },
+      {
+        "cover_component": "01",
+        "question": "11"
+      },
+      {
+        "cover_component": "01",
+        "question": "12"
+      },
+      {
+        "cover_component": "01",
+        "question": "13"
+      },
+      {
+        "cover_component": "01",
+        "question": "14"
+      },
+      {
+        "cover_component": "01",
+        "question": "15"
+      },
+      {
+        "cover_component": "01",
+        "question": "16"
+      },
+      {
+        "cover_component": "01",
+        "question": "17"
+      },
+      {
+        "cover_component": "01",
+        "question": "18"
+      },
+      {
+        "cover_component": "01",
+        "question": "19"
+      },
+      {
+        "cover_component": "01",
+        "question": "20"
+      },
+      {
+        "cover_component": "01",
+        "question": "21"
+      },
+      {
+        "cover_component": "01",
+        "question": "22"
+      },
+      {
+        "cover_component": "01",
+        "question": "23"
+      },
+      {
+        "cover_component": "01",
+        "question": "24"
+      },
+      {
+        "cover_component": "01",
+        "question": "25"
+      },
+      {
+        "cover_component": "01",
+        "question": "26"
+      },
+      {
+        "cover_component": "01",
+        "question": "27"
+      },
+      {
+        "cover_component": "01",
+        "question": "28"
+      },
+      {
+        "cover_component": "01",
+        "question": "29"
+      },
+      {
+        "cover_component": "01",
+        "question": "30"
+      },
+      {
+        "cover_component": "01",
+        "question": "31"
+      },
+      {
+        "cover_component": "01",
+        "question": "32"
+      },
+      {
+        "cover_component": "01",
+        "question": "33"
+      },
+      {
+        "cover_component": "01",
+        "question": "34"
+      },
+      {
+        "cover_component": "01",
+        "question": "35"
+      },
+      {
+        "cover_component": "01",
+        "question": "36"
+      },
+      {
+        "cover_component": "01",
+        "question": "37"
+      },
+      {
+        "cover_component": "01",
+        "question": "38"
+      },
+      {
+        "cover_component": "01",
+        "question": "39"
+      },
+      {
+        "cover_component": "01",
+        "question": "40"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "01"
+      ],
+      "assessment": "Shared MCQ",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_s08_qp_3",
+    "record_count": 34,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "31",
+        "question": "1"
+      },
+      {
+        "cover_component": "31",
+        "question": "2"
+      },
+      {
+        "cover_component": "31",
+        "question": "3"
+      },
+      {
+        "cover_component": "31",
+        "question": "4"
+      },
+      {
+        "cover_component": "31",
+        "question": "5"
+      },
+      {
+        "cover_component": "31",
+        "question": "6(a)"
+      },
+      {
+        "cover_component": "31",
+        "question": "6(b)"
+      },
+      {
+        "cover_component": "31",
+        "question": "6(c)(i)"
+      },
+      {
+        "cover_component": "31",
+        "question": "6(c)(ii)"
+      },
+      {
+        "cover_component": "31",
+        "question": "6(c)(iii)"
+      },
+      {
+        "cover_component": "31",
+        "question": "6(c)(iv)"
+      },
+      {
+        "cover_component": "31",
+        "question": "6(c)(v)"
+      },
+      {
+        "cover_component": "31",
+        "question": "7"
+      },
+      {
+        "cover_component": "31",
+        "question": "8(a)"
+      },
+      {
+        "cover_component": "31",
+        "question": "8(b)(i)"
+      },
+      {
+        "cover_component": "31",
+        "question": "8(b)(ii)"
+      },
+      {
+        "cover_component": "31",
+        "question": "8(b)(iii)"
+      },
+      {
+        "cover_component": "32",
+        "question": "1"
+      },
+      {
+        "cover_component": "32",
+        "question": "2"
+      },
+      {
+        "cover_component": "32",
+        "question": "3"
+      },
+      {
+        "cover_component": "32",
+        "question": "4"
+      },
+      {
+        "cover_component": "32",
+        "question": "5"
+      },
+      {
+        "cover_component": "32",
+        "question": "6(a)"
+      },
+      {
+        "cover_component": "32",
+        "question": "6(b)"
+      },
+      {
+        "cover_component": "32",
+        "question": "6(c)(i)"
+      },
+      {
+        "cover_component": "32",
+        "question": "6(c)(ii)"
+      },
+      {
+        "cover_component": "32",
+        "question": "6(c)(iii)"
+      },
+      {
+        "cover_component": "32",
+        "question": "6(c)(iv)"
+      },
+      {
+        "cover_component": "32",
+        "question": "6(c)(v)"
+      },
+      {
+        "cover_component": "32",
+        "question": "7"
+      },
+      {
+        "cover_component": "32",
+        "question": "8(a)"
+      },
+      {
+        "cover_component": "32",
+        "question": "8(b)(i)"
+      },
+      {
+        "cover_component": "32",
+        "question": "8(b)(ii)"
+      },
+      {
+        "cover_component": "32",
+        "question": "8(b)(iii)"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "31",
+        "32"
+      ],
+      "assessment": "Historical Extended theory",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_w08_qp_03",
+    "record_count": 40,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "31",
+        "question": "1"
+      },
+      {
+        "cover_component": "31",
+        "question": "2"
+      },
+      {
+        "cover_component": "31",
+        "question": "3(a)"
+      },
+      {
+        "cover_component": "31",
+        "question": "3(b)"
+      },
+      {
+        "cover_component": "31",
+        "question": "3(c)"
+      },
+      {
+        "cover_component": "31",
+        "question": "3(d)"
+      },
+      {
+        "cover_component": "31",
+        "question": "4"
+      },
+      {
+        "cover_component": "31",
+        "question": "5(a)"
+      },
+      {
+        "cover_component": "31",
+        "question": "5(b)(i)"
+      },
+      {
+        "cover_component": "31",
+        "question": "5(b)(ii)"
+      },
+      {
+        "cover_component": "31",
+        "question": "5(b)(iii)"
+      },
+      {
+        "cover_component": "31",
+        "question": "6(a)"
+      },
+      {
+        "cover_component": "31",
+        "question": "6(b)(i)"
+      },
+      {
+        "cover_component": "31",
+        "question": "6(b)(ii)"
+      },
+      {
+        "cover_component": "31",
+        "question": "6(b)(iii)"
+      },
+      {
+        "cover_component": "32",
+        "question": "1"
+      },
+      {
+        "cover_component": "32",
+        "question": "2"
+      },
+      {
+        "cover_component": "32",
+        "question": "3(a)"
+      },
+      {
+        "cover_component": "32",
+        "question": "3(b)"
+      },
+      {
+        "cover_component": "32",
+        "question": "3(c)"
+      },
+      {
+        "cover_component": "32",
+        "question": "3(d)"
+      },
+      {
+        "cover_component": "32",
+        "question": "4"
+      },
+      {
+        "cover_component": "32",
+        "question": "5(a)"
+      },
+      {
+        "cover_component": "32",
+        "question": "5(b)(i)"
+      },
+      {
+        "cover_component": "32",
+        "question": "5(b)(ii)"
+      },
+      {
+        "cover_component": "32",
+        "question": "5(b)(iii)"
+      },
+      {
+        "cover_component": "32",
+        "question": "6(a)"
+      },
+      {
+        "cover_component": "32",
+        "question": "6(b)(i)"
+      },
+      {
+        "cover_component": "32",
+        "question": "6(b)(ii)"
+      },
+      {
+        "cover_component": "32",
+        "question": "6(b)(iii)"
+      },
+      {
+        "cover_component": "31",
+        "question": "7(a)"
+      },
+      {
+        "cover_component": "31",
+        "question": "7(b)"
+      },
+      {
+        "cover_component": "31",
+        "question": "7(c)(i)"
+      },
+      {
+        "cover_component": "31",
+        "question": "7(c)(ii)"
+      },
+      {
+        "cover_component": "31",
+        "question": "7(c)(iii)"
+      },
+      {
+        "cover_component": "32",
+        "question": "7(a)"
+      },
+      {
+        "cover_component": "32",
+        "question": "7(b)"
+      },
+      {
+        "cover_component": "32",
+        "question": "7(c)(i)"
+      },
+      {
+        "cover_component": "32",
+        "question": "7(c)(ii)"
+      },
+      {
+        "cover_component": "32",
+        "question": "7(c)(iii)"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "31",
+        "32"
+      ],
+      "assessment": "Historical Extended theory",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_w08_qp_1",
+    "record_count": 40,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "01",
+        "question": "1"
+      },
+      {
+        "cover_component": "01",
+        "question": "2"
+      },
+      {
+        "cover_component": "01",
+        "question": "3"
+      },
+      {
+        "cover_component": "01",
+        "question": "4"
+      },
+      {
+        "cover_component": "01",
+        "question": "5"
+      },
+      {
+        "cover_component": "01",
+        "question": "6"
+      },
+      {
+        "cover_component": "01",
+        "question": "7"
+      },
+      {
+        "cover_component": "01",
+        "question": "8"
+      },
+      {
+        "cover_component": "01",
+        "question": "9"
+      },
+      {
+        "cover_component": "01",
+        "question": "10"
+      },
+      {
+        "cover_component": "01",
+        "question": "11"
+      },
+      {
+        "cover_component": "01",
+        "question": "12"
+      },
+      {
+        "cover_component": "01",
+        "question": "13"
+      },
+      {
+        "cover_component": "01",
+        "question": "14"
+      },
+      {
+        "cover_component": "01",
+        "question": "15"
+      },
+      {
+        "cover_component": "01",
+        "question": "16"
+      },
+      {
+        "cover_component": "01",
+        "question": "17"
+      },
+      {
+        "cover_component": "01",
+        "question": "18"
+      },
+      {
+        "cover_component": "01",
+        "question": "19"
+      },
+      {
+        "cover_component": "01",
+        "question": "20"
+      },
+      {
+        "cover_component": "01",
+        "question": "21"
+      },
+      {
+        "cover_component": "01",
+        "question": "22"
+      },
+      {
+        "cover_component": "01",
+        "question": "23"
+      },
+      {
+        "cover_component": "01",
+        "question": "24"
+      },
+      {
+        "cover_component": "01",
+        "question": "25"
+      },
+      {
+        "cover_component": "01",
+        "question": "26"
+      },
+      {
+        "cover_component": "01",
+        "question": "27"
+      },
+      {
+        "cover_component": "01",
+        "question": "28"
+      },
+      {
+        "cover_component": "01",
+        "question": "29"
+      },
+      {
+        "cover_component": "01",
+        "question": "30"
+      },
+      {
+        "cover_component": "01",
+        "question": "31"
+      },
+      {
+        "cover_component": "01",
+        "question": "32"
+      },
+      {
+        "cover_component": "01",
+        "question": "33"
+      },
+      {
+        "cover_component": "01",
+        "question": "34"
+      },
+      {
+        "cover_component": "01",
+        "question": "35"
+      },
+      {
+        "cover_component": "01",
+        "question": "36"
+      },
+      {
+        "cover_component": "01",
+        "question": "37"
+      },
+      {
+        "cover_component": "01",
+        "question": "38"
+      },
+      {
+        "cover_component": "01",
+        "question": "39"
+      },
+      {
+        "cover_component": "01",
+        "question": "40"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "01"
+      ],
+      "assessment": "Shared MCQ",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_s09_qp_1",
+    "record_count": 80,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "11",
+        "question": "1"
+      },
+      {
+        "cover_component": "11",
+        "question": "2"
+      },
+      {
+        "cover_component": "11",
+        "question": "3"
+      },
+      {
+        "cover_component": "11",
+        "question": "4"
+      },
+      {
+        "cover_component": "11",
+        "question": "5"
+      },
+      {
+        "cover_component": "11",
+        "question": "6"
+      },
+      {
+        "cover_component": "11",
+        "question": "7"
+      },
+      {
+        "cover_component": "11",
+        "question": "8"
+      },
+      {
+        "cover_component": "11",
+        "question": "9"
+      },
+      {
+        "cover_component": "11",
+        "question": "10"
+      },
+      {
+        "cover_component": "11",
+        "question": "11"
+      },
+      {
+        "cover_component": "11",
+        "question": "12"
+      },
+      {
+        "cover_component": "11",
+        "question": "13"
+      },
+      {
+        "cover_component": "11",
+        "question": "14"
+      },
+      {
+        "cover_component": "11",
+        "question": "15"
+      },
+      {
+        "cover_component": "11",
+        "question": "16"
+      },
+      {
+        "cover_component": "11",
+        "question": "17"
+      },
+      {
+        "cover_component": "11",
+        "question": "18"
+      },
+      {
+        "cover_component": "11",
+        "question": "19"
+      },
+      {
+        "cover_component": "11",
+        "question": "20"
+      },
+      {
+        "cover_component": "11",
+        "question": "21"
+      },
+      {
+        "cover_component": "11",
+        "question": "22"
+      },
+      {
+        "cover_component": "11",
+        "question": "23"
+      },
+      {
+        "cover_component": "11",
+        "question": "24"
+      },
+      {
+        "cover_component": "11",
+        "question": "25"
+      },
+      {
+        "cover_component": "11",
+        "question": "26"
+      },
+      {
+        "cover_component": "11",
+        "question": "27"
+      },
+      {
+        "cover_component": "11",
+        "question": "28"
+      },
+      {
+        "cover_component": "11",
+        "question": "29"
+      },
+      {
+        "cover_component": "11",
+        "question": "30"
+      },
+      {
+        "cover_component": "11",
+        "question": "31"
+      },
+      {
+        "cover_component": "11",
+        "question": "32"
+      },
+      {
+        "cover_component": "11",
+        "question": "33"
+      },
+      {
+        "cover_component": "11",
+        "question": "34"
+      },
+      {
+        "cover_component": "11",
+        "question": "35"
+      },
+      {
+        "cover_component": "11",
+        "question": "36"
+      },
+      {
+        "cover_component": "11",
+        "question": "37"
+      },
+      {
+        "cover_component": "11",
+        "question": "38"
+      },
+      {
+        "cover_component": "11",
+        "question": "39"
+      },
+      {
+        "cover_component": "11",
+        "question": "40"
+      },
+      {
+        "cover_component": "12",
+        "question": "1"
+      },
+      {
+        "cover_component": "12",
+        "question": "2"
+      },
+      {
+        "cover_component": "12",
+        "question": "3"
+      },
+      {
+        "cover_component": "12",
+        "question": "4"
+      },
+      {
+        "cover_component": "12",
+        "question": "5"
+      },
+      {
+        "cover_component": "12",
+        "question": "6"
+      },
+      {
+        "cover_component": "12",
+        "question": "7"
+      },
+      {
+        "cover_component": "12",
+        "question": "8"
+      },
+      {
+        "cover_component": "12",
+        "question": "9"
+      },
+      {
+        "cover_component": "12",
+        "question": "10"
+      },
+      {
+        "cover_component": "12",
+        "question": "11"
+      },
+      {
+        "cover_component": "12",
+        "question": "12"
+      },
+      {
+        "cover_component": "12",
+        "question": "13"
+      },
+      {
+        "cover_component": "12",
+        "question": "14"
+      },
+      {
+        "cover_component": "12",
+        "question": "15"
+      },
+      {
+        "cover_component": "12",
+        "question": "16"
+      },
+      {
+        "cover_component": "12",
+        "question": "17"
+      },
+      {
+        "cover_component": "12",
+        "question": "18"
+      },
+      {
+        "cover_component": "12",
+        "question": "19"
+      },
+      {
+        "cover_component": "12",
+        "question": "20"
+      },
+      {
+        "cover_component": "12",
+        "question": "21"
+      },
+      {
+        "cover_component": "12",
+        "question": "22"
+      },
+      {
+        "cover_component": "12",
+        "question": "23"
+      },
+      {
+        "cover_component": "12",
+        "question": "24"
+      },
+      {
+        "cover_component": "12",
+        "question": "25"
+      },
+      {
+        "cover_component": "12",
+        "question": "26"
+      },
+      {
+        "cover_component": "12",
+        "question": "27"
+      },
+      {
+        "cover_component": "12",
+        "question": "28"
+      },
+      {
+        "cover_component": "12",
+        "question": "29"
+      },
+      {
+        "cover_component": "12",
+        "question": "30"
+      },
+      {
+        "cover_component": "12",
+        "question": "31"
+      },
+      {
+        "cover_component": "12",
+        "question": "32"
+      },
+      {
+        "cover_component": "12",
+        "question": "33"
+      },
+      {
+        "cover_component": "12",
+        "question": "34"
+      },
+      {
+        "cover_component": "12",
+        "question": "35"
+      },
+      {
+        "cover_component": "12",
+        "question": "36"
+      },
+      {
+        "cover_component": "12",
+        "question": "37"
+      },
+      {
+        "cover_component": "12",
+        "question": "38"
+      },
+      {
+        "cover_component": "12",
+        "question": "39"
+      },
+      {
+        "cover_component": "12",
+        "question": "40"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "11",
+        "12"
+      ],
+      "assessment": "Shared MCQ",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  },
+  {
+    "stem": "0620_s09_qp_3",
+    "record_count": 18,
+    "actual_question_identifiers": [
+      {
+        "cover_component": "31",
+        "question": "1"
+      },
+      {
+        "cover_component": "31",
+        "question": "2"
+      },
+      {
+        "cover_component": "31",
+        "question": "3"
+      },
+      {
+        "cover_component": "31",
+        "question": "4"
+      },
+      {
+        "cover_component": "31",
+        "question": "5"
+      },
+      {
+        "cover_component": "31",
+        "question": "6"
+      },
+      {
+        "cover_component": "31",
+        "question": "7"
+      },
+      {
+        "cover_component": "31",
+        "question": "8"
+      },
+      {
+        "cover_component": "31",
+        "question": "9"
+      },
+      {
+        "cover_component": "32",
+        "question": "1"
+      },
+      {
+        "cover_component": "32",
+        "question": "2"
+      },
+      {
+        "cover_component": "32",
+        "question": "3"
+      },
+      {
+        "cover_component": "32",
+        "question": "4"
+      },
+      {
+        "cover_component": "32",
+        "question": "5"
+      },
+      {
+        "cover_component": "32",
+        "question": "6"
+      },
+      {
+        "cover_component": "32",
+        "question": "7"
+      },
+      {
+        "cover_component": "32",
+        "question": "8"
+      },
+      {
+        "cover_component": "32",
+        "question": "9"
+      }
+    ],
+    "verified_cover_identity": {
+      "qualification": "0620",
+      "components": [
+        "31",
+        "32"
+      ],
+      "assessment": "Historical Extended theory",
+      "verified_from": "supplied TXT cover and printed component footer"
+    },
+    "review_complete": true,
+    "extraction_limitations": [
+      "Diagrams are represented only by supplied text extraction; classification uses the explicit question demand and available labels."
+    ]
+  }
+]

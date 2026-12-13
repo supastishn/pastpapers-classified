@@ -1,0 +1,547 @@
+{
+  "4420/03/O/N/07": {
+    "pdf": "papers_PHYS/4420_03_que_20071001.pdf",
+    "text": "papers_PHYS_text/4420_03_que_20071001.txt",
+    "sha256": "6dd85a23763bf20fde3e54fe7a5efbcae8d2d5b8067fc31ac6103bb7cecc9c94"
+  },
+  "4420/03/M/J/08": {
+    "pdf": "papers_PHYS/4420_03_que_20080516.pdf",
+    "text": "papers_PHYS_text/4420_03_que_20080516.txt",
+    "sha256": "2cb8ce3aec559f6ffeb8b4d31fdb4add105e175417ae903ad97c6faf2259aa7c"
+  },
+  "4420/03/O/N/08": {
+    "pdf": "papers_PHYS/4420_03_que_20081105.pdf",
+    "text": "papers_PHYS_text/4420_03_que_20081105.txt",
+    "sha256": "0952e3c094044d25d02a92da967a737bc015699f61ff8d6b3e1f24808b125e72"
+  },
+  "4420/03/M/J/09": {
+    "pdf": "papers_PHYS/4420_03_que_20090610.pdf",
+    "text": "papers_PHYS_text/4420_03_que_20090610.txt",
+    "sha256": "6db0dca441004265984b276a0bcb7bdd75eb28d6f2fb3f3f4d2bcee4d00facfd"
+  },
+  "4420/03/O/N/09": {
+    "pdf": "papers_PHYS/4420_03_que_20091104.pdf",
+    "text": "papers_PHYS_text/4420_03_que_20091104.txt",
+    "sha256": "1217af76d8435e3ab386ede669eebbecf773f1bd21eb19587a1d37f5f74d6179"
+  },
+  "4420/03/M/J/10": {
+    "pdf": "papers_PHYS/4420_03_que_20100624.pdf",
+    "text": "papers_PHYS_text/4420_03_que_20100624.txt",
+    "sha256": "6434531bab14f4214911dd85e459143d297f804a3cf35fcfd1ca4140f2aa9447"
+  },
+  "4420/03/O/N/10": {
+    "pdf": "papers_PHYS/4420_03_que_20101129.pdf",
+    "text": "papers_PHYS_text/4420_03_que_20101129.txt",
+    "sha256": "57a5935a0bdf97d8bd734145f3b05bf02fd7da5e861914847c32a1b8600cc501"
+  },
+  "4420/1F/O/N/07": {
+    "pdf": "papers_PHYS/4420_1F_que_20071031.pdf",
+    "text": "papers_PHYS_text/4420_1F_que_20071031.txt",
+    "sha256": "18d603a95f5248c8afc296b09c15bb47a3f10a623a260f8c526c179a71a0d923"
+  },
+  "4420/1F/M/J/08": {
+    "pdf": "papers_PHYS/4420_1F_que_20080522.pdf",
+    "text": "papers_PHYS_text/4420_1F_que_20080522.txt",
+    "sha256": "c056ca0ac3ba8c218029a39f599a664b71e1f58b0e985b304bf48cc6f727a413"
+  },
+  "4420/1F/O/N/08": {
+    "pdf": "papers_PHYS/4420_1F_que_20081104.pdf",
+    "text": "papers_PHYS_text/4420_1F_que_20081104.txt",
+    "sha256": "6a83a1709c2c9d698cfd5b1b475177677bf59d8d9411460e5def37b21f05c2f9"
+  },
+  "4420/1F/M/J/09": {
+    "pdf": "papers_PHYS/4420_1F_que_20090608.pdf",
+    "text": "papers_PHYS_text/4420_1F_que_20090608.txt",
+    "sha256": "fcfded416df8f1600cbeed3c56f71ead33a4cd30f41375bdf795cfecf6d2a91b"
+  },
+  "4420/1F/O/N/09": {
+    "pdf": "papers_PHYS/4420_1F_que_20091103.pdf",
+    "text": "papers_PHYS_text/4420_1F_que_20091103.txt",
+    "sha256": "f3c640c784ee9b79e7bc0ebbd03f0d59b7f7bfc8b9b179f5c4cabe02f9de74ca"
+  },
+  "4420/1F/M/J/10": {
+    "pdf": "papers_PHYS/4420_1F_que_20100616.pdf",
+    "text": "papers_PHYS_text/4420_1F_que_20100616.txt",
+    "sha256": "ff5a40e3ff956d833bb7fc57fa020403bb35ee5ac50694b7a046f8154184894d"
+  },
+  "4420/1F/O/N/10": {
+    "pdf": "papers_PHYS/4420_1F_que_20101109.pdf",
+    "text": "papers_PHYS_text/4420_1F_que_20101109.txt",
+    "sha256": "92d0fee5f7ab71639f79367bcf1a8fd50d073cb1820607a9c013559ab4afe99c"
+  },
+  "4420/2H/O/N/07": {
+    "pdf": "papers_PHYS/4420_2H_que_20071031.pdf",
+    "text": "papers_PHYS_text/4420_2H_que_20071031.txt",
+    "sha256": "def99ca4b76e1c60eb236ff16a966e96229e1f3456c2764dbb11558383602725"
+  },
+  "4420/2H/M/J/08": {
+    "pdf": "papers_PHYS/4420_2H_que_20080522.pdf",
+    "text": "papers_PHYS_text/4420_2H_que_20080522.txt",
+    "sha256": "6773b51e0ed894e917f7d7f7027b64a5db3a5ae4ca143562ae8b88ac6930474f"
+  },
+  "4420/2H/O/N/08": {
+    "pdf": "papers_PHYS/4420_2H_que_20081104.pdf",
+    "text": "papers_PHYS_text/4420_2H_que_20081104.txt",
+    "sha256": "0dfc870716ea933fc39706799b418b5469c8664dd3266323de1dcad4e308d527"
+  },
+  "4420/2H/M/J/09": {
+    "pdf": "papers_PHYS/4420_2H_que_20090608.pdf",
+    "text": "papers_PHYS_text/4420_2H_que_20090608.txt",
+    "sha256": "6a8d6b089bf449e0c1145d0253f5d33e3d94e1ecdb8f66f63bc0f2d80dd7245e"
+  },
+  "4420/2H/O/N/09": {
+    "pdf": "papers_PHYS/4420_2H_que_20091103.pdf",
+    "text": "papers_PHYS_text/4420_2H_que_20091103.txt",
+    "sha256": "306613be60a88aebd33aa7521af9d4c43e29b1fdbdd541c5d46ae829daef4b06"
+  },
+  "4420/2H/M/J/10": {
+    "pdf": "papers_PHYS/4420_2H_que_20100616.pdf",
+    "text": "papers_PHYS_text/4420_2H_que_20100616.txt",
+    "sha256": "bf2bc2039b289b541b3934efac0cf543171181e5c30ab060356960ffe7c164a5"
+  },
+  "4420/2H/O/N/10": {
+    "pdf": "papers_PHYS/4420_2H_que_20101109.pdf",
+    "text": "papers_PHYS_text/4420_2H_que_20101109.txt",
+    "sha256": "f00c7bc07539bdf83a7657394a4275929803cea2ccc144c877f4d6c42658e057"
+  },
+  "4PH0/1PR/M/J/15": {
+    "pdf": "papers_PHYS/4PH0_1PR_que_20150520.pdf",
+    "text": "papers_PHYS_text/4PH0_1PR_que_20150520.txt",
+    "sha256": "ef7b1ccbe1ae0045f903ab54e64cae17a3f0abcc9f9d9fa0990da3181b057e8e"
+  },
+  "4PH0/1PR/M/J/16": {
+    "pdf": "papers_PHYS/4PH0_1PR_que_20160525.pdf",
+    "text": "papers_PHYS_text/4PH0_1PR_que_20160525.txt",
+    "sha256": "2d87c8f5d694b7a4667133e6c9a70ace361f8c89ac1ffafbea140228f39a9390"
+  },
+  "4PH0/1PR/M/J/17": {
+    "pdf": "papers_PHYS/4PH0_1PR_que_20170524.pdf",
+    "text": "papers_PHYS_text/4PH0_1PR_que_20170524.txt",
+    "sha256": "a17992b3596d9ea76fb3fa42f1bbb02060d25d631350db0a79e142280a9033c2"
+  },
+  "4PH0/1PR/M/J/18": {
+    "pdf": "papers_PHYS/4PH0_1PR_que_20180523.pdf",
+    "text": "papers_PHYS_text/4PH0_1PR_que_20180523.txt",
+    "sha256": "8c5d20d60334da887ddce7fc4bbecd6737d19f8db423cbe2ec8ac0355d62ae0a"
+  },
+  "4PH0/1P/M/J/11": {
+    "pdf": "papers_PHYS/4PH0_1P_que_20110527.pdf",
+    "text": "papers_PHYS_text/4PH0_1P_que_20110527.txt",
+    "sha256": "21375f039184cf99b3558c1acb58ff32775836a743eaa798f4d2a737102264e2"
+  },
+  "4PH0/1P/F/M/12": {
+    "pdf": "papers_PHYS/4PH0_1P_que_20120307.pdf",
+    "text": "papers_PHYS_text/4PH0_1P_que_20120307.txt",
+    "sha256": "527b34203833acd73ab899fa736ae5b83429d033f47f8ce54d777ba573584aba"
+  },
+  "4PH0/1P/M/J/12": {
+    "pdf": "papers_PHYS/4PH0_1P_que_20120523.pdf",
+    "text": "papers_PHYS_text/4PH0_1P_que_20120523.txt",
+    "sha256": "047d9ab4e0328dd54730bb43215257a160137fb554e884ac5e3f8fb080667235"
+  },
+  "4PH0/1P/F/M/13": {
+    "pdf": "papers_PHYS/4PH0_1P_que_20130110.pdf",
+    "text": "papers_PHYS_text/4PH0_1P_que_20130110.txt",
+    "sha256": "49bed738389549ebbb44a30f9766046d91dc06df3436569cfa29bdd5be334fcb"
+  },
+  "4PH0/1P/F/M/14": {
+    "pdf": "papers_PHYS/4PH0_1P_que_20140113.pdf",
+    "text": "papers_PHYS_text/4PH0_1P_que_20140113.txt",
+    "sha256": "2cb535bc3bfd844217b4e4fa8aa419782c775d9ff50c316c00549a7a72a14610"
+  },
+  "4PH0/1P/F/M/15": {
+    "pdf": "papers_PHYS/4PH0_1P_que_20150114.pdf",
+    "text": "papers_PHYS_text/4PH0_1P_que_20150114.txt",
+    "sha256": "9910418e64ef8004ade4382e2cdf6dfdd0f700d1661d9ec32f84f95144437eb1"
+  },
+  "4PH0/1P/F/M/16": {
+    "pdf": "papers_PHYS/4PH0_1P_que_20160119.pdf",
+    "text": "papers_PHYS_text/4PH0_1P_que_20160119.txt",
+    "sha256": "05c13abbe5fe0b06320520f0f14cf9132d99cc46f73be5b49078bd7e7b778e2c"
+  },
+  "4PH0/1P/M/J/16": {
+    "pdf": "papers_PHYS/4PH0_1P_que_20160525.pdf",
+    "text": "papers_PHYS_text/4PH0_1P_que_20160525.txt",
+    "sha256": "0809498228d28af20bfcf374207f00830d5f8da345b6b737d0a91736ed360996"
+  },
+  "4PH0/1P/F/M/17": {
+    "pdf": "papers_PHYS/4PH0_1P_que_20170112.pdf",
+    "text": "papers_PHYS_text/4PH0_1P_que_20170112.txt",
+    "sha256": "717c69a64889feaeb0de606efa4f4251c91a87ecf97bd59a7c295e4ed3c9d4a8"
+  },
+  "4PH0/1P/M/J/17": {
+    "pdf": "papers_PHYS/4PH0_1P_que_20170524.pdf",
+    "text": "papers_PHYS_text/4PH0_1P_que_20170524.txt",
+    "sha256": "bae8106b0c6728952432f59543c63610292456bee1c0ee71fe6f60251783082f"
+  },
+  "4PH0/1P/F/M/18": {
+    "pdf": "papers_PHYS/4PH0_1P_que_20180111.pdf",
+    "text": "papers_PHYS_text/4PH0_1P_que_20180111.txt",
+    "sha256": "e25ce2ac080be53a03f50844d31bf694d8e0cadd5f4fd3e3f280a18ccb97257c"
+  },
+  "4PH0/1P/M/J/18": {
+    "pdf": "papers_PHYS/4PH0_1P_que_20180524.pdf",
+    "text": "papers_PHYS_text/4PH0_1P_que_20180524.txt",
+    "sha256": "a05dca7571024e8df9ef99bf51c03e30c1cd496e3552617cf0d7cad8a9ef307b"
+  },
+  "4PH0/1P/F/M/19": {
+    "pdf": "papers_PHYS/4PH0_1P_que_20190111.pdf",
+    "text": "papers_PHYS_text/4PH0_1P_que_20190111.txt",
+    "sha256": "3de3cd56d1750c6a4d2f32f2c13726e08371948347f6761c5edab8407c157b81"
+  },
+  "4PH0/2PR/M/J/15": {
+    "pdf": "papers_PHYS/4PH0_2PR_que_20150612.pdf",
+    "text": "papers_PHYS_text/4PH0_2PR_que_20150612.txt",
+    "sha256": "adc25448c65ab8e6432a26cd589964982e4156ad0b363dfdfb3af05033a3a758"
+  },
+  "4PH0/2PR/M/J/16": {
+    "pdf": "papers_PHYS/4PH0_2PR_que_20160617.pdf",
+    "text": "papers_PHYS_text/4PH0_2PR_que_20160617.txt",
+    "sha256": "5ec4be73cbd66f7e806cabe3f3fbd913c74bd4b1d57f155d70642d962c46fc09"
+  },
+  "4PH0/2PR/M/J/17": {
+    "pdf": "papers_PHYS/4PH0_2PR_que_20170616.pdf",
+    "text": "papers_PHYS_text/4PH0_2PR_que_20170616.txt",
+    "sha256": "ae14eb0222aef887324dd8e8f36b5bdbf683cd51db8142919f5cdfdc1981ffa4"
+  },
+  "4PH0/2PR/M/J/18": {
+    "pdf": "papers_PHYS/4PH0_2PR_que_20180616.pdf",
+    "text": "papers_PHYS_text/4PH0_2PR_que_20180616.txt",
+    "sha256": "a8ea190b2a3b49b9f87f42d17977e0811fa8d71c4f4b11c8d04b24533de05b1d"
+  },
+  "4PH0/2P/M/J/11": {
+    "pdf": "papers_PHYS/4PH0_2P_que_20110617.pdf",
+    "text": "papers_PHYS_text/4PH0_2P_que_20110617.txt",
+    "sha256": "b68bfd9a29788a0ea0b8263bfb8b336583076d06c40f7cbe5f427b31c13c3034"
+  },
+  "4PH0/2P/F/M/12": {
+    "pdf": "papers_PHYS/4PH0_2P_que_20120118.pdf",
+    "text": "papers_PHYS_text/4PH0_2P_que_20120118.txt",
+    "sha256": "8af2bf893e11a018ff5adbc8ac47d923b5a14255a85b2247d5693ffcc351efd7"
+  },
+  "4PH0/2P/M/J/12": {
+    "pdf": "papers_PHYS/4PH0_2P_que_20120530.pdf",
+    "text": "papers_PHYS_text/4PH0_2P_que_20120530.txt",
+    "sha256": "2bdd5ea9fe3b6f3b20ff8e2d3f08ca869d9888889699e92438b97c0084b936ee"
+  },
+  "4PH0/2P/F/M/13": {
+    "pdf": "papers_PHYS/4PH0_2P_que_20130116.pdf",
+    "text": "papers_PHYS_text/4PH0_2P_que_20130116.txt",
+    "sha256": "12c5da9b44a230a909fa3dadb00210b919c54556f187aa1ffdcf7ab26199c920"
+  },
+  "4PH0/2P/M/J/13": {
+    "pdf": "papers_PHYS/4PH0_2P_que_20130605.pdf",
+    "text": "papers_PHYS_text/4PH0_2P_que_20130605.txt",
+    "sha256": "1926336589dc37f6e4f187bffadda8a2c8ea4dd17915d4874e7bfdf4a5f79944"
+  },
+  "4PH0/2P/F/M/14": {
+    "pdf": "papers_PHYS/4PH0_2P_que_20140114.pdf",
+    "text": "papers_PHYS_text/4PH0_2P_que_20140114.txt",
+    "sha256": "a4bb432990b16626872f4c286d5c0bb9fc2e5a7c64150a2a994c9934f907e30e"
+  },
+  "4PH0/2P/F/M/15": {
+    "pdf": "papers_PHYS/4PH0_2P_que_20150115.pdf",
+    "text": "papers_PHYS_text/4PH0_2P_que_20150115.txt",
+    "sha256": "130ef24fbb947251da78379cb2dc92ffb0d51801097e82f58b3d0abb19d5cd3a"
+  },
+  "4PH0/2P/M/J/15": {
+    "pdf": "papers_PHYS/4PH0_2P_que_20150612.pdf",
+    "text": "papers_PHYS_text/4PH0_2P_que_20150612.txt",
+    "sha256": "bffc61d08848780d72df345ff8ec2b2df7ea9f85cad3857c1354d97c5393b898"
+  },
+  "4PH0/2P/F/M/16": {
+    "pdf": "papers_PHYS/4PH0_2P_que_20160125.pdf",
+    "text": "papers_PHYS_text/4PH0_2P_que_20160125.txt",
+    "sha256": "be54d7dc125662dca8fd22650c97162a56f074aa2df736e0bfa0861634358e1a"
+  },
+  "4PH0/2P/M/J/16": {
+    "pdf": "papers_PHYS/4PH0_2P_que_20160617.pdf",
+    "text": "papers_PHYS_text/4PH0_2P_que_20160617.txt",
+    "sha256": "16614947f2d814eb9dfa138a1c1836622316955af5e5bc292969f29e7fe05e33"
+  },
+  "4PH0/2P/F/M/17": {
+    "pdf": "papers_PHYS/4PH0_2P_que_20170119.pdf",
+    "text": "papers_PHYS_text/4PH0_2P_que_20170119.txt",
+    "sha256": "d36d31b78f90cf57930b691fc99d70dcf3a1c0054d3c2b6ab162386601544da1"
+  },
+  "4PH0/2P/M/J/17": {
+    "pdf": "papers_PHYS/4PH0_2P_que_20170616.pdf",
+    "text": "papers_PHYS_text/4PH0_2P_que_20170616.txt",
+    "sha256": "3237ef80cf90c9182f36c4e6ec4b6fb742ef789c795455e606a1fddf6709bc62"
+  },
+  "4PH0/2P/F/M/18": {
+    "pdf": "papers_PHYS/4PH0_2P_que_20180118.pdf",
+    "text": "papers_PHYS_text/4PH0_2P_que_20180118.txt",
+    "sha256": "6f8b72bd93e461268328971185ebe8b1d24df4fa8db0b8372e4e8c4e41d481f8"
+  },
+  "4PH0/2P/M/J/18": {
+    "pdf": "papers_PHYS/4PH0_2P_que_20180616.pdf",
+    "text": "papers_PHYS_text/4PH0_2P_que_20180616.txt",
+    "sha256": "39f4dc9e390ee5db934507cc19e9781360cd0e82a1bb68df0e17eb121f9998f6"
+  },
+  "4PH0/2P/F/M/19": {
+    "pdf": "papers_PHYS/4PH0_2P_que_20190118.pdf",
+    "text": "papers_PHYS_text/4PH0_2P_que_20190118.txt",
+    "sha256": "6c0fd6bd8ad40c224c71787eb4a548db96f48c8def6b722f25be2d1033004b1a"
+  },
+  "4PH1/1PR/M/J/19": {
+    "pdf": "papers_PHYS/4PH1_1PR__June19_QP-IGCSE-Edexcel-Physics.pdf",
+    "text": "papers_PHYS_text/4PH1_1PR__June19_QP-IGCSE-Edexcel-Physics.txt",
+    "sha256": "20249e07f7fc38e8159dc8de158087f5e8a29f29fa672caea7a632e6299500a0"
+  },
+  "4PH1/1P/M/J/21": {
+    "pdf": "papers_PHYS/4PH1_1P_que_20210428.pdf",
+    "text": "papers_PHYS_text/4PH1_1P_que_20210428.txt",
+    "sha256": "9cced461689f508d340304b112114911b8fb9ea4112f3f87bab3e334729725a0"
+  },
+  "4PH1/1P/O/N/21": {
+    "pdf": "papers_PHYS/4PH1_1P_que_20211113.pdf",
+    "text": "papers_PHYS_text/4PH1_1P_que_20211113.txt",
+    "sha256": "435e6aef7fc64501aaa06c0ee4d794d0610bf95fed4f5c37fcea9cc36ae68796"
+  },
+  "4PH1/2PR/M/J/19": {
+    "pdf": "papers_PHYS/4PH1_2PR_June19_QP-IGCSE-Edexcel-Physics.pdf",
+    "text": "papers_PHYS_text/4PH1_2PR_June19_QP-IGCSE-Edexcel-Physics.txt",
+    "sha256": "78fd786c083d6b41cdb8f24b9f00a66e9b653ba8a3299556eb902f4cadd1dce7"
+  },
+  "4PH1/2P/M/J/19": {
+    "pdf": "papers_PHYS/4PH1_2P_June19_QP-IGCSE-Edexcel-Physics.pdf",
+    "text": "papers_PHYS_text/4PH1_2P_June19_QP-IGCSE-Edexcel-Physics.txt",
+    "sha256": "0530e035df5f00bee35041e467a5ffab2256ae86908911ef4ac7ac5d483d438b"
+  },
+  "4PH1/2P/O/N/21": {
+    "pdf": "papers_PHYS/4PH1_2P_que_20211124.pdf",
+    "text": "papers_PHYS_text/4PH1_2P_que_20211124.txt",
+    "sha256": "2b84f44cd81283c8290fd953fe80e91873e9e941e9d752686191e244caaeb81b"
+  },
+  "4PH0/1PR/M/J/14": {
+    "pdf": "papers_PHYS/4ph0_1p_June_2014_(R)_QP_-_Paper_1P_Edexcel_Physics_IGCSE.pdf",
+    "text": "papers_PHYS_text/4ph0_1p_June_2014_(R)_QP_-_Paper_1P_Edexcel_Physics_IGCSE.txt",
+    "sha256": "25d690d1b464bce595fd3776770265cda9944a1c7984dd6f84b8e3c7fbde04df"
+  },
+  "4PH0/1P/M/J/14": {
+    "pdf": "papers_PHYS/4ph0_1p_June_2014_QP_-_Paper_1P_Edexcel_Physics_IGCSE.pdf",
+    "text": "papers_PHYS_text/4ph0_1p_June_2014_QP_-_Paper_1P_Edexcel_Physics_IGCSE.txt",
+    "sha256": "32db7da0b3174f04997d81bfb6f0615d4b80b37c770d0d200ceaa1f09e54eff8"
+  },
+  "4PH0/2PR/M/J/14": {
+    "pdf": "papers_PHYS/4ph0_2p_June_2014_(R)_QP_-_Paper_2P_Edexcel_Physics_IGCSE.pdf",
+    "text": "papers_PHYS_text/4ph0_2p_June_2014_(R)_QP_-_Paper_2P_Edexcel_Physics_IGCSE.txt",
+    "sha256": "7d3d55f4a567e57d64f3998171ad33e5be7fc3f1f1421b165ca4b14bf19fe1ba"
+  },
+  "4PH0/2P/M/J/14": {
+    "pdf": "papers_PHYS/4ph0_2p_June_2014_QP_-_Paper_2P_Edexcel_Physics_IGCSE.pdf",
+    "text": "papers_PHYS_text/4ph0_2p_June_2014_QP_-_Paper_2P_Edexcel_Physics_IGCSE.txt",
+    "sha256": "561af512a5d5d5fb9c322a4076024b3a1b75bda684079e8030a4be5999f21079"
+  },
+  "4PH1/1P/F/M/23": {
+    "pdf": "papers_PHYS/4ph1-1p-que-20230114.pdf",
+    "text": "papers_PHYS_text/4ph1-1p-que-20230114.txt",
+    "sha256": "894abfc6cd884f4767d0ba28ba93eea448bd5f4edf3937fe540cad8bd5957fb4"
+  },
+  "4PH1/1P/M/J/23": {
+    "pdf": "papers_PHYS/4ph1-1p-que-20230526.pdf",
+    "text": "papers_PHYS_text/4ph1-1p-que-20230526.txt",
+    "sha256": "8a872d304ddb3eb03c54b6c404841858e494c0c5449eb33fa04747d7a2dc82c3"
+  },
+  "4PH1/1P/O/N/23": {
+    "pdf": "papers_PHYS/4ph1-1p-que-20231117.pdf",
+    "text": "papers_PHYS_text/4ph1-1p-que-20231117.txt",
+    "sha256": "f872f5bebbee1260491ee389f0f4d2fa606fdfa6a28fd011c8233070ba955b2a"
+  },
+  "4PH1/1P/M/J/24": {
+    "pdf": "papers_PHYS/4ph1-1p-que-20240523.pdf",
+    "text": "papers_PHYS_text/4ph1-1p-que-20240523.txt",
+    "sha256": "3c1e2eea09258259ce0ae86d6adf24da26a1320e297317c60f64c272839b8454"
+  },
+  "4PH1/1P/O/N/24": {
+    "pdf": "papers_PHYS/4ph1-1p-que-20241115.pdf",
+    "text": "papers_PHYS_text/4ph1-1p-que-20241115.txt",
+    "sha256": "14c5677c7bc0fb3bdbf69ed8f40ad6c199976f18999f0b008766e9ecea965358"
+  },
+  "4PH1/1P/M/J/25": {
+    "pdf": "papers_PHYS/4ph1-1p-que-20250523.pdf",
+    "text": "papers_PHYS_text/4ph1-1p-que-20250523.txt",
+    "sha256": "04d05027f1178eb571a4341b2e95482559d7897300b44c2125a9869467c074c7"
+  },
+  "4PH1/1P/F/M/20": {
+    "pdf": "papers_PHYS/4ph1-1p-que-jan-2020.pdf",
+    "text": "papers_PHYS_text/4ph1-1p-que-jan-2020.txt",
+    "sha256": "3ac1cfeed07669509e36628c29f10ac9cfc5b5ba244917104c9df4c452a4131d"
+  },
+  "4PH1/1P/F/M/21": {
+    "pdf": "papers_PHYS/4ph1-1p-que-jan-2021.pdf",
+    "text": "papers_PHYS_text/4ph1-1p-que-jan-2021.txt",
+    "sha256": "7cae0df7d5f4dfb542f6420d8f6865b5bc9d20c01f690212b56c09c2c5554df6"
+  },
+  "4PH1/1P/F/M/22": {
+    "pdf": "papers_PHYS/4ph1-1p-que-jan-2022.pdf",
+    "text": "papers_PHYS_text/4ph1-1p-que-jan-2022.txt",
+    "sha256": "3dd03eab2e82185ea98aeb124ef3ab642d5b6440c61f26c1af920dcdaadf1f84"
+  },
+  "4PH1/1PR/F/M/23": {
+    "pdf": "papers_PHYS/4ph1-1pr-que-20230114.pdf",
+    "text": "papers_PHYS_text/4ph1-1pr-que-20230114.txt",
+    "sha256": "d518d13b432b3b6c6b8f64b5db0ed1285c1b1dfda98bf0ae6d164ee02c761d5d"
+  },
+  "4PH1/1PR/M/J/23": {
+    "pdf": "papers_PHYS/4ph1-1pr-que-20230526.pdf",
+    "text": "papers_PHYS_text/4ph1-1pr-que-20230526.txt",
+    "sha256": "79221e982c6f0ff961d774b883a60046e1dfd890eaf7e669dfb089a786051111"
+  },
+  "4PH1/1PR/M/J/24": {
+    "pdf": "papers_PHYS/4ph1-1pr-que-20240523.pdf",
+    "text": "papers_PHYS_text/4ph1-1pr-que-20240523.txt",
+    "sha256": "bbb72ad3f05db8a716715e058ebe4e8c146f980fab658b8a8a55ede9c22de803"
+  },
+  "4PH1/1PR/M/J/25": {
+    "pdf": "papers_PHYS/4ph1-1pr-que-20250523.pdf",
+    "text": "papers_PHYS_text/4ph1-1pr-que-20250523.txt",
+    "sha256": "2709198bccff3906ec42d93ff4c387f938c163468ac9af65ae74733b6242b463"
+  },
+  "4PH1/1PR/F/M/20": {
+    "pdf": "papers_PHYS/4ph1-1pr-que-jan-2020.pdf",
+    "text": "papers_PHYS_text/4ph1-1pr-que-jan-2020.txt",
+    "sha256": "04a650a3a37615aa469709fb34d711fbd44b19797b3d9d792e451f5e107dab67"
+  },
+  "4PH1/1PR/F/M/21": {
+    "pdf": "papers_PHYS/4ph1-1pr-que-jan-2021.pdf",
+    "text": "papers_PHYS_text/4ph1-1pr-que-jan-2021.txt",
+    "sha256": "29edd018de47b0214c113f69eb4ae69e1ddaa6c9aea3ff18103bf340d1bf43b1"
+  },
+  "4PH1/1PR/F/M/22": {
+    "pdf": "papers_PHYS/4ph1-1pr-que-jan-2022.pdf",
+    "text": "papers_PHYS_text/4ph1-1pr-que-jan-2022.txt",
+    "sha256": "19c423c689cccd5b53bc9e4f79292085375633c3df06e14122dd5bdcfc179303"
+  },
+  "4PH1/2P/M/J/21": {
+    "pdf": "papers_PHYS/4ph1-2p-que-20210430.pdf",
+    "text": "papers_PHYS_text/4ph1-2p-que-20210430.txt",
+    "sha256": "d4d9ca11727fd59ae9309a0c59a4794bde39c6d56b4198def1681f709c40231d"
+  },
+  "4PH1/2P/F/M/23": {
+    "pdf": "papers_PHYS/4ph1-2p-que-20230121.pdf",
+    "text": "papers_PHYS_text/4ph1-2p-que-20230121.txt",
+    "sha256": "e9c475e4df1ac8c44f567e3433975ea4fdbb5fe9a5c6f89023f0edf53c700862"
+  },
+  "4PH1/2P/M/J/23": {
+    "pdf": "papers_PHYS/4ph1-2p-que-20230617.pdf",
+    "text": "papers_PHYS_text/4ph1-2p-que-20230617.txt",
+    "sha256": "5f46e82134287b4a0215f8ff037e76f0f140beef0727686cafc0ffe32d18eda3"
+  },
+  "4PH1/2P/O/N/23": {
+    "pdf": "papers_PHYS/4ph1-2p-que-20231123.pdf",
+    "text": "papers_PHYS_text/4ph1-2p-que-20231123.txt",
+    "sha256": "4a08ebd92a86e394455d222adfce72985db96c24a7f66dd693a519454a82ad62"
+  },
+  "4PH1/2P/M/J/24": {
+    "pdf": "papers_PHYS/4ph1-2p-que-20240615.pdf",
+    "text": "papers_PHYS_text/4ph1-2p-que-20240615.txt",
+    "sha256": "e5920b0b4f8478d915b434aac97cc945e99517a2f823cc1a31675af7fdcbf9eb"
+  },
+  "4PH1/2P/O/N/24": {
+    "pdf": "papers_PHYS/4ph1-2p-que-20241121.pdf",
+    "text": "papers_PHYS_text/4ph1-2p-que-20241121.txt",
+    "sha256": "442a3541ac91ab11550fbb6a3f8e6da2a8c7927f9bfaa973bffe4cd90a7051d6"
+  },
+  "4PH1/2P/M/J/25": {
+    "pdf": "papers_PHYS/4ph1-2p-que-20250617.pdf",
+    "text": "papers_PHYS_text/4ph1-2p-que-20250617.txt",
+    "sha256": "d90d0a7c49c9478e9b453fe0054ecd7ae622499d52f6d4426366a05cd305c047"
+  },
+  "4PH1/2P/F/M/20": {
+    "pdf": "papers_PHYS/4ph1-2p-que-jan-2020.pdf",
+    "text": "papers_PHYS_text/4ph1-2p-que-jan-2020.txt",
+    "sha256": "94798b2297c903911c9c78c55352300d3bbfc1800f1356b67c2206b8df281002"
+  },
+  "4PH1/2P/F/M/21": {
+    "pdf": "papers_PHYS/4ph1-2p-que-jan-2021.pdf",
+    "text": "papers_PHYS_text/4ph1-2p-que-jan-2021.txt",
+    "sha256": "d73e09fcc0916fac832918f4b84232bebe2aff01658d8e1fa57e48eeb17e1ff2"
+  },
+  "4PH1/2P/F/M/22": {
+    "pdf": "papers_PHYS/4ph1-2p-que-jan-2022.pdf",
+    "text": "papers_PHYS_text/4ph1-2p-que-jan-2022.txt",
+    "sha256": "d5eb57419f98e3c4040e9fa9f9392e485ba2dea73b88688e48fba4a04c63aec0"
+  },
+  "4PH1/2PR/F/M/23": {
+    "pdf": "papers_PHYS/4ph1-2pr-que-20230121.pdf",
+    "text": "papers_PHYS_text/4ph1-2pr-que-20230121.txt",
+    "sha256": "a0480a8a2b6771b6ccdddaed4d039ec0559d40ba1b965986369ce46146245c41"
+  },
+  "4PH1/2PR/M/J/23": {
+    "pdf": "papers_PHYS/4ph1-2pr-que-20230617.pdf",
+    "text": "papers_PHYS_text/4ph1-2pr-que-20230617.txt",
+    "sha256": "8a5adf5370c0b002e7b0f54a879f92acf88dd254972a660d548d91c37f91adbd"
+  },
+  "4PH1/2PR/M/J/24": {
+    "pdf": "papers_PHYS/4ph1-2pr-que-20240615.pdf",
+    "text": "papers_PHYS_text/4ph1-2pr-que-20240615.txt",
+    "sha256": "e99ecb0e2c52893acf58374215a93114f1107a9ded6a1a9c4e739fed4c4c04ff"
+  },
+  "4PH1/2PR/M/J/25": {
+    "pdf": "papers_PHYS/4ph1-2pr-que-20250617.pdf",
+    "text": "papers_PHYS_text/4ph1-2pr-que-20250617.txt",
+    "sha256": "58bb413788dc3b4d67543eb118ebd97f69df3170d96503811b75a3ef52b6ea26"
+  },
+  "4PH1/2PR/F/M/20": {
+    "pdf": "papers_PHYS/4ph1-2pr-que-jan-2020.pdf",
+    "text": "papers_PHYS_text/4ph1-2pr-que-jan-2020.txt",
+    "sha256": "b8419c70375a6c58ffa740f804f302066e5e087cabe3a9598d6b1f3abb395595"
+  },
+  "4PH1/2PR/F/M/21": {
+    "pdf": "papers_PHYS/4ph1-2pr-que-jan-2021.pdf",
+    "text": "papers_PHYS_text/4ph1-2pr-que-jan-2021.txt",
+    "sha256": "527709a1d1c40787d354a9d183c656aaa776fd7ca84f50f5f1fb6231c49b6c7d"
+  },
+  "4PH1/2PR/F/M/22": {
+    "pdf": "papers_PHYS/4ph1-2pr-que-jan-2022.pdf",
+    "text": "papers_PHYS_text/4ph1-2pr-que-jan-2022.txt",
+    "sha256": "f057e68f7452536fd3327e6322d39c53e625445069afa0138495b3c430685736"
+  },
+  "4PH1/1P/M/J/22": {
+    "pdf": "papers_PHYS/4ph1-june-2022-qp-1p-edexcel-igcse-physics.pdf",
+    "text": "papers_PHYS_text/4ph1-june-2022-qp-1p-edexcel-igcse-physics.txt",
+    "sha256": "beca36c265719dc119b02e95d8721e4ee06f1b79058cb6b549f363e0bc0c50cb"
+  },
+  "4PH1/1PR/M/J/22": {
+    "pdf": "papers_PHYS/4ph1-june-2022-qp-1pr-edexcel-igcse-physics.pdf",
+    "text": "papers_PHYS_text/4ph1-june-2022-qp-1pr-edexcel-igcse-physics.txt",
+    "sha256": "83f74e40760af826e74f9c6184cf79e2329da9a84aafe1c191794579a90869d5"
+  },
+  "4PH1/2P/M/J/22": {
+    "pdf": "papers_PHYS/4ph1-june-2022-qp-2p-edexcel-igcse-physics.pdf",
+    "text": "papers_PHYS_text/4ph1-june-2022-qp-2p-edexcel-igcse-physics.txt",
+    "sha256": "210d97236e5ff757ffa57605694e225f4ccf2861d2a39abc2b15e8556a444826"
+  },
+  "4PH1/2PR/M/J/22": {
+    "pdf": "papers_PHYS/4ph1-june-2022-qp-2pr-edexcel-igcse-physics.pdf",
+    "text": "papers_PHYS_text/4ph1-june-2022-qp-2pr-edexcel-igcse-physics.txt",
+    "sha256": "81a797320f4eb725cbe5434730692bce45dd2bafee6f056b58080eaa6246c9bc"
+  },
+  "4PH1/1PR/M/J/20": {
+    "pdf": "papers_PHYS/4ph1_1p_June_2020_(R)_QP.pdf",
+    "text": "papers_PHYS_text/4ph1_1p_June_2020_(R)_QP.txt",
+    "sha256": "722e5cf84eebce6b3033e3b88b6f7c51389704b23295bc59e54371d411cbfcad"
+  },
+  "4PH1/1P/M/J/20": {
+    "pdf": "papers_PHYS/4ph1_1p_June_2020_QP.pdf",
+    "text": "papers_PHYS_text/4ph1_1p_June_2020_QP.txt",
+    "sha256": "30e23dae3ee80e16308676768ecdaf202db31ad42e982e973b184725cfeb9d4c"
+  },
+  "4PH1/2PR/M/J/20": {
+    "pdf": "papers_PHYS/4ph1_2p_June_2020_(R)_QP.pdf",
+    "text": "papers_PHYS_text/4ph1_2p_June_2020_(R)_QP.txt",
+    "sha256": "d1d9b8cfd9968aaf17ec3009d041092469f35052d226c28592fb613dbca0e512"
+  },
+  "4PH1/2P/M/J/20": {
+    "pdf": "papers_PHYS/4ph1_2p_June_2020_QP.pdf",
+    "text": "papers_PHYS_text/4ph1_2p_June_2020_QP.txt",
+    "sha256": "89cf212d601f964b9f5690479ad91becdcdc7dcdd5bda3587588f7be05da3e77"
+  },
+  "4PH1/1P/M/J/19": {
+    "text": "papers_PHYS_text/audit/ocr/4PH1_1P__June19_QP-IGCSE-Edexcel-Physics.txt",
+    "pdf": "papers_PHYS/4PH1_1P__June19_QP-IGCSE-Edexcel-Physics.pdf",
+    "sha256": "513325cc135cc8184bb93cfd6501db1f77012ac62ffda6acf961bb9f98bdd355"
+  }
+}

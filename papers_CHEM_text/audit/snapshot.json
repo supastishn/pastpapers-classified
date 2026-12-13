@@ -1,0 +1,13 @@
+{
+  "sources": 699,
+  "provisionally_eligible_sources": 501,
+  "reviewed_sources": 500,
+  "outcomes": {
+    "classified": 7162,
+    "retired": 445,
+    "unresolved": 2
+  },
+  "coverage_entries": 591,
+  "snapshot": true,
+  "reviewed_references": 10467
+}

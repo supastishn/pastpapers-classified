@@ -1,0 +1,676 @@
+{
+  "state": "complete",
+  "scope": "All available 2023–2026 Cambridge IGCSE 0493 question-paper TXT sources; both papers",
+  "source_count": 28,
+  "record_count": 422,
+  "status_counts": {
+    "classified": 310,
+    "unresolved": 112
+  },
+  "sources": [
+    {
+      "source": "0493_s23_qp_11.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/11",
+      "cover_paper": 1,
+      "cover_session": "May/June",
+      "cover_year": 2023,
+      "cover_date": "May/June 2023",
+      "cover_verified": true,
+      "records": 14,
+      "classified": 14,
+      "unresolved": 0,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [],
+      "source_sha256": "0cadfea48beb59321dd683719bfea8c3a6f6fc805e61643825b674e0422ab26d"
+    },
+    {
+      "source": "0493_s23_qp_12.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/12",
+      "cover_paper": 1,
+      "cover_session": "May/June",
+      "cover_year": 2023,
+      "cover_date": "May/June 2023",
+      "cover_verified": true,
+      "records": 14,
+      "classified": 14,
+      "unresolved": 0,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [],
+      "source_sha256": "549f60070430e4171f8b3ab851431bfac6514a4e6e8ff38eb1fac455b9326478"
+    },
+    {
+      "source": "0493_s23_qp_21.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/21",
+      "cover_paper": 2,
+      "cover_session": "May/June",
+      "cover_year": 2023,
+      "cover_date": "May/June 2023",
+      "cover_verified": true,
+      "records": 16,
+      "classified": 16,
+      "unresolved": 0,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [],
+      "source_sha256": "ae5f8586864562c695b2413df90366f0cbba824961fbe82c3cda9ce68b482bfa"
+    },
+    {
+      "source": "0493_s23_qp_22.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/22",
+      "cover_paper": 2,
+      "cover_session": "May/June",
+      "cover_year": 2023,
+      "cover_date": "May/June 2023",
+      "cover_verified": true,
+      "records": 16,
+      "classified": 16,
+      "unresolved": 0,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [],
+      "source_sha256": "bb9470aabfe11ae6e78a3083c02dbd7772fb3e98e6fec475a2d2ef48e3fb38ad"
+    },
+    {
+      "source": "0493_s24_qp_11.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/11",
+      "cover_paper": 1,
+      "cover_session": "May/June",
+      "cover_year": 2024,
+      "cover_date": "May/June 2024",
+      "cover_verified": true,
+      "records": 16,
+      "classified": 16,
+      "unresolved": 0,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [],
+      "source_sha256": "357d4ffd63980932252590844b326e0f607c677a323491d85dee9a136500095c"
+    },
+    {
+      "source": "0493_s24_qp_12.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/12",
+      "cover_paper": 1,
+      "cover_session": "May/June",
+      "cover_year": 2024,
+      "cover_date": "May/June 2024",
+      "cover_verified": true,
+      "records": 14,
+      "classified": 14,
+      "unresolved": 0,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [],
+      "source_sha256": "5dfede5207ef1068b54fdcc567295cb9e03812c4d4e5163fd7f3730f5c597031"
+    },
+    {
+      "source": "0493_s24_qp_21.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/21",
+      "cover_paper": 2,
+      "cover_session": "May/June",
+      "cover_year": 2024,
+      "cover_date": "May/June 2024",
+      "cover_verified": true,
+      "records": 16,
+      "classified": 16,
+      "unresolved": 0,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [],
+      "source_sha256": "757dab18956acb0846c2362a80a332ec59f5516b93bd4ce0c653c81d79d3759e"
+    },
+    {
+      "source": "0493_s24_qp_22.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/22",
+      "cover_paper": 2,
+      "cover_session": "May/June",
+      "cover_year": 2024,
+      "cover_date": "May/June 2024",
+      "cover_verified": true,
+      "records": 16,
+      "classified": 16,
+      "unresolved": 0,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [],
+      "source_sha256": "54882c3726caf973a0c1de9457183d536af08c3fd81a1b2a60eb67c6d8d9de85"
+    },
+    {
+      "source": "0493_s25_qp_11.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/11",
+      "cover_paper": 1,
+      "cover_session": "May/June",
+      "cover_year": 2025,
+      "cover_date": "May/June 2025",
+      "cover_verified": true,
+      "records": 14,
+      "classified": 8,
+      "unresolved": 6,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "82a6b403b48e2d491359651bddae05471345c48b85edb15388428a9ed906e6c7"
+    },
+    {
+      "source": "0493_s25_qp_12.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/12",
+      "cover_paper": 1,
+      "cover_session": "May/June",
+      "cover_year": 2025,
+      "cover_date": "May/June 2025",
+      "cover_verified": true,
+      "records": 14,
+      "classified": 8,
+      "unresolved": 6,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "7d8e5d6a168940b4330ce8cb8471240011c81984edb3b53438038e23e3c766fe"
+    },
+    {
+      "source": "0493_s25_qp_21.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/21",
+      "cover_paper": 2,
+      "cover_session": "May/June",
+      "cover_year": 2025,
+      "cover_date": "May/June 2025",
+      "cover_verified": true,
+      "records": 16,
+      "classified": 8,
+      "unresolved": 8,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "aae2c378b6f0589814f3e90a4d44f8d45baf1a78e9fa4aa6a60d62bd7f4c9171"
+    },
+    {
+      "source": "0493_s25_qp_22.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/22",
+      "cover_paper": 2,
+      "cover_session": "May/June",
+      "cover_year": 2025,
+      "cover_date": "May/June 2025",
+      "cover_verified": true,
+      "records": 16,
+      "classified": 8,
+      "unresolved": 8,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "5a9f6e5107c5a4f370ccfbe58014d35e628e3fe495e042df8ad7319e11a8ee0c"
+    },
+    {
+      "source": "0493_s26_qp_11.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/11",
+      "cover_paper": 1,
+      "cover_session": "May/June",
+      "cover_year": 2026,
+      "cover_date": "May/June 2026",
+      "cover_verified": true,
+      "records": 14,
+      "classified": 8,
+      "unresolved": 6,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "dec28b26f9ef103339963afa98f44d4fcfb8776a9ae63b21c362d6f3ee6cda09"
+    },
+    {
+      "source": "0493_s26_qp_12.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/12",
+      "cover_paper": 1,
+      "cover_session": "May/June",
+      "cover_year": 2026,
+      "cover_date": "May/June 2026",
+      "cover_verified": true,
+      "records": 14,
+      "classified": 8,
+      "unresolved": 6,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "1cd40b8466be5e646c6639ec85660c9b7afae9dff081d499c049feb4bf17ac50"
+    },
+    {
+      "source": "0493_s26_qp_21.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/21",
+      "cover_paper": 2,
+      "cover_session": "May/June",
+      "cover_year": 2026,
+      "cover_date": "May/June 2026",
+      "cover_verified": true,
+      "records": 16,
+      "classified": 8,
+      "unresolved": 8,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "611ec87a9af62e852bdb31429c34d70ae4204260129f144766305ee96969bec1"
+    },
+    {
+      "source": "0493_s26_qp_22.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/22",
+      "cover_paper": 2,
+      "cover_session": "May/June",
+      "cover_year": 2026,
+      "cover_date": "May/June 2026",
+      "cover_verified": true,
+      "records": 16,
+      "classified": 8,
+      "unresolved": 8,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "d344e28562fb3d495cd7a58a38ef144e960798369155ca951112aeedcf4729b5"
+    },
+    {
+      "source": "0493_w23_qp_11.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/11",
+      "cover_paper": 1,
+      "cover_session": "October/November",
+      "cover_year": 2023,
+      "cover_date": "October/November 2023",
+      "cover_verified": true,
+      "records": 14,
+      "classified": 14,
+      "unresolved": 0,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [],
+      "source_sha256": "6507b4e8b1d0444897a6d7b4b6d9b4d24adad1c74605637dd8d929a4a41c7c5f"
+    },
+    {
+      "source": "0493_w23_qp_12.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/12",
+      "cover_paper": 1,
+      "cover_session": "October/November",
+      "cover_year": 2023,
+      "cover_date": "October/November 2023",
+      "cover_verified": true,
+      "records": 14,
+      "classified": 14,
+      "unresolved": 0,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [],
+      "source_sha256": "d7a40764bb20d2b681524fb705c79cc9b61187b12cefc63a926fd9f87c7ccbaf"
+    },
+    {
+      "source": "0493_w23_qp_21.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/21",
+      "cover_paper": 2,
+      "cover_session": "October/November",
+      "cover_year": 2023,
+      "cover_date": "October/November 2023",
+      "cover_verified": true,
+      "records": 16,
+      "classified": 16,
+      "unresolved": 0,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [],
+      "source_sha256": "4cad51da1913e9489b19d67b24f2bb0d7c820602127991155af2b7c496a08f5a"
+    },
+    {
+      "source": "0493_w23_qp_22.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/22",
+      "cover_paper": 2,
+      "cover_session": "October/November",
+      "cover_year": 2023,
+      "cover_date": "October/November 2023",
+      "cover_verified": true,
+      "records": 16,
+      "classified": 16,
+      "unresolved": 0,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Q1 contains overlapping syllabus text; distinctive actual options reviewed."
+      ],
+      "source_sha256": "2c53523ae0798adedd1751e848744d778fc1d02fee974895f41e6b1317e5218f"
+    },
+    {
+      "source": "0493_w24_qp_11.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/11",
+      "cover_paper": 1,
+      "cover_session": "October/November",
+      "cover_year": 2024,
+      "cover_date": "October/November 2024",
+      "cover_verified": true,
+      "records": 14,
+      "classified": 8,
+      "unresolved": 6,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "59378411d008cac93b35a5900620be13d7c29ca14d4e345388249548933b872a"
+    },
+    {
+      "source": "0493_w24_qp_12.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/12",
+      "cover_paper": 1,
+      "cover_session": "October/November",
+      "cover_year": 2024,
+      "cover_date": "October/November 2024",
+      "cover_verified": true,
+      "records": 14,
+      "classified": 8,
+      "unresolved": 6,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "1fe29a0b849ed76c39ab6004adae512ec6ffad979f8e32bd7b8c1258ab75061f"
+    },
+    {
+      "source": "0493_w24_qp_21.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/21",
+      "cover_paper": 2,
+      "cover_session": "October/November",
+      "cover_year": 2024,
+      "cover_date": "October/November 2024",
+      "cover_verified": true,
+      "records": 16,
+      "classified": 8,
+      "unresolved": 8,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "d87bb80dd5dcbe7af50a7eadcbc48a5d493ce46985e27ba4771a540f81d6fd08"
+    },
+    {
+      "source": "0493_w24_qp_22.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/22",
+      "cover_paper": 2,
+      "cover_session": "October/November",
+      "cover_year": 2024,
+      "cover_date": "October/November 2024",
+      "cover_verified": true,
+      "records": 16,
+      "classified": 8,
+      "unresolved": 8,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "260a5efd43be5cbcfb00e9c0a8263fd8942b7434e1c49b6e6cfd549ce6e92ad3"
+    },
+    {
+      "source": "0493_w25_qp_11.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/11",
+      "cover_paper": 1,
+      "cover_session": "October/November",
+      "cover_year": 2025,
+      "cover_date": "October/November 2025",
+      "cover_verified": true,
+      "records": 14,
+      "classified": 8,
+      "unresolved": 6,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "8b2abfd8aabffd94ac8378909176d85b7e729e17fc8cd20d9230170a492d3369"
+    },
+    {
+      "source": "0493_w25_qp_12.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/12",
+      "cover_paper": 1,
+      "cover_session": "October/November",
+      "cover_year": 2025,
+      "cover_date": "October/November 2025",
+      "cover_verified": true,
+      "records": 14,
+      "classified": 8,
+      "unresolved": 6,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "5c63e1193e8dfd33bd0e240fdc11cd6b28cd3a41128fae429f8f8b0bdf4e963e"
+    },
+    {
+      "source": "0493_w25_qp_21.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/21",
+      "cover_paper": 2,
+      "cover_session": "October/November",
+      "cover_year": 2025,
+      "cover_date": "October/November 2025",
+      "cover_verified": true,
+      "records": 16,
+      "classified": 8,
+      "unresolved": 8,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "839edb532723efaaeb728477ccf494382597aabc7890cff730513c4261a183ca"
+    },
+    {
+      "source": "0493_w25_qp_22.txt",
+      "qualification": "Cambridge IGCSE Islamiyat 0493",
+      "cover_component": "0493/22",
+      "cover_paper": 2,
+      "cover_session": "October/November",
+      "cover_year": 2025,
+      "cover_date": "October/November 2025",
+      "cover_verified": true,
+      "records": 16,
+      "classified": 8,
+      "unresolved": 8,
+      "questions_accounted": [
+        "Q1 all offered options separately (a)/(b)",
+        "Q2(a)/(b)",
+        "Q3(a)/(b)",
+        "Q4(a)/(b)",
+        "Q5(a)/(b)"
+      ],
+      "notes": [
+        "Scrambled Q1 label/text ordering; provisional pairings are unresolved."
+      ],
+      "source_sha256": "3ccb82269095c911c578205162ae5675689f29e674360d1a0853a4f7c15bf177"
+    }
+  ],
+  "gaps": [
+    "No October/November 2026 TXT sources present in assigned directory.",
+    "Recent Q1 extractions scramble printed option labels; provisional pairings explicitly unresolved pending layout verification."
+  ],
+  "validation": {
+    "literal_evidence_checked": true,
+    "duplicate_refs": 0,
+    "all_actual_essay_parts_accounted": true,
+    "separate_labelled_Q2_subparts": "0493/11/M/J/24 Q2(a)(i)–(iii) split separately",
+    "source_format": "TXT only",
+    "literal_evidence_records": 422,
+    "unique_full_refs": 422,
+    "cover_components_preserved": true
+  }
+}

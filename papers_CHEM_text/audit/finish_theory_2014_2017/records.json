@@ -1,0 +1,4549 @@
+[
+  {
+    "stem": "0620_m15_qp_32",
+    "question": "1",
+    "cover_component": "32",
+    "topics": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "status": "classified",
+    "reason": "Period 3 properties, water treatment, basic and amphoteric oxides, and metal reactivity.",
+    "evidence": "an element that forms an amphoteric oxide",
+    "source": "papers_CHEM_text/audit/sources/0620_m15_qp_32.txt"
+  },
+  {
+    "stem": "0620_m15_qp_32",
+    "question": "2",
+    "cover_component": "32",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Isotopes and atomic/ionic particle counts.",
+    "evidence": "Define the term isotope.",
+    "source": "papers_CHEM_text/audit/sources/0620_m15_qp_32.txt"
+  },
+  {
+    "stem": "0620_m15_qp_32",
+    "question": "3",
+    "cover_component": "32",
+    "topics": [
+      2,
+      3,
+      6,
+      7,
+      10
+    ],
+    "status": "classified",
+    "reason": "Haber process rate and equilibrium, ammonia bonding, base definition and ammonium salt formation.",
+    "evidence": "Ammonia acts as a base when it reacts with sulfuric acid.",
+    "source": "papers_CHEM_text/audit/sources/0620_m15_qp_32.txt"
+  },
+  {
+    "stem": "0620_m15_qp_32",
+    "question": "4",
+    "cover_component": "32",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Empirical and molecular formula calculations, alkenes, addition polymers and isomers.",
+    "evidence": "Calculate the empirical formula of compound X.",
+    "source": "papers_CHEM_text/audit/sources/0620_m15_qp_32.txt"
+  },
+  {
+    "stem": "0620_m15_qp_32",
+    "question": "5",
+    "cover_component": "32",
+    "topics": [
+      4,
+      9
+    ],
+    "status": "classified",
+    "reason": "Aluminium electrolysis, reactivity and blast furnace iron extraction.",
+    "evidence": "Aluminium and iron are extracted from their ores by different methods.",
+    "source": "papers_CHEM_text/audit/sources/0620_m15_qp_32.txt"
+  },
+  {
+    "stem": "0620_m15_qp_32",
+    "question": "6",
+    "cover_component": "32",
+    "topics": [
+      3,
+      6,
+      7,
+      9,
+      12
+    ],
+    "status": "classified",
+    "reason": "Acid-carbonate observations, separation of copper, hydroxide precipitation, equations and oxide reduction.",
+    "evidence": "Write an equation for the decomposition of copper(II) hydroxide. Include state symbols.",
+    "source": "papers_CHEM_text/audit/sources/0620_m15_qp_32.txt"
+  },
+  {
+    "stem": "0620_m15_qp_32",
+    "question": "7",
+    "cover_component": "32",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Fermentation and ethene hydration with mole, mass and gas-volume calculations.",
+    "evidence": "Ethanol can also be manufactured from ethene.",
+    "source": "papers_CHEM_text/audit/sources/0620_m15_qp_32.txt"
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question": "1",
+    "cover_component": "42",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Atomic and ionic structure and element definition.",
+    "evidence": "Define the term element.",
+    "source": "papers_CHEM_text/audit/sources/0620_m16_qp_42.txt"
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question": "2",
+    "cover_component": "42",
+    "topics": [
+      2,
+      3,
+      7,
+      8,
+      9,
+      12
+    ],
+    "status": "classified",
+    "reason": "Group I predictions, metal properties, water reaction, indicator, formula and safety.",
+    "evidence": "Suggest one safety measure that should be used when rubidium is added to cold water.",
+    "source": "papers_CHEM_text/audit/sources/0620_m16_qp_42.txt"
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question": "3(a)",
+    "cover_component": "42",
+    "topics": [
+      2,
+      3
+    ],
+    "status": "classified",
+    "reason": "Simple molecular and giant covalent oxide structures and properties.",
+    "evidence": "carbon dioxide                     silicon(IV) oxide",
+    "source": "papers_CHEM_text/audit/sources/0620_m16_qp_42.txt"
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question": "3(b)",
+    "cover_component": "42",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Bonding, intermolecular forces and electrical conductivity.",
+    "evidence": "Name the type of bonds that exist between the atoms in silicon(IV) oxide.",
+    "source": "papers_CHEM_text/audit/sources/0620_m16_qp_42.txt"
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question": "3(c)",
+    "cover_component": "42",
+    "topics": [
+      3,
+      7
+    ],
+    "status": "classified",
+    "reason": "Equation for acidic oxide reacting with alkali.",
+    "evidence": "Suggest a chemical equation for the reaction between sodium hydroxide solution and",
+    "source": "papers_CHEM_text/audit/sources/0620_m16_qp_42.txt"
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question": "3(d)(i)",
+    "cover_component": "42",
+    "topics": [
+      10,
+      11
+    ],
+    "status": "classified",
+    "reason": "Combustion of fossil fuels remains current.",
+    "evidence": "Name the type of chemical reaction in which carbon dioxide is produced from fossil fuels.",
+    "source": "papers_CHEM_text/audit/sources/0620_m16_qp_42.txt"
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question": "3(d)(ii)",
+    "cover_component": "42",
+    "topics": [
+      10
+    ],
+    "status": "classified",
+    "reason": "Photosynthesis remains an explicit environmental chemistry objective.",
+    "evidence": "Name the chemical process in which green plants convert carbon dioxide into carbohydrates.",
+    "source": "papers_CHEM_text/audit/sources/0620_m16_qp_42.txt"
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question": "3(d)(iii)",
+    "cover_component": "42",
+    "topics": [],
+    "status": "retired",
+    "reason": "Respiration as part of the carbon cycle is absent from current objectives.",
+    "evidence": "Name the chemical process in which living things produce carbon dioxide.",
+    "source": "papers_CHEM_text/audit/sources/0620_m16_qp_42.txt"
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question": "4",
+    "cover_component": "42",
+    "topics": [
+      3,
+      6,
+      12
+    ],
+    "status": "classified",
+    "reason": "Catalysts, rates, mole and volume calculations and controlled experimental comparison.",
+    "evidence": "make sure that the catalyst is the only variable.",
+    "source": "papers_CHEM_text/audit/sources/0620_m16_qp_42.txt"
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question": "5",
+    "cover_component": "42",
+    "topics": [
+      2,
+      3,
+      6,
+      7,
+      10
+    ],
+    "status": "classified",
+    "reason": "Haber process, covalent bonding, proton-accepting bases and nitrogen oxide pollution.",
+    "evidence": "Explain how oxides of nitrogen, such as nitrogen dioxide, are formed in car engines.",
+    "source": "papers_CHEM_text/audit/sources/0620_m16_qp_42.txt"
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question": "6(a)",
+    "cover_component": "42",
+    "topics": [
+      3
+    ],
+    "status": "classified",
+    "reason": "Deduction of ion formula from electrical neutrality.",
+    "evidence": "Deduce the formula of the negative ion.",
+    "source": "papers_CHEM_text/audit/sources/0620_m16_qp_42.txt"
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question": "6(b)",
+    "cover_component": "42",
+    "topics": [
+      2,
+      9,
+      12
+    ],
+    "status": "classified",
+    "reason": "Distinguishing ionic and metallic substances through their properties.",
+    "evidence": "Suggest how the student could distinguish between the two substances.",
+    "source": "papers_CHEM_text/audit/sources/0620_m16_qp_42.txt"
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question": "6(c)(i)",
+    "cover_component": "42",
+    "topics": [
+      3
+    ],
+    "status": "classified",
+    "reason": "Constructing an equation from supplied reactants and products is current.",
+    "evidence": "Construct a chemical equation for the reaction between iron pyrite and oxygen.",
+    "source": "papers_CHEM_text/audit/sources/0620_m16_qp_42.txt"
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question": "6(c)(ii)",
+    "cover_component": "42",
+    "topics": [],
+    "status": "retired",
+    "reason": "Standalone uses of sulfur dioxide were removed; no Contact-process demand is specified.",
+    "evidence": "Give one use of sulfur dioxide.",
+    "source": "papers_CHEM_text/audit/sources/0620_m16_qp_42.txt"
+  },
+  {
+    "stem": "0620_m16_qp_42",
+    "question": "7",
+    "cover_component": "42",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Hydrocarbon general formulae, empirical formula, esters and polyester monomers.",
+    "evidence": "Name the ester produced from the reaction of propanoic acid and methanol.",
+    "source": "papers_CHEM_text/audit/sources/0620_m16_qp_42.txt"
+  },
+  {
+    "stem": "0620_m17_qp_42",
+    "question": "1",
+    "cover_component": "42",
+    "topics": [
+      2,
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Organic structures, empirical formula and petroleum fractionation.",
+    "evidence": "Which compound is butane?",
+    "source": "papers_CHEM_text/audit/sources/0620_m17_qp_42.txt"
+  },
+  {
+    "stem": "0620_m17_qp_42",
+    "question": "2",
+    "cover_component": "42",
+    "topics": [
+      1,
+      3,
+      6,
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Precipitation, ionic equations, ammonium test, diffusion and thermal decomposition.",
+    "evidence": "Silver dichromate, Ag2Cr2O7, is a red insoluble salt.",
+    "source": "papers_CHEM_text/audit/sources/0620_m17_qp_42.txt"
+  },
+  {
+    "stem": "0620_m17_qp_42",
+    "question": "3",
+    "cover_component": "42",
+    "topics": [
+      2,
+      6
+    ],
+    "status": "classified",
+    "reason": "Equilibrium and rate effects, covalent bonding and intermolecular forces.",
+    "evidence": "The reaction can reach equilibrium.",
+    "source": "papers_CHEM_text/audit/sources/0620_m17_qp_42.txt"
+  },
+  {
+    "stem": "0620_m17_qp_42",
+    "question": "4",
+    "cover_component": "42",
+    "topics": [
+      4,
+      6
+    ],
+    "status": "classified",
+    "reason": "Charge movement, electrode half-equations, oxidation and copper electrode mass changes.",
+    "evidence": "Copper(II) sulfate solution was electrolysed using the apparatus shown.",
+    "source": "papers_CHEM_text/audit/sources/0620_m17_qp_42.txt"
+  },
+  {
+    "stem": "0620_m17_qp_42",
+    "question": "5(a)",
+    "cover_component": "42",
+    "topics": [
+      9
+    ],
+    "status": "classified",
+    "reason": "Carbon monoxide formation in iron extraction.",
+    "evidence": "How is this carbon dioxide converted into carbon monoxide in the blast furnace?",
+    "source": "papers_CHEM_text/audit/sources/0620_m17_qp_42.txt"
+  },
+  {
+    "stem": "0620_m17_qp_42",
+    "question": "5(b)",
+    "cover_component": "42",
+    "topics": [
+      7,
+      9
+    ],
+    "status": "classified",
+    "reason": "Slag formation and neutralisation.",
+    "evidence": "Calcium oxide removes silicon(IV) oxide impurities from the iron in a neutralisation reaction.",
+    "source": "papers_CHEM_text/audit/sources/0620_m17_qp_42.txt"
+  },
+  {
+    "stem": "0620_m17_qp_42",
+    "question": "5(c)(i)",
+    "cover_component": "42",
+    "topics": [
+      9
+    ],
+    "status": "classified",
+    "reason": "Effect of carbon impurity on iron properties.",
+    "evidence": "Why must the high levels of carbon be lowered before the iron becomes a useful material?",
+    "source": "papers_CHEM_text/audit/sources/0620_m17_qp_42.txt"
+  },
+  {
+    "stem": "0620_m17_qp_42",
+    "question": "5(d)(ii)",
+    "cover_component": "42",
+    "topics": [
+      3
+    ],
+    "status": "classified",
+    "reason": "Equation construction from supplied zinc roasting products remains current.",
+    "evidence": "Write a chemical equation for the reaction that takes place when zinc sulfide is roasted in",
+    "source": "papers_CHEM_text/audit/sources/0620_m17_qp_42.txt"
+  },
+  {
+    "stem": "0620_m17_qp_42",
+    "question": "5(d)(iii)",
+    "cover_component": "42",
+    "topics": [
+      10
+    ],
+    "status": "classified",
+    "reason": "Environmental effect of sulfur dioxide remains current.",
+    "evidence": "Suggest why the sulfur dioxide should not be released into the atmosphere.",
+    "source": "papers_CHEM_text/audit/sources/0620_m17_qp_42.txt"
+  },
+  {
+    "stem": "0620_m17_qp_42",
+    "question": "5(d)(iv)",
+    "cover_component": "42",
+    "topics": [
+      1,
+      12
+    ],
+    "status": "classified",
+    "reason": "Interpreting supplied boiling-point data to explain physical separation remains current.",
+    "evidence": "Use the data in the table to explain why the zinc obtained does not contain high levels of",
+    "source": "papers_CHEM_text/audit/sources/0620_m17_qp_42.txt"
+  },
+  {
+    "stem": "0620_m17_qp_42",
+    "question": "6",
+    "cover_component": "42",
+    "topics": [
+      3
+    ],
+    "status": "classified",
+    "reason": "Moles, gas volumes, reacting masses and titration concentrations.",
+    "evidence": "Barium carbonate decomposes when heated.",
+    "source": "papers_CHEM_text/audit/sources/0620_m17_qp_42.txt"
+  },
+  {
+    "stem": "0620_m17_qp_42",
+    "question": "7",
+    "cover_component": "42",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Addition and condensation polymers, monomers, bromine test and empirical formula.",
+    "evidence": "What type of condensation polymer is this?",
+    "source": "papers_CHEM_text/audit/sources/0620_m17_qp_42.txt"
+  },
+  {
+    "stem": "0620_m17_qp_42",
+    "question": "5(c)(ii)",
+    "cover_component": "42",
+    "topics": [],
+    "status": "retired",
+    "reason": "Steelmaking by removal of carbon from iron is outside current extraction objectives.",
+    "evidence": "How is the carbon removed from the iron?",
+    "source": "papers_CHEM_text/audit/sources/0620_m17_qp_42.txt"
+  },
+  {
+    "stem": "0620_m17_qp_42",
+    "question": "5(d)(i)",
+    "cover_component": "42",
+    "topics": [],
+    "status": "retired",
+    "reason": "Recall of zinc ore name belongs to removed zinc extraction.",
+    "evidence": "Give the name of the ore of zinc that contains zinc sulfide.",
+    "source": "papers_CHEM_text/audit/sources/0620_m17_qp_42.txt"
+  },
+  {
+    "stem": "0620_s14_qp_31",
+    "question": "1",
+    "cover_component": "31",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Atoms, ions and isotopes from particle counts.",
+    "evidence": "Which particles are atoms? Explain your choice.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_31.txt"
+  },
+  {
+    "stem": "0620_s14_qp_31",
+    "question": "2(a)(i)",
+    "cover_component": "31",
+    "topics": [
+      10
+    ],
+    "status": "classified",
+    "reason": "Domestic water treatment.",
+    "evidence": "Rain water is collected in reservoirs. How is it treated before entering the water supply?",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_31.txt"
+  },
+  {
+    "stem": "0620_s14_qp_31",
+    "question": "2(a)(ii)",
+    "cover_component": "31",
+    "topics": [],
+    "status": "retired",
+    "reason": "Recall of industrial water uses is absent from current water objectives.",
+    "evidence": "State two industrial uses of water.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_31.txt"
+  },
+  {
+    "stem": "0620_s14_qp_31",
+    "question": "2(a)(iii)",
+    "cover_component": "31",
+    "topics": [],
+    "status": "retired",
+    "reason": "Recall of domestic water uses is absent from current water objectives.",
+    "evidence": "State two uses of water in the home.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_31.txt"
+  },
+  {
+    "stem": "0620_s14_qp_31",
+    "question": "2(b)",
+    "cover_component": "31",
+    "topics": [
+      12
+    ],
+    "status": "classified",
+    "reason": "Distillation separation principle.",
+    "evidence": "distillation separates the water from sea-water.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_31.txt"
+  },
+  {
+    "stem": "0620_s14_qp_31",
+    "question": "3",
+    "cover_component": "31",
+    "topics": [
+      1,
+      3,
+      10,
+      11,
+      12
+    ],
+    "status": "classified",
+    "reason": "Diffusion, temperature, methane combustion and gas separation.",
+    "evidence": "What is meant by the term diffusion?",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_31.txt"
+  },
+  {
+    "stem": "0620_s14_qp_31",
+    "question": "4",
+    "cover_component": "31",
+    "topics": [
+      2,
+      3,
+      7,
+      8
+    ],
+    "status": "classified",
+    "reason": "Group number, electron configurations, valency, oxide character and chloride bonding.",
+    "evidence": "Across a period, the elements change from metallic to non-metallic.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_31.txt"
+  },
+  {
+    "stem": "0620_s14_qp_31",
+    "question": "5(a)",
+    "cover_component": "31",
+    "topics": [],
+    "status": "retired",
+    "reason": "Zinc extraction was removed.",
+    "evidence": "Describe the extraction of zinc from its ore, zinc blende.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_31.txt"
+  },
+  {
+    "stem": "0620_s14_qp_31",
+    "question": "5(b)",
+    "cover_component": "31",
+    "topics": [
+      9
+    ],
+    "status": "classified",
+    "reason": "Zinc applications in brass and galvanising remain current.",
+    "evidence": "State two major uses of zinc.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_31.txt"
+  },
+  {
+    "stem": "0620_s14_qp_31",
+    "question": "6",
+    "cover_component": "31",
+    "topics": [
+      3,
+      6,
+      12
+    ],
+    "status": "classified",
+    "reason": "Rate graphs, catalyst particle size and recovery and concentration calculation.",
+    "evidence": "Describe how you could show that the catalyst, manganese(IV) oxide, was not used up in the",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_31.txt"
+  },
+  {
+    "stem": "0620_s14_qp_31",
+    "question": "7(a)",
+    "cover_component": "31",
+    "topics": [
+      6,
+      9
+    ],
+    "status": "classified",
+    "reason": "Displacement, reactivity and redox equations.",
+    "evidence": "Displacement reactions are redox reactions.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_31.txt"
+  },
+  {
+    "stem": "0620_s14_qp_31",
+    "question": "7(b)",
+    "cover_component": "31",
+    "topics": [],
+    "status": "retired",
+    "reason": "Simple cell polarity, electron flow and voltage are removed electrical energy production content.",
+    "evidence": "Another way of determining the order of reactivity of metals is by measuring the voltage and",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_31.txt"
+  },
+  {
+    "stem": "0620_s14_qp_31",
+    "question": "8",
+    "cover_component": "31",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Addition/condensation polymers, nylon and protein linkage, disposal and material properties.",
+    "evidence": "Explain the difference between addition polymerisation and condensation polymerisation.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_31.txt"
+  },
+  {
+    "stem": "0620_s14_qp_32",
+    "question": "1",
+    "cover_component": "32",
+    "topics": [
+      2,
+      3,
+      6,
+      8,
+      9
+    ],
+    "status": "classified",
+    "reason": "Electron configurations, periodic properties, formula, oxidation state and structure.",
+    "evidence": "These two elements are in the same group.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_32.txt"
+  },
+  {
+    "stem": "0620_s14_qp_32",
+    "question": "2",
+    "cover_component": "32",
+    "topics": [
+      5,
+      10,
+      11
+    ],
+    "status": "classified",
+    "reason": "Fossil and renewable fuels, combustion products and environmental disadvantages.",
+    "evidence": "What are the two main disadvantages in the widespread use of fossil fuels?",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_32.txt"
+  },
+  {
+    "stem": "0620_s14_qp_32",
+    "question": "3(a)",
+    "cover_component": "32",
+    "topics": [
+      6,
+      10
+    ],
+    "status": "classified",
+    "reason": "Haber conditions and fertiliser nutrients.",
+    "evidence": "Name the other two elements essential for plant growth commonly found in fertilisers.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_32.txt"
+  },
+  {
+    "stem": "0620_s14_qp_32",
+    "question": "3(b)(i)",
+    "cover_component": "32",
+    "topics": [
+      10
+    ],
+    "status": "classified",
+    "reason": "Acid rain formation remains current.",
+    "evidence": "One cause of acidity in soil is acid rain. Explain how acid rain is formed.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_32.txt"
+  },
+  {
+    "stem": "0620_s14_qp_32",
+    "question": "3(b)(ii)",
+    "cover_component": "32",
+    "topics": [],
+    "status": "retired",
+    "reason": "Treatment of acidic soils was removed.",
+    "evidence": "Name two bases which are used to increase the pH of acidic soils.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_32.txt"
+  },
+  {
+    "stem": "0620_s14_qp_32",
+    "question": "4",
+    "cover_component": "32",
+    "topics": [
+      3,
+      6,
+      7,
+      11
+    ],
+    "status": "classified",
+    "reason": "Carboxylic acid homologues, alcohol oxidation, acid equations, acid strength and collision theory.",
+    "evidence": "State three other characteristics of a homologous series.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_32.txt"
+  },
+  {
+    "stem": "0620_s14_qp_32",
+    "question": "5",
+    "cover_component": "32",
+    "topics": [
+      2,
+      4,
+      6,
+      11
+    ],
+    "status": "classified",
+    "reason": "Incomplete combustion, equilibrium, brine electrolysis and covalent electron diagram.",
+    "evidence": "Chlorine is made by the electrolysis of concentrated aqueous sodium chloride.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_32.txt"
+  },
+  {
+    "stem": "0620_s14_qp_32",
+    "question": "6",
+    "cover_component": "32",
+    "topics": [
+      2,
+      7,
+      8
+    ],
+    "status": "classified",
+    "reason": "Transition metal properties, ionic bonding and amphoteric oxide testing.",
+    "evidence": "Scandium oxide is insoluble in water. Describe how you could show that it is an amphoteric",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_32.txt"
+  },
+  {
+    "stem": "0620_s14_qp_32",
+    "question": "7",
+    "cover_component": "32",
+    "topics": [
+      3,
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Titration salt preparation, crystallisation, percentage yield and water of crystallisation.",
+    "evidence": "The soluble salt hydrated lithium sulfate is made by titration from the soluble base lithium hydroxide.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_32.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "1(a)",
+    "cover_component": "33",
+    "topics": [],
+    "status": "retired",
+    "reason": "Respiration as carbon-cycle recall is removed.",
+    "evidence": "It is a product of respiration.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "1(b)",
+    "cover_component": "33",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Alkene polymerisation.",
+    "evidence": "It polymerises to form a poly(alkene).",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "1(c)",
+    "cover_component": "33",
+    "topics": [
+      8
+    ],
+    "status": "classified",
+    "reason": "Noble gas identification.",
+    "evidence": "It is a noble gas.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "1(d)",
+    "cover_component": "33",
+    "topics": [
+      10
+    ],
+    "status": "classified",
+    "reason": "Air composition.",
+    "evidence": "It is the main component of air.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "1(e)",
+    "cover_component": "33",
+    "topics": [
+      8
+    ],
+    "status": "classified",
+    "reason": "Halogen reactivity.",
+    "evidence": "It is a very reactive non-metal.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "1(f)",
+    "cover_component": "33",
+    "topics": [],
+    "status": "retired",
+    "reason": "Sulfur dioxide food preservation use is removed.",
+    "evidence": "It is used to kill micro-organisms in fruit juice.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "1(g)",
+    "cover_component": "33",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Hydrogen combustion product.",
+    "evidence": "It burns to form water as the only product.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "2",
+    "cover_component": "33",
+    "topics": [
+      1,
+      6
+    ],
+    "status": "classified",
+    "reason": "Temperature and reaction rate and particle descriptions of liquid/gas properties.",
+    "evidence": "Explain each of the following in terms of the kinetic particle theory.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "3(a)",
+    "cover_component": "33",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Enzyme catalysts and temperature effects on reaction rates.",
+    "evidence": "What is the name of these biological catalysts?",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "3(b)",
+    "cover_component": "33",
+    "topics": [],
+    "status": "retired",
+    "reason": "Carbohydrate polymer formation is removed.",
+    "evidence": "Freshly picked pea seeds contain a sugar. The sugar can form a polymer.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "3(c)",
+    "cover_component": "33",
+    "topics": [
+      10
+    ],
+    "status": "classified",
+    "reason": "Photosynthesis remains current.",
+    "evidence": "Describe how the pea plant makes a sugar such as glucose.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "4(a)(i)",
+    "cover_component": "33",
+    "topics": [
+      9,
+      12
+    ],
+    "status": "classified",
+    "reason": "Calcium carbonate decomposition and physical separation of oxygen from air remain current.",
+    "evidence": "State how these chemicals are manufactured.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "4(a)(ii)",
+    "cover_component": "33",
+    "topics": [],
+    "status": "retired",
+    "reason": "Steelmaking impurity removal is outside current extraction objectives.",
+    "evidence": "Describe how these two chemicals remove the four impurities.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "4(b)",
+    "cover_component": "33",
+    "topics": [
+      2,
+      9
+    ],
+    "status": "classified",
+    "reason": "Metallic structure, malleability and alloy hardness.",
+    "evidence": "Explain why pure iron is malleable.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "5",
+    "cover_component": "33",
+    "topics": [
+      5,
+      6,
+      12
+    ],
+    "status": "classified",
+    "reason": "Haber equilibrium and rates, ammonia separation and bond-energy calculation.",
+    "evidence": "Determine if the above reaction is exothermic or endothermic using the following bond energies",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "6",
+    "cover_component": "33",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Hydrocarbon terminology, stoichiometry, combustion, cracking and monosubstitution isomers.",
+    "evidence": "The alkanes are a family of saturated hydrocarbons.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s14_qp_33",
+    "question": "7",
+    "cover_component": "33",
+    "topics": [
+      3,
+      4,
+      9
+    ],
+    "status": "classified",
+    "reason": "Aluminium extraction, corrosion-resistant use and supplied anodising equations.",
+    "evidence": "Aluminium is obtained from purified alumina, Al 2O3, by electrolysis.",
+    "source": "papers_CHEM_text/audit/sources/0620_s14_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_31",
+    "question": "1",
+    "cover_component": "31",
+    "topics": [
+      2,
+      10,
+      11
+    ],
+    "status": "classified",
+    "reason": "Fossil fuels, element conservation, acid rain and renewable fuel carbon emissions.",
+    "evidence": "Name two other fossil fuels.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_31.txt"
+  },
+  {
+    "stem": "0620_s15_qp_31",
+    "question": "2(a)",
+    "cover_component": "31",
+    "topics": [],
+    "status": "retired",
+    "reason": "Steelmaking impurity removal is outside current objectives.",
+    "evidence": "Explain how the addition of oxygen and calcium oxide removes these impurities.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_31.txt"
+  },
+  {
+    "stem": "0620_s15_qp_31",
+    "question": "2(b)",
+    "cover_component": "31",
+    "topics": [
+      2,
+      9
+    ],
+    "status": "classified",
+    "reason": "Steel properties and uses, metallic malleability and alloy hardness.",
+    "evidence": "Explain why metals are malleable.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_31.txt"
+  },
+  {
+    "stem": "0620_s15_qp_31",
+    "question": "3",
+    "cover_component": "31",
+    "topics": [
+      3,
+      6,
+      7,
+      9
+    ],
+    "status": "classified",
+    "reason": "Redox, displacement, catalytic rate graphs, acid strength and reacting mass.",
+    "evidence": "The reactions between metals and acids are redox reactions.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_31.txt"
+  },
+  {
+    "stem": "0620_s15_qp_31",
+    "question": "4(a)",
+    "cover_component": "31",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Homologous series, naming and molecular formula.",
+    "evidence": "Give three characteristics which all members of a homologous series share.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_31.txt"
+  },
+  {
+    "stem": "0620_s15_qp_31",
+    "question": "4(b)",
+    "cover_component": "31",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Structural isomer definition applied to given alcohols.",
+    "evidence": "Explain why the following two alcohols are isomers.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_31.txt"
+  },
+  {
+    "stem": "0620_s15_qp_31",
+    "question": "4(c)(i)",
+    "cover_component": "31",
+    "topics": [],
+    "status": "retired",
+    "reason": "Alcohol dehydration is outside the current alcohol reaction objectives.",
+    "evidence": "water is lost.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_31.txt"
+  },
+  {
+    "stem": "0620_s15_qp_31",
+    "question": "4(c)(ii)",
+    "cover_component": "31",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Ester naming.",
+    "evidence": "Suggest the name of the ester formed from butanol and ethanoic acid.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_31.txt"
+  },
+  {
+    "stem": "0620_s15_qp_31",
+    "question": "4(c)(iii)",
+    "cover_component": "31",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Alcohol oxidation applied to supplied butan-1-ol.",
+    "evidence": "Butan-1-ol is oxidised by acidified potassium manganate(VII).",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_31.txt"
+  },
+  {
+    "stem": "0620_s15_qp_31",
+    "question": "5",
+    "cover_component": "31",
+    "topics": [
+      3,
+      6,
+      8
+    ],
+    "status": "classified",
+    "reason": "Halogen displacement, empirical formula and equilibrium changes.",
+    "evidence": "The reactivity of the halogens decreases down the group.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_31.txt"
+  },
+  {
+    "stem": "0620_s15_qp_31",
+    "question": "6",
+    "cover_component": "31",
+    "topics": [
+      1,
+      3,
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Proton-transfer bases, fair comparison, salt equations and relative diffusion.",
+    "evidence": "Acid-base reactions are examples of proton transfer.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_31.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "1",
+    "cover_component": "32",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Atomic and ionic particle counts.",
+    "evidence": "Complete the following table which gives the number of protons, electrons and neutrons in each",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "2",
+    "cover_component": "32",
+    "topics": [
+      1,
+      2,
+      9
+    ],
+    "status": "classified",
+    "reason": "Identify structure and state from melting point and conductivity.",
+    "evidence": "This substance has a giant covalent structure.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "3",
+    "cover_component": "32",
+    "topics": [
+      2,
+      3,
+      6
+    ],
+    "status": "classified",
+    "reason": "Ionic bonding, lattice, charges and reducing agent.",
+    "evidence": "Calcium reacts with nitrogen to form the ionic compound calcium nitride, Ca3N2.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "4",
+    "cover_component": "32",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Haber catalyst, equilibrium and economic compromise.",
+    "evidence": "State two changes to the reaction conditions which would increase the percentage of",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "5",
+    "cover_component": "32",
+    "topics": [
+      3,
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Salt preparation by excess solid, titration and precipitation with equations.",
+    "evidence": "Three common methods of preparing salts are shown below.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "6(a)",
+    "cover_component": "32",
+    "topics": [
+      7,
+      10
+    ],
+    "status": "classified",
+    "reason": "Fertilisers, Haber ammonia and salt solubility.",
+    "evidence": "Suggest why potassium nitrate is a better fertiliser than the sodium salt.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "6(b)(i)",
+    "cover_component": "32",
+    "topics": [
+      3
+    ],
+    "status": "classified",
+    "reason": "Equation deduction from supplied decomposition product.",
+    "evidence": "Write the equation for decomposition of sodium nitrate.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "6(b)(ii)",
+    "cover_component": "32",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Colour change of manganate(VII) with reducing agent.",
+    "evidence": "Sodium nitrite is a reducing agent.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "6(b)(iii)",
+    "cover_component": "32",
+    "topics": [],
+    "status": "retired",
+    "reason": "Nitrate thermal stability trend is absent from current objectives.",
+    "evidence": "What is the relationship between the extent of decomposition and the reactivity of the",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "6(c)",
+    "cover_component": "32",
+    "topics": [
+      3,
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Observations from supplied decomposition equation, mole definition and hydrate calculation.",
+    "evidence": "What is meant by 1 mole of a substance?",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "7(a)(i)",
+    "cover_component": "32",
+    "topics": [],
+    "status": "retired",
+    "reason": "Respiration definition is removed carbon-cycle material.",
+    "evidence": "What is meant by the term respiration?",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "7(a)(ii)",
+    "cover_component": "32",
+    "topics": [],
+    "status": "retired",
+    "reason": "Aerobic respiration products are outside current objectives.",
+    "evidence": "Name the products formed from respiration in the presence of oxygen.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "7(a)(iii)",
+    "cover_component": "32",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Enzymes as biological catalysts.",
+    "evidence": "What are enzymes?",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "7(a)(iv)",
+    "cover_component": "32",
+    "topics": [
+      6,
+      12
+    ],
+    "status": "classified",
+    "reason": "Rate measurement method.",
+    "evidence": "Suggest a method of measuring the rate of this reaction.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "7(b)(i)",
+    "cover_component": "32",
+    "topics": [
+      6,
+      11
+    ],
+    "status": "classified",
+    "reason": "Rate increase during exothermic fermentation.",
+    "evidence": "Why did the reaction rate increase?",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "7(b)(ii)",
+    "cover_component": "32",
+    "topics": [],
+    "status": "retired",
+    "reason": "Yeast population growth causing turbidity is outside current chemistry objectives.",
+    "evidence": "Suggest an explanation for the increase in cloudiness of the solution.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "7(b)(iii)",
+    "cover_component": "32",
+    "topics": [
+      6,
+      11
+    ],
+    "status": "classified",
+    "reason": "Limits of ethanol fermentation and enzyme activity.",
+    "evidence": "Give two reasons why the fermentation stopped.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "7(c)",
+    "cover_component": "32",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Ethanol solvent and fuel uses.",
+    "evidence": "Give two other uses of ethanol.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_32",
+    "question": "7(d)",
+    "cover_component": "32",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Cracking and alkene hydration with equations.",
+    "evidence": "Describe the manufacture of ethanol from hexane, C6H14.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_32.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "1",
+    "cover_component": "33",
+    "topics": [
+      2,
+      3,
+      8
+    ],
+    "status": "classified",
+    "reason": "Periodic predictions of formulae and ions; carbon dioxide covalent bonding.",
+    "evidence": "Predict the formula of each of the following compounds.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "2(a)",
+    "cover_component": "33",
+    "topics": [
+      7
+    ],
+    "status": "classified",
+    "reason": "Neutral oxide behaviour.",
+    "evidence": "This oxide does not react with acid or alkali.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "2(b)",
+    "cover_component": "33",
+    "topics": [
+      7
+    ],
+    "status": "classified",
+    "reason": "Basic oxide forming alkali.",
+    "evidence": "This oxide reacts with water to give a strong alkali solution.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "2(c)",
+    "cover_component": "33",
+    "topics": [],
+    "status": "retired",
+    "reason": "Sulfur dioxide bleaching use was removed.",
+    "evidence": "This oxide is used as a bleach.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "2(d)",
+    "cover_component": "33",
+    "topics": [
+      7
+    ],
+    "status": "classified",
+    "reason": "Amphoteric oxide identification.",
+    "evidence": "This oxide is amphoteric.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "2(e)",
+    "cover_component": "33",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Giant covalent oxide.",
+    "evidence": "This oxide has a giant covalent structure.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "2(f)",
+    "cover_component": "33",
+    "topics": [
+      7
+    ],
+    "status": "classified",
+    "reason": "Acidic oxide behaviour.",
+    "evidence": "This oxide is soluble in water and it is acidic.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "3(a)",
+    "cover_component": "33",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Open-system equilibrium reasoning.",
+    "evidence": "Suggest why the conversion to calcium oxide is complete.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "3(b)",
+    "cover_component": "33",
+    "topics": [
+      3,
+      7
+    ],
+    "status": "classified",
+    "reason": "Equation for basic oxide hydration.",
+    "evidence": "Calcium hydroxide, slaked lime, is made from calcium oxide.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "3(c)",
+    "cover_component": "33",
+    "topics": [
+      3
+    ],
+    "status": "classified",
+    "reason": "Reacting mass calculation.",
+    "evidence": "Calculate the maximum mass of calcium oxide which could be made from 12.5 tonnes of",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "3(d)(i)",
+    "cover_component": "33",
+    "topics": [],
+    "status": "retired",
+    "reason": "Comparison of soil acidity treatments was removed.",
+    "evidence": "Most crops thrive in soils whose pH is close to 7.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "3(d)(ii)",
+    "cover_component": "33",
+    "topics": [
+      7,
+      10
+    ],
+    "status": "classified",
+    "reason": "Flue-gas desulfurisation remains current.",
+    "evidence": "Explain the chemistry of desulfurisation of flue gases.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "3(d)(iii)",
+    "cover_component": "33",
+    "topics": [
+      9
+    ],
+    "status": "classified",
+    "reason": "Limestone use in blast furnace remains current.",
+    "evidence": "Give one other use of calcium carbonate.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "4",
+    "cover_component": "33",
+    "topics": [
+      7,
+      10,
+      11,
+      12
+    ],
+    "status": "classified",
+    "reason": "Fossil fuels, acid rain, nitrate testing and acidity comparison.",
+    "evidence": "Describe a test for nitrate ions.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "5",
+    "cover_component": "33",
+    "topics": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "status": "classified",
+    "reason": "Decomposition equations, oxide reduction, percentage composition and impurity evaluation.",
+    "evidence": "Copper oxide can be reduced to copper by heating in hydrogen.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "6(a)",
+    "cover_component": "33",
+    "topics": [
+      4,
+      5,
+      9
+    ],
+    "status": "classified",
+    "reason": "Aluminium electrolysis equations and energy transfer.",
+    "evidence": "Write an ionic equation for the reaction at the negative electrode.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "6(b)",
+    "cover_component": "33",
+    "topics": [],
+    "status": "retired",
+    "reason": "Simple cell energy production and electrode changes were removed.",
+    "evidence": "The cell shown below can be used to determine the order of reactivity of metals.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "6(c)",
+    "cover_component": "33",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Propane combustion equation.",
+    "evidence": "Give an equation for the complete combustion of propane.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "6(d)",
+    "cover_component": "33",
+    "topics": [
+      5,
+      10
+    ],
+    "status": "classified",
+    "reason": "Photosynthesis energy source and equation remain current.",
+    "evidence": "Photosynthesis is an unusual endothermic reaction.",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s15_qp_33",
+    "question": "7",
+    "cover_component": "33",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Alkanes/alkenes, bromine testing and addition/condensation polymers.",
+    "evidence": "Alkenes polymerise to form poly(alkenes).",
+    "source": "papers_CHEM_text/audit/sources/0620_s15_qp_33.txt"
+  },
+  {
+    "stem": "0620_s16_qp_41",
+    "question": "1",
+    "cover_component": "41",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Subatomic particles, isotopes and ionic symbols.",
+    "evidence": "Protons, neutrons and electrons are subatomic particles.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_41.txt"
+  },
+  {
+    "stem": "0620_s16_qp_41",
+    "question": "2",
+    "cover_component": "41",
+    "topics": [
+      2,
+      3,
+      5,
+      7,
+      8,
+      10
+    ],
+    "status": "classified",
+    "reason": "Moles, bases, amphoterism, bonding, bond energies, water tests and noble gases.",
+    "evidence": "Aluminium oxide is amphoteric. It is insoluble in water.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_41.txt"
+  },
+  {
+    "stem": "0620_s16_qp_41",
+    "question": "3",
+    "cover_component": "41",
+    "topics": [
+      6,
+      12
+    ],
+    "status": "classified",
+    "reason": "Rate experiment design and collision theory.",
+    "evidence": "Use collision theory to explain why the rate of reaction would increase.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_41.txt"
+  },
+  {
+    "stem": "0620_s16_qp_41",
+    "question": "4",
+    "cover_component": "41",
+    "topics": [
+      4,
+      6,
+      8
+    ],
+    "status": "classified",
+    "reason": "Electroplating, reduction, electrolyte concentration and transition metals.",
+    "evidence": "Electroplating steel objects with silver involves a three-step process.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_41.txt"
+  },
+  {
+    "stem": "0620_s16_qp_41",
+    "question": "5(a)",
+    "cover_component": "41",
+    "topics": [],
+    "status": "retired",
+    "reason": "Sources of elemental sulfur were removed.",
+    "evidence": "Name a source of sulfur.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_41.txt"
+  },
+  {
+    "stem": "0620_s16_qp_41",
+    "question": "5(b)",
+    "cover_component": "41",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Contact process sulfur dioxide oxidation conditions and equation.",
+    "evidence": "rate and yield is not required.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_41.txt"
+  },
+  {
+    "stem": "0620_s16_qp_41",
+    "question": "5(c)",
+    "cover_component": "41",
+    "topics": [
+      3
+    ],
+    "status": "classified",
+    "reason": "Completing equation from supplied reactants and oleum product.",
+    "evidence": "Step 3 involves adding sulfur trioxide to concentrated sulfuric acid to form oleum.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_41.txt"
+  },
+  {
+    "stem": "0620_s16_qp_41",
+    "question": "5(d)",
+    "cover_component": "41",
+    "topics": [
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Acid-carbonate products and observations.",
+    "evidence": "Dilute sulfuric acid is a typical acid.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_41.txt"
+  },
+  {
+    "stem": "0620_s16_qp_41",
+    "question": "5(e)",
+    "cover_component": "41",
+    "topics": [],
+    "status": "retired",
+    "reason": "Concentrated sulfuric acid dehydration of carbohydrate is outside current objectives.",
+    "evidence": "When concentrated sulfuric acid is added to glucose, C6H12O6, steam is given off and a black",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_41.txt"
+  },
+  {
+    "stem": "0620_s16_qp_41",
+    "question": "6",
+    "cover_component": "41",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Petroleum separation/cracking, polymers, alkene hydration and esters.",
+    "evidence": "Petroleum is a source of many important chemicals.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_41.txt"
+  },
+  {
+    "stem": "0620_s16_qp_42",
+    "question": "1",
+    "cover_component": "42",
+    "topics": [
+      2,
+      3,
+      8,
+      10
+    ],
+    "status": "classified",
+    "reason": "Periodic properties, bonding, formulae, photosynthesis and air composition.",
+    "evidence": "an element that makes up approximately 78% by volume of the air",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_42.txt"
+  },
+  {
+    "stem": "0620_s16_qp_42",
+    "question": "2",
+    "cover_component": "42",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Atomic/nucleon numbers and particle counts.",
+    "evidence": "Define the term atomic number.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_42.txt"
+  },
+  {
+    "stem": "0620_s16_qp_42",
+    "question": "3",
+    "cover_component": "42",
+    "topics": [
+      2,
+      3,
+      7,
+      9
+    ],
+    "status": "classified",
+    "reason": "Metallic bonding, formulae, amphoteric oxide equations and alloys.",
+    "evidence": "Gallium(III) oxide, Ga2O3, is amphoteric.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_42.txt"
+  },
+  {
+    "stem": "0620_s16_qp_42",
+    "question": "4",
+    "cover_component": "42",
+    "topics": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      12
+    ],
+    "status": "classified",
+    "reason": "Reforming equilibrium, catalysis, brine electrolysis, chlorine test and product uses.",
+    "evidence": "Define the term electrolysis.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_42.txt"
+  },
+  {
+    "stem": "0620_s16_qp_42",
+    "question": "5",
+    "cover_component": "42",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Combustion gas ratios, cracking, unsaturation and polymer formula/mass.",
+    "evidence": "Name the type of polymerisation that occurs.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_42.txt"
+  },
+  {
+    "stem": "0620_s16_qp_42",
+    "question": "6(a)(i)",
+    "cover_component": "42",
+    "topics": [],
+    "status": "retired",
+    "reason": "Recall of zinc sulfide roasting is removed zinc extraction.",
+    "evidence": "Describe how zinc oxide is made from zinc sulfide.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_42.txt"
+  },
+  {
+    "stem": "0620_s16_qp_42",
+    "question": "6(a)(ii)",
+    "cover_component": "42",
+    "topics": [],
+    "status": "retired",
+    "reason": "Equation depends on recalling the removed zinc roasting process.",
+    "evidence": "Write a chemical equation for the reaction in (a)(i).",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_42.txt"
+  },
+  {
+    "stem": "0620_s16_qp_42",
+    "question": "6(b)(i)",
+    "cover_component": "42",
+    "topics": [],
+    "status": "retired",
+    "reason": "Zinc furnace extraction details were removed.",
+    "evidence": "Explain how zinc oxide is converted into zinc.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_42.txt"
+  },
+  {
+    "stem": "0620_s16_qp_42",
+    "question": "6(b)(ii)",
+    "cover_component": "42",
+    "topics": [
+      1
+    ],
+    "status": "classified",
+    "reason": "State inferred from supplied boiling point and temperature.",
+    "evidence": "Explain why the zinc produced inside the furnace is a gas.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_42.txt"
+  },
+  {
+    "stem": "0620_s16_qp_42",
+    "question": "6(b)(iii)",
+    "cover_component": "42",
+    "topics": [
+      1
+    ],
+    "status": "classified",
+    "reason": "Naming condensation is current state change content.",
+    "evidence": "State the name of the physical change for conversion of gaseous zinc into molten zinc.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_42.txt"
+  },
+  {
+    "stem": "0620_s16_qp_42",
+    "question": "6(c)",
+    "cover_component": "42",
+    "topics": [
+      6,
+      9
+    ],
+    "status": "classified",
+    "reason": "Sacrificial protection and electron loss.",
+    "evidence": "Rusting of steel can be prevented by coating the steel with a layer of zinc.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_42.txt"
+  },
+  {
+    "stem": "0620_s16_qp_42",
+    "question": "6(d)",
+    "cover_component": "42",
+    "topics": [
+      6,
+      12
+    ],
+    "status": "classified",
+    "reason": "Iron ion precipitates and redox test colour changes.",
+    "evidence": "Aqueous sodium hydroxide is added to the solutions of iron(II) chloride and",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_42.txt"
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question": "1(a)",
+    "cover_component": "43",
+    "topics": [
+      5,
+      6,
+      7,
+      9
+    ],
+    "status": "classified",
+    "reason": "Blast furnace equations, thermal decomposition, redox and neutralisation.",
+    "evidence": "The following equations represent reactions which take place in the blast furnace.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_43.txt"
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question": "1(b)",
+    "cover_component": "43",
+    "topics": [
+      9
+    ],
+    "status": "classified",
+    "reason": "Blast furnace inputs, outputs and gases.",
+    "evidence": "Name two waste gases that leave the blast furnace.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_43.txt"
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question": "1(c)(i)",
+    "cover_component": "43",
+    "topics": [
+      9
+    ],
+    "status": "classified",
+    "reason": "Carbon content and alloy malleability.",
+    "evidence": "Describe how the malleability of iron changes as the percentage of carbon changes.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_43.txt"
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question": "1(c)(ii)",
+    "cover_component": "43",
+    "topics": [],
+    "status": "retired",
+    "reason": "Steelmaking carbon removal is outside current extraction objectives.",
+    "evidence": "Explain how the amount of carbon in the iron can be decreased.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_43.txt"
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question": "2",
+    "cover_component": "43",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Organic naming, homologues, isomers, hydration and addition polymers.",
+    "evidence": "The structures of six organic compounds are shown.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_43.txt"
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question": "3",
+    "cover_component": "43",
+    "topics": [
+      10
+    ],
+    "status": "classified",
+    "reason": "Air composition and pollution sources.",
+    "evidence": "Clean dry air contains mainly nitrogen and oxygen.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_43.txt"
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question": "4",
+    "cover_component": "43",
+    "topics": [
+      2,
+      3,
+      6,
+      7,
+      8,
+      12
+    ],
+    "status": "classified",
+    "reason": "Ionic structure, precipitation preparation and halogen displacement redox.",
+    "evidence": "Potassium iodide is an ionic compound.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_43.txt"
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question": "5",
+    "cover_component": "43",
+    "topics": [
+      3,
+      7
+    ],
+    "status": "classified",
+    "reason": "Acid-carbonate reaction, indicator and titration/gas calculations.",
+    "evidence": "Dilute hydrochloric acid reacts with sodium carbonate solution.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_43.txt"
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question": "6(a)",
+    "cover_component": "43",
+    "topics": [
+      1,
+      3,
+      7
+    ],
+    "status": "classified",
+    "reason": "Ammonium chloride formation and relative diffusion.",
+    "evidence": "Name the process by which the ammonia and hydrogen chloride gases move in the tube.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_43.txt"
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question": "6(b)",
+    "cover_component": "43",
+    "topics": [
+      12
+    ],
+    "status": "classified",
+    "reason": "Ammonium and chloride ion tests.",
+    "evidence": "Describe how the white solid could be tested to show it contains,",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_43.txt"
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question": "6(c)",
+    "cover_component": "43",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Covalent bonding and electron diagrams.",
+    "evidence": "State the type of bonding in ammonia.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_43.txt"
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question": "6(d)(i)",
+    "cover_component": "43",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Polyamide linkage remains current.",
+    "evidence": "Name the linkages found in the polymers of nylon and protein.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_43.txt"
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question": "6(d)(ii)",
+    "cover_component": "43",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Comparing nylon and protein structures remains current.",
+    "evidence": "Describe one difference in the structures of nylon and protein.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_43.txt"
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question": "6(d)(iii)",
+    "cover_component": "43",
+    "topics": [],
+    "status": "retired",
+    "reason": "Protein hydrolysis was explicitly removed.",
+    "evidence": "What is the general name given to the products of hydrolysis of proteins?",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_43.txt"
+  },
+  {
+    "stem": "0620_s16_qp_43",
+    "question": "6(e)",
+    "cover_component": "43",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Amino acid monomer from protein repeat linkage.",
+    "evidence": "Suggest the structure of the monomer used to make the polymer shown.",
+    "source": "papers_CHEM_text/audit/sources/0620_s16_qp_43.txt"
+  },
+  {
+    "stem": "0620_s17_qp_41",
+    "question": "1",
+    "cover_component": "41",
+    "topics": [
+      2,
+      3
+    ],
+    "status": "classified",
+    "reason": "Particle counts, atomic symbols and ionic formulae.",
+    "evidence": "This question is about subatomic particles.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_41.txt"
+  },
+  {
+    "stem": "0620_s17_qp_41",
+    "question": "2",
+    "cover_component": "41",
+    "topics": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "status": "classified",
+    "reason": "Oxide character, transition colours, iron ore impurities and acid rain.",
+    "evidence": "What is meant by the term amphoteric oxide?",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_41.txt"
+  },
+  {
+    "stem": "0620_s17_qp_41",
+    "question": "3",
+    "cover_component": "41",
+    "topics": [
+      3,
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Salt preparation, saturation, hydrate formula and precipitation equation.",
+    "evidence": "Magnesium sulfate and lead(II) sulfate are examples of salts.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_41.txt"
+  },
+  {
+    "stem": "0620_s17_qp_41",
+    "question": "4(a)",
+    "cover_component": "41",
+    "topics": [],
+    "status": "retired",
+    "reason": "Recall of zinc roasting and its equation is removed extraction content.",
+    "evidence": "Describe how zinc sulfide is converted to zinc oxide in this industrial process.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_41.txt"
+  },
+  {
+    "stem": "0620_s17_qp_41",
+    "question": "4(b)",
+    "cover_component": "41",
+    "topics": [],
+    "status": "retired",
+    "reason": "Zinc reduction and furnace collection details were removed.",
+    "evidence": "Describe how the pure zinc is removed from the furnace and collected.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_41.txt"
+  },
+  {
+    "stem": "0620_s17_qp_41",
+    "question": "4(c)",
+    "cover_component": "41",
+    "topics": [],
+    "status": "retired",
+    "reason": "Simple cell electricity, electrode reactions and intensity comparisons were removed.",
+    "evidence": "When rods of zinc and copper are placed into dilute sulfuric acid as shown, electricity is",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_41.txt"
+  },
+  {
+    "stem": "0620_s17_qp_41",
+    "question": "5",
+    "cover_component": "41",
+    "topics": [
+      3,
+      6,
+      12
+    ],
+    "status": "classified",
+    "reason": "Rate measurement, graphs, surface area, concentration and gas stoichiometry.",
+    "evidence": "Name the two pieces of apparatus needed to take the measurements shown on the graph.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_41.txt"
+  },
+  {
+    "stem": "0620_s17_qp_41",
+    "question": "6",
+    "cover_component": "41",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Hydrocarbons, homologues, hydration, oxidation and ester preparation.",
+    "evidence": "Describe how a student could prepare the ester methyl ethanoate in a school laboratory.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_41.txt"
+  },
+  {
+    "stem": "0620_s17_qp_42",
+    "question": "1",
+    "cover_component": "42",
+    "topics": [
+      2,
+      11,
+      12
+    ],
+    "status": "classified",
+    "reason": "Separation processes, fermentation and definitions of element, compound and ion.",
+    "evidence": "separate the individual dyes in ink,",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_42.txt"
+  },
+  {
+    "stem": "0620_s17_qp_42",
+    "question": "2",
+    "cover_component": "42",
+    "topics": [
+      2,
+      3,
+      7,
+      10
+    ],
+    "status": "classified",
+    "reason": "Isotopes, giant/simple structures, carbon monoxide pollution and acidic oxide equation.",
+    "evidence": "Define the term isotopes.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_42.txt"
+  },
+  {
+    "stem": "0620_s17_qp_42",
+    "question": "3",
+    "cover_component": "42",
+    "topics": [
+      3,
+      6,
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Haber conditions, supplied nitrogen oxidation equations, temperature reasoning and salt preparation.",
+    "evidence": "Name the catalyst used in the Haber process.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_42.txt"
+  },
+  {
+    "stem": "0620_s17_qp_42",
+    "question": "4(a)",
+    "cover_component": "42",
+    "topics": [
+      8
+    ],
+    "status": "classified",
+    "reason": "Transition element chemical properties.",
+    "evidence": "State three chemical properties of transition elements.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_42.txt"
+  },
+  {
+    "stem": "0620_s17_qp_42",
+    "question": "4(b)",
+    "cover_component": "42",
+    "topics": [
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Separating basic and amphoteric oxide mixture.",
+    "evidence": "Copper(II) oxide is a basic oxide but zinc oxide is an amphoteric oxide.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_42.txt"
+  },
+  {
+    "stem": "0620_s17_qp_42",
+    "question": "4(c)",
+    "cover_component": "42",
+    "topics": [],
+    "status": "retired",
+    "reason": "Simple cell electrode reactions, polarity and voltage were removed.",
+    "evidence": "Three cells are set up each using two metals.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_42.txt"
+  },
+  {
+    "stem": "0620_s17_qp_42",
+    "question": "5",
+    "cover_component": "42",
+    "topics": [
+      3,
+      5,
+      8,
+      12
+    ],
+    "status": "classified",
+    "reason": "Halogen displacement and predictions, chloride precipitate, formula calculation and bond energies.",
+    "evidence": "The elements in Group VII are known as the halogens.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_42.txt"
+  },
+  {
+    "stem": "0620_s17_qp_42",
+    "question": "6",
+    "cover_component": "42",
+    "topics": [
+      7,
+      11
+    ],
+    "status": "classified",
+    "reason": "Homologues, alcohol oxidation/esterification, unsaturation and addition polymerisation.",
+    "evidence": "State two characteristics of an homologous series.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_42.txt"
+  },
+  {
+    "stem": "0620_s17_qp_43",
+    "question": "1",
+    "cover_component": "43",
+    "topics": [
+      2,
+      8
+    ],
+    "status": "classified",
+    "reason": "Atomic particles, isotopes, electron configurations and groups.",
+    "evidence": "Why do isotopes have identical chemical properties?",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_43.txt"
+  },
+  {
+    "stem": "0620_s17_qp_43",
+    "question": "2",
+    "cover_component": "43",
+    "topics": [
+      2,
+      3,
+      5,
+      8,
+      11
+    ],
+    "status": "classified",
+    "reason": "Supplied organic reaction, empirical formula, bromine colour, energy diagrams, bond energies and intermolecular forces.",
+    "evidence": "The reaction of cyclopropane with bromine is exothermic.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_43.txt"
+  },
+  {
+    "stem": "0620_s17_qp_43",
+    "question": "3",
+    "cover_component": "43",
+    "topics": [
+      2,
+      9
+    ],
+    "status": "classified",
+    "reason": "Metallic and ionic bonding, conductivity and malleability.",
+    "evidence": "Describe the structure and bonding in magnesium.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_43.txt"
+  },
+  {
+    "stem": "0620_s17_qp_43",
+    "question": "4",
+    "cover_component": "43",
+    "topics": [
+      3,
+      10,
+      11
+    ],
+    "status": "classified",
+    "reason": "Petroleum fuel, homologues, combustion, pollution, converters, isomers and substitution.",
+    "evidence": "Gasoline is used as a fuel for cars. It is a mixture of hydrocarbons.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_43.txt"
+  },
+  {
+    "stem": "0620_s17_qp_43",
+    "question": "5(a)(i)",
+    "cover_component": "43",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Independent definition of oxidation remains current despite cell context.",
+    "evidence": "Define oxidation in terms of electrons.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_43.txt"
+  },
+  {
+    "stem": "0620_s17_qp_43",
+    "question": "5(a)(ii)",
+    "cover_component": "43",
+    "topics": [
+      3,
+      6
+    ],
+    "status": "classified",
+    "reason": "Independent oxidation half-equation from supplied ion charge.",
+    "evidence": "Write an ionic half-equation to show the oxidation of nickel.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_43.txt"
+  },
+  {
+    "stem": "0620_s17_qp_43",
+    "question": "5(a)(iii)",
+    "cover_component": "43",
+    "topics": [],
+    "status": "retired",
+    "reason": "Simple cell electrode mass changes were removed.",
+    "evidence": "What will happen to the mass of the nickel electrode when the nickel is oxidised?",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_43.txt"
+  },
+  {
+    "stem": "0620_s17_qp_43",
+    "question": "5(b)",
+    "cover_component": "43",
+    "topics": [],
+    "status": "retired",
+    "reason": "Simple cell voltage comparisons were removed.",
+    "evidence": "Predict the voltage produced by a simple cell with beryllium as metal 1 and silver as",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_43.txt"
+  },
+  {
+    "stem": "0620_s17_qp_43",
+    "question": "5(c)",
+    "cover_component": "43",
+    "topics": [],
+    "status": "retired",
+    "reason": "Using simple cell voltage to compare metals is removed.",
+    "evidence": "Describe how the simple cell in the diagram can be used to show that magnesium is more",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_43.txt"
+  },
+  {
+    "stem": "0620_s17_qp_43",
+    "question": "6(a)(i)",
+    "cover_component": "43",
+    "topics": [
+      3,
+      6
+    ],
+    "status": "classified",
+    "reason": "Carbonate decomposition equation.",
+    "evidence": "Write a chemical equation for the thermal decomposition of barium carbonate.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_43.txt"
+  },
+  {
+    "stem": "0620_s17_qp_43",
+    "question": "6(a)(ii)",
+    "cover_component": "43",
+    "topics": [
+      7
+    ],
+    "status": "classified",
+    "reason": "Basic oxide solution pH.",
+    "evidence": "Suggest the pH of the solution formed when barium oxide is added to water.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_43.txt"
+  },
+  {
+    "stem": "0620_s17_qp_43",
+    "question": "6(a)(iii)",
+    "cover_component": "43",
+    "topics": [],
+    "status": "retired",
+    "reason": "Recall of metal nitrate thermal decomposition products is absent from current objectives.",
+    "evidence": "Name the two gaseous products formed when barium nitrate is heated.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_43.txt"
+  },
+  {
+    "stem": "0620_s17_qp_43",
+    "question": "6(b)",
+    "cover_component": "43",
+    "topics": [
+      3,
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Precipitation equation and pure insoluble salt isolation.",
+    "evidence": "Describe how a pure sample of barium carbonate could be obtained from the resulting",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_43.txt"
+  },
+  {
+    "stem": "0620_s17_qp_43",
+    "question": "6(c)",
+    "cover_component": "43",
+    "topics": [
+      3
+    ],
+    "status": "classified",
+    "reason": "Reactant amount, gas volume and excess acid calculations.",
+    "evidence": "Calculate how many moles of hydrochloric acid there were in excess.",
+    "source": "papers_CHEM_text/audit/sources/0620_s17_qp_43.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "1",
+    "cover_component": "31",
+    "topics": [
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "pH, acid strength and experimental comparison.",
+    "evidence": "Measuring pH is one way of distinguishing between a strong acid and a weak acid.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "2",
+    "cover_component": "31",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Graphite, diamond and silicon dioxide structures and properties.",
+    "evidence": "Two macromolecular forms of carbon are graphite and diamond.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "3(a)",
+    "cover_component": "31",
+    "topics": [],
+    "status": "retired",
+    "reason": "Standalone sulfur dioxide uses were removed.",
+    "evidence": "State two other uses of sulfur dioxide.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "3(b)",
+    "cover_component": "31",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Roasting sulfide ores as Contact-process sulfur dioxide source remains explicit.",
+    "evidence": "Describe how sulfur dioxide can be made from the ore zinc sulfide.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "3(c)",
+    "cover_component": "31",
+    "topics": [
+      3,
+      6
+    ],
+    "status": "classified",
+    "reason": "Contact-process catalyst formula and equilibrium/rate conditions.",
+    "evidence": "The Contact process changes sulfur dioxide into sulfur trioxide.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "3(d)",
+    "cover_component": "31",
+    "topics": [],
+    "status": "retired",
+    "reason": "Recall of oleum route and acid-mist formation is outside current Contact-process objectives.",
+    "evidence": "Why is sulfur trioxide not reacted directly with water?",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "4",
+    "cover_component": "31",
+    "topics": [
+      3,
+      4,
+      6,
+      9
+    ],
+    "status": "classified",
+    "reason": "Iron extraction, corrosion, sacrificial protection and supplied electrolytic protection.",
+    "evidence": "Iron is extracted from the ore hematite in the Blast Furnace.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "5(a)",
+    "cover_component": "31",
+    "topics": [
+      10
+    ],
+    "status": "classified",
+    "reason": "Engine nitrogen oxide formation.",
+    "evidence": "Describe how the oxides of nitrogen are formed.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "5(b)",
+    "cover_component": "31",
+    "topics": [
+      10
+    ],
+    "status": "classified",
+    "reason": "Catalytic converter pollutant removal.",
+    "evidence": "Describe how a catalytic converter reduces the emission of these three pollutants.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "5(c)",
+    "cover_component": "31",
+    "topics": [],
+    "status": "retired",
+    "reason": "Leaded petrol pollutant effects are outside the current limited air pollutant list.",
+    "evidence": "Explain why lead compounds are harmful.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "6(a)",
+    "cover_component": "31",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Ester reactants and limiting-reagent yield.",
+    "evidence": "Esters can be made from alcohols and carboxylic acids.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "6(b)",
+    "cover_component": "31",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Polyester structure from monomers.",
+    "evidence": "The following two monomers can form a polyester.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "6(c)(i)",
+    "cover_component": "31",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Unsaturation test applied to supplied esters.",
+    "evidence": "Describe a test to distinguish between them.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "6(c)(ii)",
+    "cover_component": "31",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Infer unsaturation from supplied formulae.",
+    "evidence": "Deduce which one of the above esters is unsaturated.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "6(c)(iii)",
+    "cover_component": "31",
+    "topics": [],
+    "status": "retired",
+    "reason": "Fat/ester alkaline hydrolysis is outside current organic reactions.",
+    "evidence": "Both esters are hydrolysed by boiling with aqueous sodium hydroxide.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_31",
+    "question": "7",
+    "cover_component": "31",
+    "topics": [
+      2,
+      3
+    ],
+    "status": "classified",
+    "reason": "Ionic and covalent diagrams, equation and melting point explanations.",
+    "evidence": "Nitrogen can form ionic compounds with reactive metals and covalent compounds with non-metals.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_31.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "1",
+    "cover_component": "32",
+    "topics": [
+      1,
+      12
+    ],
+    "status": "classified",
+    "reason": "Purity and separation techniques including diffusion and crystallisation.",
+    "evidence": "An important aspect of chemistry is purity and methods of purification.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "2",
+    "cover_component": "32",
+    "topics": [
+      3,
+      4,
+      7,
+      9
+    ],
+    "status": "classified",
+    "reason": "Aluminium extraction, electrolysis, amphoteric separation and corrosion/use properties.",
+    "evidence": "Aluminium is obtained by the reduction of aluminium ions to aluminium atoms.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "3",
+    "cover_component": "32",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Formulae, isomers, cracking, addition and polymerisation.",
+    "evidence": "Alkenes can be made from alkanes by cracking.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "4(a)",
+    "cover_component": "32",
+    "topics": [
+      9
+    ],
+    "status": "classified",
+    "reason": "Brass composition.",
+    "evidence": "Name an alloy which contains zinc.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "4(b)(i)",
+    "cover_component": "32",
+    "topics": [
+      3
+    ],
+    "status": "classified",
+    "reason": "Equation construction with reactants and products supplied.",
+    "evidence": "The ore is heated in the presence of air to form zinc oxide and sulfur dioxide.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "4(b)(ii)",
+    "cover_component": "32",
+    "topics": [],
+    "status": "retired",
+    "reason": "Standalone sulfur dioxide uses were removed.",
+    "evidence": "Give a major use of sulfur dioxide.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "4(c)",
+    "cover_component": "32",
+    "topics": [
+      4,
+      7
+    ],
+    "status": "classified",
+    "reason": "Acid-base salt formation and electrolysis inferred by explicitly supplied copper sulfate analogy.",
+    "evidence": "The electrolysis is similar",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "4(d)(i)",
+    "cover_component": "32",
+    "topics": [],
+    "status": "retired",
+    "reason": "Dry-cell electron flow is removed electrical energy production content.",
+    "evidence": "Draw an arrow on the diagram to indicate the direction of electron flow.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "4(d)(ii)",
+    "cover_component": "32",
+    "topics": [],
+    "status": "retired",
+    "reason": "Dry-cell construction is outside current electrochemistry.",
+    "evidence": "Suggest why the electrolyte is a paste.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "4(d)(iii)",
+    "cover_component": "32",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Independent classification of supplied changes as oxidation/reduction.",
+    "evidence": "For each change, decide if it is oxidation or reduction and give a reason for your choice.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "5(a)",
+    "cover_component": "32",
+    "topics": [],
+    "status": "retired",
+    "reason": "Carbohydrate formula characteristics and starch structure were removed.",
+    "evidence": "Glucose, sucrose and starch are all carbohydrates.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "5(b)",
+    "cover_component": "32",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Enzyme definition remains current.",
+    "evidence": "What is meant by the term enzyme?",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "5(c)",
+    "cover_component": "32",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Supplied colour endpoint permits rate comparisons and temperature/enzyme reasoning without carbohydrate recall.",
+    "evidence": "Explain why the reaction rates in experiments A and B are different.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "6(a)",
+    "cover_component": "32",
+    "topics": [],
+    "status": "retired",
+    "reason": "Standalone industrial uses of sulfuric acid are absent from current objectives.",
+    "evidence": "Give a major use of sulfuric acid.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "6(b)",
+    "cover_component": "32",
+    "topics": [
+      3,
+      6,
+      7,
+      10
+    ],
+    "status": "classified",
+    "reason": "Hydration reversibility, supplied oxide products forming acid and hydrate calculation.",
+    "evidence": "A mineral of the type FeSO4.xH2O contains 37.2% of water.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "6(c)(i)",
+    "cover_component": "32",
+    "topics": [
+      7,
+      10
+    ],
+    "status": "classified",
+    "reason": "Deduce nitrogen acid from nitrate and aqueous combustion products.",
+    "evidence": "Deduce the identity of this acid.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_32",
+    "question": "6(c)(ii)",
+    "cover_component": "32",
+    "topics": [],
+    "status": "retired",
+    "reason": "Recall of nitrate thermal decomposition is outside current objectives.",
+    "evidence": "Write the equation for the action of heat on potassium nitrate.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_32.txt"
+  },
+  {
+    "stem": "0620_w14_qp_33",
+    "question": "1",
+    "cover_component": "33",
+    "topics": [
+      2,
+      8,
+      9
+    ],
+    "status": "classified",
+    "reason": "Physical and chemical properties of halogen, graphite and transition metal.",
+    "evidence": "For each of the following elements give one physical property and one chemical property.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_33.txt"
+  },
+  {
+    "stem": "0620_w14_qp_33",
+    "question": "2",
+    "cover_component": "33",
+    "topics": [
+      1,
+      3,
+      12
+    ],
+    "status": "classified",
+    "reason": "Heating curve, purity and empirical/molecular formula.",
+    "evidence": "Calculate the empirical formula of X. Show your working.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_33.txt"
+  },
+  {
+    "stem": "0620_w14_qp_33",
+    "question": "3",
+    "cover_component": "33",
+    "topics": [
+      2,
+      3,
+      8,
+      9,
+      12
+    ],
+    "status": "classified",
+    "reason": "Supplied fullerene structure, relative mass, separation, electrical conduction and potassium reactivity.",
+    "evidence": "Describe how you could obtain crystals of fullerenes from soot",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_33.txt"
+  },
+  {
+    "stem": "0620_w14_qp_33",
+    "question": "4",
+    "cover_component": "33",
+    "topics": [
+      3,
+      4,
+      6,
+      11
+    ],
+    "status": "classified",
+    "reason": "Hydrogen fuel cell products, equation, redox and vehicle advantages remain current.",
+    "evidence": "A fuel cell produces electrical energy by the oxidation of a fuel by oxygen.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_33.txt"
+  },
+  {
+    "stem": "0620_w14_qp_33",
+    "question": "5",
+    "cover_component": "33",
+    "topics": [
+      3,
+      4,
+      6
+    ],
+    "status": "classified",
+    "reason": "Rate graphs, catalysis, light and temperature, brine electrolysis and supplied reaction equation.",
+    "evidence": "The electrolysis of concentrated aqueous sodium chloride forms three products.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_33.txt"
+  },
+  {
+    "stem": "0620_w14_qp_33",
+    "question": "6(a)",
+    "cover_component": "33",
+    "topics": [
+      2,
+      8
+    ],
+    "status": "classified",
+    "reason": "Group position, electron loss and ionic charges.",
+    "evidence": "Explain why these metals, which are in different groups, form ions which have different charges.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_33.txt"
+  },
+  {
+    "stem": "0620_w14_qp_33",
+    "question": "6(b)",
+    "cover_component": "33",
+    "topics": [
+      3,
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Precipitation preparation and carbonate decomposition equation.",
+    "evidence": "Describe a method to prepare a pure sample of the insoluble salt, strontium carbonate, by",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_33.txt"
+  },
+  {
+    "stem": "0620_w14_qp_33",
+    "question": "6(c)",
+    "cover_component": "33",
+    "topics": [],
+    "status": "retired",
+    "reason": "Nitrite naming and recall of nitrate decomposition products are absent from current objectives.",
+    "evidence": "Complete the equation for the decomposition of strontium nitrate.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_33.txt"
+  },
+  {
+    "stem": "0620_w14_qp_33",
+    "question": "7",
+    "cover_component": "33",
+    "topics": [
+      3,
+      7,
+      11
+    ],
+    "status": "classified",
+    "reason": "Carboxylic acid homologues, weak acids, esters and oxidation equation.",
+    "evidence": "What is meant by the term weak acid ?",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_33.txt"
+  },
+  {
+    "stem": "0620_w14_qp_33",
+    "question": "8",
+    "cover_component": "33",
+    "topics": [
+      3,
+      7,
+      10,
+      12
+    ],
+    "status": "classified",
+    "reason": "Water test, salt crystallisation and percentage yield.",
+    "evidence": "Describe how cobalt chloride paper can be used to test for the presence of water.",
+    "source": "papers_CHEM_text/audit/sources/0620_w14_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "1(a)",
+    "cover_component": "31",
+    "topics": [
+      2,
+      3,
+      8
+    ],
+    "status": "classified",
+    "reason": "Electron configurations and formula prediction.",
+    "evidence": "Which two ions have the same electronic structure?",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "1(b)",
+    "cover_component": "31",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Subatomic and nucleon counts.",
+    "evidence": "number of charged particles",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "1(c)(i)",
+    "cover_component": "31",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Isotope definition.",
+    "evidence": "Explain why these two atoms are isotopes.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "1(c)(ii)",
+    "cover_component": "31",
+    "topics": [
+      2,
+      8
+    ],
+    "status": "classified",
+    "reason": "Element identity from supplied increased proton number.",
+    "evidence": "Identify this element.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "1(c)(iii)",
+    "cover_component": "31",
+    "topics": [],
+    "status": "retired",
+    "reason": "Radioisotope uses are absent from current isotope objectives.",
+    "evidence": "State two uses of radioactive isotopes.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "2",
+    "cover_component": "31",
+    "topics": [
+      7,
+      9,
+      12
+    ],
+    "status": "classified",
+    "reason": "Separation by chemical reactivity, distillation, chromatography and amphoterism.",
+    "evidence": "Glycine from a mixture of the two amino acids glycine and alanine.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "3(a)",
+    "cover_component": "31",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Surface area and rate of sulfur combustion.",
+    "evidence": "Sulfur is burned by spraying droplets of molten sulfur into air.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "3(b)",
+    "cover_component": "31",
+    "topics": [
+      3,
+      10
+    ],
+    "status": "classified",
+    "reason": "Air oxygen volume calculation.",
+    "evidence": "What volume of air contains 1 dm3 of oxygen?",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "3(c)",
+    "cover_component": "31",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Reactant excess and equilibrium yield.",
+    "evidence": "What is the advantage of using an excess of air?",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "3(d)",
+    "cover_component": "31",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Temperature effects on Contact equilibrium and rate.",
+    "evidence": "What is the effect on the position of equilibrium of using a temperature above 450 °C?",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "3(e)",
+    "cover_component": "31",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Pressure and economic compromise.",
+    "evidence": "Explain why a higher pressure is not used.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "3(f)",
+    "cover_component": "31",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Contact catalyst recall.",
+    "evidence": "Name the catalyst used in the Contact process.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "3(g)",
+    "cover_component": "31",
+    "topics": [],
+    "status": "retired",
+    "reason": "Oleum route after sulfur trioxide is outside current Contact-process objectives.",
+    "evidence": "Describe how concentrated sulfuric acid is made from sulfur trioxide.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "4",
+    "cover_component": "31",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Polymer disposal, uses, monomers, ester linkage and polymerisation types.",
+    "evidence": "Explain the difference between addition and condensation polymers.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "5",
+    "cover_component": "31",
+    "topics": [
+      3,
+      7,
+      11
+    ],
+    "status": "classified",
+    "reason": "Empirical/molecular formula and organic functional group deduction.",
+    "evidence": "X contains two different functional groups.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "6",
+    "cover_component": "31",
+    "topics": [
+      2,
+      7
+    ],
+    "status": "classified",
+    "reason": "Giant/simple structures and acidic oxide behaviour.",
+    "evidence": "Silicon(IV) oxide, SiO2, has a macromolecular structure.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "7(a)",
+    "cover_component": "31",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Reduction and oxidising agent identified from supplied half-equations; no photographic recall needed.",
+    "evidence": "Which step is reduction? Explain your answer.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "7(b)",
+    "cover_component": "31",
+    "topics": [],
+    "status": "retired",
+    "reason": "Silver bromide photography and exposure patterns were removed.",
+    "evidence": "A piece of white paper was coated with silver bromide and exposed to the light.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "7(c)(i)",
+    "cover_component": "31",
+    "topics": [
+      10
+    ],
+    "status": "classified",
+    "reason": "Photosynthesis equation remains current.",
+    "evidence": "Write a word equation for photosynthesis.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "7(c)(ii)",
+    "cover_component": "31",
+    "topics": [
+      10
+    ],
+    "status": "classified",
+    "reason": "Chlorophyll in photosynthesis remains current.",
+    "evidence": "Name the substance which is responsible for the colour in green plants and is essential for",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "7(c)(iii)",
+    "cover_component": "31",
+    "topics": [],
+    "status": "retired",
+    "reason": "Starch/carbohydrate polymer structure was removed.",
+    "evidence": "Draw part of the structural formula of starch which contains two glucose units.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_31",
+    "question": "7(c)(iv)",
+    "cover_component": "31",
+    "topics": [],
+    "status": "retired",
+    "reason": "Respiration as carbon-cycle recall was removed.",
+    "evidence": "What is meant by respiration?",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_31.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "1",
+    "cover_component": "32",
+    "topics": [
+      3,
+      8
+    ],
+    "status": "classified",
+    "reason": "Formulae and ions predicted from periodic position and supplied charges.",
+    "evidence": "Predict the formulae of the following compounds.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "2",
+    "cover_component": "32",
+    "topics": [
+      10
+    ],
+    "status": "classified",
+    "reason": "Engine pollutants, effects, nitrogen oxide oxidation and catalytic converters.",
+    "evidence": "How are the amounts of carbon monoxide and nitrogen monoxide emitted by modern motor",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "3(a)",
+    "cover_component": "32",
+    "topics": [],
+    "status": "retired",
+    "reason": "Zinc roasting process recall was removed.",
+    "evidence": "Stage 1 Zinc oxide is made from zinc blende.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "3(b)",
+    "cover_component": "32",
+    "topics": [
+      3,
+      6
+    ],
+    "status": "classified",
+    "reason": "Word equation from explicitly supplied zinc oxide reduction by coke.",
+    "evidence": "Write a word equation for the reduction of zinc oxide by coke.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "3(c)",
+    "cover_component": "32",
+    "topics": [
+      4
+    ],
+    "status": "classified",
+    "reason": "Electrolysis with active electrodes applied through supplied copper analogy and cathode product.",
+    "evidence": "Explain why the concentration of the electrolyte does not change.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "3(d)",
+    "cover_component": "32",
+    "topics": [
+      9
+    ],
+    "status": "classified",
+    "reason": "Brass composition and alloy advantages.",
+    "evidence": "Brass is an alloy which contains zinc.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "3(e)",
+    "cover_component": "32",
+    "topics": [
+      6,
+      9
+    ],
+    "status": "classified",
+    "reason": "Rusting and sacrificial protection in terms of electrons.",
+    "evidence": "Explain these observations in terms of the formation of ions and the transfer of electrons.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "4(a)",
+    "cover_component": "32",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Photochemical alkane substitution and isomers.",
+    "evidence": "What is meant by the phrase photochemical reaction?",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "4(b)",
+    "cover_component": "32",
+    "topics": [
+      5
+    ],
+    "status": "classified",
+    "reason": "Bond-energy reaction enthalpy.",
+    "evidence": "Bond breaking is an endothermic change and bond forming is an exothermic change.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "4(c)(i)",
+    "cover_component": "32",
+    "topics": [
+      3
+    ],
+    "status": "classified",
+    "reason": "Equation construction from explicitly supplied haloalkane hydrolysis reactants and product.",
+    "evidence": "Chloropropane can be hydrolysed to propanol, CH3CH2CH2OH, by sodium hydroxide.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "4(c)(ii)",
+    "cover_component": "32",
+    "topics": [],
+    "status": "retired",
+    "reason": "Alcohol dehydration reaction lies outside current alcohol objectives.",
+    "evidence": "Propanol can be dehydrated. It loses a water molecule to form a hydrocarbon.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "4(c)(iii)",
+    "cover_component": "32",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Alcohol oxidation to corresponding acid.",
+    "evidence": "Propanol is oxidised to a carboxylic acid by acidified potassium manganate(VII).",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "4(d)",
+    "cover_component": "32",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Esterification limiting reactant and yield.",
+    "evidence": "Determine which one is the limiting reagent. Show your reasoning.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "5(a)",
+    "cover_component": "32",
+    "topics": [
+      9
+    ],
+    "status": "classified",
+    "reason": "Coke roles in iron extraction.",
+    "evidence": "State the two functions of the coke used in the blast furnace.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "5(b)",
+    "cover_component": "32",
+    "topics": [
+      9
+    ],
+    "status": "classified",
+    "reason": "Iron ore reduction equation.",
+    "evidence": "Write an equation for the conversion of hematite, Fe2O3, to iron.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "5(c)",
+    "cover_component": "32",
+    "topics": [
+      9
+    ],
+    "status": "classified",
+    "reason": "Slag formation and separation.",
+    "evidence": "Explain how the silica impurity is removed and separated from the molten iron.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "5(d)",
+    "cover_component": "32",
+    "topics": [],
+    "status": "retired",
+    "reason": "Steelmaking removal of carbon is outside current extraction objectives.",
+    "evidence": "Explain how the carbon is removed. Include an equation in your answer.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_32",
+    "question": "6",
+    "cover_component": "32",
+    "topics": [
+      2,
+      6,
+      7,
+      8
+    ],
+    "status": "classified",
+    "reason": "Period 3 electronic structure, oxidation states, metallic/ionic/covalent bonding and oxide behaviour.",
+    "evidence": "Describe and explain the variation in oxidation state across the period.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_32.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "1(a)",
+    "cover_component": "33",
+    "topics": [
+      10,
+      12
+    ],
+    "status": "classified",
+    "reason": "Chemical water test.",
+    "evidence": "Describe a chemical test which shows the presence of water.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "1(b)",
+    "cover_component": "33",
+    "topics": [
+      10,
+      12
+    ],
+    "status": "classified",
+    "reason": "Water purity test.",
+    "evidence": "How could you show that a sample of water is pure?",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "1(c)",
+    "cover_component": "33",
+    "topics": [
+      10
+    ],
+    "status": "classified",
+    "reason": "Water supply treatment.",
+    "evidence": "Describe how water is treated before it is supplied to homes and industry.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "1(d)",
+    "cover_component": "33",
+    "topics": [],
+    "status": "retired",
+    "reason": "Industrial water uses are absent from current objectives.",
+    "evidence": "State two industrial uses of water.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "2(a)",
+    "cover_component": "33",
+    "topics": [],
+    "status": "retired",
+    "reason": "Sulfur dioxide bleaching use was removed.",
+    "evidence": "It is used to bleach wood pulp.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "2(b)",
+    "cover_component": "33",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Hydrogen combustion.",
+    "evidence": "When burned in oxygen, the only product is water.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "2(c)",
+    "cover_component": "33",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Alkene polymerisation.",
+    "evidence": "It can polymerise.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "2(d)",
+    "cover_component": "33",
+    "topics": [
+      8
+    ],
+    "status": "classified",
+    "reason": "Noble gas inert behaviour application.",
+    "evidence": "It is used to provide an inert atmosphere for welding.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "2(e)",
+    "cover_component": "33",
+    "topics": [
+      6,
+      10
+    ],
+    "status": "classified",
+    "reason": "Carbon monoxide oxidation.",
+    "evidence": "When reacted with oxygen, the only product is carbon dioxide.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "2(f)",
+    "cover_component": "33",
+    "topics": [
+      10
+    ],
+    "status": "classified",
+    "reason": "Methane from decomposing vegetation remains explicit.",
+    "evidence": "It is produced by the decay of vegetation in the absence of oxygen.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "3(a)(i)",
+    "cover_component": "33",
+    "topics": [
+      1,
+      2
+    ],
+    "status": "classified",
+    "reason": "Particle motion in solid ionic structure.",
+    "evidence": "Describe the motion of the ions in the solid state.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "3(a)(ii)",
+    "cover_component": "33",
+    "topics": [],
+    "status": "unresolved",
+    "reason": "The demand is corrupted in the supplied TXT; only the words ionic bonding survive and cannot establish the requested action.",
+    "evidence": "ionic bonding.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "3(a)(iii)",
+    "cover_component": "33",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Ionic lattice definition.",
+    "evidence": "What is meant by the term ionic lattice?",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "3(b)(i)",
+    "cover_component": "33",
+    "topics": [],
+    "status": "unresolved",
+    "reason": "The entire diagram-arrow instruction is corrupted in supplied TXT; the requested quantity or movement is unreadable.",
+    "evidence": "(i)\u0004",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "3(b)(ii)",
+    "cover_component": "33",
+    "topics": [
+      4
+    ],
+    "status": "classified",
+    "reason": "Cathode electrolysis half-equation.",
+    "evidence": "Write an ionic equation for the reaction at the negative electrode (cathode).",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "3(b)(iii)",
+    "cover_component": "33",
+    "topics": [
+      4
+    ],
+    "status": "classified",
+    "reason": "Anode electrolysis half-equation.",
+    "evidence": "Write an ionic equation for the reaction at the positive electrode (anode).",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "3(b)(iv)",
+    "cover_component": "33",
+    "topics": [
+      4,
+      6
+    ],
+    "status": "classified",
+    "reason": "Oxidation in electrolysis.",
+    "evidence": "Which ion is oxidised? Explain your answer.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "3(c)",
+    "cover_component": "33",
+    "topics": [
+      4,
+      7
+    ],
+    "status": "classified",
+    "reason": "Aqueous electrolysis products and alkalinity.",
+    "evidence": "When aqueous lithium bromide is electrolysed, a colourless gas is formed at the negative",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "4",
+    "cover_component": "33",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Homologues, cracking and combustion gas stoichiometry.",
+    "evidence": "Two homologous series of hydrocarbons are the alkanes and the alkenes.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "5",
+    "cover_component": "33",
+    "topics": [
+      3,
+      6,
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Acid strength, readable precipitation/redox demands and acid reaction equations.",
+    "evidence": "Write an ionic equation for the reduction of the bromine molecule.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "6",
+    "cover_component": "33",
+    "topics": [
+      3,
+      8,
+      9,
+      12
+    ],
+    "status": "classified",
+    "reason": "Reactivity series, ionic formulae, displacement experiment and transition properties.",
+    "evidence": "Describe a test-tube experiment which will show that manganese is more reactive than copper.",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w15_qp_33",
+    "question": "7",
+    "cover_component": "33",
+    "topics": [
+      3,
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Titration concentration, indicator-free salt preparation and acid test; equations supply acid-salt context.",
+    "evidence": "Describe a test which would distinguish between aqueous solutions of potassium sulfate and",
+    "source": "papers_CHEM_text/audit/sources/0620_w15_qp_33.txt"
+  },
+  {
+    "stem": "0620_w16_qp_41",
+    "question": "1",
+    "cover_component": "41",
+    "topics": [
+      2,
+      12
+    ],
+    "status": "classified",
+    "reason": "Structure and bonding from properties, separation and metallic conduction.",
+    "evidence": "Which substance in the table has ionic bonding?",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_41.txt"
+  },
+  {
+    "stem": "0620_w16_qp_41",
+    "question": "2",
+    "cover_component": "41",
+    "topics": [
+      1
+    ],
+    "status": "classified",
+    "reason": "State changes, energy and gas pressure.",
+    "evidence": "Matter can exist as solid, liquid or gas.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_41.txt"
+  },
+  {
+    "stem": "0620_w16_qp_41",
+    "question": "3",
+    "cover_component": "41",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Petroleum fractions, homologues, supplied C5 isomer application, substitution and empirical formula.",
+    "evidence": "Petroleum is a mixture of hydrocarbons.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_41.txt"
+  },
+  {
+    "stem": "0620_w16_qp_41",
+    "question": "4",
+    "cover_component": "41",
+    "topics": [
+      3,
+      5,
+      6
+    ],
+    "status": "classified",
+    "reason": "Haber process and equilibrium graph interpretation.",
+    "evidence": "What is meant by the term equilibrium for a reversible reaction?",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_41.txt"
+  },
+  {
+    "stem": "0620_w16_qp_41",
+    "question": "5",
+    "cover_component": "41",
+    "topics": [
+      2,
+      4,
+      6,
+      12
+    ],
+    "status": "classified",
+    "reason": "Copper sulfate electrolysis, gas test, conduction and active-electrode changes.",
+    "evidence": "Copper(II) sulfate solution was electrolysed using the apparatus shown.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_41.txt"
+  },
+  {
+    "stem": "0620_w16_qp_41",
+    "question": "6(a)",
+    "cover_component": "41",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Polymer definition.",
+    "evidence": "What is a polymer?",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_41.txt"
+  },
+  {
+    "stem": "0620_w16_qp_41",
+    "question": "6(b)(i)",
+    "cover_component": "41",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Protein polyamide linkage remains current.",
+    "evidence": "Name the type of linkage in proteins.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_41.txt"
+  },
+  {
+    "stem": "0620_w16_qp_41",
+    "question": "6(b)(ii)",
+    "cover_component": "41",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Biodegradability and polymer disposal properties.",
+    "evidence": "What is meant by the term biodegradable?",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_41.txt"
+  },
+  {
+    "stem": "0620_w16_qp_41",
+    "question": "6(b)(iii)",
+    "cover_component": "41",
+    "topics": [],
+    "status": "retired",
+    "reason": "Recall of another natural polymer beyond proteins invokes removed carbohydrate polymer content.",
+    "evidence": "Name another natural polymer.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_41.txt"
+  },
+  {
+    "stem": "0620_w16_qp_41",
+    "question": "6(c)",
+    "cover_component": "41",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Polyester repeat unit from given monomers.",
+    "evidence": "Draw a diagram to show the repeat unit of Terylene.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_41.txt"
+  },
+  {
+    "stem": "0620_w16_qp_41",
+    "question": "7",
+    "cover_component": "41",
+    "topics": [
+      3
+    ],
+    "status": "classified",
+    "reason": "Moles, mass and gas volume stoichiometry.",
+    "evidence": "Calcium chloride can be made by reacting calcium carbonate with hydrochloric acid.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_41.txt"
+  },
+  {
+    "stem": "0620_w16_qp_41",
+    "question": "8",
+    "cover_component": "41",
+    "topics": [
+      5,
+      6
+    ],
+    "status": "classified",
+    "reason": "Rate graphs, surface area and exothermic temperature effects.",
+    "evidence": "Explain why the rate of the reaction increased.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_41.txt"
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question": "1",
+    "cover_component": "42",
+    "topics": [
+      1
+    ],
+    "status": "classified",
+    "reason": "States, particle model and changes of state.",
+    "evidence": "Particles behave differently when in different physical states.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_42.txt"
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question": "2(a)",
+    "cover_component": "42",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Nucleon number definition.",
+    "evidence": "Define the term nucleon number.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_42.txt"
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question": "2(b)",
+    "cover_component": "42",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Atom/ion electron configurations.",
+    "evidence": "Give the electronic structure of the following atom and ion.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_42.txt"
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question": "2(c)",
+    "cover_component": "42",
+    "topics": [],
+    "status": "retired",
+    "reason": "Medical radioactive isotope uses are outside current isotope objectives.",
+    "evidence": "State one medical use of radioactive isotopes.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_42.txt"
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question": "2(d)",
+    "cover_component": "42",
+    "topics": [
+      3
+    ],
+    "status": "classified",
+    "reason": "Relative atomic mass definition.",
+    "evidence": "What is meant by the term relative atomic mass?",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_42.txt"
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question": "2(e)",
+    "cover_component": "42",
+    "topics": [
+      2,
+      3
+    ],
+    "status": "classified",
+    "reason": "Isotopes and average atomic mass.",
+    "evidence": "Suggest why the relative atomic mass of chlorine is not a whole number.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_42.txt"
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question": "2(f)",
+    "cover_component": "42",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Metallic bonding.",
+    "evidence": "Describe the bonding in aluminium.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_42.txt"
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question": "3",
+    "cover_component": "42",
+    "topics": [
+      10
+    ],
+    "status": "classified",
+    "reason": "Air composition, nitrogen oxide pollution, methane sources and photosynthesis removal of CO2.",
+    "evidence": "State two sources of methane.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_42.txt"
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question": "4",
+    "cover_component": "42",
+    "topics": [
+      3,
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Acid reaction observations and equation for supplied nitric acid oxidation compared with typical acid behaviour.",
+    "evidence": "How is the reaction of dilute nitric acid with copper different from that of a typical metal with",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_42.txt"
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question": "5",
+    "cover_component": "42",
+    "topics": [
+      3,
+      7,
+      8,
+      11
+    ],
+    "status": "classified",
+    "reason": "Stoichiometry, halogen displacement, alkene addition, alkane substitution, isomers and acidic oxide.",
+    "evidence": "Chlorine, bromine and iodine are halogens.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_42.txt"
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question": "6",
+    "cover_component": "42",
+    "topics": [
+      4,
+      9
+    ],
+    "status": "classified",
+    "reason": "Aluminium extraction, carbon anode replacement and uses.",
+    "evidence": "Explain why the anodes have to be replaced regularly.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_42.txt"
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question": "7(a)",
+    "cover_component": "42",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Polymer definition.",
+    "evidence": "What is a polymer?",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_42.txt"
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question": "7(b)",
+    "cover_component": "42",
+    "topics": [],
+    "status": "retired",
+    "reason": "Protein hydrolysis type and conditions were explicitly removed.",
+    "evidence": "Proteins can be converted into amino acids.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_42.txt"
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question": "7(c)",
+    "cover_component": "42",
+    "topics": [
+      12
+    ],
+    "status": "classified",
+    "reason": "Amino acid chromatography, Rf and locating agent remain current.",
+    "evidence": "A colourless mixture of amino acids was separated by chromatography.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_42.txt"
+  },
+  {
+    "stem": "0620_w16_qp_42",
+    "question": "7(d)",
+    "cover_component": "42",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Amino acid condensation and peptide linkage structure remain current.",
+    "evidence": "Draw the structures of the two different dipeptide molecules.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_42.txt"
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question": "1",
+    "cover_component": "43",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Particle properties, carbon isotopes, giant covalent forms and covalent diagram.",
+    "evidence": "Why do all isotopes of carbon have the same chemical properties?",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_43.txt"
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question": "2",
+    "cover_component": "43",
+    "topics": [
+      2,
+      3,
+      7,
+      8
+    ],
+    "status": "classified",
+    "reason": "Electronic structure, metallic bonding, ionic formula and supplied amphoteric reactions.",
+    "evidence": "Beryllium hydroxide is amphoteric.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_43.txt"
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question": "3",
+    "cover_component": "43",
+    "topics": [
+      3,
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Calculations from supplied nitrate equation, oxygen test, excess base and salt equation.",
+    "evidence": "Describe a test for oxygen.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_43.txt"
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question": "4",
+    "cover_component": "43",
+    "topics": [
+      2,
+      4,
+      12
+    ],
+    "status": "classified",
+    "reason": "Bonding and conductivity, dilute/concentrated/molten chloride electrolysis and chlorine test.",
+    "evidence": "Silicon(IV) oxide and sodium chloride have different types of bonding and structure.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_43.txt"
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question": "5(a)",
+    "cover_component": "43",
+    "topics": [
+      3,
+      6
+    ],
+    "status": "classified",
+    "reason": "Sulfur combustion as Contact-process sulfur dioxide source.",
+    "evidence": "Describe how sulfur is converted into sulfur dioxide.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_43.txt"
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question": "5(b)",
+    "cover_component": "43",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Contact equilibrium, catalyst and industrial conditions.",
+    "evidence": "Name the catalyst used in this reaction.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_43.txt"
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question": "5(c)(i)",
+    "cover_component": "43",
+    "topics": [],
+    "status": "retired",
+    "reason": "Recall of oleum manufacture is outside current Contact objectives.",
+    "evidence": "What is added to sulfur trioxide to convert it into oleum?",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_43.txt"
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question": "5(c)(ii)",
+    "cover_component": "43",
+    "topics": [],
+    "status": "retired",
+    "reason": "Oleum formation equation depends on recall of a removed manufacturing stage.",
+    "evidence": "Write a chemical equation for the conversion of sulfur trioxide into oleum.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_43.txt"
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question": "5(d)",
+    "cover_component": "43",
+    "topics": [],
+    "status": "retired",
+    "reason": "Recall of oleum dilution manufacturing stage lies outside current Contact objectives.",
+    "evidence": "What is added to oleum to convert it into sulfuric acid?",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_43.txt"
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question": "5(e)",
+    "cover_component": "43",
+    "topics": [],
+    "status": "retired",
+    "reason": "Standalone sulfuric acid industrial use is absent from current objectives.",
+    "evidence": "Give one use of sulfuric acid.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_43.txt"
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question": "5(f)",
+    "cover_component": "43",
+    "topics": [
+      3,
+      7,
+      12
+    ],
+    "status": "classified",
+    "reason": "Strong acid definition and testing plus carbonate equation using supplied acid/ion formula.",
+    "evidence": "What is meant by the term strong acid?",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_43.txt"
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question": "6(a)",
+    "cover_component": "43",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Polymerisation types.",
+    "evidence": "What is meant by the term condensation polymerisation?",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_43.txt"
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question": "6(b)",
+    "cover_component": "43",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Polyamide linkage and monomers.",
+    "evidence": "Draw a ring around the amide link.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_43.txt"
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question": "6(c)(i)",
+    "cover_component": "43",
+    "topics": [
+      11
+    ],
+    "status": "classified",
+    "reason": "Protein amino acid monomers remain current.",
+    "evidence": "Name the type of compounds that are the monomers used to make up proteins.",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_43.txt"
+  },
+  {
+    "stem": "0620_w16_qp_43",
+    "question": "6(c)(ii)",
+    "cover_component": "43",
+    "topics": [],
+    "status": "retired",
+    "reason": "Indivisible labelled demand begins with removed protein hydrolysis, then asks chromatography; retain the mixed demand in retirement audit rather than inventing labels.",
+    "evidence": "Starting with a sample of protein, describe how to produce, separate, detect and identify",
+    "source": "papers_CHEM_text/audit/sources/0620_w16_qp_43.txt"
+  },
+  {
+    "stem": "0620_w17_qp_41",
+    "question": "1",
+    "cover_component": "41",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Atoms, ions, particle counts and electron configuration.",
+    "evidence": "The table gives information about five particles.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_41.txt"
+  },
+  {
+    "stem": "0620_w17_qp_41",
+    "question": "2(a)",
+    "cover_component": "41",
+    "topics": [
+      1
+    ],
+    "status": "classified",
+    "reason": "Particle energy and state interpretation on cooling curve.",
+    "evidence": "the particles in the substance have the most kinetic energy,",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_41.txt"
+  },
+  {
+    "stem": "0620_w17_qp_41",
+    "question": "2(b)",
+    "cover_component": "41",
+    "topics": [
+      1
+    ],
+    "status": "classified",
+    "reason": "Freezing point from cooling curve.",
+    "evidence": "Use the graph to estimate the freezing point of the substance.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_41.txt"
+  },
+  {
+    "stem": "0620_w17_qp_41",
+    "question": "2(c)",
+    "cover_component": "41",
+    "topics": [
+      1
+    ],
+    "status": "classified",
+    "reason": "State change terminology.",
+    "evidence": "Name the change of state directly from a solid to a gas.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_41.txt"
+  },
+  {
+    "stem": "0620_w17_qp_41",
+    "question": "2(d)",
+    "cover_component": "41",
+    "topics": [],
+    "status": "retired",
+    "reason": "Brownian motion was explicitly removed.",
+    "evidence": "What term describes this movement of the smoke particles?",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_41.txt"
+  },
+  {
+    "stem": "0620_w17_qp_41",
+    "question": "3",
+    "cover_component": "41",
+    "topics": [
+      3,
+      6,
+      9
+    ],
+    "status": "classified",
+    "reason": "Displacement redox and corrosion prevention.",
+    "evidence": "Explain why this is a redox reaction.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_41.txt"
+  },
+  {
+    "stem": "0620_w17_qp_41",
+    "question": "4",
+    "cover_component": "41",
+    "topics": [
+      2,
+      3,
+      7,
+      11,
+      12
+    ],
+    "status": "classified",
+    "reason": "Ethanol production/oxidation, mass calculation, bonding, weak acid comparison and esters.",
+    "evidence": "Ethanol can be oxidised to form ethanoic acid.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_41.txt"
+  },
+  {
+    "stem": "0620_w17_qp_41",
+    "question": "5",
+    "cover_component": "41",
+    "topics": [
+      3,
+      6,
+      12
+    ],
+    "status": "classified",
+    "reason": "Carbonate decomposition, copper/nitrate tests, balancing supplied nitrate equation and equilibrium.",
+    "evidence": "Describe tests for copper(II) ions and nitrate ions. Include the results of the tests.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_41.txt"
+  },
+  {
+    "stem": "0620_w17_qp_41",
+    "question": "6",
+    "cover_component": "41",
+    "topics": [
+      2,
+      4,
+      9
+    ],
+    "status": "classified",
+    "reason": "Aluminium extraction, ionic structure, charge transfer and protective oxide.",
+    "evidence": "Aluminium is extracted from aluminium oxide by electrolysis.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_41.txt"
+  },
+  {
+    "stem": "0620_w17_qp_41",
+    "question": "7",
+    "cover_component": "41",
+    "topics": [
+      3,
+      6
+    ],
+    "status": "classified",
+    "reason": "Collision theory, excess reactant and empirical formula calculations.",
+    "evidence": "Calculate the mass of copper(II) oxide that did not react.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_41.txt"
+  },
+  {
+    "stem": "0620_w17_qp_42",
+    "question": "1(a)",
+    "cover_component": "42",
+    "topics": [],
+    "status": "retired",
+    "reason": "Brownian motion was explicitly removed.",
+    "evidence": "What term describes the random movement of the dust particles?",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_42.txt"
+  },
+  {
+    "stem": "0620_w17_qp_42",
+    "question": "1(b)",
+    "cover_component": "42",
+    "topics": [
+      1
+    ],
+    "status": "classified",
+    "reason": "Diffusion, molecular mass and temperature effects.",
+    "evidence": "The process takes longer for bromine gas than for chlorine gas.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_42.txt"
+  },
+  {
+    "stem": "0620_w17_qp_42",
+    "question": "2",
+    "cover_component": "42",
+    "topics": [
+      2,
+      3
+    ],
+    "status": "classified",
+    "reason": "Electronic structures, ionic formulae, bonding diagrams and melting points.",
+    "evidence": "In terms of attractive forces, explain why LiCl has a higher melting point than SCl 2.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_42.txt"
+  },
+  {
+    "stem": "0620_w17_qp_42",
+    "question": "3",
+    "cover_component": "42",
+    "topics": [
+      3,
+      5,
+      11,
+      12
+    ],
+    "status": "classified",
+    "reason": "Energy diagrams and bond energies, ethanol manufacture/purification, empirical formula and polyester structures.",
+    "evidence": "Ethanol can also be manufactured by the fermentation of glucose, C6H12O6.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_42.txt"
+  },
+  {
+    "stem": "0620_w17_qp_42",
+    "question": "4",
+    "cover_component": "42",
+    "topics": [
+      4,
+      9,
+      12
+    ],
+    "status": "classified",
+    "reason": "Electrolysis, oxygen test, charge carriers, brine concentration and copper purification with impurity reactivity.",
+    "evidence": "Charge is transferred during electrolysis.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_42.txt"
+  },
+  {
+    "stem": "0620_w17_qp_42",
+    "question": "5",
+    "cover_component": "42",
+    "topics": [
+      3,
+      6,
+      7
+    ],
+    "status": "classified",
+    "reason": "Equilibrium changes with acid/base, pressure and temperature; catalyst and percentage-yield gas calculation.",
+    "evidence": "Some chemical reactions are reversible.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_42.txt"
+  },
+  {
+    "stem": "0620_w17_qp_43",
+    "question": "1",
+    "cover_component": "43",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Elements, compounds and mixtures.",
+    "evidence": "Substances can be classified as elements, compounds or mixtures.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_43.txt"
+  },
+  {
+    "stem": "0620_w17_qp_43",
+    "question": "2",
+    "cover_component": "43",
+    "topics": [
+      2
+    ],
+    "status": "classified",
+    "reason": "Definitions, atomic particles, isotopes, atoms and ions.",
+    "evidence": "Which of A, B, C and D are isotopes of each other?",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_43.txt"
+  },
+  {
+    "stem": "0620_w17_qp_43",
+    "question": "3",
+    "cover_component": "43",
+    "topics": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      12
+    ],
+    "status": "classified",
+    "reason": "Iron extraction, metallic bonding, alloy properties, acid equations, ion tests and redox.",
+    "evidence": "Iron is extracted from its ore using coke in a blast furnace.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_43.txt"
+  },
+  {
+    "stem": "0620_w17_qp_43",
+    "question": "4",
+    "cover_component": "43",
+    "topics": [
+      3,
+      4,
+      6,
+      7,
+      10,
+      11,
+      12
+    ],
+    "status": "classified",
+    "reason": "Fuel cells, oxygen separation, oxidation, proton donor, combustion equations, climate and renewable ethanol.",
+    "evidence": "Hydrogen and oxygen react together in a hydrogen fuel cell.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_43.txt"
+  },
+  {
+    "stem": "0620_w17_qp_43",
+    "question": "5(a)(i)",
+    "cover_component": "43",
+    "topics": [],
+    "status": "retired",
+    "reason": "Recall of nitrate decomposition products is outside current objectives.",
+    "evidence": "Name the products formed when sodium nitrate is heated.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_43.txt"
+  },
+  {
+    "stem": "0620_w17_qp_43",
+    "question": "5(a)(ii)",
+    "cover_component": "43",
+    "topics": [],
+    "status": "retired",
+    "reason": "Requires recalling unspecified metal nitrate decomposition products, outside current objectives.",
+    "evidence": "Write a chemical equation for the thermal decomposition of copper(II) nitrate.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_43.txt"
+  },
+  {
+    "stem": "0620_w17_qp_43",
+    "question": "5(b)",
+    "cover_component": "43",
+    "topics": [
+      6
+    ],
+    "status": "classified",
+    "reason": "Equilibrium definition and temperature/pressure effects.",
+    "evidence": "In chemistry, what is meant by the term equilibrium?",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_43.txt"
+  },
+  {
+    "stem": "0620_w17_qp_43",
+    "question": "6",
+    "cover_component": "43",
+    "topics": [
+      3,
+      11
+    ],
+    "status": "classified",
+    "reason": "Hydrocarbon homologues and isomers, combustion gas-volume ratios and formula.",
+    "evidence": "Alkanes and alkenes are two homologous series of hydrocarbons.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_43.txt"
+  },
+  {
+    "stem": "0620_w17_qp_43",
+    "question": "7(a)",
+    "cover_component": "43",
+    "topics": [
+      1,
+      2,
+      10
+    ],
+    "status": "classified",
+    "reason": "Diffusion, giant versus simple structures and photosynthesis remain current.",
+    "evidence": "Name the process by which carbon dioxide molecules move through the air into green",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_43.txt"
+  },
+  {
+    "stem": "0620_w17_qp_43",
+    "question": "7(b)",
+    "cover_component": "43",
+    "topics": [],
+    "status": "retired",
+    "reason": "Starch structure, formation and hydrolysis were removed.",
+    "evidence": "Starch is a natural polymer made from glucose.",
+    "source": "papers_CHEM_text/audit/sources/0620_w17_qp_43.txt"
+  }
+]

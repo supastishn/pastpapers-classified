@@ -1,0 +1,14 @@
+{
+  "subject": "PHYS",
+  "review_files": [
+    "/data/data/com.termux/files/home/CAMBRIDGE/papers_PHYS_text/audit/verified/records.json"
+  ],
+  "source_texts": 48,
+  "question_outcomes": 1977,
+  "statuses": {
+    "classified": 1955,
+    "unresolved": 22
+  },
+  "published_entries": 1999,
+  "coverage_note": "Merge validation checks supplied records; compare batch coverage against the complete source inventory separately."
+}

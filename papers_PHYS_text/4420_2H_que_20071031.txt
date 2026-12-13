@@ -1,0 +1,1184 @@
+                                                              Surname                                         Initial(s)
+Centre
+No.
+
+                                                              Signature
+Candidate No.
+
+
+
+                                        Paper Reference(s)
+                                                                                                                           Examiner’s use only
+
+                                        4420/2H
+                                        London Examinations IGCSE                                                      Team Leader’s use only
+
+
+
+
+                                        Physics
+                                        Paper 2H                                                                                Question Leave
+                                                                                                                                Number Blank
+
+
+
+
+                                        Higher Tier                                                                                1
+                                                                                                                                   2
+                                        Wednesday 31 October 2007 – Morning                                                        3
+                                        Time: 2 hours                                                                              4
+                                                                                                                                   5
+                                        Materials required for examination     Items included with question papers
+                                        Ruler, protractor, compasses, pencil   Nil
+                                                                                                                                   6
+                                        and calculator                                                                             7
+
+
+                                                                                                                                   8
+                                                                                                                                   9
+Instructions to Candidates
+In the boxes above, write your centre number and candidate number, your surname, initial(s) and                                   10
+signature.
+The paper reference is shown at the top of this page. Check that you have the correct question paper.                             11
+Answer ALL the questions in the spaces provided in this question paper.
+Show all the steps in any calculations and state the units.                                                                       12
+Calculators may be used.
+                                                                                                                                  13
+Information for Candidates                                                                                                        14
+The marks for individual questions are shown in round brackets: e.g. (2).
+There are 17 questions in this question paper. The total mark for this paper is 120.                                              15
+There are 32 pages in this question paper. Any blank pages are indicated.                                                         16
+Useful formulae are given on page 2.
+                                                                                                                                  17
+Advice to Candidates
+Write your answers neatly and in good English.
+
+
+
+
+                                                                                                                                Total
+This publication may be reproduced only in accordance with
+
+                                                                                                                               Turn over
+Edexcel Limited copyright policy.
+©2007 Edexcel Limited.
+  Printer’s Log. No.
+
+  H28023A
+W850/U4420/57570 4/5/6/2/1
+                                                             *H28023A0132*
+                                       FORMULAE
+
+You may find the following formulae useful.
+
+     energy transferred = current uvoltage utime           E    I uV u t
+
+     pressure uvolume = constant                            p1 u V1   p2 u V2
+           pressure                                          p1   p2
+                            constant
+      kelvin temperature                                     T1   T2
+
+                        1                                         1
+     frequency =                                             f
+                   time period                                    T
+               work done                                          W
+     power =                                                 P
+               time taken                                         t
+               energy transferred                                 W
+     power =                                                 P
+                   time taken                                     t
+
+     Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+
+
+
+2
+                            *H28023A0232*
+   BLANK PAGE
+
+
+
+
+                     3
+*H28023A0332*   Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+1.   (a) Complete the sentence.
+
+         Hooke’s law states that a force acting on a material produces an extension which is
+
+         ............................................................. to the force.
+                                                                                                                                           (1)
+
+     (b) A student attaches a load to the end of a spring.
+
+
+
+
+                                                                                              spring
+
+
+                                                                                              load
+
+         (i) Name the type of force acting in the stretched spring.
+
+                ................................................................................................................................
+                                                                                                                                            (1)
+
+         (ii) The student measured the length of the spring for different loads.
+              The table shows her data.
+
+                 Load (N)                                        0         1.0         2.0         3.0         4.0         5.0         6.0
+                 Length of spring (mm)                          30          70         110        150         190         250         320
+
+               1.     Deduce the load in newtons that would produce a length of 130 mm.
+
+                                                                                             Load = ................................. N
+                                                                                                                                     (1)
+
+               2.     Estimate the maximum load in newtons at which the spring obeys Hooke’s
+                      law.
+
+                                                                             Maximum load = .................................. N
+                                                                                                                             (1)
+
+
+
+
+4
+                                      *H28023A0432*
+                                                                                                                                               Leave
+                                                                                                                                               blank
+(c) A force–extension graph for a material is shown. Three regions A, B and C are
+    labelled.
+
+
+
+
+                                                                                 C
+                 Force
+
+                                                         B
+
+
+                                A
+                          0
+                                                              Extension
+
+
+   (i) In which region is Hooke’s law obeyed?
+
+                                                                                                              ..........................
+                                                                                                                                    (1)
+
+   (ii) In which region is the material easiest to extend?
+
+                                                                                                              ..........................
+                                                                                                                                    (1)
+
+   (iii) Explain your answer to (ii).
+
+        ................................................................................................................................
+
+        ................................................................................................................................
+
+        ................................................................................................................................
+                                                                                                                                    (1)       Q1
+
+                                                                                                             (Total 7 marks)
+
+
+
+
+                                                                                                                                                5
+                              *H28023A0532*                                                                                                Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+2.   A circuit contains a resistor R, a thermistor and a buzzer connected to a cell as shown. The
+     circuit can be used as a simple fire alarm.
+
+
+
+
+                                                        R
+
+
+
+
+     (a) (i) Complete the sentence.
+
+              When temperature increases, the resistance of a
+
+              thermistor ........................................
+                                                                                                                                          (1)
+
+         (ii) What happens to the current in the circuit when the temperature increases?
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+     (b) (i) State the equation which relates voltage, current and resistance.
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+         (ii) When temperature increases, does the voltage across R stay the same, increase or
+              decrease?
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+         (iii) Explain your answer.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (2)
+
+
+
+
+6
+                                    *H28023A0632*
+                                                                                            Leave
+                                                                                            blank
+(c) The buzzer starts to sound when the voltage across R is a particular value. Add a
+    voltmeter to the circuit diagram to show how this voltage is measured.
+                                                                                  (1)      Q2
+
+                                                                     (Total 7 marks)
+
+
+
+
+                   QUESTION 3 IS ON THE NEXT PAGE
+
+
+
+
+                                                                                             7
+                      *H28023A0732*                                                     Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+3.   (a) (i) Define frequency.
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+         (ii) Define time period.
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+     (b) A student has a heart rate of 72 beats per minute.
+         Calculate
+
+         (i) the frequency of his heart beat in hertz
+
+
+                                                                                  Frequency = ................................ Hz
+                                                                                                                               (1)
+
+         (ii) the time period of his heart beat in seconds.
+
+
+                                                                                  Time period = ................................. s
+                                                                                                                               (1)
+
+     (c) Generally the heavier an animal is, the lower is its heart rate. The data in the table
+         gives the heart rate of animals of different masses.
+
+          Mass (kg)                                           100          200           300           400           500           600
+          Heart rate (beats per minute)                        63           53            48            45            42            40
+
+         (i) Use the grid opposite to plot a graph of heart rate against mass. Draw a smooth
+             curve for your plotted points.
+                                                                                         (3)
+
+
+
+
+8
+                                    *H28023A0832*
+                                                                                                                                                    Leave
+                                                                                                                                                    blank
+
+
+
+
+                 60 ±
+
+Heart rate
+in beats
+per minute
+
+                 50 ±
+
+
+
+
+                 40 ±
+                  ±                 ±                  ±                  ±                  ±                  ±                  ±
+                     0                  100                200            300                    400               500                600
+                                                                        Mass in kg
+
+     (ii) This animal has a mass of 5000 kg.
+
+
+
+
+         Explain why you cannot use your graph to predict the heart rate of this animal.
+
+             ................................................................................................................................
+
+             ................................................................................................................................
+                                                                                                                                         (1)       Q3
+
+                                                                                                                  (Total 8 marks)
+
+
+
+
+                                                                                                                                                     9
+                                   *H28023A0932*                                                                                                Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+4.   (a) Define the following terms.
+
+         (i) Atomic number
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+
+         (ii) Mass number
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+
+         (iii) Isotope
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+
+     (b) How many of the following particles are found in a neutral atom of 23
+                                                                            11 Na?
+
+
+         (i) protons
+
+                                                                                                                     ..........................
+                                                                                                                                           (1)
+
+         (ii) neutrons
+
+                                                                                                                     ..........................
+                                                                                                                                           (1)
+
+         (iii) electrons
+
+                                                                                                                     ..........................
+                                                                                                                                           (1)
+
+     (c) Alpha, beta and gamma are three types of ionising radiation. Which one of these
+         radiations does not contain any of the particles mentioned in (b)?
+
+         .......................................................................................................................................
+                                                                                                                                            (1)
+
+     (d) State one danger of ionising radiations.
+
+         .......................................................................................................................................
+                                                                                                                                            (1)    Q4
+
+                                                                                                                     (Total 8 marks)
+
+
+
+
+10
+                                    *H28023A01032*
+                                                                                                                                                       Leave
+                                                                                                                                                       blank
+5.   (a) Two students make a two-dimensional model of a liquid.
+
+
+
+
+         Give one criticism of the arrangement of the particles in this model.
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+                                                                                                                                            (1)
+
+     (b) When the temperature of a liquid is raised, evaporation takes place.
+
+         (i) What happens to the particles during evaporation?
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+
+         (ii) Describe what has happened to the position and motion of the particles after all
+              the liquid has evaporated.
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+                                                                                                                                           (2)        Q5
+
+                                                                                                                     (Total 4 marks)
+
+
+
+
+                                                                                                                                                       11
+                                    *H28023A01132*                                                                                                 Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+6.   (a) The diagram shows a flat circular coil carrying a current. On the diagram, sketch the
+         magnetic field pattern of the coil. Use arrows to show the direction of the magnetic
+         field lines.
+
+
+
+
+                                                                                                         axis of coil
+
+
+
+
+                                            coil
+                                                                                                                                         (3)
+
+     (b) When there is a current in the coils the electromagnet shown below is able to carry
+         small loads from a hook. When the current is switched off the hook and load fall
+         off.
+                                                                    core
+
+
+
+                           coil                                                                       coil
+
+
+
+                                                                                                      hook
+
+
+                                                                                                      load
+
+
+
+
+         (i) Name a suitable material for the core and the hook.
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+
+
+
+12
+                                  *H28023A01232*
+                                                                                                                                            Leave
+                                                                                                                                            blank
+(ii) Explain why this material is suitable.
+
+     ................................................................................................................................
+
+     ................................................................................................................................
+
+     ................................................................................................................................
+                                                                                                                                 (2)       Q6
+
+                                                                                                          (Total 6 marks)
+
+
+
+
+                       QUESTION 7 IS ON THE NEXT PAGE
+
+
+
+
+                                                                                                                                            13
+                         *H28023A01332*                                                                                                 Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+7.   (a) The diagram shows a step-up transformer.
+
+
+
+
+                                                                                               36 turns
+               12 turns
+               input voltage 40 V
+
+
+
+
+         (i) Calculate the value of the output voltage.
+
+                ................................................................................................................................
+
+                ................................................................................................................................
+
+                                                                                    Output voltage = ............................ V
+                                                                                                                                (3)
+
+         (ii) Is the output voltage a.c. or d.c.?
+
+                                                                                                                 ...............................
+                                                                                                                                            (1)
+
+     (b) The diagram below shows an electricity generation and transmission system. Step-up
+         and step-down transformers are used.
+         On the dotted lines label these transformers U (step-up) or D (step-down).
+
+                                                               Transmission lines
+
+
+
+
+        ..............
+
+                                                                                  ..............
+
+
+
+                                                                                 House
+                                                                                                                       not to
+                                                                                                                       scale
+
+                                                                                                                                            (1)    Q7
+
+                                                                                                                     (Total 5 marks)
+
+
+
+
+14
+                                    *H28023A01432*
+                                                                                                    Leave
+                                                                                                    blank
+8.   A student makes a list of some of the quantities she has learned about in physics.
+
+     Tick (9) those quantities on her list which are vectors.
+
+
+
+                                   acceleration
+
+                                   density
+
+                                   force
+
+                                   frequency
+
+                                   energy
+
+                                   mass
+
+                                   power
+
+                                   speed
+
+                                   temperature
+
+                                   time
+
+                                   velocity
+
+                                   volume
+                                                                                                   Q8
+
+                                                                              (Total 3 marks)
+
+
+
+
+                                                                                                    15
+                           *H28023A01532*                                                       Turn over
+                                                                                                            Leave
+                                                                                                            blank
+9.   The diagram shows an electrical circuit.
+
+                                              electricity supply
+                                                   +      —
+
+
+
+
+                                                     lamp
+
+     (a) Complete the sentence.
+
+         The .................................... across the lamp is the energy transferred per
+
+         unit .................................... passing through the lamp.
+                                                                                                      (2)
+
+     (b) Complete the table to show what each abbreviation represents in the equation
+
+                                                   Q=I×t
+
+         One has been done for you.
+
+
+                                 Abbreviation                  Represents
+
+                                         Q
+
+                                          I
+
+                                          t                        time
+
+                                                                                                      (2)   Q9
+
+                                                                                          (Total 4 marks)
+
+
+
+
+16
+                              *H28023A01632*
+                                                                                                                                                      Leave
+                                                                                                                                                      blank
+10. A teacher uses a microphone and another piece of equipment to display a sound wave.
+
+
+
+
+                                                                                                d
+
+
+
+                          microphone
+
+
+
+
+    (a) Name the other piece of equipment.
+
+        .......................................................................................................................................
+                                                                                                                                           (1)
+
+    (b) The teacher measures distance d on the screen.
+
+        Complete the sentences.
+
+        (i) Distance d represents .............................................................................................
+                                                                                                                           (1)
+
+        (ii) Distance d becomes smaller. This is because the sound which goes to the
+
+              microphone has become ........................................................................................
+                                                                                                                        (1)
+
+    (c) Complete the sentence.
+
+        The pitch of the sound depends on ...............................................................................
+
+        .......................................................................................................................................
+                                                                                                                                           (1)       Q10
+
+                                                                                                                    (Total 4 marks)
+
+
+
+
+                                                                                                                                                      17
+                                   *H28023A01732*                                                                                                 Turn over
+        BLANK PAGE
+
+
+
+
+18
+     *H28023A01832*
+                                                                                                                                                       Leave
+                                                                                                                                                       blank
+11. Coal-fired power stations are used to produce large quantities of electricity. There are
+    advantages and disadvantages of producing electricity in this way.
+
+    (a) State two advantages other than cost.
+
+        1 ....................................................................................................................................
+
+         .......................................................................................................................................
+
+        2 ....................................................................................................................................
+
+         .......................................................................................................................................
+                                                                                                                                            (2)
+
+    (b) State two disadvantages other than cost.
+
+        1 ....................................................................................................................................
+
+         .......................................................................................................................................
+
+        2 ....................................................................................................................................
+
+         .......................................................................................................................................
+                                                                                                                                            (2)       Q11
+
+                                                                                                                     (Total 4 marks)
+
+
+
+
+                                                                                                                                                       19
+                                    *H28023A01932*                                                                                                 Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+12. A fishing boat is floating on the still water of a deep lake.
+
+
+
+
+     The fisherman drops a heavy anchor into the lake. The anchor falls through the water and
+     does not hit anything until it reaches the bottom.
+
+     (a) Three forces act on the anchor as it falls through the water.
+
+         (i) One of these forces is upthrust. State the name and direction of the other two
+             forces.
+
+              1 .............................................................................................................................
+
+              2 .............................................................................................................................
+                                                                                                                                         (2)
+
+         (ii) Which of the three forces changes significantly as the anchor falls?
+
+              ...................................................
+
+              State how and why it changes.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (2)
+
+
+
+
+20
+                                  *H28023A02032*
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+(b) The mass of the anchor is 12 kg. At one point in its fall the unbalanced force on the
+    anchor is 15 N.
+
+    Calculate the acceleration of the anchor at this point and give its unit.
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+
+                                                        Acceleration = ..........................................................
+                                                                                                                             (3)
+
+(c) After a short time the anchor reaches its terminal velocity.
+
+    (i) Describe the motion of the anchor when it is at its terminal velocity.
+
+           ................................................................................................................................
+
+           ................................................................................................................................
+                                                                                                                                       (2)
+
+    (ii) State the size of the unbalanced force on the anchor as it falls at its terminal
+         velocity.
+
+           ................................................................................................................................
+                                                                                                                                       (1)         Q12
+
+                                                                                                               (Total 10 marks)
+
+
+
+
+                                                                                                                                                   21
+                                *H28023A02132*                                                                                                 Turn over
+                                                                                                                                                    Leave
+                                                                                                                                                    blank
+13. The diagram shows a 9 V battery.
+
+
+
+
+     (a) The battery contains six cells connected in series.
+
+         Calculate the voltage of each cell.
+
+          .......................................................................................................................................
+
+                                                                                               Voltage = .............................. V
+                                                                                                                                      (1)
+
+     (b) Complete the sentence.
+
+         Current is the rate of flow of ........................................................................................
+                                                                                                                            (1)
+
+     (c) The battery supplies an average current of 0.20 A for 3.0 hours. Use the equation
+
+                                 energy transferred = current × voltage × time
+
+         to calculate how much energy the battery transfers during this time and give its unit.
+
+          .......................................................................................................................................
+
+          .......................................................................................................................................
+
+                                                                                              Energy = ..................................
+                                                                                                                                     (3)
+
+     (d) Describe the nature of an electric current in a metal wire.
+
+          .......................................................................................................................................
+
+          .......................................................................................................................................
+                                                                                                                                             (2)
+
+
+
+
+22
+                                     *H28023A02232*
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+(e) The battery is described as a 9 V d.c. supply.
+    State what the letters d.c. stand for.
+
+     .......................................................................................................................................
+                                                                                                                                        (1)
+
+(f) State two differences between a mains supply and the supply from the battery.
+
+    1 ....................................................................................................................................
+
+    2 ....................................................................................................................................
+                                                                                                                                      (2)          Q13
+
+                                                                                                               (Total 10 marks)
+
+
+
+
+                                                                                                                                                   23
+                                *H28023A02332*                                                                                                 Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+14. (a) State one use for optical fibres.
+
+         .......................................................................................................................................
+                                                                                                                                            (1)
+
+     (b) The diagram shows a ray of light moving through part of an optical fibre.
+
+         (i) Add the normal and the angle of incidence to the diagram.
+                                                                                                                                           (2)
+
+
+
+
+         (ii) Name the process which takes place in the diagram.
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+
+         (iii) Use the term critical angle to explain why the process takes place.
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+
+
+
+
+24
+                                    *H28023A02432*
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+(c) (i) State the equation which relates critical angle and refractive index.
+
+           ................................................................................................................................
+                                                                                                                                       (1)
+
+    (ii) The critical angle for glass in an optical fibre is 41.5°.
+
+                                                  cos 41.5° = 0.749
+                                                  sin 41.5° = 0.663
+                                                  tan 41.5° = 0.885
+
+           Calculate the refractive index of glass to three significant figures.
+
+           ................................................................................................................................
+
+           ................................................................................................................................
+
+                                                                                Refractive index = ............................
+                                                                                                                           (3)
+
+(d) A bicycle reflector is made of transparent red plastic. The diagram shows the path of
+    a ray of light through part of the reflector.
+
+
+
+
+    The critical angle for the transparent red plastic is less than 45°. Explain how you can
+    tell this from the diagram.
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+
+     .......................................................................................................................................
+                                                                                                                                        (3)        Q14
+
+                                                                                                               (Total 12 marks)
+
+
+
+
+                                                                                                                                                   25
+                                *H28023A02532*                                                                                                 Turn over
+                                                                                                                                                Leave
+                                                                                                                                                blank
+15. (a) A student reads in a science text book that
+
+
+                      molecules in a gas exert a force on the walls of their container
+
+        (i) Describe the motion of the molecules in a gas.
+
+             ................................................................................................................................
+
+             ................................................................................................................................
+
+             ................................................................................................................................
+
+             ................................................................................................................................
+                                                                                                                                         (3)
+
+        (ii) Explain how molecules exert a significant force.
+
+             ................................................................................................................................
+
+             ................................................................................................................................
+
+             ................................................................................................................................
+
+             ................................................................................................................................
+                                                                                                                                         (3)
+
+
+
+
+26
+                                 *H28023A02632*
+                                                                                                                                                Leave
+                                                                                                                                                blank
+(b) The student also reads that
+
+
+            the relationship between pressure and volume for a gas is p1V1 = p2V2
+
+
+    A weather balloon is elastic. On the ground the pressure of the gas inside the weather
+    balloon is 500 kPa and its volume is 1.2 m3. As the weather balloon rises its volume
+    increases.
+
+    (i) Calculate the pressure in kilopascals inside the weather balloon when its volume
+        has become 6.0 m3.
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+
+                                                                             Pressure = .................................. kPa
+                                                                                                                            (2)
+
+    (ii) State two assumptions that you made.
+
+        1 .............................................................................................................................
+
+        2 .............................................................................................................................
+                                                                                                                                   (2)          Q15
+
+                                                                                                            (Total 10 marks)
+
+
+
+
+                                                                                                                                                27
+                             *H28023A02732*                                                                                                 Turn over
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+16. Uranium-235 can be used as the fuel in a nuclear power station.
+
+     (a) A uranium-235 nucleus can be split by a collision with a neutron. The diagram shows
+         what happens.
+
+
+
+
+     neutron
+
+                         uranium-235 nucleus
+
+
+
+
+         (i) Name the process shown.
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+
+         (ii) Three more neutrons are produced in this case. Describe how they can produce
+              a chain reaction.
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+                                                                                                                                           (2)
+
+         (iii) The process releases a lot of energy. In what form is this energy released?
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+
+
+
+
+28
+                                   *H28023A02832*
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+    (iv) It is easier to hit a nucleus with a neutron than with an alpha particle. Explain
+         why.
+
+           ................................................................................................................................
+
+           ................................................................................................................................
+
+           ................................................................................................................................
+
+           ................................................................................................................................
+                                                                                                                                       (3)
+
+(b) The process in (a) occurs in the reactor of a nuclear power station. The reactor
+    contains a moderator and control rods. State and explain the purpose of
+
+    (i) the moderator .........................................................................................................
+
+           ................................................................................................................................
+
+           ................................................................................................................................
+                                                                                                                                       (2)
+
+    (ii) the control rods ......................................................................................................
+
+           ................................................................................................................................
+
+           ................................................................................................................................
+                                                                                                                                       (2)        Q16
+
+                                                                                                              (Total 11 marks)
+
+
+
+
+                            QUESTION 17 IS ON THE NEXT PAGE
+
+
+
+
+                                                                                                                                                  29
+                               *H28023A02932*                                                                                                 Turn over
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+17.     The mass of a rugby ball is 0.44 kilograms.
+
+
+
+
+      The ball is kicked into the air. Just after it has been kicked the kinetic energy of the rugby
+      ball is 26.62 joules.
+
+      (a) (i) State the equation that relates kinetic energy, mass and speed.
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+
+          (ii) Calculate the speed, in metres per second, of the ball just after it has been
+               kicked.
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+
+                                                                                   Speed = ...................................... m/s
+                                                                                                                                  (2)
+
+
+
+
+30
+                                   *H28023A03032*
+                                                                                                                                            Leave
+                                                                                                                                            blank
+(b) (i) State the equation which relates the acceleration of free fall g, gravitational
+        potential energy, height and mass.
+
+         ................................................................................................................................
+                                                                                                                                     (1)
+
+    (ii) Calculate the maximum change in height in metres reached by the ball.
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+
+                                                           Maximum height = ......................................... m
+                                                                                                                     (2)
+
+    (iii) What assumption did you make to calculate the maximum height?
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+                                                                                                                                     (1)    Q17
+
+                                                                                                              (Total 7 marks)
+                                                                            TOTAL FOR PAPER: 120 MARKS
+
+                                                          END
+
+
+
+
+                                                                                                                                             31
+                             *H28023A03132*
+        BLANK PAGE
+
+
+
+
+32
+     *H28023A03232*
+

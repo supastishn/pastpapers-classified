@@ -1,0 +1,1636 @@
+                               Write your name here
+                                Surname                                             Other names
+
+
+                                                                    Centre Number                 Candidate Number
+                               Pearson Edexcel Certificate
+                               Pearson Edexcel
+                               International GCSE
+
+
+                                Physics
+                                Unit: KPH0/4PH0
+                                Science (Double Award) KSC0/4SC0
+                                Paper: 1P
+                                Tuesday 19 January 2016 – Afternoon                               Paper Reference
+                                                                                              KPH0/1P 4PH0/1P
+                                Time: 2 hours                                                 KSC0/1P 4SC0/1P
+
+                                You must have:                                                                Total Marks
+                                Ruler, calculator, protractor
+
+
+
+                        Instructions
+                        • Use   black ink or ball-point pen.
+                        • centre
+                          Fill in the boxes at the top of this page with your name,
+                                   number and candidate number.
+                        • Answer allthequestions.
+                          Answer
+                        • – there may bequestions   in the spaces provided
+                                            more space than you need.
+                        • Show    all the steps in any calculations and state the units.
+                        • your mind
+                          Some    questions must be answered with a cross in a box . If you change
+                                        about an answer, put a line through the box and then mark
+                                your new answer with a cross    .
+
+                        Information
+                        • The total mark for this paper is 120.
+                        • – use this asfora guide
+                          The marks          each question are shown in brackets
+                                                  as to how much time to spend on each question.
+
+                        Advice
+                        • Read  each question carefully before you start to answer it.
+                        • Try toyour
+                          Write      answers neatly and in good English.
+                        • Checkanswer   every question.
+                        • your answers if you have time at the end.
+                                                                                                                    Turn over
+
+
+P46803A
+©2016 Pearson Education Ltd.
+                                               *P46803A0128*
+1/1/1/1/1/1/1/
+                                               EQUATIONS
+
+You may find the following equations useful.
+
+
+
+
+                                                                                       DO NOT WRITE IN THIS AREA
+       energy transferred = current × voltage × time               E=I×V×t
+
+       pressure × volume = constant                                p1 × V1 = p2 × V2
+
+                          1                                               1
+       frequency =                                                  f =
+                     time period                                          T
+
+                 work done                                                W
+       power =                                                      P=
+                 time taken                                               t
+
+                 energy transferred                                       W
+       power =                                                      P=
+                    time taken                                            t
+
+                         2π × orbital radius                              2×π×r
+       orbital speed =                                             v=
+                            time period                                     T
+
+
+
+
+                                                                                       DO NOT WRITE IN THIS AREA
+       Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+
+
+
+                                                                                       DO NOT WRITE IN THIS AREA
+
+
+
+
+   2
+                                *P46803A0228*
+                                                                                                                                                                             Answer ALL questions.
+                            1 The Sun emits visible light, infrared and ultraviolet that travel through space and
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                              reach the surface of the Earth.
+                                         (a) State two similarities between visible light, infrared and ultraviolet.
+                                                                                                                                                                                                                                                                                                                                                                               (2)
+
+                            1 . . . . . . . . ................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .............. .............................................................................................................................. . . . . . . . . . . . . . . . . . . . .
+
+                            2 . . . . . . . . ................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .............. .............................................................................................................................. . . . . . . . . . . . . . . . . . . . .
+
+                                         (b) Too much exposure to infrared and ultraviolet can cause damage to the human body.
+                                                       State the damage that each can cause.
+                                                                                                                                                                                                                                                                                                                                                                               (2)
+
+                            infrared ......................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ................................. ............................................................................................................ . . . . . . . . . . . . . . . . . . . .
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                            ultraviolet .................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ....................................... ..................................................................................................... . . . . . . . . . . . . . . . . . . . . .
+
+                            . . . . . . . . . . . . ................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                         (c) Seven colours can be seen in the visible light spectrum.
+                                                       Which colour has the longest wavelength?
+                                                                                                                                                                                                                                                                                                                                                                               (1)
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                                                            (Total for Question 1 = 5 marks)
+
+
+
+
+DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                             3
+                                                                                                                                          *P46803A0328*                                                                                                                                                                                                                            Turn over
+2 (a) All metals are good conductors of electricity.
+
+       Which of these non-metals can conduct electricity?
+
+
+
+
+                                                                  DO NOT WRITE IN THIS AREA
+                                                            (1)
+       A carbon
+       B chalk
+       C plastic
+       D rubber
+
+   (b) The current in a metallic conductor is a flow of
+                                                            (1)
+       A negatively charged electrons
+       B negatively charged protons
+       C positively charged electrons
+       D positively charged protons
+
+
+
+
+                                                                  DO NOT WRITE IN THIS AREA
+   (c) Some metals and alloys are magnetic.
+       Which of these is magnetic?
+                                                            (1)
+       A aluminium
+       B copper
+       C gold
+       D steel
+
+
+
+
+                                                                  DO NOT WRITE IN THIS AREA
+
+
+
+
+   4
+                             *P46803A0428*
+                            (d) Which of these field patterns is correct?
+                                                                                                         (1)
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                               A
+
+
+
+                                                  S                  S
+
+
+
+
+                               B
+
+
+
+
+                                                  S                  N
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                               C
+
+
+
+
+                                                  N                  N
+
+
+
+
+                               D
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                                  N                  S
+
+
+
+
+                                                                            (Total for Question 2 = 4 marks)
+
+
+
+
+                                                                                                                5
+                                                      *P46803A0528*                                       Turn over
+3 The diagram shows four planets, P, Q, R and S, orbiting a star.
+
+
+
+
+                                                                                       DO NOT WRITE IN THIS AREA
+                                                                        Not to
+                                                                        scale
+
+
+
+
+                                      R                      S
+
+
+                                                                    Q
+                          P
+
+
+
+
+                                                                                       DO NOT WRITE IN THIS AREA
+   (a) This combination of planets and a star is most like
+                                                                                 (1)
+       A a galaxy
+       B the Milky Way
+       C the Solar System
+       D the universe
+
+
+   (b) Planet Q has a moon.
+       On the diagram, draw the orbit of this moon.
+
+
+
+
+                                                                                       DO NOT WRITE IN THIS AREA
+                                                                                 (1)
+   (c) On the diagram, draw the orbit of a comet.
+                                                                                 (2)
+
+
+
+
+   6
+                              *P46803A0628*
+                                         (d) Planets nearer to the star take less time to orbit the star.
+                                                       (i) Suggest why.
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                              (1)
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                       (ii) Planet P makes one complete orbit.
+
+                                                                     During this time
+                                                                                                                                                                                                                                                                                                                                                                              (1)
+                                                                     A planet R makes more orbits than S
+                                                                     B planet R makes fewer orbits than Q
+                                                                     C planet S makes more orbits than P
+                                                                     D planet Q makes fewer orbits than P
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                         (e) As the planets orbit the star, the distances between the planets change.
+                                                       Planet P is 200 million km from the star and planet R is 50 million km from the
+                                                       star.
+
+                                                       (i) Calculate the maximum distance between planet P and planet R.
+                                                                                                                                                                                                                                                                                                                                                                              (1)
+
+
+
+
+                                                                                                                                                                                                maximum distance = ............................................. million km
+
+                                                       (ii) Calculate the minimum distance between planet P and planet R.
+                                                                                                                                                                                                                                                                                                                                                                              (1)
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                 minimum distance = ............................................. million km
+
+                                                                                                                                                                                                                                                           (Total for Question 3 = 8 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                            7
+                                                                                                                                         *P46803A0728*                                                                                                                                                                                                                            Turn over
+4 The diagram shows an air track that can be used to investigate motion.
+             Air comes out through a series of small holes in the air track.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+             A small glider floats on a cushion of air.
+
+
+
+                                                                                                                                                                card
+
+
+
+                                                                                                                                                                                                                                                                                 glider
+
+                                                                                                                                                                                                                                air holes
+                                                              air in
+
+             (a) (i) The diagram below shows the glider at rest on the air track.
+                                         Complete the diagram to show the forces acting on the glider.
+                                         Label the forces.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+                                         One force arrow has been drawn for you.
+                                                                                                                                                                                                                                                                                                                                                   (3)
+
+                                                                                                                                                           . . . . ................................................
+
+
+
+
+                           (ii) Explain what effect the cushion of air has on the movement of the glider.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                   (2)
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+              8
+                                                                                                              *P46803A0828*
+                            (b) Two light gates connected to a data logger are placed above the air track so that
+                                the card will pass through them.
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                               The glider moves at a constant speed to the right.
+
+                                                                    1                         2
+                                                                           light gates
+
+
+
+                                                     glider
+                                                                                      air track
+
+
+                               The length of the card is 8.3 cm.
+                               The card takes 314 ms to pass through the first light gate.
+
+                               (i) State the relationship between average speed, distance moved and time
+                                   taken.
+                                                                                                                                                 (1)
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                               (ii) Calculate the average speed of the card as it passes through the first light gate.
+                                                                                                                                                 (2)
+
+
+
+
+                                                                                average speed = ............................................. cm/s
+
+                               (iii) State the time taken for the card to pass through the second light gate.
+                                                                                                                                                 (1)
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                                                                          time taken = ............................................. ms
+
+                                                                                         (Total for Question 4 = 9 marks)
+
+
+
+
+                                                                                                                                                          9
+                                                      *P46803A0928*                                                                                Turn over
+5 (a) A student investigates the resistance of a lamp.
+        (i) The student uses a circuit that contains an ammeter, a battery, a lamp and a
+
+
+
+
+                                                                                                                                                               DO NOT WRITE IN THIS AREA
+            voltmeter to determine the resistance of the lamp.
+           Draw a circuit diagram to show how he should connect the apparatus.
+                                                                                                                                                     (3)
+
+
+
+
+                                                                                                                                                               DO NOT WRITE IN THIS AREA
+        (ii) State the relationship between voltage, current and resistance.
+                                                                                                                                                     (1)
+
+
+
+
+        (iii) The student obtains this graph for a filament lamp.
+
+                                           2.0
+
+                                           1.5
+                            current in A
+                                           1.0
+
+                                           0.5
+
+                                            0
+                                                 0         2         4          6         8        10 12
+                                                                          voltage in V
+
+
+
+
+                                                                                                                                                               DO NOT WRITE IN THIS AREA
+           Calculate the resistance of the lamp when the voltage is 6.0 V.
+           Give the unit.
+                                                                                                                                                     (3)
+
+
+
+
+                                            resistance = .............................................................. unit ...............................
+
+   10
+                             *P46803A01028*
+                               (iv) The student reverses the battery connections and then repeats his measurements.
+                                   On the axes below, sketch the graph that he would obtain.
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                   Part of the graph has been done for you.
+                                                                                                                        (2)
+                                                                      current in A
+
+
+
+
+                                                                          0                           voltage in V
+                                                                              0
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                            (b) The student replaces the filament lamp with a light emitting diode (LED).
+                                He notices that there is no current in the diode when the battery is reversed.
+                                He replaces the battery with an a.c. supply.
+                               Which graph shows how the current in the diode varies with time?
+                                                                                                                        (1)
+
+                                   current                                            current
+
+                                          0                                                 0
+                                                             time                                                time
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                                         A                                                 B
+
+
+
+
+                                   current                                            current
+
+                                          0                                                 0
+                                                             time                                                time
+
+
+                                                         C                                                 D
+                                                                                     (Total for Question 5 = 10 marks)
+
+                                                                                                                               11
+                                                    *P46803A01128*                                                       Turn over
+6 (a) Which diagram shows the reflection of a ray of light at a plane mirror?
+                                                                                                                       (1)
+
+
+
+
+                                                                                                                                  DO NOT WRITE IN THIS AREA
+                   A                        B                           C                                        D
+
+   (b) The diagram below shows a ray of light as it passes from air into a glass block.
+        The angle of incidence is 43° and the light is refracted as shown.
+
+
+
+
+                                                                                                                                  DO NOT WRITE IN THIS AREA
+
+
+
+        (i) On the diagram, draw the normal for this refraction.
+                                                                                                                       (1)
+        (ii) On the diagram, mark the angle of refraction.
+                                                                                                                       (1)
+        (iii) Measure the angle of refraction.
+
+
+
+
+                                                                                                                                  DO NOT WRITE IN THIS AREA
+                                                                                                                       (1)
+
+                                                                                                                              °
+                                                         angle of refraction = ............................................
+
+
+
+
+   12
+                             *P46803A01228*
+                                                       (iv) State the relationship between refractive index, angle of incidence and angle
+                                                            of refraction.
+                                                                                                                                                                                                                                                                                                                                                                               (1)
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                                       (v) Calculate the refractive index of the glass.
+                                                                                                                                                                                                                                                                                                                                                                               (2)
+
+
+
+
+                                                                                                                                                                                                                                                          refractive index = ............................................
+
+                                         (c) The diagram shows how light can travel in a glass fibre.
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                light
+
+
+
+
+                                                       (i) What is the name given to the effect shown?
+                                                                                                                                                                                                                                                                                                                                                                               (1)
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                       (ii) Explain what is happening to the light in the glass fibre.
+                                                                                                                                                                                                                                                                                                                                                                               (3)
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                                                       (Total for Question 6 = 11 marks)
+
+                                                                                                                                                                                                                                                                                                                                                                                                           13
+                                                                                                                                   *P46803A01328*                                                                                                                                                                                                                                  Turn over
+7 Scientists use the term radiation in different ways.
+             Sometimes radiation means streams of particles and sometimes radiation means high
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+             frequency waves.
+             (a) Draw a straight line from each description to the type of radiation it describes.
+                                                                                                                                                                                                                                                                                                                                                   (3)
+
+                                                                                  description                                                                                                                                                        type of radiation
+
+
+                                                                                                                                                                                                                                                                            alpha
+                                                                         electromagnetic
+                                                                              waves
+                                                                                                                                                                                                                                                                              beta
+                                                                         particles with a
+                                                                         negative charge
+                                                                                                                                                                                                                                                                        gamma
+                                                                           particles with a
+                                                                           positive charge
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                       neutron
+
+
+             (b) Alpha, beta and gamma radiations are described as ionising.
+                           (i) Complete the table to show alpha, beta and gamma radiations in order of
+                               increasing ionisation.
+                                                                                                                                                                                                                                                                                                                                                   (1)
+
+                  least ionising                                                                                                                                                                                                                                                                                                   most ionising
+
+
+
+
+                           (ii) Describe two ways in which these ionising radiations can cause harm.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                   (2)
+
+1. . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ................. ........................................................................................................................... . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+2. . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ................. .......................................................................................................................... . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . ................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+            14
+                                                                                                       *P46803A01428*
+                                         (c) People who work with ionising radiations need to measure the amount of
+                                             radiation they are exposed to.
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                                       For many years, a film badge was used to detect the radiations.
+                                                       The diagram shows how a film badge is constructed.
+
+
+                                                                                                                                                                                                                                                                                                               photographic film
+
+
+                                                                                                                                                                                                                                                                                                      absorber windows
+                                                                                                                                                                                                                                                                                                      in front of film
+
+
+
+                                                       Each absorber window is made from different thicknesses of paper,
+                                                       aluminium or lead.
+                                                       Complete the table to show if alpha, beta and gamma radiations penetrate each
+                                                       material. Some have been done for you.
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                                       Use the words ‘goes through’ or ‘stopped’.
+                                                                                                                                                                                                                                                                                                                                                                              (3)
+
+
+                                                                                                                                                       0.1 cm paper                                                                      0.5 cm aluminium                                                                                         0.5 cm lead
+
+                                                           alpha radiation                                                                                                                                                                                                                                                                             stopped
+
+                                                             beta radiation                                                                                                                                                                                 stopped
+
+                                                       gamma radiation                                                                                    goes through
+
+
+                                         (d) State the name of another device that can be used to detect alpha radiation.
+                                                                                                                                                                                                                                                                                                                                                                              (1)
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                      (Total for Question 7 = 10 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                          15
+                                                                                                                                   *P46803A01528*                                                                                                                                                                                                                                 Turn over
+8 (a) A student uses this apparatus to investigate electromagnetic induction.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+                                                                                                                        N
+
+                                                                                                                                                                                                                                                              101
+                                                                                                                                                                                                                                                  32                         23                 sensitive
+                                                                                                                        S                                                                                                                                   + –                                 ammeter
+                                                    coil of wire
+
+
+
+                           When the S pole of the magnet is moved into the coil, the pointer on the sensitive
+                           ammeter moves to the left.
+                           Describe two ways that the student can make the pointer move to the right.
+                                                                                                                                                                                                                                                                                                                                                   (2)
+
+1 . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .............. ............................................................................................................................. . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+. . . . . . . . . . . . ................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+2 . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............... .............................................................................................................................. . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . ..................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+             (b) The student has a bicycle with a dynamo (generator) that supplies electricity for its lights.
+                 The diagram shows the dynamo.
+                           The friction wheel, W, presses against the bicycle tyre. When the student pedals,
+                           the friction wheel turns and causes part Y to rotate.
+
+
+                                                 Key                                                                                                                                                                          X                                                                          Y
+
+                  W                              friction wheel                                                                                                                                    W                                                                                                                                      Z
+
+                  X                              axle
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+                  Y
+                                                                                                                                                                                     metal
+                                                                                                                                                                                     casing
+                  Z
+
+
+                           (i) Complete the key for the diagram by giving the names of parts Y and Z.
+                                                                                                                                                                                                                                                                                                                                                   (2)
+
+
+
+
+            16
+                                                                                                       *P46803A01628*
+                            (ii) The graph shows how the output voltage of the dynamo varies with time as
+                                 the student pedals steadily.
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                               2.0 –
+
+                                               1.0 –
+                                   voltage
+                                   in V        0.0 –   –     –    –       –       –        –         –         –
+                                                       0.01 0.02 0.03 0.04 0.05 0.06 0.07 0.08
+                                              –1.0 –                                      time in s
+
+                                              –2.0 –
+
+                               State the maximum output voltage of the dynamo.
+                                                                                                                                                (1)
+
+
+                                                                      maximum output voltage = ............................................ V
+
+                            (iii) Calculate the frequency of the output voltage.
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                                                                                                                                (2)
+
+
+
+
+                                                                                           frequency = ............................................ Hz
+                            (iv) Which row of the table is correct when the friction wheel turns faster?
+                                                                                                                                                (1)
+
+                                         Output voltage is         Frequency of output voltage is
+
+                               A      lower                       lower
+
+
+                               B      higher                      lower
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                               C      higher                      higher
+
+
+                               D      lower                       higher
+
+
+
+
+                                                                                                                                                         17
+                                                   *P46803A01728*                                                                                 Turn over
+                           (v) Apart from changing the speed of the friction wheel, suggest how the output
+                               voltage of the dynamo can be increased.
+                                                                                                                                                                                                                                                                                                                                                  (1)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                              DO NOT WRITE IN THIS AREA
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+             (c) The student cycles for 290 s.
+                           Her dynamo produces a constant useful power output of 3.1 W and is
+                           72% efficient.
+                           (i) Calculate the total useful energy output.
+                                                                                                                                                                                                                                                                                                                                                  (3)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                              DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                   useful energy output = ............................................ J
+
+                           (ii) State the relationship between efficiency, useful energy output and total
+                                energy input.
+                                                                                                                                                                                                                                                                                                                                                  (1)
+
+
+
+
+                           (iii) Calculate the total energy input.
+                                                                                                                                                                                                                                                                                                                                                  (3)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                              DO NOT WRITE IN THIS AREA
+
+
+                                                                                                                                                                                                              total energy input = ............................................ J
+
+                                                                                                                                                                                                                          (Total for Question 8 = 16 marks)
+
+            18
+                                                                                                       *P46803A01828*
+                            9 A resistance band is a stretchy plastic band that is used when doing exercises.
+                               The diagram shows a student exercising his leg by stretching a resistance band fixed
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                               to a wall.
+
+
+
+
+                                                      fixing point                                   resistance
+                                                                                                     band
+
+
+                                                                                   34 cm
+
+                               The student moves his leg 34 cm sideways as shown.
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                               The average resistance force is 23 N.
+
+                               (a) (i) State the relationship between work done, force and distance moved.
+                                                                                                                                                 (1)
+
+
+
+
+                                   (ii) Calculate the work done when the student moves his leg sideways once.
+                                                                                                                                                 (2)
+
+
+
+
+                                                                                           work done = ............................................ J
+
+                               (b) The student repeats this movement 15 times in 1 minute.
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                   Calculate the average power of the student during this exercise.
+                                                                                                                                                 (3)
+
+
+
+
+                                                                                                 power = ............................................ W
+
+                                                                                       (Total for Question 9 = 6 marks)
+
+
+                                                                                                                                                          19
+                                                       *P46803A01928*                                                                              Turn over
+10 Aneroid barometers are used to measure air pressure.
+             A student makes a model aneroid barometer as shown.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA
+            long thin pointer
+            taped to balloon
+            fabric
+
+
+
+
+            stretchy balloon
+            fabric that seals
+            the can                                                                                                                                                                                                  pivot
+
+
+
+                                                                                                                       can of air                                                                                                                                                               piece of card that
+                                                                                                                                                                                                                                                                                                acts as a scale
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA
+             (a) (i) The balloon fabric is attached to the can to stop the air escaping.
+                                         Explain how the air inside the can causes a pressure on the balloon fabric.
+                                                                                                                                                                                                                                                                                                                                                   (3)
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA
+
+
+
+
+            20
+                                                                                                       *P46803A02028*
+                                                       (ii) The balloon fabric is tight and flat.
+                                                            The pointer is horizontal as shown.
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                                                     Explain what happens to the different parts of the model when the
+                                                                     atmospheric pressure increases. [You may assume that the temperature
+                                                                     remains constant.]
+                                                                                                                                                                                                                                                                                                                                                                               (4)
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                       (iii) Suggest two ways that the model could be altered to increase its sensitivity to
+                                                             changes in atmospheric pressure.
+                                                                                                                                                                                                                                                                                                                                                                               (2)
+
+                            1 . . . . . . . . ................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .............. .............................................................................................................................. . . . . . . . . . . . . . . . . . . . . .
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                            2 . . . . . . . . ................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .............. .............................................................................................................................. . . . . . . . . . . . . . . . . . . . .
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                           21
+                                                                                                                                   *P46803A02128*                                                                                                                                                                                                                                  Turn over
+             (b) The student heats the air in her can by placing the can in a water bath.
+                           (i) State how this affects the reading shown by the pointer.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                   (1)
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                           (ii) Explain why this happens.
+                                                                                                                                                                                                                                                                                                                                                   (2)
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                      (Total for Question 10 = 12 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+
+
+
+
+            22
+                                                                                                       *P46803A02228*
+                            11 A student investigates the extension of an elastic band for different forces.
+                                         (a) (i) List the laboratory apparatus that the student needs for this investigation.
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                               (3)
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                       (ii) Extension, force and temperature are variables for this investigation.
+                                                                     Draw a line from each variable to its type.
+                                                                                                                                                                                                                                                                                                                                                                               (2)
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                                                                                                    variable                                                                                                                                                       type of variable
+
+
+                                                                                                                 extension                                                                                                                                                                           control
+
+
+                                                                                                                          force                                                                                                                                                               dependent
+
+
+                                                                                                            temperature                                                                                                                                                                   independent
+
+
+                                                       (iii) Describe how the student can measure the extension of the elastic band
+                                                             when he adds a force of 12 N.
+                                                                                                                                                                                                                                                                                                                                                                               (2)
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                           23
+                                                                                                                                   *P46803A02328*                                                                                                                                                                                                                                  Turn over
+             (b) The student obtains this data as he first adds weights to the elastic band (loading)
+                 and as he then removes weights from the band (unloading).
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+                                                                                              Extension in cm                                                                                                                                                                    Extension in cm
+                                        Force in N                                                                                                                                                                         Force in N
+                                                                                                             Loading                                                                                                                                                                        Unloading
+                                                          0                                                               0.0                                                                                                                 0                                                               0.0
+                                                          2                                                               2.3                                                                                                                 1                                                               1.4
+                                                          4                                                               5.3                                                                                                                 3                                                               5.0
+                                                          6                                                               9.8                                                                                                                 7                                                           14.8
+                                                          8                                                           15.3                                                                                                                    9                                                           19.1
+                                                        10                                                            20.0                                                                                                                 10                                                             20.0
+
+                           He plots the loading data on a graph as shown.
+                           (i) Suggest how the student could improve the quality of his data.
+                                                                                                                                                                                                                                                                                                                                                   (2)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                           (ii) Draw a curve of best fit through the loading data.
+                                                                                                                                                                                                                                                                                                                                                   (1)
+                           (iii) On the same axes, plot the unloading data.
+                                                                                                                                                                                                                                                                                                                                                   (2)
+                           (iv) Draw a curve of best fit through the unloading data.
+                                                                                                                                                                                                                                                                                                                                                   (1)
+                           (v) The student concludes that the band is an elastic material and that it obeys
+                               Hooke’s law.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+                                         Discuss whether his conclusion is correct.
+                                         You should support your argument with data.
+                                                                                                                                                                                                                                                                                                                                                   (3)
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+            24
+                                                                                                       *P46803A02428*
+                                      21.0 –
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                      20.0 –
+
+                                      19.0 –
+
+                                      18.0 –
+
+                                      17.0 –
+
+                                      16.0 –
+
+                                      15.0 –
+
+                                      14.0 –
+
+                                      13.0 –
+
+                                      12.0 –
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                      11.0 –
+                            extension
+                              in cm   10.0 –
+
+                                       9.0 –
+
+                                       8.0 –
+
+                                       7.0 –
+
+                                       6.0 –
+
+                                       5.0 –
+
+                                       4.0 –
+
+                                       3.0 –
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                       2.0 –
+
+                                       1.0 –
+
+                                       0.0 –
+                                          –    –    –   –   –   –     –      –   –    –     –    –
+                                           0    1   2   3   4    5     6     7   8     9   10    11
+                                                                force in N
+
+
+
+
+                                                                     (Total for Question 11 = 16 marks)
+
+                                                                                                            25
+                                               *P46803A02528*                                         Turn over
+12 An experimental solar updraft tower (SUT) was built in the south of Spain.
+             This part of Spain has little rainfall and is hot in summer months.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+             The SUT was used as a 50 kW electricity generator.
+             The diagram shows the component parts of the tower.
+             The cover allows visible light to pass through but traps infrared. Rows of blocks
+             under the cover absorb thermal radiation.
+
+                                                                                                                                                                                                                                                                                                     Not to
+                                                                                radiation from the Sun                                                                                                                                                                                               scale
+
+
+
+
+                                                                                                                                                                                                                                                turbine
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+                                                                                                   cover
+
+                                                                                                                                                                           A
+
+
+                                     blocks of material that
+                                     absorb thermal radiation
+
+             (a) (i) Explain what happens to the air at A just under the cover.
+                                                                                                                                                                                                                                                                                                                                                   (3)
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                               DO NOT WRITE IN THIS AREA
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                           (ii) On the diagram, mark the directions of the air movements over the blocks of
+                                material and through the turbine.
+                                                                                                                                                                                                                                                                                                                                                   (2)
+                           (iii) State the name of this effect.
+                                                                                                                                                                                                                                                                                                                                                   (1)
+
+. . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+            26
+                                                                                                       *P46803A02628*
+                                         (b) (i) Complete the energy transfer diagram for a SUT.
+                                                                                                                                                                                                                                                                                                                                                                               (2)
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                                                              ...................... . . . . . . . . . . . . . . . . . . . . . .                                                       . . . . ........................................                                                                         electrical
+
+                                                       (ii) Describe how a SUT can be used to generate electricity.
+                                                                                                                                                                                                                                                                                                                                                                               (2)
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                         (c) (i) Suggest why the SUT generates most electricity during daylight hours.
+                                                                                                                                                                                                                                                                                                                                                                               (1)
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                       (ii) Suggest why there are blocks of material that absorb thermal radiation in
+                                                            the SUT.
+                                                                                                                                                                                                                                                                                                                                                                               (1)
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                       (iii) Suggest an alternative to these blocks that would improve the total energy
+                                                             output of the SUT.
+                                                                                                                                                                                                                                                                                                                                                                               (1)
+
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............ ............................................................................................................................... . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+DO NOT WRITE IN THIS AREA
+                            . . . . . . . . . . . . .................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........... ............................................................................................................................... .. . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                                                  (Total for Question 12 = 13 marks)
+
+                                                                                                                                                                                                                                                       TOTAL FOR PAPER = 120 MARKS
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                           27
+                                                                                                                                   *P46803A02728*
+                                                                                                                               DO NOT WRITE IN THIS AREA
+
+
+
+
+                                                                                                                               DO NOT WRITE IN THIS AREA
+                                                       BLANK PAGE
+
+
+
+
+                                                                                                                               DO NOT WRITE IN THIS AREA
+
+
+
+Every effort has been made to contact copyright holders to obtain their permission for the use of copyright material.
+Pearson Education Ltd. will, if notified, be happy to rectify any errors or omissions and include any such rectifications in
+future editions.
+
+    28
+                                  *P46803A02828*
+

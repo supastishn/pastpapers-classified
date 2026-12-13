@@ -1,0 +1,17 @@
+{
+  "subject": "BUS",
+  "review_files": [
+    "papers_BUS_text/staging/review_2002_2011.json",
+    "papers_BUS_text/staging/review_2012_2021.json",
+    "papers_BUS_text/staging/review_2022_2026.json"
+  ],
+  "source_texts": 249,
+  "question_outcomes": 4008,
+  "statuses": {
+    "classified": 3986,
+    "retired": 21,
+    "unresolved": 1
+  },
+  "published_entries": 4232,
+  "coverage_note": "Merge validation checks supplied records; compare batch coverage against the complete source inventory separately."
+}

@@ -1,1495 +1,1524 @@
---- Page 1 ---
-PMT
-Please check the examination details below before entering your candidate information
-Candidate surname
+                                                                                                                                          PMT
 
-Centre Number
 
-Other names
+                                      Please check the examination details below before entering your candidate information
+                                Candidate surname                                            Other names
 
-Candidate Number
 
-Pearson Edexcel International GCSE (9–1)
-Paper
-reference
+                               Centre Number                  Candidate Number
 
-Time 2 hours
 
-4PH1/1P 4SD0/1P
 
-Physics
 
- 
+                               Pearson Edexcel International GCSE (9–1)
+                                                                              Paper
+                                Time 2 hours
+                                                                              reference       4PH1/1P 4SD0/1P
+                                Physics
+                                                                                                                               
 
-UNIT: 4PH1
 
-Science (Double Award) 4SD0
 
-PAPER: 1P
+                                UNIT: 4PH1
+                                Science (Double Award) 4SD0
+                                PAPER: 1P
+                               You must have:                                                                         Total Marks
+                               Ruler, calculator, protractor
 
-You must have:
-Ruler, calculator, protractor
 
-Total Marks
+                      Instructions
+                      • Use   black ink or ball-point pen.
+                      • centrethe
+                        Fill in     boxes at the top of this page with your name,
+                                number and candidate number.
+                      • Answer   all questions.
+                      • Answer   the questions in the spaces provided
+                        – there may be more space than you need.
+                      • Show all the steps in any calculations and state the units.
+                      Information
+                      • The total mark for this paper is 110.
+                      • The marks for each question are shown in brackets
+                        – use this as a guide as to how much time to spend on each question.
 
-Instructions
+                      Advice
+                      • Read  each question carefully before you start to answer it.
+                      • Write your answers neatly and in good English.
+                      • Try to answer every question.
+                      • your answers if you have time at the end.
+                        Check
 
-black ink or ball-point pen.
-• Use
-Fill
-in
-boxes at the top of this page with your name,
-• centrethe
-number and candidate number.
-all questions.
-• Answer
-the questions in the spaces provided
-• Answer
-– there may be more space than you need.
-• Show all the steps in any calculations and state the units.
 
-Information
 
-total mark for this paper is 110.
-• The
-marks for each question are shown in brackets
-• The
-– use this as a guide as to how much time to spend on each question.
 
-Advice
+                                                                                                                              Turn over
 
-each question carefully before you start to answer it.
-• Read
-your answers neatly and in good English.
-• Write
-to answer every question.
-• Try
-Check
-• your answers if you have time at the end.
 
-Turn over
 
+                                                *P70705A0136*
 P70705A
 ©2022 Pearson Education Ltd.
 
 L:1/1/1/
+                                                                                             PMT
 
-*P70705A0136*
 
---- Page 2 ---
-PMT
 
-FORMULAE
+
+                                               FORMULAE
+
 You may find the following formulae useful.
-energy transferred = current × voltage × time
-frequency =
 
-1
-time period
+      energy transferred = current × voltage × time            E = I×V×t
 
-E = I×V×t
-f=
+                         1                                          1
+      frequency =                                              f=
+                    time period                                     T
+                work done                                           W
+      power =                                                  P=
+                time taken                                          t
+                energy transferred                                  W
+      power =                                                  P=
+                   time taken                                       t
+                        2π × orbital radius                         2×π×r
+      orbital speed =                                          v=
+                           time period                                T
 
-1
-T
+ (final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		                                                            v2 = u2 + (2 × a × s)
 
-power =
+      pressure × volume = constant                             p1 × V1 = p2 × V2
 
-work done
-time taken
+        pressure                                               p1 p2
+                  = constant                                      =
+      temperature                                              T1   T2
 
-P=
-
-W
-t
-
-power =
-
-energy transferred
-time taken
-
-P=
-
-W
-t
-
-v=
-
-2×π×r
-T
-
-orbital speed =
-
-2π × orbital radius
-time period
-
-(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
-		
-v2 = u2 + (2 × a × s)
-pressure × volume = constant
-
-p1 × V1 = p2 × V2
-
-pressure
-= constant
-temperature
-
-p1 p2
-=
-T1
-T2
 
 Where necessary, assume the acceleration of free fall, g = 10 m/s2.
 
-2
 
-*P70705A0236*
 
-
 
---- Page 3 ---
-PMT
+  2
+                                  *P70705A0236*                                       
+                                                                                              PMT
 
-Answer ALL questions.
-Some questions must be answered with a cross in a box . If you change your mind about an
-answer, put a line through the box and then mark your new answer with a cross .
+
+
+
+                                     Answer ALL questions.
+ Some questions must be answered with a cross in a box . If you change your mind about an
+    answer, put a line through the box and then mark your new answer with a cross .
 1 The region of space around a magnet is known as a magnetic field.
-(a) Which of these diagrams correctly represents the magnetic field around a
-bar magnet?
+   (a) Which of these diagrams correctly represents the magnetic field around a
+       bar magnet?
+                                                                                  (1)
 
-
 
-A
 
-N
 
-S
+            A      N       S
 
-B
 
-N
 
-S
 
-C
+            B      N       S
 
-N
 
-S
 
-D
 
-N
+            C      N       S
 
-S
 
-*P70705A0336*
 
-(1)
 
-3
+            D      N       S
 
-Turn over
 
---- Page 4 ---
-PMT
 
-(b) The diagram shows two bar magnets placed close together.
-N
-		
 
-S
+                                                                                         3
+                        *P70705A0336*                                         Turn over
+                                                                                        PMT
 
-N
 
-(i) Which of these describes what happens to the two magnets?
 
-S
 
-(1)
+    (b) The diagram shows two bar magnets placed close together.
 
-A nothing happens
-B they attract
-C they repel
-D they spin
+                       N                 S            N                S
+
+
+		     (i) Which of these describes what happens to the two magnets?
+                                                                           (1)
+
+                 A nothing happens
+
+                 B they attract
+
+                 C they repel
+
+                 D they spin
+
+
+
 
 4
+                            *P70705A0436*                                        
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-*P70705A0436*
 
-
 
---- Page 5 ---
-PMT
 
-		
+		                         (ii) Which of these magnet arrangements gives a uniform field between
+                                the poles?
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(ii) Which of these magnet arrangements gives a uniform field between
-the poles?
 
-(1)
+                                                                                                                                                                                                                                                                                 N
+                                                                                                        N
 
-N
 
-N
 
-S
+                                                                                                                                S                                                                                                                                                N
 
-N
+                                                                                                                          A                                                                                                                                                       B
 
-  A
 
-  B
 
-N
 
-S
-S
+                                                                                                                         N                                                                                                                                                       S
 
-N
+                                                                                                                                                                                                                                                          S                      N                       S
 
-S
+                                                                                                                          S                                                                                                                                                      S
 
-S
+                                                                                                                          C                                                                                                                                                       D
 
-  C
 
-  D
 
-(c) State the name of a material that would be suitable for use as a
-permanent magnet.
 
-S
+             (c) State the name of a material that would be suitable for use as a
+                 permanent magnet.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(1)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-
 
-*P70705A0536*
 
-5
+                                                                                                                                                                                                                                                                                                                                                                                   5
+                                                                                                          *P70705A0536*                                                                                                                                                                                                                           Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-Turn over
 
---- Page 6 ---
-PMT
 
-(d) Describe an investigation that could be used to determine the shape of the
-magnetic field around a bar magnet.
 
-(3)
+             (d) Describe an investigation that could be used to determine the shape of the
+                 magnetic field around a bar magnet.
+                                                                                                                                                                                                                                                                                                                                                    (3)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 1 = 7 marks)
 
-6
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-*P70705A0636*
 
-
 
---- Page 7 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-BLANK PAGE
 
-
 
-*P70705A0736*
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-7
 
-Turn over
 
---- Page 8 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                                (Total for Question 1 = 7 marks)
+
+
+
+
+       6
+                                                                                                              *P70705A0636*                                                                                                                                                                                                                                         
+                                    PMT
+
+
+
+
+           BLANK PAGE
+
+
+
+
+                               7
+   *P70705A0736*    Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
+
+
+
 
 2 A scientist wants to determine the half-life of a radioactive isotope.
-The scientist measures the count rate from the radioactive isotope.
-(a) State how the scientist should correct the count rate for background radiation.
+             The scientist measures the count rate from the radioactive isotope.
+             (a) State how the scientist should correct the count rate for background radiation.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(1)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) The graph shows how the activity of the radioactive isotope varies with time.
-50
 
-40
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-30
-Activity
-in kBq
-20
 
-10
 
-0
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-0
 
-2
+             (b) The graph shows how the activity of the radioactive isotope varies with time.
 
-4
+                                                                                             50
 
-6
 
-8
 
-10
+                                                                                             40
 
-Time in minutes
-		
 
-(i) Explain what is meant by the term half-life.
 
-(2)
+                                                                                             30
+                                                          Activity
+                                                          in kBq
+                                                                                             20
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                             10
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-8
 
-*P70705A0836*
+                                                                                                 0
+                                                                                                         0                                          2                                         4                                          6                                         8                                       10
+                                                                                                                                                                                        Time in minutes
 
-
+		                         (i) Explain what is meant by the term half-life.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
---- Page 9 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-(ii) Use the graph to determine the half-life of this isotope.
 
-(2)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-half-life =  . . . . . . . . . . . . . minutes
-(Total for Question 2 = 5 marks)
 
-
 
-*P70705A0936*
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-9
 
-Turn over
 
---- Page 10 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+       8
+                                                                                                              *P70705A0836*                                                                                                                                                                                                                                         
+                                                                                                                                                                 PMT
+
+
+
+
+		     (ii) Use the graph to determine the half-life of this isotope.
+                                                                                                                                   (2)
+
+
+
+
+                                                               half-life = ................................................. . . . . . . . . . . . . . minutes
+
+                                                              (Total for Question 2 = 5 marks)
+
+
+
+
+                                                                                                                                                       9
+                          *P70705A0936*                                                                                          Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
+
+
+
 
 3 Wi-Fi signals are electromagnetic waves that can be transmitted at frequencies of
-2.4 GHz and 5.2 GHz.
-(a) (i) State a similarity of the Wi-Fi signals at 2.4 GHz and 5.2 GHz.
+  2.4 GHz and 5.2 GHz.
+             (a) (i) State a similarity of the Wi-Fi signals at 2.4 GHz and 5.2 GHz.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(1)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
+		                         (ii) The two Wi-Fi signals have different frequencies.
+			                                      State another difference between the Wi-Fi signals.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(ii) The two Wi-Fi signals have different frequencies.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-			
 
-State another difference between the Wi-Fi signals.
+             (b) (i) State the formula linking speed, frequency and wavelength.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) (i) State the formula linking speed, frequency and wavelength.
 
-		
+		                         (ii) Calculate the wavelength of Wi-Fi signals transmitted at 5.2 × 109 Hz.
+			                                      [speed of light = 3.0 × 108 m / s]
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
-(1)
 
-(ii) Calculate the wavelength of Wi-Fi signals transmitted at 5.2 × 109 Hz.
 
-			
 
-[speed of light = 3.0 × 108 m / s]
+                                                                                                                                                                                                                                         wavelength = ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
+             (c) (i) Which type of wave is a Wi-Fi signal?
+                                                                                                                                                                                                                                                                                                                                                    (1)
+                                                                 A longitudinal
 
-(2)
+                                                                 B mechanical
 
-wavelength =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
-(c) (i) Which type of wave is a Wi-Fi signal?
+                                                                 C sound
 
-(1)
+                                                                 D transverse
 
-A longitudinal
-B mechanical
-C sound
-D transverse
 
-10
 
-*P70705A01036*
 
-
+     10
+                                                                                                        *P70705A01036*                                                                                                                                                                                                                                              
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
---- Page 11 ---
-PMT
 
-		
 
-(ii) Describe the difference between a transverse wave and a longitudinal wave.
-You may draw a diagram to help your answer.
 
-(2)
+		                         (ii) Describe the difference between a transverse wave and a longitudinal wave.
+                                You may draw a diagram to help your answer.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 3 = 8 marks)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-
 
-*P70705A01136*
 
-11
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Turn over
 
---- Page 12 ---
-PMT
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                                (Total for Question 3 = 8 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                 11
+                                                                                                    *P70705A01136*                                                                                                                                                                                                                                Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
+
+
+
 
 4 A student investigates the reflection of light by a plane mirror.
-The student uses a ray box, a ruler, a pencil and a mirror.
-(a) Name the apparatus that can be used to measure angles during the investigation.
+             The student uses a ray box, a ruler, a pencil and a mirror.
+             (a) Name the apparatus that can be used to measure angles during the investigation.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(1)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) The diagram shows a ray of light directed to a point on the mirror.
+             (b) The diagram shows a ray of light directed to a point on the mirror.
 
-mirror
 
-		
 
-(i) Label the angle of incidence.
 
-(1)
+                                                                                                                                                                                                                                                                                                                                                              mirror
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-(ii) Measure the angle of incidence.
+		                         (i) Label the angle of incidence.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(1)
-angle of incidence =  . . . . . . . . . . . . . degrees
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-(iii) Complete the diagram to show the ray reflected from the mirror.
+		                         (ii) Measure the angle of incidence.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(2)
+                                                                                                                                                                                          angle of incidence = ................................................. . . . . . . . . . . . . . degrees
+		                         (iii) Complete the diagram to show the ray reflected from the mirror.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
-(Total for Question 4 = 5 marks)
+                                                                                                                                                                                                                                (Total for Question 4 = 5 marks)
 
-12
 
-*P70705A01236*
 
-
 
---- Page 13 ---
-PMT
+     12
+                                                                                                        *P70705A01236*                                                                                                                                                                                                                                              
+                                    PMT
 
-BLANK PAGE
 
-
 
-*P70705A01336*
 
-13
+           BLANK PAGE
 
-Turn over
 
---- Page 14 ---
-PMT
+
+
+                              13
+   *P70705A01336*   Turn over
+                                                                                                                                                                                          PMT
+
+
+
 
 5 A driver of a car sees an obstruction in the road ahead and must stop the car.
-(a) (i) State the formula linking average speed, distance travelled and time taken.
+      (a) (i) State the formula linking average speed, distance travelled and time taken.
+                                                                                                                                                      (1)
 
-		
 
-(1)
 
-(ii) A car travels at 21 m / s.
 
-			
+		       (ii) A car travels at 21 m / s.
+			          The driver’s reaction time is 0.14 seconds.
+			          Calculate the distance travelled by the car during the driver’s reaction time.
+                                                                                                                                                      (2)
 
-The driver’s reaction time is 0.14 seconds.
 
-			
 
-Calculate the distance travelled by the car during the driver’s reaction time.
 
-(2)
+                                                                              distance = ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
+      (b) The car experiences a braking force of 7600 N.
+		       The car has a mass of 1200 kg.
+		       (i) State the formula linking force, mass and acceleration.
+                                                                                                                                                      (1)
 
-distance =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
-(b) The car experiences a braking force of 7600 N.
-		
 
-The car has a mass of 1200 kg.
 
-		
 
-(i) State the formula linking force, mass and acceleration.
+		       (ii) Calculate the acceleration of the car.
+                                                                                                                                                      (2)
 
-		
 
-(ii) Calculate the acceleration of the car.
 
-(1)
 
-(2)
+                                                              acceleration = ........................................ . . . . . . . . . . . . . . . . . . . . . . m / s2
 
-acceleration =  . . . . . . . . . . . . . . . . . . . . . . m / s2
 
-14
 
-*P70705A01436*
 
-
+ 14
+                                *P70705A01436*                                                                                                                    
+                                                                                                                                                                                PMT
 
---- Page 15 ---
-PMT
 
-		
 
-(iii) Calculate the braking distance travelled as the speed of the car is reduced
-from 21 m / s to 0 m / s.
 
-(3)
+		     (iii) Calculate the braking distance travelled as the speed of the car is reduced
+             from 21 m / s to 0 m / s.
+                                                                                                                                            (3)
 
-distance =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
-(Total for Question 5 = 9 marks)
 
-
 
-*P70705A01536*
 
-15
+                                                                    distance = ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
 
-Turn over
+                                                              (Total for Question 5 = 9 marks)
 
---- Page 16 ---
-PMT
 
-BLANK PAGE
+
+
+                                                                                                                                                                  15
+                        *P70705A01536*                                                                                                   Turn over
+                             PMT
+
+
+
+
+         BLANK PAGE
+
+
+
 
 16
+     *P70705A01636*   
+                                                                                                                                                                                       PMT
 
-*P70705A01636*
 
-
 
---- Page 17 ---
-PMT
 
 6 (a) A person throws an object vertically upwards.
-		
+		     The speed-time graph shows how the speed of the object varies from the time it
+       is thrown until reaching its maximum height.
 
-The speed-time graph shows how the speed of the object varies from the time it
-is thrown until reaching its maximum height.
-5.0
+                          5.0
 
-4.0
 
-3.0
-Speed
-in m / s
-2.0
 
-1.0
+                          4.0
 
-0.0
 
-0.0
 
-0.1
+                          3.0
+               Speed
+               in m / s
+                          2.0
 
-0.2
 
-0.3
 
-0.4
+                          1.0
 
-0.5
 
-Time in seconds
-		
 
-(i) Calculate the acceleration of the object.
+                          0.0
+                                0.0   0.1         0.2          0.3                          0.4                              0.5
+                                                 Time in seconds
 
-(3)
+		     (i) Calculate the acceleration of the object.
+                                                                                                                                                   (3)
 
-acceleration =  . . . . . . . . . . . . . . . . . . . . . . m / s2
-		
 
-(ii) Calculate the distance the object travels to reach its maximum height.
 
-(3)
 
-distance =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
+                                                           acceleration = ........................................ . . . . . . . . . . . . . . . . . . . . . . m / s2
+		     (ii) Calculate the distance the object travels to reach its maximum height.
+                                                                                                                                                   (3)
 
-
 
-*P70705A01736*
 
-17
 
-Turn over
+                                                                           distance = ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
 
---- Page 18 ---
-PMT
+                                                                                                                                                                         17
+                             *P70705A01736*                                                                                                     Turn over
+                                                                                                                                                                                                                                                                                                                                                                                             PMT
 
-(b) A different object is dropped from rest and begins to fall.
-		
 
-The graph shows how the speed of this object varies with time.
-2.5
 
-2.0
-C
 
-B
+             (b) A different object is dropped from rest and begins to fall.
+		                         The graph shows how the speed of this object varies with time.
 
-1.5
-Speed
-in m / s
-1.0
+                                                                                     2.5
 
-0.5
 
-0.0
 
-A
-0.0
+                                                                                     2.0
 
-0.1
 
-0.2
+                                                                                                                                                                                                                                                                                                                              C
+                                                                                                                                                                                                 B
+                                                                                     1.5
+                                                        Speed
+                                                        in m / s
+                                                                                     1.0
 
-0.3
 
-0.4
 
-0.5
+                                                                                     0.5
 
-Time in seconds
-		
 
-(i) Give the name of the two forces acting on the object as it falls.
 
-(2)
+                                                                                                              A
+                                                                                     0.0
+                                                                                                  0.0                                       0.1                                       0.2                                       0.3                                       0.4                                        0.5
+                                                                                                                                                                                   Time in seconds
 
-1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-		
+		                         (i) Give the name of the two forces acting on the object as it falls.
+                                                                                                                                                                                                                                                                                                                                                 (2)
 
-(ii) Draw arrows on the diagram to show the forces acting on the object at B.
+1.............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(3)
+2.............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		                         (ii) Draw arrows on the diagram to show the forces acting on the object at B.
+                                                                                                                                                                                                                                                                                                                                                 (3)
 
-object
 
-18
 
-*P70705A01836*
 
-
+                                                                                                                                                                                  object
 
---- Page 19 ---
-PMT
 
-		
 
-(iii) Explain the shape of the graph from A to C.
 
-			
+     18
+                                                                                                       *P70705A01836*                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-You should use ideas about forces to help your answer.
 
-(4)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		                         (iii) Explain the shape of the graph from A to C.
+			                                      You should use ideas about forces to help your answer.
+                                                                                                                                                                                                                                                                                                                                                    (4)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 6 = 15 marks)
 
-
 
-*P70705A01936*
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-19
 
-Turn over
 
---- Page 20 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                           (Total for Question 6 = 15 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                 19
+                                                                                                    *P70705A01936*                                                                                                                                                                                                                                Turn over
+                                                                                                                                                                                          PMT
+
+
+
 
 7 A teacher uses this circuit to investigate how the current in a circuit changes with the
-temperature of a room.
-1.5 V
+  temperature of a room.
 
-6.2 mA
+                                                             1.5 V
 
-0.91 V
-V
-140 Ω
 
-(a) (i) Calculate the voltage across the thermistor.
 
-(2)
 
-voltage =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . V
-		
+                                                                     0.91 V
+                            6.2 mA
+                                                                           V
 
-(ii) State the formula linking voltage, current and resistance.
 
-		
+                                                                     140 Ω
 
-(iii) Calculate the resistance of the thermistor.
 
-(1)
+      (a) (i) Calculate the voltage across the thermistor.
+                                                                                                                                                    (2)
 
-(3)
 
-resistance =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Ω
 
-20
 
-*P70705A02036*
+                                                                             voltage = .............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . V
+		       (ii) State the formula linking voltage, current and resistance.
+                                                                                                                                                    (1)
 
-
 
---- Page 21 ---
-PMT
 
-(b) The graph shows how the resistance of the thermistor changes with temperature.
 
-Resistance
+		       (iii) Calculate the resistance of the thermistor.
+                                                                                                                                                    (3)
 
-Temperature
-		
 
-(i) Describe the relationship between the temperature and the resistance of
-the thermistor.
 
-(2)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                     resistance = ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Ω
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ 20
+                               *P70705A02036*                                                                                                                    
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-(ii) Explain how the reading on the voltmeter changes when the temperature of
-the room decreases.
 
-(3)
+             (b) The graph shows how the resistance of the thermistor changes with temperature.
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                             Resistance
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 7 = 11 marks)
 
-
+                                                                                                                                                                                              Temperature
 
-*P70705A02136*
+		                         (i) Describe the relationship between the temperature and the resistance of
+                               the thermistor.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
-21
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Turn over
 
---- Page 22 ---
-PMT
 
-BLANK PAGE
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+		                         (ii) Explain how the reading on the voltmeter changes when the temperature of
+                                the room decreases.
+                                                                                                                                                                                                                                                                                                                                                    (3)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                           (Total for Question 7 = 11 marks)
+
+                                                                                                                                                                                                                                                                                                                                                                                 21
+                                                                                                    *P70705A02136*                                                                                                                                                                                                                                Turn over
+                             PMT
+
+
+
+
+         BLANK PAGE
+
+
+
 
 22
+     *P70705A02236*   
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-*P70705A02236*
 
-
 
---- Page 23 ---
-PMT
 
 8 Funcube-1 is a satellite that was launched into orbit around the Earth.
 
-(Source: © Shutterstock)
 
-(a) The rocket carrying Funcube-1 burns fuel to accelerate upwards.
-		
 
-As the rocket burns fuel, the energy in its chemical store reduces and the energy
-in its kinetic store and gravitational store changes.
 
-		
+                                                                                                                                                                                                                                                                    (Source: © Shutterstock)
 
-(i) State how the kinetic store of the rocket changes as the rocket burns fuel.
+             (a) The rocket carrying Funcube-1 burns fuel to accelerate upwards.
+		                         As the rocket burns fuel, the energy in its chemical store reduces and the energy
+                           in its kinetic store and gravitational store changes.
+		                         (i) State how the kinetic store of the rocket changes as the rocket burns fuel.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(1)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
+		                         (ii) State how the gravitational store of the rocket changes as the rocket
+                                burns fuel.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(ii) State how the gravitational store of the rocket changes as the rocket
-burns fuel.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+             (b) The rocket engine stops burning fuel.
+		                         The rocket continues to go further away from the surface of the Earth.
+		                         The table gives some statements about the rocket’s energy stores.
+		                         Add ticks () to the table to show which two statements are correct.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
-(b) The rocket engine stops burning fuel.
-		
 
-The rocket continues to go further away from the surface of the Earth.
+                                                                                                                               Statement                                                                                                     Correct ()
 
-		
+                                                                                    gravitational store increases
 
-The table gives some statements about the rocket’s energy stores.
+                                                                                    gravitational store stays the same
 
-		
+                                                                                    gravitational store decreases
 
-Add ticks () to the table to show which two statements are correct.
+                                                                                    kinetic store increases
 
-Statement
+                                                                                    kinetic store stays the same
 
-(2)
+                                                                                    kinetic store decreases
 
-Correct ()
 
-gravitational store increases
-gravitational store stays the same
-gravitational store decreases
-kinetic store increases
-kinetic store stays the same
-kinetic store decreases
+                                                                                                                                                                                                                                                                                                                                                                                 23
+                                                                                                    *P70705A02336*                                                                                                                                                                                                                                Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-
 
-*P70705A02336*
 
-23
 
-Turn over
+             (c) Funcube-1 goes into a circular orbit above the surface of the Earth.
+		                         (i) State the name of the force responsible for keeping Funcube-1 in orbit.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
---- Page 24 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(c) Funcube-1 goes into a circular orbit above the surface of the Earth.
-		
 
-(i) State the name of the force responsible for keeping Funcube-1 in orbit.
+		                         (ii) Funcube-1 has an orbital radius of 7100 km and an orbital period of 5800 s.
+			                                      Calculate the orbital speed, in km / s, of Funcube-1.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-(ii) Funcube-1 has an orbital radius of 7100 km and an orbital period of 5800 s.
+                                                                                                                                                                                                                       orbital speed = .......................................... . . . . . . . . . . . . . . . . . . . . km / s
 
-			
 
-Calculate the orbital speed, in km / s, of Funcube-1.
 
-(2)
 
-orbital speed =  . . . . . . . . . . . . . . . . . . . . km / s
+     24
+                                                                                                        *P70705A02436*                                                                                                                                                                                                                                              
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-24
 
-*P70705A02436*
 
-
 
---- Page 25 ---
-PMT
+             (d) Funcube-1 spins and is heated by the Sun.
+		                         The diagram shows two coloured metal bars attached to a face of Funcube-1.
+		                         The surface of one metal bar is dull and black.
+		                         The surface of the other metal bar is shiny and white.
 
-(d) Funcube-1 spins and is heated by the Sun.
-		
+                                                                                                                                                                                                                                                                                                                       direction
+                                                                                                                                         not to scale
+                                                                                                                                                                                                                                                                                                                        of spin
 
-The diagram shows two coloured metal bars attached to a face of Funcube-1.
 
-		
 
-The surface of one metal bar is dull and black.
 
-		
+                                                                                                                                                                                                                                                         Funcube-1
+                                                                          Sun
 
-The surface of the other metal bar is shiny and white.
-direction
-of spin
+		                         Temperature probes measure the temperature of each metal bar.
+		                         Use ideas about thermal energy transfer to explain how the temperature of each
+                           metal bar changes as Funcube-1 spins.
+                                                                                                                                                                                                                                                                                                                                                    (4)
 
-not to scale
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Funcube-1
-Sun
-		
 
-Temperature probes measure the temperature of each metal bar.
 
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Use ideas about thermal energy transfer to explain how the temperature of each
-metal bar changes as Funcube-1 spins.
 
-(4)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 8 = 11 marks)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-
 
-*P70705A02536*
 
-25
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Turn over
 
---- Page 26 ---
-PMT
 
-BLANK PAGE
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                           (Total for Question 8 = 11 marks)
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                 25
+                                                                                                    *P70705A02536*                                                                                                                                                                                                                                Turn over
+                             PMT
+
+
+
+
+         BLANK PAGE
+
+
+
 
 26
+     *P70705A02636*   
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-*P70705A02636*
 
-
 
---- Page 27 ---
-PMT
 
 9 A student investigates how the extension of a spring varies when the mass attached
-to the spring is changed.
-(a) The diagram shows most of the equipment the student uses in the investigation.
-clamp
-spring
-clamp
-stand
-mass
+  to the spring is changed.
+             (a) The diagram shows most of the equipment the student uses in the investigation.
 
-		
+                                                                                                                                                                                  clamp
 
-Describe a method the student could use for the investigation.
 
-		
+                                                                                                                                                                                                                                     spring
 
-Your description should include the measurements taken and how the student
-could obtain accurate results.
 
-(5)
+                                                                                                                                   clamp
+                                                                                                                                   stand
+                                                                                                                                                                                                              mass
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		                         Describe a method the student could use for the investigation.
+		                         Your description should include the measurements taken and how the student
+                           could obtain accurate results.
+                                                                                                                                                                                                                                                                                                                                                    (5)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-
 
-*P70705A02736*
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-27
 
-Turn over
 
---- Page 28 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) The student calculates the force each mass applies to the spring.
-		
 
-The table shows the student’s results.
-Force in N
 
-Extension in cm
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-0.0
 
-0.0
 
-1.0
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-2.5
 
-2.0
 
-5.0
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-3.0
 
-9.8
 
-4.0
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-10.0
 
-5.0
 
-12.5
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-6.0
 
-15.5
 
-7.0
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-19.5
 
-		
 
-(i) Plot the student’s results.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-(ii) Draw a circle around the anomalous point.
 
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(iii) Draw a line of best fit.
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                                                                                                                                                                                                                 27
+                                                                                                    *P70705A02736*                                                                                                                                                                                                                                Turn over
+                                                                                          PMT
+
+
+
+
+     (b) The student calculates the force each mass applies to the spring.
+		      The table shows the student’s results.
+
+
+                                         Force in N      Extension in cm
+
+                                            0.0                 0.0
+
+                                            1.0                 2.5
+
+                                            2.0                 5.0
+
+                                            3.0                 9.8
+
+                                            4.0                10.0
+
+                                            5.0                12.5
+
+                                            6.0                15.5
+
+                                            7.0                19.5
+
+
+		      (i) Plot the student’s results.
+                                                                             (3)
+		      (ii) Draw a circle around the anomalous point.
+                                                                             (1)
+		      (iii) Draw a line of best fit.
+                                                                             (1)
+
+
+
 
 28
+                                *P70705A02836*                                     
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-*P70705A02836*
 
-(3)
-(1)
-(1)
 
-
 
---- Page 29 ---
-PMT
+		                         (iv) Explain whether the spring obeys Hooke’s Law.
+                                                                                                                                                                                                                                                                                                                                                    (3)
 
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(iv) Explain whether the spring obeys Hooke’s Law.
 
-(3)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 9 = 13 marks)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-
 
-*P70705A02936*
 
-29
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Turn over
 
---- Page 30 ---
-PMT
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                           (Total for Question 9 = 13 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                 29
+                                                                                                    *P70705A02936*                                                                                                                                                                                                                                Turn over
+                                                                                                                                                                                                       PMT
+
+
+
 
 10 Diagram 1 shows a ray of violet light entering a prism.
 
-61°
 
-54°
 
-violet light
 
-Diagram 1
-(a) (i) Calculate the angle of refraction for the violet light.
+                                                          54°
+                                                61°
 
-(1)
 
-angle of refraction =  . . . . . . . . . . . . . degrees
-		
+                                violet light
 
-		
 
-(ii) State the formula linking refractive index, angle of incidence and angle
-of refraction.
 
-(1)
 
-(iii) Calculate the refractive index of the prism for violet light.
+                                                   Diagram 1
 
-			
+      (a) (i) Calculate the angle of refraction for the violet light.
+                                                                                                                                                                   (1)
 
-Give your answer to 2 significant figures.
 
-(3)
 
-refractive index =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                       angle of refraction = ................................................. . . . . . . . . . . . . . degrees
+		       (ii) State the formula linking refractive index, angle of incidence and angle
+              of refraction.
+                                                                                                                                                                   (1)
 
-30
 
-*P70705A03036*
 
-
 
---- Page 31 ---
-PMT
+		       (iii) Calculate the refractive index of the prism for violet light.
+			          Give your answer to 2 significant figures.
+                                                                                                                                                                   (3)
 
-Diagram 2 shows rays of red light and violet light entering the same prism.
-Red light has a longer wavelength than violet light.
 
-red light
-violet light
-red and violet
-light
 
-Diagram 2
-(b) Deduce a possible relationship between the wavelength and the refractive index
-for colours of the visible spectrum.
 
-(3)
+                                                                              refractive index = ......................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ 30
+                               *P70705A03036*                                                                                                                                  
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 10 = 8 marks)
 
-
+             Diagram 2 shows rays of red light and violet light entering the same prism.
+             Red light has a longer wavelength than violet light.
 
-*P70705A03136*
 
-31
 
-Turn over
 
---- Page 32 ---
-PMT
+                                                                                                                                                                                                                                                                                                              red light
+                                                                                                                                                                                                                                                                                                              violet light
+
+                                         red and violet
+                                              light
+
+
+
+
+                                                                                                                                                                          Diagram 2
+
+             (b) Deduce a possible relationship between the wavelength and the refractive index
+                 for colours of the visible spectrum.
+                                                                                                                                                                                                                                                                                                                                                    (3)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                                                                           (Total for Question 10 = 8 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                 31
+                                                                                                    *P70705A03136*                                                                                                                                                                                                                                Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
+
+
+
 
 11 Scientific balloons are tested in a laboratory before they are used.
-(a) In the first test the pressure of the air inside the balloon is 120 kPa.
-		
+             (a) In the first test the pressure of the air inside the balloon is 120 kPa.
+		                         The balloon is sealed and has a volume of 92 m3.
+		                         (i) The pressure of the air inside the balloon is reduced to 64 kPa by reducing the
+                               external air pressure.
+			                                      Calculate the new volume of the balloon.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
-The balloon is sealed and has a volume of 92 m3.
 
-		
 
-(i) The pressure of the air inside the balloon is reduced to 64 kPa by reducing the
-external air pressure.
 
-			
+                                                                                                                                                                                                                                                      volume = .................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . m3
+		                         (ii) Give an assumption that is made in the calculation.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-Calculate the new volume of the balloon.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2)
 
-volume =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . m3
-		
 
-(ii) Give an assumption that is made in the calculation.
 
-(1)
+     32
+                                                                                                        *P70705A03236*                                                                                                                                                                                                                                              
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-32
 
-*P70705A03236*
 
-
+             (b) The pressure of the air in the balloon is returned to 120 kPa.
+		                         The temperature of the air inside the balloon is 290 K.
+		                         The balloon is tested again, changing the temperature of the air and keeping the
+                           volume of the balloon constant.
+		                         (i) Explain why the pressure of the air in the balloon decreases when the
+                               temperature of the air decreases.
+                                                                                                                                                                                                                                                                                                                                                    (3)
 
---- Page 33 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) The pressure of the air in the balloon is returned to 120 kPa.
-		
 
-The temperature of the air inside the balloon is 290 K.
 
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-The balloon is tested again, changing the temperature of the air and keeping the
-volume of the balloon constant.
 
-		
 
-(i) Explain why the pressure of the air in the balloon decreases when the
-temperature of the air decreases.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(3)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(ii) Calculate the temperature of the air when the pressure of the air in the
-balloon is 64 kPa.
 
-			
 
-Give your answer in kelvin.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(3)
 
-temperature =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . K
-(Total for Question 11 = 9 marks)
+		                         (ii) Calculate the temperature of the air when the pressure of the air in the
+                                balloon is 64 kPa.
+			                                      Give your answer in kelvin.
+                                                                                                                                                                                                                                                                                                                                                    (3)
 
-
 
-*P70705A03336*
 
-33
 
-Turn over
+                                                                                                                                                                                                                                         temperature = .............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . K
 
---- Page 34 ---
-PMT
+                                                                                                                                                                                                                           (Total for Question 11 = 9 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                 33
+                                                                                                    *P70705A03336*                                                                                                                                                                                                                                Turn over
+                                                                                                                                                                                     PMT
+
+
+
 
 12 This question is about an electric fan.
-(a) A battery supplies a voltage of 12 V and a current of 0.25 A to the fan.
-		
+      (a) A battery supplies a voltage of 12 V and a current of 0.25 A to the fan.
+		       The fan is switched on for 12 seconds and the fan gains 25 J in its kinetic
+         energy store.
+		       Calculate the efficiency of this energy transfer.
+                                                                                                                                                 (4)
 
-The fan is switched on for 12 seconds and the fan gains 25 J in its kinetic
-energy store.
 
-		
 
-Calculate the efficiency of this energy transfer.
 
-(4)
+                                                                       efficiency = ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . %
+      (b) The diagram shows part of the electric motor inside the fan.
 
-efficiency =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . %
-(b) The diagram shows part of the electric motor inside the fan.
 
-permanent
-magnet
 
-axle
-X
 
-Y
+                       permanent                                       axle
+                       magnet
+                                                               X                     Y
 
-N
 
-S
-W
 
-+
 
-34
+                                               N                                                 S
+                                                       W           Z
+                                                                                     coil
 
-Z
 
-coil
 
-−
 
-*P70705A03436*
+                                         +         −
 
-
 
---- Page 35 ---
-PMT
 
-		
 
-(i) Explain why the coil starts to rotate when there is a current in the coil.
+ 34
+                               *P70705A03436*                                                                                                                
+                                                                                                                                                                                                                                                                                                                                                                                                PMT
 
-(4)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+		                         (i) Explain why the coil starts to rotate when there is a current in the coil.
+                                                                                                                                                                                                                                                                                                                                                    (4)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		
 
-(ii) Which side of the coil moves vertically upwards?
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(1)
 
-A WX
-B XY
-C YZ
-D ZW
-(Total for Question 12 = 9 marks)
-TOTAL FOR PAPER = 110 MARKS
 
-
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-*P70705A03536*
 
-35
 
---- Page 36 ---
-PMT
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-BLANK PAGE
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+		                         (ii) Which side of the coil moves vertically upwards?
+                                                                                                                                                                                                                                                                                                                                                    (1)
+                                                          A WX
+
+                                                          B XY
+
+                                                          C YZ
+
+                                                          D ZW
+
+                                                                                                                                                                                                                           (Total for Question 12 = 9 marks)
+
+                                                                                                                                                                                                                            TOTAL FOR PAPER = 110 MARKS
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                 35
+                                                                                                    *P70705A03536*
+                             PMT
+
+
+
+
+         BLANK PAGE
+
+
+
 
 36
-
-*P70705A03636*
-
-
+     *P70705A03636*   
+

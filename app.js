@@ -3,11 +3,16 @@ const PAPACAMBRIDGE_DOWNLOAD_BASE = "https://pastpapers.papacambridge.com/downlo
 const HISTORY_STORAGE_KEY = "caie_paper_opener_history_v1";
 const CLICKED_QUESTIONS_STORAGE_KEY = "caie_clicked_questions_v1";
 const MAX_HISTORY_ITEMS = 8;
-const DEFAULT_SUBJECTS = ["BIO", "PHYS", "CHEM"];
+const physicsPaperSources = new Map();
+const chemistryAliases = new Map();
+const DEFAULT_SUBJECTS = ["BIO", "PHYS", "CHEM", "BUS", "ISL", "MATH"];
 const SUBJECT_DISPLAY_LABELS = {
   BIO: "BIO (0610)",
   PHYS: "PHYS (4PH1)",
   CHEM: "CHEM (0620)",
+  BUS: "Business (0450)",
+  ISL: "Islamiyat (0493)",
+  MATH: "Maths (0580)",
 };
 const PROBE_PAPER_NAMES = ["paper1", "paper2", "paper3", "paper4", "paper5", "paper6"];
 const MAX_CHAPTER_PROBE = 40;
@@ -142,6 +147,22 @@ function parsePaperReference(rawInput, selectedDocType) {
   if (!trimmed) {
     return null;
   }
+  const physicsMatch = trimmed.match(/^(4PH1)\s*\/\s*([12]PR?)\s*\/\s*(M\s*\/\s*J|O\s*\/\s*N|F\s*\/\s*M|JAN|JUN|NOV)\s*\/\s*(\d{2}|\d{4})(?:[\s,;:-]+(.+))?$/i);
+  if (physicsMatch) {
+    const questionInfo = parseQuestionNumber(physicsMatch[5] || "");
+    if (questionInfo && questionInfo.error) return { error: questionInfo.error };
+    const sessionToken = physicsMatch[3].replace(/\s+/g, "").toUpperCase();
+    const sessionCode = ["JAN", "F/M"].includes(sessionToken) ? "jan" : ["JUN", "M/J"].includes(sessionToken) ? "jun" : "nov";
+    const yearTwoDigit = normalizeTwoDigitYear(physicsMatch[4]);
+    const paperCode = physicsMatch[2].toUpperCase();
+    const canonicalSession = { jan: "JAN", jun: "M/J", nov: "O/N" }[sessionCode];
+    return {
+      board: "edexcel", subjectCode: "4PH1", paperCode, sessionCode, yearTwoDigit,
+      docType: selectedDocType, questionNumber: questionInfo ? questionInfo.questionNumber : null,
+      rawQuestion: questionInfo ? questionInfo.raw : null,
+      normalizedReference: `4PH1/${paperCode}/${canonicalSession}/${yearTwoDigit}${questionInfo ? ` Q${questionInfo.questionNumber}` : ""}`,
+    };
+  }
   const slashPattern = /^(\d{4})\s*\/\s*(\d{1,2})\s*\/\s*(f\s*\/\s*m|m\s*\/\s*j|o\s*\/\s*n|fm|mj|on|feb\/mar|may\/june|oct\/nov|[msw])\s*\/\s*(\d{2}|\d{4})(?:[\s,;:-]+(.+))?$/i;
   const slashMatch = trimmed.match(slashPattern);
   if (slashMatch) {
@@ -202,7 +223,22 @@ function buildSearchTerm(questionNumber, useQPrefix) {
 }
 function buildPaperUrls(parsed, overrideDocType) {
   const docType = overrideDocType || parsed.docType;
-  const filename = `${parsed.subjectCode}_${parsed.sessionCode}${parsed.yearTwoDigit}_${docType}_${parsed.paperCode}.pdf`;
+  if (parsed.board === "edexcel") {
+    const sessionLabel = { jan: "JAN", jun: "M/J", nov: "O/N" }[parsed.sessionCode];
+    const key = `4PH1/${parsed.paperCode}/${sessionLabel}/${parsed.yearTwoDigit}`;
+    const source = physicsPaperSources.get(key);
+    const sourcePath = typeof source === "string" ? source : source && (source.pdf || source.path || source.url);
+    const filename = `4ph1-${parsed.paperCode.toLowerCase()}-${docType === "ms" ? "rms" : "que"}-20${parsed.yearTwoDigit}-${parsed.sessionCode}.pdf`;
+    const searchTerm = buildSearchTerm(parsed.questionNumber, prefixQCheckbox.checked);
+    const basePdfUrl = docType === "qp" && sourcePath
+      ? sourcePath
+      : `https://www.physicsandmathstutor.com/past-papers/gcse-physics/edexcel-igcse-paper-${parsed.paperCode[0]}/`;
+    return { filename: sourcePath ? sourcePath.split("/").pop() : filename, basePdfUrl,
+      viewerPdfUrl: searchTerm && sourcePath && docType === "qp" ? `${basePdfUrl}#search=${encodeURIComponent(searchTerm)}` : basePdfUrl,
+      downloadUrl: basePdfUrl, searchTerm, docType };
+  }
+  const requested = `${parsed.subjectCode}_${parsed.sessionCode}${parsed.yearTwoDigit}_${docType}_${parsed.paperCode}.pdf`;
+  const filename = chemistryAliases.get(requested) || requested;
   const basePdfUrl = `${PAPACAMBRIDGE_UPLOAD_BASE}${filename}`;
   const searchTerm = buildSearchTerm(parsed.questionNumber, prefixQCheckbox.checked);
   const viewerPdfUrl = searchTerm ? `${basePdfUrl}#search=${encodeURIComponent(searchTerm)}` : basePdfUrl;
@@ -247,7 +283,9 @@ function renderPreview(parsed) {
   filenameBadge.textContent = primaryUrls.filename;
   detailSubject.textContent = parsed.subjectCode;
   detailPaper.textContent = parsed.paperCode;
-  detailSession.textContent = SESSION_DETAILS[parsed.sessionCode].label;
+  detailSession.textContent = parsed.board === "edexcel"
+    ? { jan: "January", jun: "May / June", nov: "October / November" }[parsed.sessionCode]
+    : SESSION_DETAILS[parsed.sessionCode].label;
   detailYear.textContent = `20${parsed.yearTwoDigit}`;
   detailDocType.textContent = `${DOC_TYPE_LABELS[primaryUrls.docType] || primaryUrls.docType.toUpperCase()} (${primaryUrls.docType})`;
   if (primaryUrls.searchTerm) {
@@ -851,7 +889,7 @@ async function selectChapter(chapterObj, paperObj) {
     classifiedState.activeLines = rawText
       .split(/\r?\n/)
       .map((line) => line.trim())
-      .filter(Boolean);
+      .filter((line) => line && !/^Chapter\s+\d+\s*:/i.test(line));
     renderChapterQuestions();
   } catch {
     classifiedState.activeLines = [];
@@ -1161,6 +1199,22 @@ clearClickedBtn.addEventListener("click", () => {
 });
 renderSubjectChoices();
 (async () => {
+  try {
+    const response = await fetch("papers_PHYS_text/paper_sources.json");
+    if (response.ok) {
+      const sources = await response.json();
+      for (const [key, value] of Object.entries(sources)) {
+        const parsed = parsePaperReference(key, "qp");
+        physicsPaperSources.set(parsed && parsed.board === "edexcel" ? parsed.normalizedReference : key, value);
+      }
+    }
+  } catch { /* Archive links remain available when no local source manifest exists. */ }
+  try {
+    const aliases = await fetch('papers_CHEM_text/paper_aliases.json');
+    if (aliases.ok) {
+      for (const [name, bundle] of Object.entries(await aliases.json())) chemistryAliases.set(name, bundle);
+    }
+  } catch { /* Direct references still work without the alias file. */ }
   await scanRootForSubjects();
   loadClassifiedSubject(classifiedState.selectedSubject);
 })();

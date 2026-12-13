@@ -1,0 +1,666 @@
+                                                                                                    Surname                    Initial(s)
+Centre
+                                                                        Paper Reference
+No.
+
+
+Candidate
+                                                                                                    Signature
+No.
+
+                                        Paper Reference(s)
+
+
+                                        4420/03               4437/09                                                  Examiner’s use only
+
+
+
+                                        London Examinations IGCSE                                                     Team Leader’s use only
+
+
+                                        Physics – 4420
+                                        Paper 3                                                                              Question Leave
+                                                                                                                             Number Blank
+
+                                        Science (Double Award) – 4437                                                           1
+                                        Paper 9                                                                                 2
+                                        Foundation and Higher Tiers                                                             3
+
+                                        Wednesday 4 November 2009 – Afternoon                                                   4
+
+                                        Time: 1 hour 15 minutes
+                                        Materials required for examination      Items included with question papers
+                                        Ruler, protractor, compasses, pencil    Nil
+                                        and calculator
+
+
+
+
+Instructions to Candidates
+In the boxes above, write your centre number, candidate number, your surname, initial(s) and signature.
+The paper reference is shown at the top of this page. Write the one for which you have been entered.
+Check that you have the correct question paper.
+Answer ALL the questions. Write your answers in the spaces provided in this question paper.
+Show all the steps in any calculations and state the units.
+Calculators may be used.
+
+Information for Candidates
+The total mark for this paper is 50. The marks for individual questions and the parts of questions are
+shown in round brackets: e.g. (2).
+There are 16 pages in this question paper. Any blank pages are indicated.
+
+Advice to Candidates
+Write your answers neatly and in good English.
+
+
+
+
+                                                                                                                             Total
+This publication may be reproduced only in accordance with
+
+                                                                                                                            Turn over
+Edexcel Limited copyright policy.
+©2009 Edexcel Limited.
+ Printer’s Log. No.
+
+ N34942A
+W850/U4420/57570 5/7/6/3/
+                                                             *N34942A0116*
+       BLANK PAGE
+
+
+
+
+2
+    *N34942A0216*
+                                                                                                                                                     Leave
+                                                                                                                                                     blank
+1.   A student’s torch uses a 1.5 V supply. She investigates the lifetime of two different
+     supplies. For each one, she connects the supply to the lamp from her torch in a series
+     circuit. She records the current in the lamp.
+     She records the current again after 8 hours.
+
+
+     The circuit symbol for a lamp is
+
+
+     (a) (i) Draw a suitable circuit diagram for this investigation.
+
+
+
+
+                                                                                                                                          (3)
+
+         (ii) Describe how the student would perform this investigation.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (3)
+
+
+
+
+                                                                                                                                                      3
+                                    *N34942A0316*                                                                                                Turn over
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+    (b) An ammeter reading from her investigation is shown below.
+
+        Record this reading.
+
+                                                         0.4               0.6
+                                       0.2                                                  0.8
+
+                        0                                                                                    1.0
+
+
+
+                                                                 A
+
+                                                                                        ................................................... A
+                                                                                                                                          (1)
+
+    (c) Four power supplies are shown below.
+
+
+
+
+                                                                                             9 V battery
+            1.5 V dry cell
+
+
+
+
+                                                  0–1.5 V supply
+                                                                                                 rechargeable 1.5 V cell
+
+        Only two of these are suitable for her torch.
+        Circle these two.
+        Give reasons why the other two are unsuitable.
+
+        .......................................................................................................................................
+
+        .......................................................................................................................................
+
+        .......................................................................................................................................
+
+        .......................................................................................................................................
+                                                                                                                                           (3)
+
+
+
+
+4
+                                     *N34942A0416*
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+(d) The student has to find the power of her lamp.
+    She connects a voltmeter to her circuit.
+
+
+    The circuit symbol for a voltmeter is                                   V
+
+    Draw this voltmeter on your circuit diagram in part (a)(i).
+                                                                                                                                       (1)
+
+(e) The student uses a light dependent resistor (LDR) to measure the brightness of the
+    lamp.
+    State why she should perform the experiment in a dark room.
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+                                                                                                                                       (1)        Q1
+
+                                                                                                              (Total 12 marks)
+
+
+
+
+                                                                                                                                                   5
+                                 *N34942A0516*                                                                                                Turn over
+                                                                                                 Leave
+                                                                                                 blank
+2.   A teacher sets up a demonstration and takes readings of mass and volume for an
+     irregularly-shaped solid object.
+     The object is attached to a spring balance. A 100 cm3 measuring cylinder is partly filled
+     with water.
+     Figures 1, 2 and 3 show the object in air, fully immersed in water and partly immersed in
+     water.
+
+                                                   object                object
+                         object
+                                              fully immersed        partly immersed
+                         in air
+                                                  in water              in water
+
+
+        spring
+        balance
+
+
+
+
+          object
+
+
+
+
+          water
+
+
+     measuring
+      cylinder
+
+                        Figure 1                 Figure 2              Figure 3
+
+     The table shows the readings of the spring balance and the measuring cylinder.
+     The spring balance is calibrated in grams.
+
+                                   Figure 1                 Figure 2              Figure 3
+
+     Mass in g
+                                     68                        56                     62
+     (spring balance)
+
+     Volume in cm3
+     (measuring                      73                        85                     79
+     cylinder)
+
+
+
+
+6
+                            *N34942A0616*
+                                                                                                                                                Leave
+                                                                                                                                                blank
+(a) (i) From which Figure, 1, 2 or 3, would you take a reading to find the mass of the
+        object?
+
+                                                                                 Figure ...........................................
+                                                                                                                               (1)
+
+    (ii) Explain your answer.
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+                                                                                                                                     (1)
+
+    (iii) State the mass in g of the object.
+
+                                                                                 Mass = ........................................ g
+                                                                                                                               (1)
+
+(b) (i) From which two figures would you take readings to find the volume of the
+        object?
+
+                                                                      Figures ....................... and .......................
+                                                                                                                            (1)
+
+    (ii) Explain your answer.
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+                                                                                                                                     (1)
+
+    (iii) Calculate the volume in cm3 of the object.
+
+
+
+
+                                                                               Volume = .................................. cm3
+                                                                                                                            (2)
+
+
+
+
+                                                                                                                                                 7
+                               *N34942A0716*                                                                                                Turn over
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+                                mass
+    (c) (i) density =
+                               volume
+
+              Calculate the density in g/cm3 of the object. Give your answer to an appropriate
+              number of significant figures.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+                                                                                          Density = ........................ g/cm3
+                                                                                                                                (3)
+
+        (ii) Justify the number of significant figures for your calculated value of density.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+    (d) The diagram shows a 100 cm3 measuring cylinder with a different quantity of water.
+        Explain why it would not be possible to use it to find the volume of the object.
+
+
+
+
+                                                            100
+
+
+
+
+                                                             90
+
+
+
+
+        .......................................................................................................................................
+
+        .......................................................................................................................................
+
+        .......................................................................................................................................
+
+        .......................................................................................................................................
+                                                                                                                                           (2)
+
+
+
+
+8
+                                     *N34942A0816*
+                                                                                                                                                Leave
+                                                                                                                                                blank
+(e) (i) A regularly-shaped solid object is shown below. Briefly describe a different way
+        to find its volume.
+
+
+
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+                                                                                                                                     (2)
+
+    (ii) Name the piece of equipment that would be needed.
+
+         ................................................................................................................................
+                                                                                                                                     (1)        Q2
+
+                                                                                                            (Total 16 marks)
+
+
+
+
+                                                                                                                                                 9
+                               *N34942A0916*                                                                                                Turn over
+        BLANK PAGE
+
+
+
+
+10
+     *N34942A01016*
+                                                                                                                                                       Leave
+                                                                                                                                                       blank
+3.   (a) A ray of light enters a glass prism at an angle of incidence i .
+         It passes through the prism and emerges as shown in the diagram.
+         The angle i is measured between the incident ray and the normal.
+         The angle of deviation D shows the total change of direction of the ray.
+
+
+
+
+                                                                                D
+
+                                                 i
+
+
+
+
+         (i) Label the normal on the diagram.
+                                                                                                                                           (1)
+
+         (ii) Measure the angle of incidence i.
+
+                                                                                                               i = .........................q
+                                                                                                                                         (1)
+
+         (iii) Measure the angle of deviation D.
+
+                                                                                                               D = ...................... q
+                                                                                                                                       (1)
+
+     (b) Name the equipment that you could use to provide the ray of light.
+
+         .......................................................................................................................................
+                                                                                                                                            (1)
+
+
+
+
+                                                                                                                                                       11
+                                    *N34942A01116*                                                                                                 Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+     (c) A student measures D for different values of i. The table shows his results.
+
+                                            i (degrees)                D (degrees)
+                                                   50                          37
+                                                   55                          38
+                                                   60                          39
+                                                   65                          41
+                                                   70                          34
+                                                   75                          46
+
+         (i) On the grid opposite plot a graph of D against i. Label the axes.
+                                                                                                                                          (3)
+
+         (ii) Circle the anomalous result.
+                                                                                                                                          (1)
+
+         (iii) Draw the best-fit curve through the other points.
+                                                                                                                                          (1)
+
+         (iv) Suggest an explanation for the anomalous result.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+
+
+
+12
+                                  *N34942A01216*
+                                                                                                                                 Leave
+                                                                                                                                 blank
+
+
+
+
+                             48 –
+
+
+
+                             46 –
+
+
+
+                             44 –
+
+
+
+                             42 –
+..........................
+
+..........................
+                             40 –
+..........................
+
+..........................
+                             38 –
+
+
+
+                             36 –
+
+
+
+                             34 –
+
+
+
+                             32 –
+
+
+
+                             30 –
+                               –                         –                                    –                           –
+                                50                       60                                   70                          80
+
+                                      .................................................................................
+
+                                                                                                                                 Q3
+
+                                                                                                          (Total 10 marks)
+
+
+
+
+                                                                                                                                 13
+                                     *N34942A01316*                                                                          Turn over
+                                                                                                             Leave
+                                                                                                             blank
+4.   A teacher heats some water in a cubic metal container.
+     Each vertical side of the container is painted a different colour: black, blue, white and
+     silver.
+     A student decides to investigate whether the heat radiated from each side depends on its
+     colour.
+     She places a thermometer 5 cm from the white surface as shown in Figure 1.
+
+                                                 thermometer
+
+
+                                                             water
+
+
+                                                                     metal container
+
+
+
+
+                                                             source of heat
+
+
+
+
+                                          Figure 1
+
+     (a) Figure 2 shows a section of the thermometer
+
+         Record the reading.
+
+                                                      40
+
+
+                                                      35
+
+
+                                                      30
+
+
+                                                      25
+
+                                           Figure 2
+
+                                                                           ........................... qC
+                                                                                                       (1)
+
+
+
+
+14
+                          *N34942A01416*
+                                                                                                                                                    Leave
+                                                                                                                                                    blank
+    (b) The student finds out how long it takes the thermometer to reach its maximum
+        reading. To do so she takes a reading every 30 s for 4 minutes. The graph shows her
+        readings.
+
+              Thermometer
+              reading
+
+
+
+
+                                             0              1              2              3              4
+                                                                Time in minutes
+
+        (i) How long in minutes does it take to reach the maximum reading?
+
+                                                                                   Time = ............................... minutes
+                                                                                                                              (1)
+
+        (ii) Why should she not use a thermometer reading before this time?
+
+             ................................................................................................................................
+
+             ................................................................................................................................
+
+             ................................................................................................................................
+                                                                                                                                         (1)
+
+    (c) Describe how you would use the apparatus to find out which of the colours radiates
+        most heat.
+        In your account you should:
+
+         x     state two items of equipment required in addition to those shown in
+                   Figure 1
+         x     state two factors that should stay constant throughout
+         x     describe your method.
+
+        (i) Equipment
+
+            1 .............................................................................................................................
+
+            2 .............................................................................................................................
+                                                                                                                                       (2)
+
+
+                             QUESTION 4 CONTINUES ON PAGE 16
+
+
+
+                                                                                                                                                    15
+                                 *N34942A01516*                                                                                                 Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+         (ii) Constant factors
+
+             1 .............................................................................................................................
+
+             2 .............................................................................................................................
+                                                                                                                                        (2)
+
+         (iii) Method
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (3)
+
+     (d) (i) The student’s results show no difference in the amount of heat radiated from the
+             four sides of the container.
+             With reference to Figure 1, suggest why this might be the case.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+         (ii) Suggest an improvement to this experiment to get more meaningful results.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (1)    Q4
+
+                                                                                                                 (Total 12 marks)
+
+                                                                                   TOTAL FOR PAPER: 50 MARKS
+
+                                                               END
+
+
+
+
+16
+                                  *N34942A01616*
+

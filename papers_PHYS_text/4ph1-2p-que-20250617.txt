@@ -1,1475 +1,1302 @@
---- Page 1 ---
-Please check the examination details below before entering your candidate information
-Candidate surname
+                                      Please check the examination details below before entering your candidate information
+                                Candidate surname                                            Other names
 
-Centre Number
 
-Other names
+                               Centre Number                  Candidate Number
 
-Candidate Number
 
-Pearson Edexcel International GCSE (9–1)
 
-Monday 16 June 2025
-Morning (Time: 1 hour 15 minutes)
 
-Paper
-reference
+                               Pearson Edexcel International GCSE (9–1)
+                               Monday 16 June 2025
+                               Morning (Time: 1 hour 15 minutes)               Paper
+                                                                               reference          4PH1/2P
+                                Physics                                                                                        
 
-Physics
 
-4PH1/2P
- 
+                                UNIT: 4PH1
+                                PAPER: 2P
 
-UNIT: 4PH1
-PAPER: 2P
-You must have:
-Ruler, calculator, Equation Booklet (enclosed)
+                                You must have:                                                                        Total Marks
+                                Ruler, calculator, Equation Booklet (enclosed)
 
-Total Marks
 
-Instructions
 
-black ink or ball‑point pen.
-•• Use
-If pencil is used for diagrams/sketches/graphs it must be dark (HB or B).
-in the boxes at the top of this page with your name,
-• Fill
-centre number and candidate number.
-all questions.
-•• Answer
-Answer the questions in the spaces provided
-– there may be more space than you need.
-• Show all the steps in any calculations and state the units.
+                      Instructions
+                      •• Use   black ink or ball‑point pen.
+                          If pencil is used for diagrams/sketches/graphs it must be dark (HB or B).
+                       • Fill in the boxes at the top of this page with your name,
+                          centre number and candidate number.
+                       •• Answer   all questions.
+                          Answer the questions in the spaces provided
+                          – there may be more space than you need.
+                        • Show all the steps in any calculations and state the units.
+                      Information
+                      •• The total mark for this paper is 70.
+                         The marks for each question are shown in brackets
+                         – use this as a guide as to how much time to spend on each question.
 
-Information
+                      Advice
+                      •• Read   each question carefully before you start to answer it.
+                          Write your answers neatly and in good English.
+                       •• Try to answer every question.
+                          Check your answers if you have time at the end.
 
-total mark for this paper is 70.
-•• The
-The marks for each question are shown in brackets
-– use this as a guide as to how much time to spend on each question.
 
-Advice
+                                                                                                                              Turn over
 
-each question carefully before you start to answer it.
-•• Read
-Write your answers neatly and in good English.
-to answer every question.
-•• Try
-Check your answers if you have time at the end.
-Turn over
 
 P78955A
-
 ©2025 Pearson Education Ltd.
 Y:1/1/1/1/1/
-
-*P78955A0132*
-
---- Page 2 ---
-energy transferred = current × voltage × time
-frequency =
-
-1
-time period
-
-E = I×V×t
-f=
-
-1
-T
-
-power =
-
-work done
-time taken
-
-P=
-
-W
-t
-
-power =
-
-energy transferred
-time taken
-
-P=
-
-E
-t
-
-v=
-
-2×π×r
-T
-
-orbital speed =
-
-2π × orbital radius
-time period
-
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                *P78955A0132*
+                                               FORMULAE
 
 You may find the following formulae useful.
 
-(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
-		
-v2 = u2 + (2 × a × s)
-pressure × volume = constant
 
-p1 × V1 = p2 × V2
 
-pressure
-= constant
-temperature
 
-p1 p2
-=
-T1
-T2
+                                                                                             DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+      energy transferred = current × voltage × time            E = I×V×t
 
-force =
+                         1                                          1
+      frequency =                                              f=
+                    time period                                     T
+                 work done                                          W
+      power =                                                  P=
+                 time taken                                         t
+                 energy transferred                                 E
+      power =                                                  P=
+                    time taken                                      t
+                        2π × orbital radius                         2×π×r
+      orbital speed =                                          v=
+                           time period                                T
 
-change in momentum
-time taken
+ (final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+		                                                            v2 = u2 + (2 × a × s)
 
-change of wavelength velocity of a galaxy
-=
-wavelength
-speed of light
+      pressure × volume = constant                             p1 × V1 = p2 × V2
 
-F=
+        pressure                                               p1 p2
+                  = constant                                      =
+      temperature                                              T1   T2
 
-( mv − mu )
-t
+                change in momentum                                  ( mv − mu )
+      force =                                                  F=
+                     time taken                                          t
 
-λ − λ0 Δ λ v
-=
-=
-λ0
-λ0
-c
+      change of wavelength velocity of a galaxy                λ − λ0 Δ λ v
+                          =                                          =    =
+          wavelength          speed of light                     λ0    λ0   c
 
-change in thermal energy = mass × specific heat capacity × change in temperature
-		
-ΔQ = m × c × ΔT
+ change in thermal energy = mass × specific heat capacity × change in temperature
+		                                                     ΔQ = m × c × ΔT
+
 Where necessary, assume the acceleration of free fall, g = 10 m/s2.
 
-2
 
-*P78955A0232*
 
-
 
+  2
+                                  *P78955A0232*                                       
+                                                                                           Turn over
+
+                                                                                       3
+                                          BLANK PAGE                                   *P78955A0332*
+                                                                                            
 DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
-
-FORMULAE
-
---- Page 3 ---
 DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                  Answer ALL questions.
+                                                        Some questions must be answered with a cross in a box .
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-BLANK PAGE
 
-Turn over
 
-
-
-*P78955A0332*
-
-3
-
---- Page 4 ---
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                 If you change your mind about an answer, put a line through the box
+                                                             and then mark your new answer with a cross .
 1 A student plays a game using a single dice.
-The student decides to determine the density of the dice by measuring its mass
-and volume.
+             The student decides to determine the density of the dice by measuring its mass
+             and volume.
 
-(a) Describe how the student could accurately measure the mass of the dice.
 
-(2)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+             (a) Describe how the student could accurately measure the mass of the dice.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) The dice is not a regular shape.
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+             (b) The dice is not a regular shape.
 		 The student decides to measure the volume of the dice using a
-displacement method.
+   displacement method.
 		 The student places the dice into a measuring cylinder containing water.
 
-4
 
-*P78955A0432*
 
-
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+       4
+                                                                                                              *P78955A0432*                                                                                                                                                                                                                                         
+                                                                                                                                                                              		 The diagram shows the water in the measuring cylinder before and after the dice
+                                                                                                                                                                                 is fully submerged.
 
-Some questions must be answered with a cross in a box .
-If you change your mind about an answer, put a line through the box
-and then mark your new answer with a cross .
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-Answer ALL questions.
 
---- Page 5 ---
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                               50                                                                                     50
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-		 The diagram shows the water in the measuring cylinder before and after the dice
-is fully submerged.
 
-		
+                                                                                                                                                                                                               40                                                                                     40
 
-50
 
-50
 
-40
+                                                                                                                                                                                                               30                                                                                     30
 
-40
 
-30
 
-30
+                                                                                                                                                                                                               20                                                                                     20
 
-20
 
-20
 
-10
+                                                                                                                                                                                                               10                                                                                     10
 
-10
 
-before
 
-after
 
-(i) The measuring cylinder gives volume in units of cm3.
+                                                                                                                                                                                                             before                                                                                after
 
-			 Using the diagram, determine the volume of the dice.
+                                                                                                                                                                              		     (i) The measuring cylinder gives volume in units of cm3.
+                                                                                                                                                                              			 Using the diagram, determine the volume of the dice.
+                                                                                                                                                                                                                                                                                                                                                                          (2)
 
-(2)
 
-volume =  . . . . . . . . . . . . . . . . . . . . . . . . . cm3
-		
 
-(ii) The dice has a mass of 9.2 g.
+                                                                                                                                                                                                                                                                                                volume = ..................................... . . . . . . . . . . . . . . . . . . . . . . . . . cm3
+                                                                                                                                                                              		     (ii) The dice has a mass of 9.2 g.
+                                                                                                                                                                              			 Calculate the density of the dice using the formula
 
-			 Calculate the density of the dice using the formula
-density =
+                                                                                                                                                                                                                                                            mass
+                                                                                                                                                                                                                              density =
+                                                                                                                                                                                                                                                           volume
+                                                                                                                                                                              			 Give a suitable unit.
+                                                                                                                                                                                                                                                                                                                                                                          (3)
 
-mass
-volume
 
-			 Give a suitable unit.
 
-(3)
 
-density =  unit  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-(Total for Question 1 = 7 marks)
+                                                                                                                                                                                                                          density = .............................................................. unit ......................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                                                                                                  (Total for Question 1 = 7 marks)
 
-
+                                                                                                                                                                                                                                                                                                                                                                                                  5
+                                                                                                                                                                                                        *P78955A0532*                                                                                                                                                 Turn over
+2 This question is about sound waves.
+             (a) Which range of frequencies of sound waves can be heard by humans?
 
-*P78955A0532*
 
-5
 
-Turn over
 
---- Page 6 ---
-(1)
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                    (1)
+                                                      A 2 Hz to 20 000 Hz
 
-A 2 Hz to 20 000 Hz
-B 2 Hz to 200 000 Hz
-C 20 Hz to 20 000 Hz
-D 20 Hz to 200 000 Hz
-(b) The table gives some statements about sound waves.
+                                                      B 2 Hz to 200 000 Hz
+
+                                                      C 20 Hz to 20 000 Hz
+
+                                                      D 20 Hz to 200 000 Hz
+
+
+             (b) The table gives some statements about sound waves.
 		 Complete the table by placing a tick () next to each correct statement.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
-Statement
 
-(2)
+                                                                                                                                               Statement                                                                                                                            Correct ()
 
-Correct ()
+                                                             sound waves are longitudinal
 
-sound waves are longitudinal
-sound waves can travel through a vacuum
-sound waves are part of the electromagnetic spectrum
-sound waves can be reflected and refracted
-(c) An oscilloscope can be used to display a sound wave.
-		
+                                                             sound waves can travel through a vacuum
 
-(i) Give the name of the variable that is measured on the x‑axis of the
-oscilloscope screen.
+                                                             sound waves are part of the electromagnetic spectrum
 
-(1)
+                                                             sound waves can be reflected and refracted
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-6
+              (c) An oscilloscope can be used to display a sound wave.
+		                          (i) Give the name of the variable that is measured on the x‑axis of the
+                                oscilloscope screen.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-*P78955A0632*
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-(a) Which range of frequencies of sound waves can be heard by humans?
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+       6
+                                                                                                              *P78955A0632*                                                                                                                                                                                                                                         
+                                                                                                                                                                              		     (ii) The diagram shows the trace on an oscilloscope screen when a sound wave
+                                                                                                                                                                                          is detected.
 
-2 This question is about sound waves.
 
---- Page 7 ---
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-		
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                              			 On the screen, draw the trace for a quieter sound wave with a
+                                                                                                                                                                                  lower frequency.
+                                                                                                                                                                                                                                                                    (2)
+                                                                                                                                                                                                                                       (Total for Question 2 = 6 marks)
 
-(ii) The diagram shows the trace on an oscilloscope screen when a sound wave
-is detected.
 
-			 On the screen, draw the trace for a quieter sound wave with a
-lower frequency.
 
-(2)
 
-(Total for Question 2 = 6 marks)
+                                                                                                                                                                                                                                                                           7
+                                                                                                                                                                                                      *P78955A0732*                                             Turn over
+3 The photograph shows a camper van with a solar panel on its roof. The solar panel is
+  made from lots of solar cells connected together.
 
-
 
-*P78955A0732*
 
-7
 
-Turn over
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                     (Source: © kostasgr / Shutterstock)
 
---- Page 8 ---
-The solar panel is connected to a battery. The solar panel receives energy from the
-Sun to charge the battery.
-(a) Describe how energy is transferred from the Sun’s energy store to the battery’s
-energy store.
+             The solar panel is connected to a battery. The solar panel receives energy from the
+             Sun to charge the battery.
+             (a) Describe how energy is transferred from the Sun’s energy store to the battery’s
+                 energy store.
+                                                                                                                                                                                                                                                                                                                                                    (3)
 
-(3)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) The petrol engine can also be used to charge the battery of the camper van.
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+             (b) The petrol engine can also be used to charge the battery of the camper van.
 		 Give an advantage of using the solar panel instead of the petrol engine to charge
-the battery.
+   the battery.
 		 Do not refer to cost in your answer.
+                                                                                                                                                                                                                                                                                                                                                    (1)
 
-(1)
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-8
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-*P78955A0832*
 
-
 
+       8
+                                                                                                              *P78955A0832*                                                                                                                                                                                                                                         
+                                                                                                                                                                                            (c) The surface of the solar panel is black.
+                                                                                                                                                                              		 Explain why black is a suitable colour for the solar panel.
+
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                           (d) The solar panel can charge the battery in the camper van with a maximum
+                                                                                                                                                                                               current of 15 A.
+                                                                                                                                                                              		 Calculate the minimum time to transfer 360 000 C of charge through the battery.
+                                                                                                                                                                              		 Use the formula
+
+                                                                                                                                                                                                                                                                                                           charge transferred = current × time
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (3)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                minimum time = ............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
+                                                                                                                                                                                                                                                                                                                                                                                                              (Total for Question 3 = 9 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 9
+                                                                                                                                                                                                                                                                                        *P78955A0932*                                                                                                                                                                                                                         Turn over
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                             
+                                          BLANK PAGE                                    *P78955A01032*
+                                                                                       10
+                                                                                                                                                                              4 The photograph shows a mechanism that can be used to open a gate.
 
-(Source: © kostasgr / Shutterstock)
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-3 The photograph shows a camper van with a solar panel on its roof. The solar panel is
-made from lots of solar cells connected together.
 
---- Page 9 ---
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                             (Source: © Photimageon / Alamy Stock Photo)
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-(c) The surface of the solar panel is black.
-		 Explain why black is a suitable colour for the solar panel.
 
-(2)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                                                                                                  11
+                                                                                                                                                                                                   *P78955A01132*                                                      Turn over
+     The diagram shows the gate mechanism when the handle is being pulled to the right.
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                   handle
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(d) The solar panel can charge the battery in the camper van with a maximum
-current of 15 A.
-		 Calculate the minimum time to transfer 360 000 C of charge through the battery.
-		 Use the formula
-charge transferred = current × time
-(3)
 
-minimum time =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . s
-(Total for Question 3 = 9 marks)
+                                                                                                        DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                       force F
 
-
 
-*P78955A0932*
 
-9
 
-Turn over
+                  bolt
 
---- Page 10 ---
-
 
-*P78955A01032*
 
-10
+                                                                    70 cm
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-BLANK PAGE
 
---- Page 11 ---
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                             22 cm
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-4 The photograph shows a mechanism that can be used to open a gate.
+         spring
+                                                       pivot
 
-(Source: © Photimageon / Alamy Stock Photo)
 
-
+     The bolt is connected to the handle. When the handle is pulled to the right, the bolt
+     also moves to the right and the gate can be opened.
+     The spring is compressed when the bolt moves to the right. When the handle is
+     released, the spring pushes the bolt back to its original position.
 
-*P78955A01132*
 
-11
 
-Turn over
-
---- Page 12 ---
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
-
-handle
-
-force F
-
-bolt
-
-70 cm
-
-22 cm
-spring
-
-pivot
-
-The bolt is connected to the handle. When the handle is pulled to the right, the bolt
-also moves to the right and the gate can be opened.
-The spring is compressed when the bolt moves to the right. When the handle is
-released, the spring pushes the bolt back to its original position.
 
 12
+                             *P78955A01232*                                                      
+                                                                                                                                                                                           (a) When the handle is pulled to the right, the spring applies a force on the handle to
+                                                                                                                                                                                               the left.
 
-*P78955A01232*
 
-
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-The diagram shows the gate mechanism when the handle is being pulled to the right.
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                              		 The vertical distance between the spring and the pivot point of the handle is 22 cm.
+                                                                                                                                                                              		 The force from the spring is 5.2 N.
+                                                                                                                                                                              		                          (i) Show that the force from the spring produces a moment of approximately 1 Nm.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (3)
 
---- Page 13 ---
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-(a) When the handle is pulled to the right, the spring applies a force on the handle to
-the left.
-		 The vertical distance between the spring and the pivot point of the handle is 22 cm.
-		 The force from the spring is 5.2 N.
-		
 
-(i) Show that the force from the spring produces a moment of approximately 1 Nm.
-(3)
+                                                                                                                                                                              		                        (ii) State what is meant by the term principle of moments.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (1)
 
-		
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(ii) State what is meant by the term principle of moments.
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-		 (iii) Force F acts on the handle to keep the handle stationary so that the gate can
-be opened.
-			 Force F acts at a vertical distance of 70 cm from the pivot point of the handle.
-			 Calculate the magnitude of force F.
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(3)
 
-magnitude of force F =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
+                                                                                                                                                                              		 (iii) Force F acts on the handle to keep the handle stationary so that the gate can
+                                                                                                                                                                                       be opened.
+                                                                                                                                                                              			 Force F acts at a vertical distance of 70 cm from the pivot point of the handle.
+                                                                                                                                                                              			 Calculate the magnitude of force F.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (3)
 
-
 
-*P78955A01332*
 
-13
 
-Turn over
+                                                                                                                                                                                                                                                                                                                                                                                      magnitude of force F = ............................... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . N
 
---- Page 14 ---
-1  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-2  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 4 = 9 marks)
 
-14
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               13
+                                                                                                                                                                                                                                                                                  *P78955A01332*                                                                                                                                                                                                                              Turn over
+             (b) Give two changes to this gate mechanism that would make it easier to open
+                 the gate.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
-*P78955A01432*
 
-
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-(2)
+                                                                                                                                                                                                                                                                                                                                                                                                 DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+1 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................... ................................................................................................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) Give two changes to this gate mechanism that would make it easier to open
-the gate.
 
---- Page 15 ---
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+2 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-5 A student uses this apparatus to investigate static electricity.
-The positively charged ball is suspended vertically on a long length of string.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................... ................................................................................................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-not to scale
 
-string
+                                                                                                                                                                                                                                 (Total for Question 4 = 9 marks)
 
-positively
-charged ball
-Diagram 1
-(a) The ball is made of a material that is a good electrical conductor.
-		 Name a material that is a good electrical conductor.
 
-(1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) Explain, in terms of the movement of charged particles, how the ball has become
-positively charged.
+     14
+                                                                                                        *P78955A01432*                                                                                                                                                                                                                                               
+                                                                                                                                                                              5 A student uses this apparatus to investigate static electricity.
+                                                                                                                                                                                           The positively charged ball is suspended vertically on a long length of string.
 
-(2)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                            not to scale
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-
 
-*P78955A01532*
 
-15
+                                                                                                                                                                                                                                                                                                                                                           string
 
-Turn over
 
---- Page 16 ---
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
+
+                                                                                                                                                                                                                                                                                      positively
+                                                                                                                                                                                                                                                                                      charged ball
+
+                                                                                                                                                                                                                                                                                                                                                        Diagram 1
+
+                                                                                                                                                                                           (a) The ball is made of a material that is a good electrical conductor.
+                                                                                                                                                                              		 Name a material that is a good electrical conductor.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (1)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                           (b) Explain, in terms of the movement of charged particles, how the ball has become
+                                                                                                                                                                                               positively charged.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               15
+                                                                                                                                                                                                                                                                                  *P78955A01532*                                                                                                                                                                                                                              Turn over
+      (c) The student places a centimetre scale behind the length of string.
 		 The string lines up with the 5.0 cm mark on the scale when the ball is in its resting
-position, as shown in diagram 2.
 
-string
 
-centimetre scale
-0
 
-1
 
-2
+                                                                                                  DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+   position, as shown in diagram 2.
 
-3
 
-4
 
-5
 
-6
+                                                               string
 
-7
 
-8
 
-9 10
+                               centimetre scale
 
-positively
-charged ball
-Diagram 2
+                                    0    1   2   3     4   5     6   7   8   9 10
 
-16
 
-*P78955A01632*
 
-
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                        positively
+                                        charged ball
 
-(c) The student places a centimetre scale behind the length of string.
+                                                 Diagram 2
 
---- Page 17 ---
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-		 The student brings a negatively charged polythene rod near to the right side of
-the ball.
-		 The ball moves, as shown in diagram 3.
 
-string
+ 16
+                              *P78955A01632*                                               
+                                                                                                                                                                              		 The student brings a negatively charged polythene rod near to the right side of
+                                                                                                                                                                                 the ball.
 
-centimetre scale
-0
 
-1
 
-2
 
-3
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                              		 The ball moves, as shown in diagram 3.
 
-4
 
-5
 
-6
 
-7
+                                                                                                                                                                                                                                                                                                 string
 
-8
 
-9 10
 
-negatively charged polythene rod
-positively charged ball
+                                                                                                                                                                                                           centimetre scale
 
-Diagram 3
-		
+                                                                                                                                                                                                                            0             1             2             3            4             5             6            7             8             9 10
 
-(i) Explain how the movement of the ball shows that the charge on the
-polythene rod is negative.
 
-(2)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                                                                                                                                                                                                      negatively charged polythene rod
+                                                                                                                                                                                                                                      positively charged ball
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                                                                                                                                                                        Diagram 3
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                              		                          (i) Explain how the movement of the ball shows that the charge on the
+                                                                                                                                                                                                              polythene rod is negative.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
 
-		
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(ii) In diagram 3, the string lines up with the 7.2 cm mark on the scale.
 
-			 The student moves the polythene rod slightly further away from the ball.
-			 Predict a possible reading on the scale.
 
-(1)
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-reading =  . . . . . . . . . . . . . . . . . . . . . . . . . . . cm
 
-
 
-*P78955A01732*
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-17
 
-Turn over
 
---- Page 18 ---
-Give two other control variables for the student’s investigation.
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(2)
 
-1  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                              		                        (ii) In diagram 3, the string lines up with the 7.2 cm mark on the scale.
+                                                                                                                                                                              			 The student moves the polythene rod slightly further away from the ball.
+                                                                                                                                                                              			 Predict a possible reading on the scale.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (1)
 
-2  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(e) The bar chart shows the results of the student’s investigation.
-10.0
 
-7.5
-Reading
-on scale
-in cm
+                                                                                                                                                                                                                                                                                                                                                                                                                                   reading = ................................... . . . . . . . . . . . . . . . . . . . . . . . . . . . cm
 
-5.0
 
-2.5
 
-0
 
-Ebonite
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               17
+                                                                                                                                                                                                                                                                                  *P78955A01732*                                                                                                                                                                                                                              Turn over
+             (d) The student extends the investigation by measuring the reading on the scale for
+                 rods made from different materials.
 
-Glass
 
-Nylon
 
-Polythene
 
-Wood
-
-Rod material
-		
-
-(i) Justify the use of a bar chart to present the student’s results.
-
-(1)
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-18
-
-*P78955A01832*
-
-
-
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
-
+                                                                                                                                                                                                                                                                                                                                                                                                 DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 		 As a control variable, the student charges each rod by rubbing it with a cloth the
-same number of times.
+   same number of times.
+		 Give two other control variables for the student’s investigation.
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
+1 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................... ................................................................................................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+2 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................... ................................................................................................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+             (e) The bar chart shows the results of the student’s investigation.
+
+                                                                                                      10.0
+
+
+
+                                                                                                           7.5
+
+
+                                                        Reading
+                                                        on scale                                           5.0
+                                                         in cm
+
+
+                                                                                                           2.5
+
+
+
+                                                                                                                 0
+                                                                                                                                   Ebonite                                        Glass                                    Nylon                              Polythene                                          Wood
+
+                                                                                                                                                                                                               Rod material
+
+		                          (i) Justify the use of a bar chart to present the student’s results.
+                                                                                                                                                                                                                                                                                                                                                    (1)
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+
+     18
+                                                                                                        *P78955A01832*                                                                                                                                                                                                                                               
+                                                                                                                                                                              		                        (ii) Deduce what can be concluded about the charge on each of the rods used in
+                                                                                                                                                                                                             the investigation.
+
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                              			 Use information from the bar chart to help your answer.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (3)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                         (Total for Question 5 = 12 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               19
+                                                                                                                                                                                                                                                                                  *P78955A01932*                                                                                                                                                                                                                              Turn over
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                             
+                                          BLANK PAGE                                    *P78955A02032*
+                                                                                       20
+                                                                                                                                                                              6 This question is about gamma radiation.
+                                                                                                                                                                                           (a) Which of these statements is correct for gamma radiation?
 
-(d) The student extends the investigation by measuring the reading on the scale for
-rods made from different materials.
 
---- Page 19 ---
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-		
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (1)
+                                                                                                                                                                                                                             A gamma radiation has a weaker penetrating ability than alpha radiation
 
-(ii) Deduce what can be concluded about the charge on each of the rods used in
-the investigation.
+                                                                                                                                                                                                                             B gamma radiation is emitted by electrons in atoms
 
-			 Use information from the bar chart to help your answer.
+                                                                                                                                                                                                                             C gamma radiation is positively charged
 
-(3)
+                                                                                                                                                                                                                             D gamma radiation is less ionising than alpha radiation
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                           (b) A student uses a simulation to investigate gamma radiation.
+                                                                                                                                                                              		 This is the student’s method.
+                                                                                                                                                                                                         •             place a Geiger‑Muller (GM) tube a distance of 6 cm from a source of
+                                                                                                                                                                                                                       gamma radiation
+                                                                                                                                                                                                         •             measure the count for a time of 10 seconds
+                                                                                                                                                                                                         •             move the GM tube further away from the source and measure the
+                                                                                                                                                                                                                       count again.
+                                                                                                                                                                              		 The student measures the count three times for each distance.
+                                                                                                                                                                              		                          (i) Give a reason why the student takes repeat readings.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (1)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 5 = 12 marks)
 
-
 
-*P78955A01932*
 
-19
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               21
+                                                                                                                                                                                                                                                                                  *P78955A02132*                                                                                                                                                                                                                              Turn over
+		   (ii) The graph shows the student’s results.
 
-Turn over
+              14 000
 
---- Page 20 ---
-
 
-*P78955A02032*
 
-20
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                          DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+              12 000
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-BLANK PAGE
 
---- Page 21 ---
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+              10 000
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-6 This question is about gamma radiation.
-(a) Which of these statements is correct for gamma radiation?
 
-(1)
+                8000
+     Mean
+     count
+                6000
 
-A gamma radiation has a weaker penetrating ability than alpha radiation
-B gamma radiation is emitted by electrons in atoms
-C gamma radiation is positively charged
-D gamma radiation is less ionising than alpha radiation
-(b) A student uses a simulation to investigate gamma radiation.
-		 This is the student’s method.
-•
 
-place a Geiger‑Muller (GM) tube a distance of 6 cm from a source of
-gamma radiation
 
-•
+                4000
 
-measure the count for a time of 10 seconds
 
-•
 
-move the GM tube further away from the source and measure the
-count again.
+                2000
 
-		 The student measures the count three times for each distance.
-		
 
-(i) Give a reason why the student takes repeat readings.
 
-(1)
+                   0
+                       0         5          10          15          20   25   30
+                                                   Distance in cm
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-
-
-*P78955A02132*
-
-21
-
-Turn over
-
---- Page 22 ---
-(ii) The graph shows the student’s results.
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
-
-14 000
-
-12 000
-
-10 000
-
-8000
-Mean
-count
-6000
-
-4000
-
-2000
-
-0
-
-0
-
-5
-
-10
-
-15
-
-20
-
-25
-
-30
-
-Distance in cm
 
 22
+                           *P78955A02232*                                          
+                                                                                                                                                                              			 The student claims that the data obeys the formula
 
-*P78955A02232*
+                                                                                                                                                                                                                                                                                                                       count × distance2 = constant
 
-
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
---- Page 23 ---
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                              			 Evaluate the student’s claim.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (3)
 
-			 The student claims that the data obeys the formula
-count × distance2 = constant
-			 Evaluate the student’s claim.
 
-(3)
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 6 = 5 marks)
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-
 
-*P78955A02332*
 
-23
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Turn over
 
---- Page 24 ---
-primary coil
 
-secondary coil
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-230 V
 
-output
+                                                                                                                                                                                                                                                                                                                                                                                                              (Total for Question 6 = 5 marks)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               23
+                                                                                                                                                                                                                                                                                  *P78955A02332*                                                                                                                                                                                                                              Turn over
+7 This question is about transformers.
+      (a) The diagram shows a step‑down transformer.
+
+
+
+
+                                                                                        DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+           primary coil                                               secondary coil
+
+
+
+
+   230 V                                                                output
+
+
+
 
 		 The table gives some data for the step‑down transformer.
 
-24
 
-Input (primary) voltage
+                          Input (primary) voltage             230 V
 
-230 V
+                          Input (primary) current             1.3 A
 
-Input (primary) current
+                          Output (secondary) current          4.0 A
 
-1.3 A
+                          Number of turns on primary coil     1000
 
-Output (secondary) current
+                          Number of turns on secondary coil   300
 
-4.0 A
 
-Number of turns on primary coil
 
-1000
 
-Number of turns on secondary coil
+ 24
+                               *P78955A02432*                                    
+                                                                                                                                                                              		     (i) State the formula linking input (primary) voltage, output (secondary) voltage
+                                                                                                                                                                                         and the turns ratio for a transformer.
+                                                                                                                                                                                                                                                                                                                                                  (1)
 
-300
 
-*P78955A02432*
 
-
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                              		     (ii) Use data from the table to calculate the output (secondary) voltage of
+                                                                                                                                                                                          the transformer.
+                                                                                                                                                                                                                                                                                                                                                  (3)
 
-(a) The diagram shows a step‑down transformer.
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-7 This question is about transformers.
 
---- Page 25 ---
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                               output (secondary) voltage = .............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . V
+                                                                                                                                                                              		 (iii) This transformer is not 100% efficient.
+                                                                                                                                                                              			 The efficiency of a transformer can be calculated using the formula
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                           useful output power
+                                                                                                                                                                                                            efficiency =                       × 100%
+                                                                                                                                                                                                                            total input power
 
-		
+                                                                                                                                                                              			 Calculate the efficiency of the transformer.
+                                                                                                                                                                                                                                                                                                                                                  (5)
 
-		
 
-(i) State the formula linking input (primary) voltage, output (secondary) voltage
-and the turns ratio for a transformer.
 
-(ii) Use data from the table to calculate the output (secondary) voltage of
-the transformer.
 
-(1)
+                                                                                                                                                                                                                                                                       efficiency = .............................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . %
 
-(3)
 
-output (secondary) voltage =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . V
-		 (iii) This transformer is not 100% efficient.
-			 The efficiency of a transformer can be calculated using the formula
-efficiency =
 
-useful output power
-× 100%
-total input power
 
-			 Calculate the efficiency of the transformer.
+                                                                                                                                                                                                                                                                                                                                                                         25
+                                                                                                                                                                                                     *P78955A02532*                                                                                                                           Turn over
+             (b) Explain how transformers are used in the efficient, large‑scale transmission of
+                 electrical energy.
 
-(5)
 
-efficiency =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . %
 
-
 
-*P78955A02532*
-
-25
-
-Turn over
-
---- Page 26 ---
-(5)
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-(Total for Question 7 = 14 marks)
-26
-
-*P78955A02632*
-
-
-
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
-
+                                                                                                                                                                                                                                                                                                                                                                                                DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 		 You may draw a diagram to help your answer.
+                                                                                                                                                                                                                                                                                                                                                    (5)
 
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                                                           (Total for Question 7 = 14 marks)
+
+     26
+                                                                                                        *P78955A02632*                                                                                                                                                                                                                                              
+                                                                                       27
+                                                                                            Turn over
+                                          BLANK PAGE                                    *P78955A02732*
+                                                                                             
 DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
-
-(b) Explain how transformers are used in the efficient, large‑scale transmission of
-electrical energy.
-
---- Page 27 ---
 DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+8 This question is about cosmology.
+             (a) Give two pieces of evidence that support the Big Bang theory.
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-BLANK PAGE
 
-Turn over
 
-
+                                                                                                                                                                                                                                                                                                                                                                                                 DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                                                                                                                                                                                    (2)
 
-*P78955A02732*
+1 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-27
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................... ................................................................................................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
---- Page 28 ---
-(2)
 
-1  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-2  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2 ............................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(b) The galaxy NGC 300 is moving away from the Earth at a speed of 1.44 × 105 m/s.
+................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................... ................................................................................................................. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+             (b) The galaxy NGC 300 is moving away from the Earth at a speed of 1.44 × 105 m/s.
 		 Hydrogen atoms in NGC 300 emit light with a reference wavelength of
-4.3405 × 10−7 m.
+   4.3405 × 10−7 m.
 		 Calculate the wavelength of this light when it is detected at Earth.
 		 Give your answer to five significant figures.
 		 [speed of light in a vacuum, c = 3.00 × 108 m/s]
+                                                                                                                                                                                                                                                                                                                                                    (4)
 
-(4)
 
-wavelength =  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
 
-28
 
-*P78955A02832*
+                                                                                                                                                                                                                                          wavelength = ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . m
 
-
 
+
+
+     28
+                                                                                                        *P78955A02832*                                                                                                                                                                                                                                               
+                                                                                                                                                                                            (c) Another galaxy, Centaurus A, is much further away from the Earth than NGC 300.
+                                                                                                                                                                              		 Explain how the wavelength of light detected from hydrogen atoms in
+
+
+
+
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA   DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                                                                                                                 Centaurus A is different from the wavelength of light detected from hydrogen
+                                                                                                                                                                                 atoms in NGC 300.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  (2)
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+
+                                                                                                                                                                              ................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................................................................................................................ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                              (Total for Question 8 = 8 marks)
+
+                                                                                                                                                                                                                                                                                                                                                                                                               TOTAL FOR PAPER = 70 MARKS
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               29
+                                                                                                                                                                                                                                                                                  *P78955A02932*
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
-
-(a) Give two pieces of evidence that support the Big Bang theory.
-
+                                                                                             
+                                          BLANK PAGE                                    *P78955A03032*
+                                                                                       30
+                                                                                       31
+                                          BLANK PAGE                                    *P78955A03132*
+                                                                                             
 DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
-
-8 This question is about cosmology.
-
---- Page 29 ---
 DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
+                                                                                             
+                                         BLANK PAGE                                     *P78955A03232*
+                                                                                       32
+                               Pearson Edexcel International GCSE (9–1)
+                               Monday 16 June 2025
+                               Morning (Time: 1 hour 15 minutes)   Paper
+                                                                   reference     4PH1/2P
+                               Physics
+                                                                                        
 
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
 
-(c) Another galaxy, Centaurus A, is much further away from the Earth than NGC 300.
-		 Explain how the wavelength of light detected from hydrogen atoms in
-Centaurus A is different from the wavelength of light detected from hydrogen
-atoms in NGC 300.
 
-(2)
+                               UNIT: 4PH1
+                               PAPER: 2P
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                               Equation Booklet
+                               Do not return this Booklet with the question paper.
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                       Turn over
 
- . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-(Total for Question 8 = 8 marks)
-TOTAL FOR PAPER = 70 MARKS
 
-
-
-*P78955A02932*
-
-29
-
---- Page 30 ---
-
-
-*P78955A03032*
-
-30
-
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
-
-BLANK PAGE
-
---- Page 31 ---
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
-
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
-
-BLANK PAGE
-
-
-
-*P78955A03132*
-
-31
-
---- Page 32 ---
-
-
-*P78955A03232*
-
-32
-
-DO NOT WRITE IN THIS AREA 		DO NOT WRITE IN THIS AREA						DO NOT WRITE IN THIS AREA
-
-BLANK PAGE
-
---- Page 33 ---
-Pearson Edexcel International GCSE (9–1)
-
-Monday 16 June 2025
-Morning (Time: 1 hour 15 minutes)
-
-Paper
-reference
-
-4PH1/2P
-
-Physics
-
- 
-
-UNIT: 4PH1
-PAPER: 2P
-
-Equation Booklet
-Do not return this Booklet with the question paper.
-
-Turn over
-
+                                                 *P78955A*
 P78955A
 ©2025 Pearson Education Ltd.
 
 Y:1/1/1/1/1/
-
-*P78955A*
-
---- Page 34 ---
-These equations may be required for both International GCSE Physics (4PH1) and
+These equations may be required for both International GCSE Physics (4PH1) and
 International GCSE Combined Science (4SD0) papers.
-1. Forces and Motion
-average speed =
 
-distance moved
-time taken
+ 1. Forces and Motion
 
-acceleration = change in velocity
-time taken
+                      distance moved
+ average speed =
+                         time taken
 
-a
+ acceleration = change in velocity                  a
+                                                          v  u 
+                   time taken                                  t
+ (final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
+                                                    v2  u 2   2  a  s 
 
-v  u 
-t
+ force = mass × acceleration                        F=m×a
 
-(final speed)2 = (initial speed)2 + (2 × acceleration × distance moved)
-v2  u 2   2  a  s 
-force = mass × acceleration
+ weight = mass × gravitational field strength       W=m×g
 
-F=m×a
+ 2. Electricity
 
-weight = mass × gravitational field strength
+ power = current × voltage                          P=I×V
 
-W=m×g
+ energy transferred = current × voltage × time      E=I×V×t
 
-2. Electricity
-power = current × voltage
+ voltage = current × resistance                     V=I×R
 
-P=I×V
+ charge = current × time                            Q=I×t
 
-energy transferred = current × voltage × time
+ energy transferred = charge × voltage              E=Q×V
 
-E=I×V×t
+ 3. Waves
 
-voltage = current × resistance
+ wave speed = frequency × wavelength                v=f×λ
 
-V=I×R
+                       1                                   1
+ frequency =                                         f =
+                  time period                              T
 
-charge = current × time
+                       sin angle of incidence            sin i
+ refractive index =                                  n=
+                       sin angle of refraction           sin r
 
-Q=I×t
+                                   1                               1
+ sin critical angle                               sin c =
+                           refractive index                        n
 
-energy transferred = charge × voltage
 
-E=Q×V
 
-3. Waves
-wave speed = frequency × wavelength
 
-v=f×λ
+  2                                                                              P78955A
+                                                                                 
+ 4. Energy resources and energy transfers
 
-1
-time period
+                useful energy output
+ efficiency =                        ×100%
+                 total energy output
 
-f =
+ work done = force × distance moved                 W=F×d
 
-1
-T
+ gravitational potential energy = mass × gravitational field strength × height
+                                                    GPE = m × g × h
 
-sin angle of incidence 
-sin angle of refraction
+                        1                               1
+ kinetic energy =         × mass × speed2           KE   m  v 2
+                        2                               2
 
-n=
+             work done                                   W
+ power =                                            P=
+             time taken                                  t
 
-sin i
-sin r
+ 5. Solids, liquids and gases
 
-1
-refractive index
+              mass                                       m
+ density =                                          
+             volume                                      V
 
-sin c =
+                force                                    F
+ pressure =                                         p=
+                 area                                    A
+ pressure difference = height × density × gravitational field strength
+                                                    p=h×ρ×g
 
-frequency =
+    pressure                                        p1 p2
+              = constant                              =
+  temperature                                       T1 T2
 
-refractive index =
+ pressure × volume = constant                       p 1 × V1 = p 2 × V2
 
-sin critical angle  
+ 8. Astrophysics
 
-2
-
-1
-n
-
-P78955A
-
-
---- Page 35 ---
-4. Energy resources and energy transfers
-efficiency =
-
-useful energy output
-×100%
-total energy output
-
-work done = force × distance moved
-
-W=F×d
-
-gravitational potential energy = mass × gravitational field strength × height
-GPE = m × g × h
-kinetic energy =
-power =
-
-1
-× mass × speed2
-2
-
-1
-KE   m  v 2
-2
-P=
-
-W
-t
-
-mass
-volume
-
-
-
-m
-V
-
-force
-area
-
-p=
-
-F
-A
-
-work done
-time taken
-
-5. Solids, liquids and gases
-density =
-
-pressure =
-
-pressure difference = height × density × gravitational field strength
-p=h×ρ×g
-pressure
-= constant
-temperature
-
-p1 p2
-=
-T1 T2
-
-pressure × volume = constant
-
-p 1 × V1 = p 2 × V2
-
-8. Astrophysics
-orbital speed =
-
-2   orbital radius
-time period
-
-v
-
-2  r
-T
+                    2   orbital radius                2  r
+ orbital speed =                                    v
+                        time period                        T
 
 The equations on the following page will only be required for International GCSE Physics.
 
-P78955A
-
 
-3
 
-Turn over
 
---- Page 36 ---
-These additional equations may be required in International GCSE Physics papers 2P
+P78955A                                                                                          3
+                                                                                        Turn over
+These additional equations may be required in International GCSE Physics papers 2P
 and 2PR.
-1. Forces and Motion
-momentum = mass × velocity
-force =
 
-change in momentum
-time taken
+ 1. Forces and Motion
 
-p=m×v
-F
+ momentum = mass × velocity                      p=m×v
 
- mv  mu 
-t
 
-moment = force × perpendicular distance from the pivot
-5. Solids, liquids and gases
-change in thermal energy = mass × specific heat capacity × change in temperature
-ΔQ = m × c × ΔT
-6. Magnetism and electromagnetism
-relationship between input and output voltages for a transformer
-input (primary) voltage
-primary turns
-=
-output (secondary) voltage secondary turns
-input power = output power
+ force =
+           change in momentum
+                                                  F
+                                                        mv  mu 
+                time taken                                  t
 
-Vp Ip = Vs Is
-for 100% efficiency
+ moment = force × perpendicular distance from the pivot
 
-8. Astrophysics
-change in wavelength velocity of a galaxy
-=
-reference wavelength
-speed of light
+ 5. Solids, liquids and gases
 
-  0  v
-
-
-0
-0 c
+ change in thermal energy = mass × specific heat capacity × change in temperature
+                                                 ΔQ = m × c × ΔT
+
+ 6. Magnetism and electromagnetism
+
+ relationship between input and output voltages for a transformer
+                                                    input (primary) voltage   primary turns
+                                                                            =
+                                                  output (secondary) voltage secondary turns
+
+ input power = output power                      Vp Ip = Vs Is
+                                                 for 100% efficiency
+
+ 8. Astrophysics
+
+ change in wavelength velocity of a galaxy          0  v
+                      =                                    
+ reference wavelength    speed of light             0    0 c
 
 END OF EQUATION LIST
 
-4
 
-P78955A
-
+
+
+  4                                                                                      P78955A
+                                                                                         
+

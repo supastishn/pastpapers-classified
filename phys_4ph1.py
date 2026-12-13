@@ -2,6 +2,8 @@ import html
 import json
 import re
 import time
+import subprocess
+import tempfile
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urljoin, urlparse
 try:
@@ -137,7 +139,23 @@ def extract_links_from_html(page_html: str, base_url: str) -> tuple[set[str], di
     return pdf_urls, paper_pages
 def canonical_filename(pdf_url: str) -> str:
     raw_name = Path(unquote(urlparse(pdf_url).path)).name
+    # PMT repeats filenames between components and specifications.
+    path = unquote(urlparse(pdf_url).path)
+    pmt = re.search(r'/(New-Spec-)?Paper-([12])/', path, re.I)
+    if pmt:
+        raw_name = f"{'4ph1' if pmt.group(1) else '4ph0'}_{pmt.group(2)}p_{raw_name}"
     return re.sub(r"\s+", "_", raw_name)
+
+def qualification(name_or_url: str) -> str | None:
+    text = unquote(name_or_url).lower()
+    for code in ('4ph1', '4ph0', '4420'):
+        if re.search(rf'(?<![a-z0-9]){code}(?![a-z0-9])', text):
+            return code
+    if 'edexcel-igcse/new-spec-paper-' in text:
+        return '4ph1'
+    if re.search(r'edexcel-igcse/paper-[12]/', text):
+        return '4ph0'
+    return None
 def extract_paper_key(name_or_url: str) -> str | None:
     lower = unquote(name_or_url).lower()
     if "specimen" in lower or "sample" in lower:
@@ -195,13 +213,18 @@ def extract_paper_key(name_or_url: str) -> str | None:
                 session_name = "nov"
     if not year or not session_name:
         return None
-    return f"{year}_{session_name}_{paper_code}"
+    spec = qualification(name_or_url)
+    if not spec:
+        return None
+    if '(r)' in lower and not paper_code.endswith('r'):
+        paper_code += 'r'
+    return f"{spec}_{year}_{session_name}_{paper_code}"
 def is_target_physics_pdf(pdf_url: str) -> bool:
     unquoted_url = unquote(pdf_url).lower()
     filename_lower = canonical_filename(pdf_url).lower()
     if not filename_lower.endswith(".pdf"):
         return False
-    is_known_code = any(code in filename_lower for code in ("4ph1", "4ph0", "4420"))
+    is_known_code = qualification(pdf_url) is not None
     is_pmt_edexcel_physics = (
         "physicsandmathstutor.com" in unquoted_url
         and "edexcel" in unquoted_url
@@ -312,13 +335,12 @@ def crawl_freeexampapers() -> list[str]:
                         seen_urls.add(pdf)
                         discovered_pdfs.append(pdf)
                 for href in re.findall(r'href=["\']([^"\'#?]+/)["\']', html.unescape(body), re.IGNORECASE):
-                    if href.startswith((".", "/", "http")):
-                        continue
                     subdir_url = urljoin(current_url, href)
                     if (
                         subdir_url.startswith(root_url)
                         and subdir_url not in visited_dirs
-                        and "resources/" not in subdir_url.lower()
+                         and "resources/" not in subdir_url.lower()
+                         and subdir_url != root_url
                     ):
                         queue.append((subdir_url, depth + 1))
             time.sleep(CRAWL_DELAY_SECONDS)
@@ -344,7 +366,7 @@ def scan_existing_papers() -> tuple[set[str], set[str]]:
     existing_names: set[str] = set()
     existing_keys: set[str] = set()
     for pdf_path in OUTPUT_DIR.glob("*.pdf"):
-        if pdf_path.stat().st_size > 0:
+        if valid_pdf(pdf_path):
             existing_names.add(pdf_path.name)
             key = extract_paper_key(pdf_path.name)
             if key:
@@ -353,7 +375,7 @@ def scan_existing_papers() -> tuple[set[str], set[str]]:
 def download_pdf(pdf_url: str) -> str:
     filename = canonical_filename(pdf_url)
     dest = OUTPUT_DIR / filename
-    if dest.exists() and dest.stat().st_size > 0:
+    if dest.exists() and valid_pdf(dest):
         return "exists"
     parsed = urlparse(pdf_url)
     referer = f"{parsed.scheme}://{parsed.netloc}/"
@@ -383,11 +405,22 @@ def download_pdf(pdf_url: str) -> str:
                 for chunk in chunks:
                     if chunk:
                         f.write(chunk)
+            if not valid_pdf(tmp_dest):
+                tmp_dest.unlink(missing_ok=True)
+                return 'invalid_pdf'
             tmp_dest.rename(dest)
             return "downloaded"
     except Exception as exc:
         print(f"  [ERROR] {filename}: {exc}")
         return "error"
+def valid_pdf(path: Path) -> bool:
+    try:
+        if path.read_bytes()[:4] != b'%PDF':
+            return False
+        return subprocess.run(['pdfinfo', str(path)], capture_output=True).returncode == 0
+    except (OSError, ValueError):
+        return False
+
 def main():
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     existing_names, existing_keys = scan_existing_papers()
@@ -397,20 +430,15 @@ def main():
     pmt_pdfs = crawl_pmt()
     ordered_candidates = sme_pdfs + pearson_pdfs + freeexam_pdfs + pmt_pdfs
     selected_downloads: list[tuple[str, str, str | None]] = []
-    queued_names: set[str] = set()
-    queued_keys: set[str] = set()
+    queued_urls: set[str] = set()
     for pdf_url in ordered_candidates:
         if not is_target_physics_pdf(pdf_url):
             continue
         name = canonical_filename(pdf_url)
-        key = extract_paper_key(name)
-        if name in existing_names or name in queued_names:
+        key = extract_paper_key(pdf_url)
+        if pdf_url in queued_urls:
             continue
-        if key and (key in existing_keys or key in queued_keys):
-            continue
-        queued_names.add(name)
-        if key:
-            queued_keys.add(key)
+        queued_urls.add(pdf_url)
         selected_downloads.append((name, pdf_url, key))
     if not selected_downloads:
         print(f"\nNo new papers to download. {len(existing_names)} paper(s) already in '{OUTPUT_DIR}/'.")
@@ -422,8 +450,13 @@ def main():
         f"({len(existing_names)} already present). Starting downloads...\n"
     )
     downloaded_count = 0
-    for filename, pdf_url, key in sorted(selected_downloads):
+    outcomes = []
+    for filename, pdf_url, key in selected_downloads:
+        if key and key in existing_keys:
+            outcomes.append(dict(url=pdf_url, key=key, filename=filename, status='equivalent_exists'))
+            continue
         status = download_pdf(pdf_url)
+        outcomes.append(dict(url=pdf_url, key=key, filename=filename, status=status))
         if status == "downloaded":
             downloaded_count += 1
             if key:
@@ -444,9 +477,10 @@ def main():
                 print("Try installing cloudscraper: pip install cloudscraper")
             else:
                 print("Wait a few minutes or increase DELAY_SECONDS and re-run.")
-            return
+            continue
         else:
             time.sleep(DELAY_SECONDS)
+    (OUTPUT_DIR / 'download_manifest.json').write_text(json.dumps(outcomes, indent=2))
     print(f"\nDone! Downloaded {downloaded_count} new paper(s) into '{OUTPUT_DIR}/'.")
 if __name__ == "__main__":
     main()

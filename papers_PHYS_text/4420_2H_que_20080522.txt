@@ -1,0 +1,1153 @@
+                                                                                                    Surname                    Initial(s)
+Centre
+                                                                        Paper Reference
+No.
+
+                                                                                                    Signature
+Candidate
+No.                                                           4 4 2 0                     2 H
+                                        Paper Reference(s)
+
+
+                                        4420/2H                                                                        Examiner’s use only
+
+
+
+                                        London Examinations IGCSE                                                     Team Leader’s use only
+
+
+                                        Physics
+                                        Paper 2H                                                                             Question Leave
+                                                                                                                             Number Blank
+
+
+
+                                        Higher Tier                                                                             1
+                                                                                                                                2
+                                        Thursday 22 May 2008 – Morning
+                                                                                                                                3
+                                        Time: 2 hours
+                                                                                                                                4
+
+                                        Materials required for examination      Items included with question papers             5
+                                        Ruler, protractor, compasses, pencil    Nil
+                                                                                                                                6
+                                        and calculator
+                                                                                                                                7
+                                                                                                                                8
+
+
+                                                                                                                                9
+Instructions to Candidates
+In the boxes above, write your centre number and candidate number, your surname, initial(s) and                                10
+signature.
+The paper reference is shown at the top of this page. Check that you have the correct question paper.                          11
+Answer ALL the questions in the spaces provided in this question paper.
+Show all the steps in any calculations and state the units.                                                                    12
+Calculators may be used.
+                                                                                                                               13
+Information for Candidates                                                                                                     14
+The total mark for this paper is 120. The marks for parts of questions are shown in round brackets:
+e.g. (2).
+                                                                                                                               15
+This paper has 16 questions. All blank pages are indicated.                                                                    16
+Useful formulae are given on page 2.
+
+Advice to Candidates
+Write your answers neatly and in good English.
+
+
+
+
+                                                                                                                             Total
+This publication may be reproduced only in accordance with
+Edexcel Limited copyright policy.
+©2008 Edexcel Limited.                                                                                                      Turn over
+ Printer’s Log. No.
+
+ N31362A
+W850/U4420/57570 6/7/5/2/3200
+                                                             *N31362A0128*
+                                       FORMULAE
+
+You may find the following formulae useful.
+
+     energy transferred = current uvoltage utime           E    I uV u t
+
+     pressure uvolume = constant                            p1 u V1   p2 u V2
+           pressure                                          p1   p2
+                            constant
+      kelvin temperature                                     T1   T2
+
+                        1                                         1
+     frequency =                                             f
+                   time period                                    T
+               work done                                          W
+     power =                                                 P
+               time taken                                         t
+               energy transferred                                 W
+     power =                                                 P
+                   time taken                                     t
+
+     Where necessary, assume the acceleration of free fall, g = 10 m/s2.
+
+
+
+
+2
+                            *N31362A0228*
+   BLANK PAGE
+
+
+
+
+                     3
+*N31362A0328*   Turn over
+                                                                                                                                      Leave
+                                                                                                                                      blank
+1.                (a) A child runs out in front of a car. The driver makes an emergency stop. The graph
+                      shows the speed of the car from the time when the driver sees the child on the road.
+
+
+                           50 ±
+
+
+
+                           40 ±
+
+
+
+
+    ruoh rep mk ni deepS
+                           30 ±
+
+
+
+                           20 ±
+
+
+
+                           10 ±
+
+
+
+                           ±0±         ±            ±           ±            ±             ±               ±                ±
+                             0            1           2            3               4           5               6               7
+                                                                       Time in s
+
+
+                              (i) State the driver’s reaction time in seconds.
+
+                                                                                       Time = ................................... s
+                                                                                                                               (1)
+
+                              (ii) State the time in seconds for the brakes to stop the car.
+
+                                                                                       Time = ................................... s
+                                                                                                                               (1)
+
+                              (iii) Draw two more lines on the grid above to show how the speed might change if
+                                    the driver has been drinking alcohol and the road is slippery.
+                                                                                                           (2)
+
+
+
+
+4
+                                                  *N31362A0428*
+                                                                                                                                                Leave
+                                                                                                                                                blank
+(b) The condition of the tyres and the condition of the road surface are two factors which
+    affect the force of friction on a car.
+
+    (i) Name one other factor which affects the force of friction on a car.
+
+         ................................................................................................................................
+                                                                                                                                     (1)
+
+    (ii) The diagram shows a car. The centre of gravity of the car is at the point
+         labelled X.
+         Add to the diagram an arrow showing the weight of the car.
+
+                                                                                           X
+
+
+
+
+                                                                                                                                    (1)        Q1
+
+                                                                                                              (Total 6 marks)
+
+
+
+
+                                                                                                                                                 5
+                               *N31362A0528*                                                                                                Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+2.   Parts of the electromagnetic spectrum have various uses.
+
+     (a) Which part is used for
+
+         (i) heaters and night vision equipment,
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+         (ii) sterilising food and medical equipment?
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+     (b) All the parts of the electromagnetic spectrum are transverse waves.
+
+         (i) State one property which all the parts have in common but which is not shared
+             with other waves.
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+         (ii) Give one example of a transverse wave which is not part of the electromagnetic
+              spectrum.
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+         (iii) Complete the sentence below.
+
+             In a transverse wave, each point on the wave is moving in a direction
+
+             which is ............................................................ to the direction in which
+
+             the ............................................................ of the wave is moving.
+                                                                                                                                         (2)     Q2
+
+                                                                                                                   (Total 6 marks)
+
+
+
+
+6
+                                    *N31362A0628*
+                                                                                                                                                     Leave
+                                                                                                                                                     blank
+3.   A student connects a light dependent resistor (LDR) to a battery.
+
+     (a) The current in the LDR is 0.050 A and its resistance is 90 Ω in the dark.
+
+         (i) State the equation which relates current, resistance and voltage.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+         (ii) Calculate the voltage across the LDR. Show your working and give the unit.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+                                                                           Voltage = ..................................................
+                                                                                                                                   (2)
+
+     (b) The LDR is moved to a position in the light.
+
+         Choose words from the box to complete the table.
+         You may use each word once, more than once or not at all.
+
+
+                     decrease                           increase                          stay the same
+
+
+             Effect on …                             It will …
+             the resistance of the
+             LDR
+             the current in the
+             LDR
+                                                                                                                                          (2)       Q3
+
+                                                                                                                   (Total 5 marks)
+
+
+
+
+                                                                                                                                                      7
+                                    *N31362A0728*                                                                                                Turn over
+                                                                                                                                                Leave
+                                                                                                                                                blank
+4.   (a) The diagram shows how a student connects several components in a circuit. The
+         student uses four identical 1.5 volt cells.
+
+
+
+
+                                                                                                        A      ammeter Z
+                         A ammeter W
+
+                         A ammeter X
+
+                                                                             component Y
+                                                  V
+                                                2.6 V
+
+
+        (i) Identify component Y.
+
+             ................................................................................................................................
+                                                                                                                                         (1)
+
+        (ii) The reading on ammeter Z is 50 mA.
+
+            What is the reading in milliamps on each of the other two ammeters?
+
+            ammeter W = ......................... mA ammeter X = ......................... mA
+                                                                                                                                        (1)
+
+        (iii) The student expected the lamp to be brighter and the reading on the voltmeter to
+              be 6.0 V.
+              The voltmeter is working correctly.
+
+            Give two reasons why the reading on the voltmeter is less than 6.0 V.
+
+            1 .............................................................................................................................
+
+             ................................................................................................................................
+                                                                                                                                         (1)
+
+            2 .............................................................................................................................
+
+             ................................................................................................................................
+                                                                                                                                         (1)
+
+
+
+
+8
+                                   *N31362A0828*
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+(b) The graph shows how the current in a filament lamp varies with the voltage across
+    it.
+
+
+    Current
+
+
+
+
+               0
+                                                                                                                 Voltage
+
+
+    Explain why the graph is not a straight line.
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+                                                                                                                                       (3)       Q4
+
+                                                                                                                (Total 7 marks)
+
+
+
+
+                                                                                                                                                   9
+                                 *N31362A0928*                                                                                                Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+5.   (a) The kelvin scale of temperature starts at the absolute zero of temperature.
+
+         (i) Describe the motion of all molecules at absolute zero.
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+
+         (ii) What temperature in degrees Celsius is equal to absolute zero?
+
+                                                                                                                     ..................... °C
+                                                                                                                                           (1)
+
+         (iii) What temperature in kelvin is equal to 100 °C?
+
+                                                                                                                     ...................... K
+                                                                                                                                           (1)
+
+     (b) Read the following passage.
+
+
+                 In 1827 Robert Brown, a Scottish botanist, was using a
+                 microscope to view a suspension of pollen grains in water.
+
+                 He noticed that the grains were moving about randomly.
+
+                 At first he thought that this might be caused by life hidden
+                 within the pollen grains. However when he studied
+                 particles of dye in water, he found the same erratic motion.
+
+                 Robert Brown could not explain the movement of the
+                 particles. However, because he was the first person to
+                 describe the movement, it is now called Brownian motion.
+
+
+         How do scientists now explain Brownian motion?
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+                                                                                                                                            (3)    Q5
+
+                                                                                                                     (Total 6 marks)
+
+
+
+
+10
+                                    *N31362A01028*
+                                                                                                                                                            Leave
+                                                                                                                                                            blank
+6.    (a) When you rub a polythene rod with a woollen cloth the rod becomes negatively
+          charged.
+
+             (i) Complete the labels on the diagram.
+
+
+
+
+     Polythene rod now has more                                                         Woollen cloth now has fewer
+
+     ....................................................,                              .................................................... ,
+     therefore it has a negative charge.                                                therefore it has a positive charge.
+                                                                                                                                                 (1)
+
+             (ii) Explain why the polythene rod then remains negatively charged for some time.
+
+                     ................................................................................................................................
+
+                     ................................................................................................................................
+
+                     ................................................................................................................................
+                                                                                                                                                 (2)
+
+             (iii) If you rub a copper rod rather than a polythene rod, the copper rod will not stay
+                   charged.
+                   Why not?
+
+                     ................................................................................................................................
+
+                     ................................................................................................................................
+                                                                                                                                                 (1)
+
+      (b) Complete the following.
+
+             When a petrol tanker is filled or emptied the build-up of charge can be dangerous.
+
+             This is because a ........................................ may occur and this can ignite the petrol
+             vapour and cause an explosion.
+                                                                                                               (1)                                         Q6
+
+                                                                                                                          (Total 5 marks)
+
+
+
+
+                                                                                                                                                            11
+                                         *N31362A01128*                                                                                                 Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+7.   (a) The graph shows how the activity of a radioactive isotope varies with time.
+                                            70 ±
+
+
+                                            60 ±
+
+
+                                            50 ±
+
+
+                                            40 ±
+              Activity in
+              megabecquerels
+                                            30 ±
+
+
+                                            20 ±
+
+
+                                            10 ±
+
+
+                                             ±0±               ±                  ±                  ±
+                                                0                    1          2                          3
+                                                                      Time in hours
+
+         On the graph, show how you can estimate the half-life of this radioactive isotope.
+         Give your estimate in minutes.
+
+                                                                             Half-life = .................................. minutes
+                                                                                                                                (3)
+
+     (b) A radioactive isotope is used as a medical tracer in the human digestive system.
+
+         Explain briefly how the tracer is used.
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+
+         .......................................................................................................................................
+                                                                                                                                            (2)    Q7
+
+                                                                                                                     (Total 5 marks)
+
+12
+                                    *N31362A01228*
+                                                                                                                                                      Leave
+                                                                                                                                                      blank
+8.   (a) Complete the sentence.
+
+         Voltage is ............................................................ across a copper coil when a
+
+         ............................................................ changes through the coil.
+                                                                                                                                          (2)
+
+     (b) A transformer is used to change the size of an alternating voltage.
+
+         Complete the equation for a transformer.
+
+          input (primary) voltage
+                                    =
+         output (secondary) voltage
+                                                                                                                                          (1)
+
+     (c) Transformers are used in the large-scale transmission of electrical energy.
+         Choose phrases from the box to complete the sentences. You may use each phrase
+         once, more than once or not at all.
+
+
+                                                         in the pylons
+
+                                                in the transmission line
+
+                                                        in the turbine
+
+                                          just after the transmission line
+
+                                              just before the generator
+
+                                        just before the transmission line
+
+
+         (i) In the transmission system a step-up transformer must be located
+
+               ................................................................................................................................
+                                                                                                                                           (1)
+
+         (ii) In the transmission system a step-down transformer must be located
+
+               ................................................................................................................................
+                                                                                                                                           (1)       Q8
+
+                                                                                                                    (Total 5 marks)
+
+
+
+
+                                                                                                                                                      13
+                                   *N31362A01328*                                                                                                 Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+9.   (a) A boy jumps off a wall and lands on the ground without bending his knees. The graph
+         shows how the velocity of the boy varies with time as he lands.
+
+                          Velocity 6.0
+                          in m/s
+
+
+                                           4.0
+
+
+
+                                           2.0
+
+
+
+                                              0
+                                                  0              0.10               0.20            0.30
+                                                                                                Time in s
+
+         (i) What property of a velocity-time graph can be used to determine acceleration?
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+         (ii) Use the graph to calculate the boy’s deceleration and give its unit.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+                                                          Deceleration = ..........................................................
+                                                                                                                               (3)
+
+         (iii) The mass of the boy is 70 kg. Calculate the resultant force in newtons acting on
+               the boy.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+                                                                                            Force = ................................ N
+                                                                                                                                    (3)
+
+
+
+
+14
+                                  *N31362A01428*
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+(b) Explain why the boy should bend his knees as he lands.
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+
+    .......................................................................................................................................
+                                                                                                                                       (3)        Q9
+
+                                                                                                              (Total 10 marks)
+
+
+
+
+                                                                                                                                                  15
+                               *N31362A01528*                                                                                                 Turn over
+                                                                                                                                                    Leave
+                                                                                                                                                    blank
+10. A student used pins to trace a ray of light through a block of glass of refractive index 1.5.
+    She produced the diagram shown below.
+    It shows a ray of light being refracted with an angle of refraction of 40°.
+
+
+                                     Ray of light                                                 Glass block
+
+
+
+
+                                                                     40°
+
+
+
+
+     (a) Calculate the angle of incidence, in degrees, of the ray of light.
+
+          .......................................................................................................................................
+
+          .......................................................................................................................................
+
+                                                                              Angle of incidence = ..............................°
+                                                                                                                              (3)
+
+     (b) The experiment is repeated with a ‘block’ of water. The refractive index of water is
+         1.3. The same angle of incidence is used.
+
+         (i) On the diagram above draw the refracted ray for a ‘block’ of water.
+                                                                                                                                             (1)
+         (ii) Explain the direction of the ray that you have drawn in (i).
+
+                ................................................................................................................................
+
+                ................................................................................................................................
+                                                                                                                                            (2)
+
+     (c) The diagram below shows a semicircular glass block. An incident ray is drawn.
+         Add one more line to the diagram and mark the angle of incidence, i, for this ray.
+
+                                                                                                      Glass block
+                  Ray of light
+
+
+
+
+                                                                                                                                             (2)    Q10
+
+                                                                                                                      (Total 8 marks)
+
+16
+                                     *N31362A01628*
+                                                                                                                                                      Leave
+                                                                                                                                                      blank
+11. A class of students was taken to a materials-testing laboratory. The diagram shows an
+    impact tester that they saw during their visit. The tester measures how much energy is
+    needed to fracture a specimen of a material.
+
+    The mass is raised as in Figure 1. When released it falls and collides with the specimen.
+    If the specimen fractures, the mass may have sufficient energy to follow through up to a
+    certain height as in Figure 2.
+
+
+                                           60 kg mass
+
+
+
+
+                               0.50 m
+
+
+                         specimen
+
+
+                                                        fractured specimen
+
+       Figure 1                                                                                             Figure 2
+
+
+    (a) Use the phrases from the box to write a word equation.
+
+
+                                 energy required to fracture the specimen
+
+                            final gravitational potential energy of the mass
+
+                           initial gravitational potential energy of the mass
+
+
+
+
+        .......................................................................................................................................
+
+        .......................................................................................................................................
+
+        .......................................................................................................................................
+
+        .......................................................................................................................................
+                                                                                                                                           (1)
+
+
+
+
+                                                                                                                                                      17
+                                   *N31362A01728*                                                                                                 Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+     (b) Before the test, the 60 kg mass was raised 0.50 m.
+
+         (i) Calculate its initial increase in gravitational potential energy in joules.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+                       Initial increase in gravitational potential energy = ................................... J
+                                                                                                             (2)
+
+         (ii) State the kinetic energy in joules of the mass just before it strikes the specimen.
+
+                                                                           Kinetic energy = .................................... J
+                                                                                                                              (1)
+
+         (iii) Calculate the speed in metres per second of the mass just before it strikes the
+               specimen.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+                                                                           Speed = ............................................. m/s
+                                                                                                                                 (2)
+
+         (iv) Why might the speed be less than that calculated in (i)?
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+         (v) The specimen fractures and the mass retains 70 J of its initial gravitational potential
+             energy. Calculate the energy required in joules to fracture the specimen.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+                                                                           Energy required = .................................. J
+                                                                                                                             (2)
+
+
+
+
+18
+                                  *N31362A01828*
+                                                                                                                                                Leave
+                                                                                                                                                blank
+(c) The students also saw a material being stretched.
+    The graph shows the results.
+
+                     Force
+
+
+
+
+                             0
+                                                                            Extension
+
+    (i) Name a material which would produce these results.
+
+         ................................................................................................................................
+                                                                                                                                     (1)
+
+    (ii) Indicate on the graph the region associated with Hooke’s law.
+                                                                                                                                     (1)
+
+    (iii) Explain your answer.
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+                                                                                                                                     (1)        Q11
+
+                                                                                                            (Total 12 marks)
+
+
+
+
+                                                                                                                                                19
+                             *N31362A01928*                                                                                                 Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+12. (a) When a wire carries a current perpendicular to a magnetic field it experiences a force.
+        Name a rule that enables you to predict the direction of this force.
+
+         .......................................................................................................................................
+                                                                                                                                            (1)
+
+     (b) A teacher set up a demonstration using a 6 V battery, two bar magnets and three metal
+         rods as shown in the diagram.
+
+
+
+
+                                                                   north pole of one bar magnet
+
+                                                                        short metal rod
+
+
+
+
+       south pole of the
+       other bar magnet
+
+                                                                            battery                  –              +
+
+
+
+         Add an arrow to the diagram to show the direction of
+
+         (i) the current in the short metal rod. Label it I.
+                                                                                                                                           (1)
+
+         (ii) the magnetic field between the two poles. Label it M.
+                                                                                                                                           (1)
+
+         (iii) the resulting force acting on the short metal rod. Label it F.
+                                                                                                                                           (1)
+
+     (c) State two changes that would increase the force acting on the short metal rod.
+
+         1 ....................................................................................................................................
+
+         2 ....................................................................................................................................
+                                                                                                                                           (2)
+
+
+
+
+20
+                                    *N31362A02028*
+                                                                                                                                                Leave
+                                                                                                                                                blank
+(d) (i) Explain what is meant by alternating current (a.c.). Illustrate your answer with a
+        diagram.
+
+
+
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+                                                                                                                                     (3)
+
+    (ii) The 6 V battery in (b) is replaced by a 6 Va.c. 50 Hz power supply. Describe the
+         resulting force now acting on the short metal rod.
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+
+         ................................................................................................................................
+                                                                                                                                     (2)        Q12
+
+                                                                                                            (Total 11 marks)
+
+
+
+
+                                                                                                                                                21
+                             *N31362A02128*                                                                                                 Turn over
+                                                                                                                                                 Leave
+                                                                                                                                                 blank
+13. (a) During an experiment that led to the discovery of the neutron, a beryllium nucleus and
+        a helium nucleus join to form a carbon-12 nucleus and a neutron.
+
+         The nuclear equation describing this process is shown below.
+                                 ........                                                 ........
+                                         Be + 42 He → 126C +                                      n
+                                 ........                                                 ........
+
+         Add to the equation the atomic and mass numbers for
+
+         (i) the neutron
+                                                                                                                                          (2)
+
+         (ii) the beryllium nucleus.
+                                                                                                                                          (2)
+
+     (b) (i) State which one of the four particles involved in the process in (a) is emitted
+             during alpha emission.
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+         (ii) State what is emitted from a nucleus during beta emission.
+
+              ................................................................................................................................
+                                                                                                                                          (1)
+
+     (c) (i) Carbon-14 is an isotope of carbon-12. Explain the term isotope.
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+
+              ................................................................................................................................
+                                                                                                                                          (2)
+
+
+
+
+22
+                                  *N31362A02228*
+                                                                                                                                           Leave
+                                                                                                                                           blank
+(ii) Show that when a nucleus of uranium-238 decays by one alpha emission followed
+     by two beta emissions, the resulting nucleus is an isotope of uranium.
+     You may find the following information helpful.
+
+                                                                            Atomic
+                        Element                   Symbol
+                                                                            number
+                    Thorium                            Th                        90
+                    Protactinium                       Pa                        91
+                    Uranium                            U                         92
+                    Neptunium                         Np                         93
+                    Plutonium                          Pu                        94
+
+
+
+    ................................................................................................................................
+
+    ................................................................................................................................
+
+    ................................................................................................................................
+
+    ................................................................................................................................
+
+    ................................................................................................................................
+                                                                                                                                (3)        Q13
+
+                                                                                                       (Total 11 marks)
+
+
+
+
+                                                                                                                                           23
+                        *N31362A02328*                                                                                                 Turn over
+                                                                                                                                                  Leave
+                                                                                                                                                  blank
+14. This question is about nuclear reactors.
+
+     In the process of nuclear fission a neutron collides with a uranium nucleus.
+
+     (a) Complete the sentences.
+
+         For each fission, two .............................. nuclei and .............................. neutrons
+         are produced.
+
+         If these neutrons go on to collide with other uranium nuclei, a ..............................
+         reaction occurs.
+
+         The released neutrons have a greater ............................................................than
+         the original neutron.
+                                                                                                                                           (4)
+
+     (b) (i) Describe the role of the moderator in a nuclear reactor.
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+                                                                                                                                           (2)
+
+         (ii) Describe the role of the control rods in a nuclear reactor.
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+
+               ................................................................................................................................
+                                                                                                                                           (2)    Q14
+
+                                                                                                                    (Total 8 marks)
+
+
+
+
+24
+                                   *N31362A02428*
+                                                                                                                                                    Leave
+                                                                                                                                                    blank
+15. The gas in a large container has a temperature of 300 K and a pressure of 100 kPa. The
+    temperature of the gas is increased to 450 K.
+
+    (a) (i) Calculate the new pressure of the gas.
+
+             ................................................................................................................................
+
+             ................................................................................................................................
+                                                                                                                                         (2)
+
+        (ii) State two assumptions made in this calculation.
+
+            1 .............................................................................................................................
+
+            2 .............................................................................................................................
+                                                                                                                                       (2)
+
+    (b) A student wrongly says that
+        “The speed of every molecule in the gas in the container has been reduced.”
+
+        (i) Correct the student’s statement.
+
+             ................................................................................................................................
+
+             ................................................................................................................................
+
+             ................................................................................................................................
+                                                                                                                                         (2)
+
+        (ii) Write a correct statement linking the kelvin temperature of the gas and the kinetic
+             energy of its molecules.
+
+             ................................................................................................................................
+
+             ................................................................................................................................
+
+             ................................................................................................................................
+                                                                                                                                         (1)       Q15
+
+                                                                                                                  (Total 7 marks)
+
+
+
+
+                                                                                                                                                    25
+                                 *N31362A02528*                                                                                                 Turn over
+                                                                                                                                                   Leave
+                                                                                                                                                   blank
+16. (a) Complete the sentence:
+
+         Voltage is the .............................. transferred per unit .............................. passed.
+                                                                                                                                            (1)
+
+     (b) The circuit diagram shows a 1.5 V cell connected to a resistor. The current in the
+         circuit is 0.60 A.
+
+
+
+
+         (i) How much charge in coulombs flows through the cell in 2.0 s?
+
+                ................................................................................................................................
+
+                                                            Charge flowing = ................................................. C
+                                                                                                                              (2)
+
+         (ii) How much energy in joules is transferred to the resistor during this time?
+
+                ................................................................................................................................
+
+                                                            Energy transferred = ............................................... J
+                                                                                                                              (2)
+
+         (iii) State one assumption you have made in (ii).
+
+                ................................................................................................................................
+
+                ................................................................................................................................
+                                                                                                                                            (1)
+
+     (c) State two changes to the value of the circuit components that would each allow four
+         times as much energy to be transferred to a resistor in a two-second period.
+
+         1 ....................................................................................................................................
+
+         2 ....................................................................................................................................
+                                                                                                                                           (2)     Q16
+
+                                                                                                                     (Total 8 marks)
+                                                                                   TOTAL FOR PAPER: 120 MARKS
+
+                                                                 END
+
+
+
+
+26
+                                    *N31362A02628*
+   BLANK PAGE
+
+
+
+
+                 27
+*N31362A02728*
+        BLANK PAGE
+
+
+
+
+28
+     *N31362A02828*
+

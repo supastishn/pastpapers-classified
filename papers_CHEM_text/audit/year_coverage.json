@@ -1,0 +1,129 @@
+{
+  "2002": {
+    "eligible": 4,
+    "reviewed": 4,
+    "remaining": []
+  },
+  "2003": {
+    "eligible": 8,
+    "reviewed": 8,
+    "remaining": []
+  },
+  "2004": {
+    "eligible": 8,
+    "reviewed": 8,
+    "remaining": []
+  },
+  "2005": {
+    "eligible": 8,
+    "reviewed": 8,
+    "remaining": []
+  },
+  "2006": {
+    "eligible": 8,
+    "reviewed": 8,
+    "remaining": []
+  },
+  "2007": {
+    "eligible": 7,
+    "reviewed": 7,
+    "remaining": []
+  },
+  "2008": {
+    "eligible": 8,
+    "reviewed": 8,
+    "remaining": []
+  },
+  "2009": {
+    "eligible": 10,
+    "reviewed": 10,
+    "remaining": []
+  },
+  "2010": {
+    "eligible": 24,
+    "reviewed": 24,
+    "remaining": []
+  },
+  "2011": {
+    "eligible": 23,
+    "reviewed": 23,
+    "remaining": []
+  },
+  "2012": {
+    "eligible": 24,
+    "reviewed": 24,
+    "remaining": []
+  },
+  "2013": {
+    "eligible": 24,
+    "reviewed": 24,
+    "remaining": []
+  },
+  "2014": {
+    "eligible": 24,
+    "reviewed": 24,
+    "remaining": []
+  },
+  "2015": {
+    "eligible": 28,
+    "reviewed": 27,
+    "remaining": [
+      "0620_w15_qp_61"
+    ]
+  },
+  "2016": {
+    "eligible": 28,
+    "reviewed": 28,
+    "remaining": []
+  },
+  "2017": {
+    "eligible": 28,
+    "reviewed": 28,
+    "remaining": []
+  },
+  "2018": {
+    "eligible": 28,
+    "reviewed": 28,
+    "remaining": []
+  },
+  "2019": {
+    "eligible": 28,
+    "reviewed": 28,
+    "remaining": []
+  },
+  "2020": {
+    "eligible": 28,
+    "reviewed": 28,
+    "remaining": []
+  },
+  "2021": {
+    "eligible": 28,
+    "reviewed": 28,
+    "remaining": []
+  },
+  "2022": {
+    "eligible": 28,
+    "reviewed": 28,
+    "remaining": []
+  },
+  "2023": {
+    "eligible": 27,
+    "reviewed": 27,
+    "remaining": []
+  },
+  "2024": {
+    "eligible": 27,
+    "reviewed": 27,
+    "remaining": []
+  },
+  "2025": {
+    "eligible": 27,
+    "reviewed": 27,
+    "remaining": []
+  },
+  "2026": {
+    "eligible": 16,
+    "reviewed": 16,
+    "remaining": []
+  }
+}

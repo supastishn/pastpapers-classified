@@ -1,0 +1,9390 @@
+# Cambridge IGCSE Mathematics 0580 research
+
+Official PDFs downloaded and converted to text before classification, 2026-12-13.
+
+Sources:
+- https://www.cambridgeinternational.org/Images/662466-2025-2027-syllabus.pdf (version 3; local `0580_2025_2027.txt`)
+- https://www.cambridgeinternational.org/Images/414416-2020-2022-syllabus.pdf (local `0580_2020_2022.txt`)
+
+Current official topic numbering: 1 Number; 2 Algebra and graphs; 3 Coordinate geometry; 4 Geometry; 5 Mensuration; 6 Trigonometry; 7 Transformations and vectors; 8 Probability; 9 Statistics. Extended includes the Core content.
+
+2025 changes (official syllabus pp68–70): removed proper subsets, linear programming, triangle congruence criteria (congruence itself remains), data collection as assessed content, box-and-whisker plots. Added recall of certain squares/cubes/roots, surds, powers -1/2 and 1/2 in function graphs, domain and range, exact trigonometric values. Ordinary inequalities, cumulative frequency, quartiles and interquartile range remain; do not confuse these with removed linear optimisation or box plots. Vector arithmetic remains in Extended although removed from Core.
+
+2020 changes (official syllabus p41): matrices, some construction and loci removed. Added differentiation E2.13, congruence C4.5/E4.5 (triangle criteria subsequently removed in 2025), trigonometric graphs/equations E6.3, combined/conditional probability C8.5/E8.6 and number-line inequalities C1.2. Current geometry retains scale drawings and perpendicular/angle bisectors (see current E4); do not reject all constructions. Retire matrices, shear/stretch represented by matrices, and loci requirements; scrutinise mixed historical parts separately.
+
+From 2025, Extended P2 is non-calculator and P4 calculator, each 2h/100 marks. Before 2025 P2 and P4 permit calculators; a particular older question explicitly saying “without using a calculator” is still valid non-calculator practice. Preserve both paper rules and question instructions in audit metadata. Never relabel the historical exam itself.
+
+Classification evidence must be extracted `.txt` content only. PDF retrieval and programmatic extraction are permitted. Diagram-only/garbled text must receive explicit unresolved outcomes rather than invented topic assignments. Source text covers, not filename alone, establish qualification/component/tier.
+
+Archive discovery uses every advertised annual-session page at PapaCambridge, keeps page URLs and hashes, and downloads only exact 0580 question-paper components 2/4, including historical single-digit components. Other qualifications, core components, mark schemes and specimens are excluded. Discovery is an available-archive census, not proof every examination ever produced is publicly available. 2026 November is not advertised at the time checked. Missing covers/poor extraction require alternate acquisition or explicit unresolved outcomes.
+
+Batch review records schema: JSON array; each record has `file` (text basename), `question` (e.g. `1`, `1(a)`, `1(a)(i)`), `topics` (array 1–9; empty if unresolved/retired), `status` (`classified`, `retired`, `unresolved`), `reason` (brief content-specific justification), `non_calculator_instruction` (boolean). Review every question and separable subpart; retain parent context. Every paper also needs a `paper_audit` record with `file`, `status: paper_audit`, `question_count`, `reviewed_questions` (array of top-level numbers), and any limitations. Only classified records enter chapter files. Never infer topics by keyword-only automation.
+
+
+===== FILE 0580_s03_qp_2.txt =====
+--- Page 1 ---
+w
+
+w
+
+Name
+
+ap
+eP
+
+m
+
+e
+tr
+.X
+
+Candidate Number
+
+w
+
+Centre Number
+
+0580/02
+0581/02
+
+MATHEMATICS
+Paper 2
+
+May/June 2003
+1 hour 30 minutes
+Candidates answer on the Question Paper.
+Additional Materials: Electronic calculator
+Geometric instruments
+Mathematical tables (optional)
+Tracing paper (optional)
+
+READ THESE INSTRUCTIONS FIRST
+Write your Centre number, candidate number and name on all the work you hand in.
+Write in dark blue or black pen in the spaces provided on the Question Paper.
+You may use a soft pencil for any diagrams or graphs.
+Do not use staples, paper clips, highlighters, glue or correction fluid.
+Answer all questions.
+The number of marks is given in brackets [ ] at the end of each question or part question.
+If working is needed for any question it must be shown below that question.
+The total of the marks for this paper is 70.
+Electronic calculators should be used.
+If the degree of accuracy is not specified in the question, and if the answer is not exact, give the answer to
+three significant figures. Give answers in degrees to one decimal place.
+For π, use either your calculator value or 3.142.
+
+For Examiner’s Use
+If you have been given a label, look at the
+details. If any details are incorrect or
+missing, please fill in your correct details
+in the space given at the top of this page.
+Stick your personal label here, if
+provided.
+
+This document consists of 12 printed pages.
+MCS-UCB217-S34076/3
+© CIE 2003
+
+[Turn over
+
+om
+
+c
+s.
+
+er
+
+CAMBRIDGE INTERNATIONAL EXAMINATIONS
+International General Certificate of Secondary Education
+
+--- Page 2 ---
+For
+Examiner’s
+use
+
+2
+1
+
+Write in order of size, smallest first,
+5
+98
+
+,0.049,5%.
+Answer `` [2]
+
+2
+
+The graph below can be used to convert between euros (e) and pounds (£).
+
+6
+
+4
+Pounds (£)
+2
+
+0
+
+2
+
+4
+
+6
+
+8
+
+10
+
+Euros (e)
+(a) Change £5 into euros.
+Answer (a) e  [1]
+(b) Change e90 into pounds.
+Answer (b) £  [1]
+
+3
+
+The top speed of a car is 54 metres per second.
+Change this speed into kilometres per hour.
+Answer kmh [2]
+
+4
+
+a  =  
+
+2
+5
+and b  =  
+.
+−3
+−1
+
+ 
+
+ 
+
+Find 3a 0 2b.
+
+Answer
+
+0580/2, 0581/2 Jun 2003
+
+( )
+
+[2]
+
+--- Page 3 ---
+For
+Examiner’s
+use
+
+3
+5
+
+The ratios of teachers : male students : female students in a school are 2 : 17 : 18.
+The total number of students is 665.
+Find the number of teachers.
+
+Answer  [2]
+
+6
+
+A rectangular field is 18 metres long and 12 metres wide.
+Both measurements are correct to the nearest metre.
+Work out exactly the smallest possible area of the field.
+
+Answerm2 [2]
+
+7
+
+3 ` 2x 0 5 ` 7.
+
+Solve the inequality
+
+Answer  ` x `  [2]
+
+8
+
+Complete this table of squares and cubes.
+The numbers are not in sequence.
+Number
+
+Square
+
+Cube
+
+3
+
+9
+
+27
+
+121
+
+2744
+
+0343
+[3]
+
+0580/2, 0581/2 Jun 2003
+
+[Turn over
+
+--- Page 4 ---
+For
+Examiner’s
+use
+
+4
+y
+
+9
+
+4
+3
+B
+
+2
+A
+
+–3
+
+–2
+
+1
+
+–1
+
+1
+
+0
+
+2
+
+3
+
+4
+
+5
+
+6
+
+x
+
+–1
+–2
+(a) Find the gradient of the line AB.
+Answer (a)  [1]
+(b) Calculate the angle that AB makes with the x-axis.
+Answer (b)  [2]
+
+10
+
+Work out as a single fraction
+2
+x−3
+
+−
+
+1
+.
+x+4
+
+Answer  [3]
+
+11
+
+Write each of these four numbers in the correct place in the Venn Diagram below.
+2.6,
+
+√
+
+4
+,√12,
+17
+
+112
+7
+
+Rational numbers
+
+Integers
+
+[4]
+0580/2, 0581/2 Jun 2003
+
+--- Page 5 ---
+For
+Examiner’s
+use
+
+5
+12
+
+B
+
+A
+
+3p°
+
+2p°
+q°
+
+NOT TO
+SCALE
+
+O
+
+C
+
+5q°
+D
+E
+A, B, C, D and E lie on a circle, centre O.
+Find the value of
+
+AOC is a diameter.
+
+(a) p,
+
+Answer (a) p #  [2]
+(b) q.
+
+Answer (b) q #  [2]
+
+0580/2, 0581/2 Jun 2003
+
+[Turn over
+
+--- Page 6 ---
+For
+Examiner’s
+use
+
+6
+13
+
+A doctor’s patients are grouped by age, as shown in the table and the histogram below.
+Age (x years)
+
+0 ≤ x ` 10
+
+10 ≤ x ` 30
+
+300
+
+600
+
+Number of patients
+
+30 ≤ x ` 60
+
+60 ≤ x ` 100
+880
+
+Frequency
+density
+
+0
+
+20
+
+40
+
+60
+
+80
+
+100
+
+Age in years
+(a) Complete the following:
+
+14
+
+1 cm2 represents  patients.
+
+[1]
+
+(b) Use the histogram to fill in the blank in the table.
+
+[1]
+
+(c) Draw the missing two rectangles to complete the histogram.
+
+[2]
+
+(a) Multiply
+
+
+
+5
+−3
+
+4 2
+−2 0
+
+(b) Find the inverse of
+
+
+
+
+
+5
+−3
+
+1 −4
+.
+3
+6
+
+
+
+Answer (a)
+
+(
+
+Answer (b)
+
+(
+
+)
+
+[2]
+
+4
+.
+−2
+
+
+
+0580/2, 0581/2 Jun 2003
+
+)
+
+[2]
+
+--- Page 7 ---
+For
+Examiner’s
+use
+
+7
+15
+
+In 1950, the population of Switzerland was 4 714 900.
+In 2000, the population was 7 087 000.
+(a) Work out the percentage increase in the population from 1950 to 2000.
+
+Answer (a) % [2]
+(b) (i)
+
+Write the 1950 population correct to 3 significant figures.
+Answer (b)(i)  [1]
+
+(ii) Write the 2000 population in standard form.
+Answer (b)(ii)  [1]
+
+16
+
+NOT TO
+SCALE
+
+B
+80 m
+D
+A
+
+18°
+C
+
+The diagram shows the start of a roller-coaster ride at a fairground.
+A car rises from A to B along a straight track.
+(a) AB # 80 metres and angle BAC # 18°.
+Calculate the vertical height of B above A.
+
+Answer (a) m [2]
+(b) The car runs down the slope from B to D, a distance of s metres.
+Use the formula s # t(p ! qt) to find the value of s, given that p # 4, t # 3 and q # 3.8.
+
+Answer (b) s #  [2]
+
+0580/2, 0581/2 Jun 2003
+
+[Turn over
+
+--- Page 8 ---
+For
+Examiner’s
+use
+
+8
+17
+
+y
+6
+
+(a)
+
+5
+4
+3
+2
+1
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6 x
+
+Draw the shear of the shaded square with the x-axis invariant and the point (0, 2)
+mapping onto the point (3, 2).
+[2]
+y
+6
+
+(b)
+
+5
+4
+3
+2
+1
+
+0
+(i)
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6 x
+
+Draw the one-way stretch of the shaded square with the x-axis invariant and the
+point (0, 2) mapping onto the point (0, 6).
+[2]
+
+(ii) Write down the matrix of this stretch.
+
+Answer (b)(ii)
+
+0580/2, 0581/2 Jun 2003
+
+(
+
+)
+
+[1]
+
+--- Page 9 ---
+9
+18
+
+The diagram is a scale drawing of a field. The actual length of the side AB is 100 metres.
+A
+
+B
+
+C
+D
+(a) Write the scale of the drawing in the form 1 : n, where n is an integer.
+
+Answer (a) 1 :  [1]
+(b) In this part use a straight edge and compasses only. Leave in your construction lines.
+(i)
+
+A tree in the field is equidistant from the point A and the point D. Construct the
+line on which the tree stands.
+[2]
+
+(ii) The tree is also equidistant from the sides BC and CD. After constructing another
+line, mark the position of the tree and label it T.
+[3]
+
+0580/2, 0581/2 Jun 2003
+
+[Turn over
+
+For
+Examiner’s
+use
+
+--- Page 10 ---
+For
+Examiner’s
+use
+
+10
+19
+
+A ferry has a deck area of 3600 m2 for parking cars and trucks.
+Each car takes up 20 m2 of deck area and each truck takes up 80 m2.
+On one trip, the ferry carries x cars and y trucks.
+(a) Show that this information leads to the inequality x ! 4y ≤ 180.
+
+[2]
+(b) The charge for the trip is $25 for a car and $50 for a truck.
+The total amount of money taken is $3000.
+Write down an equation to represent this information and simplify it.
+
+Answer (b)  [2]
+
+0580/2, 0581/2 Jun 2003
+
+--- Page 11 ---
+For
+Examiner’s
+use
+
+11
+(c) The line x ! 4y # 180 is drawn on the grid below.
+(i)
+
+Draw, on the grid, the graph of your equation in part (b).
+
+y
+60
+
+50
+
+40
+
+30
+
+20
+
+10
+
+0
+
+40
+
+80
+
+120
+
+160
+
+200 x
+[1]
+
+(ii) Write down a possible number of cars and a possible number of trucks on the
+trip, which together satisfy both conditions.
+
+Answer (c)(ii)  cars, trucks [1]
+
+0580/2, 0581/2 Jun 2003
+
+[Turn over
+
+--- Page 12 ---
+For
+Examiner’s
+use
+
+12
+20
+
+(a) Complete the table of values for y # 3x.
+x
+
+02
+
+y
+
+01.5
+
+01
+
+00.5
+
+0
+
+0.5
+
+1
+
+0.2
+
+1.5
+
+2
+
+5.2
+
+9
+[3]
+
+(b) Use your table to complete the graph of y # 3x for 02 ≤ x ≤ 2.
+y
+9
+8
+7
+6
+5
+4
+3
+2
+1
+–2
+
+–1
+
+1
+
+0
+
+2 x
+
+–1
+–2
+
+[2]
+(c) Use the graph to find the solution of the equation
+3 x  =  6.
+Answer (c) x #  [1]
+
+0580/2, 0581/2 Jun 2003
+
+===== FILE 0580_s04_qp_2.txt =====
+--- Page 1 ---
+Name
+
+ap
+eP
+
+m
+
+e
+tr
+.X
+
+w
+
+Candidate Number
+
+w
+
+w
+
+Centre Number
+
+Candidates answer on the Question Paper.
+Additional Materials: Electronic calculator
+Geometrical instruments
+Mathematical tables (optional)
+Tracing paper (optional)
+
+om
+
+Paper 2 (Extended)
+
+c
+s.
+
+MATHEMATICS
+
+er
+
+UNIVERSITY OF CAMBRIDGE INTERNATIONAL EXAMINATIONS
+International General Certificate of Secondary Education
+
+0580/02
+0581/02
+May/June 2004
+1 hour 30 minutes
+
+READ THESE INSTRUCTIONS FIRST
+Write your Centre number, candidate number and name on all the work you hand in.
+Write in dark blue or black pen in the spaces provided on the Question Paper.
+You may use a pencil for any diagrams or graphs.
+Do not use staples, paper clips, highlighters, glue or correction fluid.
+Answer all questions.
+If working is needed for any question it must be shown below that question.
+The number of marks is given in brackets [ ] at the end of each question or part question.
+The total of the marks for this paper is 70.
+Electronic calculators should be used.
+If the degree of accuracy is not specified in the question, and if the answer is not exact, give the
+answer to three significant figures. Give answers in degrees to one decimal place.
+For π , use either your calculator value or 3.142.
+
+If you have been given a label, look at the
+details. If any details are incorrect or
+missing, please fill in your correct details in
+the space given at the top of this page.
+
+For Examiner’s Use
+
+Stick your personal label here, if provided.
+
+This document consists of 11 printed pages and 1 blank page.
+IB04 06_0580_02/6RP
+Ó UCLES 2004
+
+[Turn over
+
+--- Page 2 ---
+2
+1
+
+A train left Sydney at 23 20 on December 18th and arrived in Brisbane at 02 40 on December 19th.
+How long, in hours and minutes, was the journey?
+
+Answer
+
+2
+
+min [1]
+
+h
+
+Use your calculator to find the value of
+o
+
+6 sin 50
+sin 25
+
+o
+
+.
+
+Answer
+
+3
+
+Write the numbers 0.52,
+
+0.5 , 0.53 in order with the smallest first.
+
+Answer
+
+4
+
+5
+
+Simplify
+
+Solve the equation
+
+<
+
+<
+
+[2]
+
+8
+2 12
+p ´ 34 p .
+3
+
+x
+4
+
+6
+
+[1]
+
+Answer
+
+[2]
+
+Answer x =
+
+[2]
+
+- 8 = -2 .
+
+The population, P, of a small island was 6380, correct to the nearest 10.
+Complete the statement about the limits of P.
+
+Answer
+
+Ó UCLES 2004
+
+0580/2, 0581/2 Jun/04
+
+P<
+
+[2]
+
+For
+Examiner's
+Use
+
+--- Page 3 ---
+3
+7
+
+Work out the value of
+
+- 12 - 83
+- 12 + 83
+
+For
+Examiner's
+Use
+
+.
+
+Answer
+
+[2]
+
+Answer(a)
+
+[1]
+
+Answer(b)
+
+[1]
+
+8
+
+For the shape above, write down
+(a) the number of lines of symmetry,
+
+(b) the order of rotational symmetry.
+
+9
+
+Sara has $3000 to invest for 2 years.
+She invests the money in a bank which pays simple interest at the rate of 7.5 % per year.
+Calculate how much interest she will have at the end of the 2 years.
+
+Answer $
+
+[2]
+
+10 The area of a small country is 78 133 square kilometres.
+(a) Write this area correct to 1 significant figure.
+
+Answer(a)
+
+km2 [1]
+
+(b) Write your answer to part (a) in standard form.
+
+Answer(b)
+
+Ó UCLES 2004
+
+0580/2, 0581/2 Jun/04
+
+km2 [1]
+
+[Turn over
+
+--- Page 4 ---
+4
+
+For
+Examiner's
+Use
+
+11 Solve the simultaneous equations
+1
+x + y = 5,
+2
+
+x - 2y = 6 .
+
+y=
+
+Answer x =
+
+[3]
+
+12 The populations of the four countries of the United Kingdom, in the year 2000, are shown on the pie
+chart below.
+
+Scotland
+
+Wales
+
+England
+
+Northern
+Ireland
+
+Taking measurements from the pie chart, complete the table.
+Country
+
+Population
+(millions)
+
+England
+Scotland
+Wales
+Northern Ireland
+
+2
+[3]
+
+Ó UCLES 2004
+
+0580/2, 0581/2 Jun/04
+
+--- Page 5 ---
+5
+13 Make d the subject of the formula
+
+For
+Examiner's
+Use
+2
+
+c = kd + e .
+
+Answer d =
+
+[3]
+
+14
+Path
+P
+
+Grass
+
+The diagram, drawn to a scale of 1 cm to 1 m, shows a
+garden made up of a path and some grass. A goat is
+attached to a post, at the point P, by a rope of length
+4 m.
+(a) Draw the locus of all the points in the garden
+that the goat can reach when the rope is tight.
+[1]
+(b) Calculate the area of the grass that the goat
+can eat.
+
+Answer(b)
+
+Ó UCLES 2004
+
+0580/2, 0581/2 Jun/04
+
+m2 [2]
+
+[Turn over
+
+--- Page 6 ---
+6
+
+For
+Examiner's
+Use
+
+15
+
+A
+
+The area of triangle APQ is 99 cm2 and the area of triangle
+ABC is 11 cm2. BC is parallel to PQ and the length of PQ is
+12 cm.
+
+NOT TO
+SCALE
+
+Calculate the length of BC.
+
+B
+
+C
+
+P
+
+Q
+Answer BC =
+
+cm [3]
+
+16
+C
+
+B
+
+c
+M
+O
+
+OABC is a parallelogram.
+Find in terms of a and c
+(a)
+
+(b)
+
+(c)
+
+Ó UCLES 2004
+
+A
+
+a
+
+= a,
+
+= c and M is the mid-point of CA.
+
+,
+Answer(a)
+
+[1]
+
+Answer(b)
+
+[1]
+
+Answer(c)
+
+[2]
+
+,
+
+.
+
+0580/2, 0581/2 Jun/04
+
+--- Page 7 ---
+7
+
+For
+Examiner's
+Use
+
+17
+
+C
+B
+
+A
+
+D
+
+In this question show clearly all your construction arcs.
+(a) Using a straight edge and compasses only, construct on the diagram above,
+(i) the perpendicular bisector of BD,
+
+[2]
+
+(ii) the bisector of angle CDA.
+
+[2]
+
+(b) Shade the region, inside the quadrilateral, which is nearer to D than B and nearer to DC than
+DA.
+[1]
+
+Ó UCLES 2004
+
+0580/2, 0581/2 Jun/04
+
+[Turn over
+
+--- Page 8 ---
+8
+
+For
+Examiner's
+Use
+
+18
+Rotterdam
+NOT TO
+SCALE
+
+Antwerp is 78 km due South of Rotterdam and 83 km due
+East of Bruges, as shown in the diagram.
+78 km
+
+North
+
+Bruges
+
+83 km
+
+Antwerp
+
+Calculate
+(a) the distance between Bruges and Rotterdam,
+
+Answer(a)
+
+km [2]
+
+(b) the bearing of Rotterdam from Bruges, correct to the nearest degree.
+
+Answer(b)
+
+Ó UCLES 2004
+
+0580/2, 0581/2 Jun/04
+
+[3]
+
+--- Page 9 ---
+9
+19
+
+f ( x) =
+
+x +1
+2
+
+For
+Examiner's
+Use
+
+and g ( x ) = 2 x + 1 .
+
+(a) Find the value of gf (9) .
+
+Answer(a)
+
+[1]
+
+(b) Find gf ( x ) , giving your answer in its simplest form.
+
+Answer(b)
+
+[2]
+
+Answer(c)
+
+[2]
+
+Answer(a)
+
+[2]
+
+Answer(b)(i)
+
+[2]
+
+-1
+
+(c) Solve the equation g ( x ) = 1.
+
+2
+
+2
+
+20 (a) Factorise completely 12 x - 3 y .
+
+(b) (i) Expand ( x - 3)2 .
+
+(ii)
+
+2
+
+2
+
+x - 6 x + 10 is to be written in the form ( x - p ) + q.
+Find the values of p and q.
+
+Answer(b)(ii) p =
+
+Ó UCLES 2004
+
+0580/2, 0581/2 Jun/04
+
+q=
+
+[2]
+
+[Turn over
+
+--- Page 10 ---
+10
+
+For
+Examiner's
+Use
+
+21 A cyclist is training for a competition and the graph shows one part of the training.
+20
+
+Speed
+(m/s) 10
+
+0
+
+10
+
+20
+
+30
+
+40
+
+50
+
+Time (seconds)
+
+(a) Calculate the acceleration during the first 10 seconds.
+
+Answer(a)
+
+m/s2 [2]
+
+(b) Calculate the distance travelled in the first 30 seconds.
+
+Answer(b)
+
+m [2]
+
+(c) Calculate the average speed for the entire 45 seconds.
+
+Answer(c)
+
+Ó UCLES 2004
+
+0580/2, 0581/2 Jun/04
+
+m/s [3]
+
+--- Page 11 ---
+11
+22
+
+A = (5 - 8)
+
+æ2
+
+B=ç
+
+6ö
+
+÷
+è 5 - 4ø
+
+æ4
+
+æ 4ö
+D=ç ÷
+è - 2ø
+
+6ö
+
+C=ç
+
+For
+Examiner's
+Use
+
+÷
+è 5 - 2ø
+
+(a) Which one of the following matrix calculations is not possible?
+(i) AB
+
+(ii)
+
+AD
+
+(iii)
+
+BA
+
+(iv)
+
+DA
+
+Answer(a)
+
+[2]
+
+(b) Calculate BC.
+
+æ
+
+Answer(b) BC = ç
+ç
+
+è
+
+ö
+÷÷
+ø
+
+[2]
+
+ö
+÷÷
+ø
+
+[1]
+
+(c) Use your answer to part (b) to write down B-1, the inverse of B.
+
+æ
+
+Answer(c) B-1 = ç
+ç
+
+è
+
+Ó UCLES 2004
+
+0580/2, 0581/2 Jun/04
+
+--- Page 12 ---
+12
+BLANK PAGE
+
+University of Cambridge International Examinations is part of the University of Cambridge Local Examinations Syndicate (UCLES) which is itself a department of the
+University of Cambridge.
+
+Ó UCLES 2004
+
+0580/2, 0581/2 Jun/04
+
+===== FILE 0580_s05_qp_2.txt =====
+--- Page 1 ---
+w
+
+w
+ap
+eP
+
+m
+
+e
+tr
+.X
+
+w
+om
+
+c
+s.
+
+MATHEMATICS
+
+er
+
+UNIVERSITY OF CAMBRIDGE INTERNATIONAL EXAMINATIONS
+International General Certificate of Secondary Education
+
+*058002*
+
+0580/02 0581/02
+
+Paper 2 (Extended)
+Candidates answer on the Question Paper.
+Additional Materials: Electronic calculator
+Geometrical instruments
+Mathematical tables (optional)
+Tracing paper (optional)
+
+May/June 2005
+1hour 30 minutes
+
+Candidate
+Name
+
+Centre
+Number
+
+Candidate
+Number
+
+READ THESE INSTRUCTIONS FIRST
+Write your Centre number, candidate number and name on all the work you hand in.
+Write in dark blue or black pen in the spaces provided on the Question Paper.
+You may use a pencil for any diagrams or graphs.
+Do not use staples, paper clips, highlighters, glue or correction fluid.
+DO NOT WRITE IN THE BARCODE.
+DO NOT WRITE IN THE GREY AREAS BETWEEN THE PAGES.
+Answer all questions.
+If working is needed for any question it must be shown below that question.
+The number of marks is given in brackets [ ] at the end of each question or part question.
+For Examiner's Use
+
+The total number of marks for this paper is 70.
+Electronic calculators should be used.
+If the degree of accuracy is not specified in the question, and if the answer is
+not exact, give the answer to three significant figures. Given answers in
+degrees to one decimal place.
+For π , use either your calculator value or 3.142.
+This document consists of 11 printed pages and 1 blank page.
+IB05 06_0580_02/4RP
+ UCLES 2005
+
+[Turn over
+
+--- Page 2 ---
+2
+1
+
+Calculate
+
+For
+Examiner's
+Use
+
+52
+25
+
+(a) giving your answer as a fraction,
+Answer (a)
+
+[1]
+
+Answer (b)
+
+[1]
+
+(b) giving your answer as a decimal.
+
+2
+entrance
+
+NOT TO
+SCALE
+
+3.17 m
+hm
+5o
+
+pavement
+
+A shop has a wheelchair ramp to its entrance from the pavement.
+The ramp is 3.17 metres long and is inclined at 5o to the horizontal.
+Calculate the height, h metres, of the entrance above the pavement.
+Show all your working.
+
+Answer
+
+3
+
+m [2]
+
+A block of cheese, of mass 8 kilograms, is cut by a machine into 500 equal slices.
+(a) Calculate the mass of one slice of cheese in kilograms.
+
+Answer (a)
+
+kg [1]
+
+(b) Write your answer to part (a) in standard form.
+
+Answer (b)
+
+© UCLES 2005
+
+0580/02, 0581/02 Jun 05
+
+kg [1]
+
+--- Page 3 ---
+3
+4
+
+Calculate the value of (cos 40o)2 + (sin 40o)2.
+
+For
+Examiner's
+Use
+
+Answer
+
+[2]
+
+5
+
+(a) Write down the order of rotational symmetry of the diagram.
+Answer (a)
+
+[1]
+
+(b) Draw the lines of symmetry on the diagram.
+
+6
+
+[1]
+
+A square ABCD, of side 8 cm, has another square, PQRS, drawn inside it.
+P,Q,R and S are at the midpoints of each side of the square ABCD, as shown in the diagram.
+A
+
+P
+
+B
+NOT TO
+SCALE
+Q
+
+S
+
+D
+
+C
+
+R
+
+(a) Calculate the length of PQ.
+
+Answer (a)
+
+cm [2]
+
+Answer (b)
+
+cm2 [1]
+
+(b) Calculate the area of the square PQRS.
+
+© UCLES 2005
+
+0580/02, 0581/02 Jun 05
+
+[Turn over
+
+--- Page 4 ---
+4
+7
+
+To raise money for charity, Jalaj walks 22 km, correct to the nearest kilometre, every day for 5 days.
+(a) Complete the statement in the answer space for the distance, d km, he walks in one day.
+
+Answer (a)
+
+d<
+
+[2]
+
+(b) He raises $1.60 for every kilometre that he walks.
+Calculate the least amount of money that he raises at the end of the 5 days.
+
+Answer (b) $
+
+8
+
+[1]
+
+Solve the simultaneous equations
+1
+x + 2y = 16,
+2
+
+2x + 12 y = 19.
+
+Answer x =
+y=
+
+9
+
+[3]
+
+The wavelength, w, of a radio signal is inversely proportional to its frequency, f.
+When f = 200, w = 1500.
+(a) Find an equation connecting f and w.
+
+Answer (a)
+
+[2]
+
+Answer (b) f =
+
+[1]
+
+(b) Find the value of f when w = 600.
+
+© UCLES 2005
+
+0580/02, 0581/02 Jun 05
+
+For
+Examiner's
+Use
+
+--- Page 5 ---
+5
+10 Rooms in a hotel are numbered from 1 to 19.
+Rooms are allocated at random as guests arrive.
+
+For
+Examiner's
+Use
+
+(a) What is the probability that the first guest to arrive is given a room which is a prime number?
+(1 is not a prime number.)
+
+Answer (a)
+
+[2]
+
+(b) The first guest to arrive is given a room which is a prime number.
+What is the probability that the second guest to arrive is given a room which is a prime number?
+
+Answer (b)
+
+[1]
+
+11 n( ) = 21, n(A ∪ B) = 19, n(A ∩ B' ) = 8 and n(A) = 12.
+Complete the Venn diagram to show this information.
+Answer
+A
+
+B
+
+[3]
+
+M=
+
+12
+
+x 2x
+.
+2x x
+
+Find
+(a) 2M,
+Answer (a)
+
+[1]
+
+Answer (b)
+
+[2]
+
+(b) M2.
+
+© UCLES 2005
+
+0580/02, 0581/02 Jun 05
+
+[Turn over
+
+--- Page 6 ---
+6
+13
+
+For
+Examiner's
+Use
+
+Pattern 1
+
+Pattern 2
+
+Pattern 3
+
+The first three patterns in a sequence are shown above.
+(a) Complete the table.
+Pattern number
+
+1
+
+Number of dots
+
+5
+
+2
+
+3
+
+4
+
+[1]
+(b) Find a formula for the number of dots, d, in the nth pattern.
+
+Answer (b) d=
+
+[1]
+
+(c) Find the number of dots in the 60th pattern.
+
+Answer (c)
+
+[1]
+
+(d) Find the number of the pattern that has 89 dots.
+
+Answer (d)
+
+[1]
+
+14 A house was built in 1985 and cost $62 000.
+It was sold in 2003 for $310 000.
+(a) Work out the 1985 price as a percentage of the 2003 price.
+
+Answer (a)
+
+% [2]
+
+(b) Calculate the percentage increase in the price from 1985 to 2003.
+
+Answer (b)
+
+© UCLES 2005
+
+0580/02, 0581/02 Jun 05
+
+% [2]
+
+--- Page 7 ---
+7
+15 The points A(6,2) and B(8,5) lie on a straight line.
+
+For
+Examiner's
+Use
+
+(a) Work out the gradient of this line.
+
+Answer (a)
+
+[1]
+
+(b) Work out the equation of the line, giving your answer in the form y = mx + c.
+
+Answer (b)
+
+16 Simplify
+
+x+2
+x
+
+−
+
+x
+x+2
+
+[2]
+
+.
+
+Write your answer as a fraction in its simplest form.
+
+Answer
+
+© UCLES 2005
+
+0580/02, 0581/02 Jun 05
+
+[3]
+
+[Turn over
+
+--- Page 8 ---
+8
+17
+
+For
+Examiner's
+Use
+
+mark
+water
+
+The height, h metres, of the water, above a mark on a harbour wall, changes with the tide.
+It is given by the equation
+h = 3sin(30t)o
+where t is the time in hours after midday.
+(a) Calculate the value of h at midday.
+
+Answer (a)
+
+[1]
+
+Answer (b)
+
+[2]
+
+(b) Calculate the value of h at 19 00.
+
+(c) Explain the meaning of the negative sign in your answer.
+
+Answer (c)
+
+© UCLES 2005
+
+[1]
+
+0580/02, 0581/02 Jun 05
+
+--- Page 9 ---
+9
+18 Revina has to pass a written test and a driving test before she can drive a car on her own.
+The probability that she passes the written test is 0.6.
+The probability that she passes the driving test is 0.7.
+
+For
+Examiner's
+Use
+
+(a) Complete the tree diagram below.
+Written test
+
+Driving test
+0.7
+
+Pass
+
+Fail
+
+0.7
+
+Pass
+
+Fail
+
+Pass
+0.6
+
+Fail
+
+[1]
+
+(b) Calculate the probability that Revina passes only one of the two tests.
+
+Answer (b)
+
+[3]
+
+Answer (a) x=
+
+[2]
+
+Answer (b)
+
+[3]
+
+19 Solve
+(a) 0.2x + 3.6 = 1.2,
+
+(b) 2 – 3x < x + 2.
+5
+
+© UCLES 2005
+
+0580/02, 0581/02 Jun 05
+
+[Turn over
+
+--- Page 10 ---
+10
+20 A plane flies from Auckland (A) to Gisborne (G) on a bearing of 115o.
+The plane then flies on to Wellington (W). Angle AGW = 63o.
+
+For
+Examiner's
+Use
+
+North
+
+A 115
+
+o
+
+North
+
+63o
+
+G
+
+410 km
+
+NOT TO
+SCALE
+
+400 km
+
+W
+
+(a) Calculate the bearing of Wellington from Gisborne.
+
+Answer (a)
+
+[2]
+
+(b) The distance from Wellington to Gisborne is 400 kilometres.
+The distance from Auckland to Wellington is 410 kilometres.
+Calculate the bearing of Wellington from Auckland.
+
+Answer (b)
+
+© UCLES 2005
+
+0580/02, 0581/02 Jun 05
+
+[4]
+
+--- Page 11 ---
+11
+21
+
+For
+Examiner's
+Use
+
+C
+O
+
+NOT TO
+SCALE
+
+40o
+5 cm
+
+B
+
+A
+A, B and C are points on a circle, centre O.
+Angle AOB = 40o.
+(a) (i) Write down the size of angle ACB.
+
+Answer (a)(i) Angle ACB =
+
+[1]
+
+(ii) Find the size of angle OAB.
+
+Answer (a)(ii) Angle OAB =
+
+[1]
+
+(b) The radius of the circle is 5 cm.
+(i) Calculate the length of the minor arc AB.
+
+Answer (b)(i)
+
+cm [2]
+
+(ii) Calculate the area of the minor sector OAB.
+
+Answer (b)(ii)
+
+© UCLES 2005
+
+0580/02, 0581/02 Jun 05
+
+cm2 [2]
+
+--- Page 12 ---
+12
+BLANK PAGE
+
+Permission to reproduce items where third-party owned material protected by copyright is included has been sought and cleared where
+possible. Every reasonable effort has been made by the publisher (UCLES) to trace copyright holders, but if any items requiring clearance
+have unwittingly been included, the publisher will be pleased to make amends at the earliest possible opportunity.
+University of Cambridge International Examinations is part of the University of Cambridge Local Examinations Syndicate (UCLES), which is
+itself a department of the University of Cambridge.
+
+0580/02, 0581/02 Jun 05
+
+===== FILE 0580_w02_qp_2.txt =====
+--- Page 1 ---
+w
+
+w
+Candidate
+Number
+
+ap
+eP
+
+m
+
+e
+tr
+.X
+
+w
+Centre Number
+
+om
+
+c
+s.
+
+er
+
+Candidate Name
+
+CAMBRIDGE INTERNATIONAL EXAMINATIONS
+International General Certificate of Secondary Education
+
+0580/2, 0581/2
+
+MATHEMATICS
+PAPER 2
+
+OCTOBER/NOVEMBER SESSION 2002
+1 hour 30 minutes
+Candidates answer on the question paper.
+Additional materials:
+Electronic calculator
+Geometrical instruments
+Mathematical tables (optional)
+Tracing paper (optional)
+
+TIME
+
+1 hour 30 minutes
+
+INSTRUCTIONS TO CANDIDATES
+Write your name, Centre number and candidate number in the spaces at the top of this page.
+Answer all questions.
+Write your answers in the spaces provided on the question paper.
+If working is needed for any question it must be shown below that question.
+INFORMATION FOR CANDIDATES
+The number of marks is given in brackets [ ] at the end of each question or part question.
+The total of the marks for this paper is 70.
+Electronic calculators should be used.
+If the degree of accuracy is not specified in the question, and if the answer is not exact, give the answer
+to three significant figures. Give answers in degrees to one decimal place.
+For π, use either your calculator value or 3.142.
+
+FOR EXAMINER’S USE
+
+This question paper consists of 11 printed pages and 1 blank page.
+SP (SLC/DG) S17440/2
+© CIE 2002
+
+[Turn over
+
+--- Page 2 ---
+For
+Examiner’s
+Use
+
+2
+1
+
+The table shows the maximum daily temperatures during one week in Punta Arenas.
+Monday
+
+Tuesday
+
+Wednesday
+
+Thursday
+
+Friday
+
+Saturday
+
+Sunday
+
+2°C
+
+3°C
+
+1°C
+
+2.5°C
+
+–1.5°C
+
+1°C
+
+2°C
+
+(a) By how many degrees did the maximum temperature change between Thursday and Friday?
+Answer (a) 
+
+[1]
+
+(b) What is the difference between the greatest and the least of these temperatures?
+
+Answer (b) 
+
+2
+
+Nyali paid $62 for a bicycle. She sold it later for $46.
+What was her percentage loss?
+
+Answer %
+
+3
+
+[1]
+
+[2]
+
+Three sets A, B and K are such that A ⊂ K, B ⊂ K and A ∩ B = Ø.
+Draw a Venn diagram to show this information.
+
+[2]
+
+4
+
+5
+
+Alejandro goes to Europe for a holiday.
+He changes 500 pesos into euros at an exchange rate of 1 euro = 0.975 pesos.
+How much does he receive in euros? Give your answer correct to 2 decimal places.
+
+Answer euros
+
+[2]
+
+Answer …………….. < ……….……. < …………… < ……………
+
+[2]
+
+Write the four values in order, smallest first.
+1
+,
+1000
+
+11
+,
+1000
+
+0.11%,
+
+0.0108.
+
+0580/2/O/N/02
+
+--- Page 3 ---
+For
+Examiner’s
+Use
+
+3
+6
+
+7
+
+Write
+
+2x – 10x
+5–x
+
+as a single fraction.
+
+Answer 
+
+[2]
+
+Answer (a) 
+
+[1]
+
+Answer (b) 
+
+[2]
+
+Find the exact value of
+(a) 3–2,
+
+(b)
+
+8
+
+1
+7 2.
+
+冢1 9 冣
+
+The length of a road is 380 m, correct to the nearest 10m .
+Maria runs along this road at an average speed of 3.9 m/s.
+This speed is correct to 1 decimal place.
+Calculate the greatest possible time taken by Maria.
+
+Answer  s
+
+0580/2/O/N/02
+
+[3]
+
+[Turn over
+
+--- Page 4 ---
+4
+9
+
+(a) Draw a quadrilateral which has rotational symmetry of order 2 and whose diagonals are equal in
+length.
+
+[2]
+(b) Write down the special name of this quadrilateral.
+
+10
+
+For the numbers
+
+8, 3, 5, 8, 7, 8
+
+Answer (b) 
+
+[1]
+
+Answer (a) 
+
+[1]
+
+Answer (b) 
+
+[1]
+
+Answer (c) 
+
+[1]
+
+find
+
+(a) the mode,
+
+(b) the median,
+
+(c) the mean.
+
+11
+
+The radius of the Earth at the equator is approximately 6.4 × 106 metres.
+Calculate the circumference of the Earth at the equator. Give your answer in standard form, correct to
+2 significant figures.
+
+Answer m
+0580/2/O/N/02
+
+[3]
+
+For
+Examiner’s
+Use
+
+--- Page 5 ---
+For
+Examiner’s
+Use
+
+5
+12
+B
+
+NOT TO
+SCALE
+
+C
+
+A
+
+F
+
+95°
+
+109°
+D
+
+E
+In the hexagon ABCDEF, BC is parallel to ED and DC is parallel to EF.
+Angle DEF = 109° and angle EFA = 95°.
+Angle FAB is equal to angle ABC.
+Find the size of
+(a) angle EDC,
+
+Answer (a) Angle EDC = 
+
+[1]
+
+Answer (b) Angle FAB = 
+
+[2]
+
+(b) angle FAB.
+
+0580/2/O/N/02
+
+[Turn over
+
+--- Page 6 ---
+For
+Examiner’s
+Use
+
+6
+13
+
+v
+4
+speed
+(m/s)
+
+3
+2
+1
+
+0
+
+1
+
+2
+
+3
+4
+time (s)
+
+5
+
+6 t
+
+Ameni is cycling at 4 metres per second.
+After 3.5 seconds she starts to decelerate and after a further 2.5 seconds she stops.
+The diagram shows the speed-time graph for Ameni.
+Calculate
+(a) the constant deceleration,
+
+Answer (a) m/s2
+
+[1]
+
+(b) the total distance travelled during the 6 seconds.
+
+Answer (b) m
+
+0580/2/O/N/02
+
+[2]
+
+--- Page 7 ---
+For
+Examiner’s
+Use
+
+7
+14
+
+NOT TO
+SCALE
+
+S
+P
+
+21°
+X
+33°
+80°
+
+Q
+
+R
+
+PQRS is a cyclic quadrilateral. The diagonals PR and QS intersect at X.
+Angle SPR = 21°, angle PRS = 80° and angle PXQ = 33°.
+Calculate
+(a) angle PQS,
+
+Answer (a) Angle PQS = 
+
+[1]
+
+Answer (b) Angle QPR = 
+
+[1]
+
+Answer (c) Angle PSQ = 
+
+[1]
+
+(b) angle QPR,
+
+(c) angle PSQ.
+
+15
+
+Solve the simultaneous equations
+4x + 5y = 0,
+8x – 15y = 5.
+
+Answer x = 
+y = 
+0580/2/O/N/02
+
+[4]
+[Turn over
+
+--- Page 8 ---
+For
+Examiner’s
+Use
+
+8
+16
+
+From a harbour, H, the bearing of a ship, S, is 312°. The ship is 3.5 km from the harbour.
+(a) Draw a sketch to show this information.
+Label H, S, the length 3.5 km and the angle 312°.
+
+[2]
+(b) Calculate how far north the ship is of the harbour.
+
+Answer (b) km
+
+[2]
+
+17
+y
+6
+5
+4
+3
+2
+1
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6 x
+
+(a) On the grid, draw the lines x = 1, y = 2 and x + y = 5.
+
+[3]
+
+(b) Write R in the region where x ⭓ 1, y ⭓ 2 and x + y ⭓ 5.
+
+[1]
+
+0580/2/O/N/02
+
+--- Page 9 ---
+For
+Examiner’s
+Use
+
+9
+18
+
+G
+
+H
+
+Find, by using accurate constructions, the region inside the circle which contains the points more
+than 5 cm from G and nearer to H than to G. Shade this region.
+[4]
+
+19
+
+(a) Solve the inequality
+
+5 – 2x > 1 + x .
+3 2 4
+
+Answer (a)
+
+x 
+
+[3]
+
+Answer (b) 
+
+[1]
+
+(b) List the positive integers which satisfy the inequality
+5 – 2x > 1 + x .
+3 2 4
+
+0580/2/O/N/02
+
+[Turn over
+
+--- Page 10 ---
+For
+Examiner’s
+Use
+
+10
+20
+
+f: x → 2x – 1 and g: x → x2 – 1.
+Find, in their simplest forms,
+(a) f–1(x),
+
+Answer (a) f–1(x) = 
+
+[2]
+
+Answer (b) gf(x) = 
+
+[2]
+
+(b) gf(x).
+
+21
+
+冢
+
+A= 2
+1
+
+冣
+
+–1 .
+1
+
+冢
+
+(a) Find the 2 × 2 matrix P, such that A + P = 0
+0
+
+冢
+
+(b) Find the 2 × 2 matrix Q, such that AQ = 1
+0
+
+冣
+
+0 ,
+0
+
+Answer (a) P =
+
+冢
+
+冣
+
+[2]
+
+Answer (b) Q =
+
+冢
+
+冣
+
+[3]
+
+冣
+
+0 .
+1
+
+0580/2/O/N/02
+
+--- Page 11 ---
+For
+Examiner’s
+Use
+
+11
+22
+P
+
+NOT TO
+SCALE
+
+R
+
+8cm
+
+O
+5.5cm
+3cm
+Q
+K
+
+M
+8cm
+
+L
+
+In the circle, centre O, the chords KL and PQ are each of length 8 cm.
+M is the mid-point of KL and R is the mid-point of PQ. OM = 3 cm.
+(a) Calculate the length of OK.
+
+Answer (a) OK = cm
+
+[2]
+
+(b) RM has a length of 5.5 cm. Calculate angle ROM.
+
+Answer (b) Angle ROM = 
+
+0580/2/O/N/02
+
+[3]
+
+--- Page 12 ---
+12
+BLANK PAGE
+
+0580/2/O/N/02
+
+===== FILE 0580_w03_qp_2.txt =====
+--- Page 1 ---
+w
+
+w
+
+Candidate Number
+
+e
+tr
+.X
+
+w
+
+Centre Number
+
+Name
+
+er
+
+ap
+eP
+
+m
+om
+
+MATHEMATICS
+
+c
+s.
+
+CAMBRIDGE INTERNATIONAL EXAMINATIONS
+International General Certificate of Secondary Education
+
+0580/02
+0581/02
+
+Paper 2
+October/November 2003
+1 hour 30 minutes
+Candidates answer on the Question Paper.
+Additional Materials: Electronic calculator
+Geometrical instruments
+Mathematical tables (optional)
+Tracing paper (optional)
+
+READ THESE INSTRUCTIONS FIRST
+Write your Centre number, candidate number and name on all the work you hand in.
+Write in dark blue or black pen in the spaces provided on the Question Paper.
+You may use a pencil for any diagrams or graphs.
+Do not use staples, paper clips, highlighters, glue or correction fluid.
+Answer all questions.
+If working is needed for any question it must be shown below that question.
+The number of marks is given in brackets [ ] at the end of each question or part question.
+The total of the marks for this paper is 70.
+Electronic calculators should be used.
+If the degree of accuracy is not specified in the question, and if the answer is not exact, give the answer to
+three significant figures. Answers in degrees should be given to one decimal place.
+For π, use either your calculator value or 3.142.
+
+For Examiner’s Use
+If you have been given a label, look at the
+details. If any details are incorrect or
+missing, please fill in your correct details
+in the space given at the top of this page.
+Stick your personal label here, if
+provided.
+
+This document consists of 10 printed pages and 2 blank pages.
+MCS-UCH159-S40982/2
+© CIE 2003
+
+[Turn over
+
+--- Page 2 ---
+For
+Examiner’s
+use
+
+2
+1
+
+2 + 12
+
+Work out
+
+4+3×8
+
+.
+
+Answer  [1]
+
+2
+
+The altitude of Death Valley is 086 metres.
+The altitude of Mount Whitney is 4418 metres.
+Calculate the difference between these two altitudes.
+
+Answer  m[1]
+
+3
+
+The first five terms of a sequence are
+Find
+
+4, 9, 16, 25, 36, …
+
+(a) the 10th term,
+Answer (a) [1]
+(b) the nth term.
+Answer (b) [1]
+
+4
+
+Rearrange the quantities in order with the smallest first.
+3
+81 %,2500
+ ,0.00126
+
+Answer``  [2]
+
+5
+
+ = {−221 ,  −1,  √2,  3.5,  √30,  √36}
+X # {integers}
+Y # {irrational numbers}
+List the members of
+(a) X,
+(b) Y.
+
+Answer (a)X # { }[1]
+Answer (b)Y # {}[1]
+
+0580/02/0581/02/O/N/03
+
+--- Page 3 ---
+For
+Examiner’s
+use
+
+3
+6
+
+Abdul invested $240 when the rate of simple interest was r% per year.
+After m months the interest was $I.
+Write down and simplify an expression for I, in terms of m and r.
+
+Answer I #  [2]
+
+7
+
+A baby was born with a mass of 3.6 kg.
+After three months this mass had increased to 6 kg.
+Calculate the percentage increase in the mass of the baby.
+
+Answer%[2]
+
+8
+
+(a) 3 x = 31 .
+Write down the value of x.
+
+Answer (a)x # [1]
+(b) 5y # k.
+Find 5y ! 1, in terms of k.
+
+Answer (b)5y ! 1 # [1]
+
+9
+
+(a) 32 493 people were at a football match.
+Write this number to the nearest thousand.
+
+Answer (a) [1]
+(b) At another match there were 25 500 people, to the nearest hundred.
+Complete the inequality about n, the number of people at this match.
+
+Answer (b)≤ n ` [2]
+
+0580/02/0581/02/O/N/03
+
+[Turn over
+
+--- Page 4 ---
+For
+Examiner’s
+use
+
+4
+10
+
+When cars go round a bend there is a force, F, between the tyres and the ground.
+F varies directly as the square of the speed, v.
+When v # 40, F # 18.
+Find F when v # 32.
+
+Answer F # [3]
+
+11
+
+In April 2001, a bank gave the following exchange rates.
+1 euro # 0.623 British pounds.
+1 euro # 1936 Italian lire.
+(a) Calculate how much one pound was worth in lire.
+Answer (a) lire[2]
+(b) Calculate how much one million lire was worth in pounds.
+Answer (b) pounds[1]
+
+12
+
+The diagram shows the graphs of y # sin x° and y # cos x°.
+y
+1
+
+0
+
+90
+
+180
+
+270
+
+360 x
+
+–1
+Find the values of x between 0 and 360 for which
+(a) sin x° # cos x°,
+Answer (a)x # or x #  [2]
+(b) sin x° # sin 22.5° (x C# 22.5).
+Answer (b)x # [1]
+
+0580/02/0581/02/O/N/03
+
+--- Page 5 ---
+For
+Examiner’s
+use
+
+5
+4 cm
+
+8 cm
+
+13
+
+NOT TO
+SCALE
+l cm
+11 cm
+
+The two cones are similar.
+(a) Write down the value of l.
+
+Answer (a)l #  [1]
+(b) When full, the larger cone contains 172 cm3 of water.
+How much water does the smaller cone contain when it is full?
+
+Answer (b)  cm3[2]
+
+14
+
+(a) Write
+
+3
+x
+
+−
+
+2
+x+1
+
+as a single fraction in its simplest form.
+
+Answer (a)  [3]
+(b) Solve the equation
+
+3
+x
+
+−
+
+2
+= 0.
+x+1
+
+Answer (b)x #  [1]
+
+0580/02/0581/02/O/N/03
+
+[Turn over
+
+--- Page 6 ---
+For
+Examiner’s
+use
+
+6
+15
+
+T
+
+P
+
+U
+PT and PU are tangents to an arc of a circle at T and U.
+
+16
+
+(a) Using a straight edge and compasses only, construct the bisector of angle TPU.
+
+[2]
+
+(b) By drawing another line accurately, find the centre of the circle and label it O.
+
+[2]
+
+The straight line graph of y # 3x 0 6
+
+cuts the x-axis at A and the y-axis at B.
+
+(a) Find the coordinates of A and the coordinates of B.
+
+Answer (a)A (, )
+B (, )[2]
+
+(b) Calculate the length of AB.
+
+Answer (b)  [2]
+(c) M is the mid-point of AB.
+Find the coordinates of M.
+Answer (c)(, )[1]
+
+0580/02/0581/02/O/N/03
+
+--- Page 7 ---
+For
+Examiner’s
+use
+
+7
+17
+C
+20°
+D
+
+NOT TO
+SCALE
+
+62°
+
+X
+
+A
+B
+
+ABCD is a cyclic quadrilateral.
+AD is parallel to BC. The diagonals DB and AC meet at X.
+Angle ACB # 62° and angle ACD # 20°.
+Calculate
+(a) angle DBA,
+Answer (a)Angle DBA #  [1]
+(b) angle DAB,
+Answer (b)Angle DAB #  [1]
+(c) angle DAC,
+Answer (c)Angle DAC #  [1]
+(d) angle AXB,
+Answer (d)Angle AXB #  [1]
+(e) angle CDB.
+Answer (e)Angle CDB #  [1]
+
+0580/02/0581/02/O/N/03
+
+[Turn over
+
+--- Page 8 ---
+For
+Examiner’s
+use
+
+8
+18
+
+The population of Europe is 580 000 000 people.
+The land area of Europe is 5 900 000 square kilometres.
+(a) Write 580 000 000 in standard form.
+Answer (a) [1]
+(b) Calculate the number of people per square kilometre, to the nearest whole number.
+
+Answer (b)  [2]
+(c) Calculate the number of square metres per person.
+
+Answer (c)  m2[2]
+
+19
+
+x
+f: x 2 1 0 2x and g: x  2   .
+2
+(a) Find fg(7).
+
+Answer (a)  [2]
+(b) (i)
+
+Solve f(x) # g(x).
+
+Answer (b)(i)x #  [2]
+(ii) The graphs of y # f(x) and y # g(x) meet at M.
+Find the coordinates of M.
+
+Answer (b)(ii)(, )[1]
+
+0580/02/0581/02/O/N/03
+
+--- Page 9 ---
+For
+Examiner’s
+use
+
+9
+P
+
+20
+A
+
+O
+
+NOT TO
+SCALE
+
+T
+B
+
+Q
+
+In the diagram OA = 32 OP and OB = 34 OQ.
+{O|P # p and {O|Q # q.
+(a) Find in terms of p and q
+(i)
+
+{A|Q,
+Answer (a)(i){A|Q #  [2]
+
+(ii) {B|P.
+Answer (a)(ii){B|P # [2]
+(b) AQ and BP intersect at T.
+BT = 31 BP.
+Find {Q|T in terms of p and q, in its simplest form.
+
+Answer (b){Q|T #  [2]
+
+0580/02/0581/02/O/N/03
+
+[Turn over
+
+--- Page 10 ---
+For
+Examiner’s
+use
+
+10
+21
+
+Marina goes to the shop to buy loaves of bread and cakes.
+One loaf of bread costs 60 cents and one cake costs 80 cents.
+She buys x loaves of bread and y cakes.
+(a) She must not spend more than $12.
+Show that 3x ! 4y ≤ 60.
+Answer (a)
+
+[1]
+(b) The number of loaves of bread must be greater than or equal to the number of cakes.
+Write down an inequality in x and y to show this information.
+
+Answer (b) [1]
+(c) On the grid below show the two inequalities by shading the unwanted regions.
+Write R in the required region.
+y
+20
+18
+16
+14
+12
+10
+8
+6
+4
+2
+0
+
+2
+
+4
+
+6
+
+8
+
+10
+
+12
+
+14
+
+16
+
+18
+
+20 x
+
+[4]
+
+(d) The total number of loaves of bread and cakes is x ! y.
+Find the largest possible value of x ! y.
+Answer (d)  [1]
+
+0580/02/0581/02/O/N/03
+
+--- Page 11 ---
+11
+BLANK PAGE
+
+0580/02/0581/02/O/N/03
+
+--- Page 12 ---
+12
+BLANK PAGE
+
+0580/02/0581/02/O/N/03
+
+===== FILE 0580_w04_qp_2.txt =====
+--- Page 1 ---
+w
+
+w
+ap
+eP
+
+m
+
+e
+tr
+.X
+
+w
+om
+
+c
+s.
+
+MATHEMATICS
+
+er
+
+UNIVERSITY OF CAMBRIDGE INTERNATIONAL EXAMINATIONS
+International General Certificate of Secondary Education
+
+*058002*
+
+0580/02 0581/02
+
+Paper 2 (Extended)
+
+Candidates answer on the Question Paper.
+Additional Materials: Electronic calculator
+Geometrical instruments
+October/November 2004
+Mathematical tables (optional)
+Tracing paper (optional)
+1hour 30 minutes
+
+Candidate
+Name
+
+Centre
+Number
+
+Candidate
+Number
+
+READ THESE INSTRUCTIONS FIRST
+Write your Centre number, candidate number and name on all the work you hand in.
+Write in dark blue or black pen in the spaces provided on the Question Paper.
+You may use a pencil for any diagrams or graphs.
+Do not use staples, paper clips, highlighters, glue or correction fluid.
+DO NOT WRITE IN THE BARCODE.
+DO NOT WRITE IN THE GREY AREAS BETWEEN THE PAGES.
+Answer all questions.
+If working is needed for any question it must be shown below that question.
+The number of marks is given in brackets [ ] at the end of each question or part question.
+For Examiner's Use
+
+The total number of marks for this paper is 70.
+Electronic calculators should be used.
+If the degree of accuracy is not specified in the question, and if the answer is
+not exact, give the answer to three significant figures. Given answers in
+degrees to one decimal place.
+For π , use either your calculator value or 3.142.
+This document consists of 11 printed pages and 1 blank page.
+IB04 11_0580_02/5RP
+© UCLES 2004
+
+[Turn over
+
+--- Page 2 ---
+2
+1
+
+A pattern of numbers is shown below.
+
+For
+Examiner's
+Use
+
+1
+1
+
+1
+2
+
+1
+1
+1
+1
+1
+
+6
+
+4
+5
+
+6
+
+1
+3
+
+3
+
+4
+10
+
+10
+x
+
+1
+
+20
+
+1
+5
+
+x
+
+1
+6
+
+1
+
+Write down the value of x.
+Answer
+
+2
+
+[1]
+
+Calculate ( 3 + 3 3 ) giving your answer correct to 1 decimal place.
+3
+
+Answer
+
+3
+
+From the list of numbers
+
+22
+7
+
+, π , 14 , 16 , 27.4,
+
+65
+13
+
+[2]
+
+write down
+
+(a) one integer,
+Answer(a)
+
+[1]
+
+Answer(b)
+
+[1]
+
+(b) one irrational number.
+
+4
+
+Solve the inequality
+
+5 − 3 x < 17 .
+
+Answer
+
+© UCLES 2004
+
+0580/02/O/N/04
+
+[2]
+
+--- Page 3 ---
+3
+5
+
+Solve the equation
+
+3x − 2
+5
+
+For
+Examiner's
+Use
+
+= 8.
+
+Answer x =
+
+[2]
+
+6
+120
+
+100
+
+80
+
+Distance from
+Hilltown (km)
+
+60
+
+40
+
+20
+
+0
+08 00
+
+08 30
+
+09 00
+
+09 30
+
+Time
+
+The graph shows the distance, in kilometres, of a train from Hilltown.
+Find the speed of the train in kilometres per hour at
+(a) 08 30,
+
+Answer(a)
+
+km/h [2]
+
+Answer(b)
+
+km/h [1]
+
+(b) 09 00.
+
+© UCLES 2004
+
+0580/02/O/N/04
+
+[Turn over
+
+--- Page 4 ---
+4
+7
+
+The air resistance (R) to a car is proportional to the square of its speed (v).
+When R = 1800, v = 30.
+Calculate R when v = 40.
+
+Answer R =
+
+8
+
+For
+Examiner's
+Use
+
+[3]
+
+In 1997 the population of China was 1.24 × 109.
+In 2002 the population of China was 1.28 × 109.
+Calculate the percentage increase from 1997 to 2002.
+
+Answer
+
+9
+
+8,
+
+15,
+
+22,
+
+29,
+
+% [2]
+
+36, ……..
+
+A sequence of numbers is shown above.
+(a) Find the 10th term of the sequence.
+
+Answer(a)
+
+[1]
+
+Answer(b)
+
+[1]
+
+(b) Find the nth term of the sequence.
+
+(c) Which term of the sequence is equal to 260?
+
+Answer(c)
+
+© UCLES 2004
+
+0580/02/O/N/04
+
+[1]
+
+--- Page 5 ---
+5
+10 A mountain railway AB is of length 864 m and rises at an angle of 12o to the horizontal.
+A train is 586 m above sea level when it is at A.
+Calculate the height above sea level of the train when it reaches B.
+
+For
+Examiner's
+Use
+
+B
+864 m
+NOT TO SCALE
+
+12o
+
+A
+
+Answer
+
+11
+
+m [3]
+
+= {40, 41, 42, 43, 44, 45, 46, 47, 48, 49}
+A = {prime numbers}
+B = {odd numbers}
+(a) Place the 10 numbers in the correct places on the Venn diagram.
+
+B
+A
+
+[2]
+(b) State the value of n ( B ∩ A' ) .
+Answer(b)
+
+[1]
+
+12 Make c the subject of the formula
+
+3c − 5 = b .
+
+Answer c =
+
+© UCLES 2004
+
+0580/02/O/N/04
+
+[3]
+
+[Turn over
+
+--- Page 6 ---
+6
+13 A square has sides of length d metres.
+This length is 120 metres, correct to the nearest 10 metres.
+
+For
+Examiner's
+Use
+
+(a) Complete the statement in the answer space.
+d<
+
+Answer(a)
+
+[1]
+
+(b) Calculate the difference between the largest and the smallest possible areas of the square.
+
+m2 [2]
+
+Answer(b)
+
+14
+
+y
+5
+4
+3
+2
+1
+_
+
+3
+
+_
+
+2
+
+_
+
+0
+
+1
+
+x
+1
+
+2
+
+3
+
+_1
+_
+
+2
+
+_3
+_4
+_
+
+5
+
+(a) Write down the coordinates of the points where the gradient of the curve is zero.
+
+Answer(a) (
+
+,
+
+) and (
+
+,
+
+)
+
+[2]
+
+(b) Write down the range of values of x when the gradient of the curve is negative.
+
+Answer(b)
+
+© UCLES 2004
+
+0580/02/O/N/04
+
+[1]
+
+--- Page 7 ---
+7
+15
+
+For
+Examiner's
+Use
+
+D
+A
+
+B
+
+C
+
+The diagram shows a quadrilateral ABCD.
+(a) Draw the locus of points in the quadrilateral which are 5 cm from A.
+
+[1]
+
+(b) Using a straight edge and compasses only, draw the locus of all points inside the quadrilateral
+which are equidistant from C and D.
+Show all your construction lines.
+[2]
+(c) Shade the region which contains points in the quadrilateral that are more than 5 cm from A and
+nearer to D than to C.
+[1]
+16
+
+B
+
+NOT TO SCALE
+
+126o
+A
+ABCD is a cyclic quadrilateral.
+The tangents at C and D meet at E.
+Calculate the values of p, q and r.
+
+C
+
+po qo
+o
+75
+D
+
+© UCLES 2004
+
+0580/02/O/N/04
+
+ro
+
+E
+
+Answer p =
+
+[1]
+
+q=
+
+[1]
+
+r=
+
+[2]
+
+[Turn over
+
+--- Page 8 ---
+8
+17 Solve the equation
+
+For
+Examiner's
+Use
+
+x 2 + 4 x − 22 = 0 .
+
+Give your answers correct to 2 decimal places.
+Show all your working.
+
+Answer x =
+
+or x =
+
+[4]
+
+18
+C=
+
+5
+1
+
+−2
+4
+
+D=
+
+4
+−1
+
+2
+5
+
+(a) Write as a single matrix
+(i) C − 3 D,
+
+Answer(a)(i)
+[2]
+(ii) CD.
+
+Answer(a)(ii)
+[2]
+(b) Find C −1 .
+
+Answer(b)
+[2]
+
+© UCLES 2004
+
+0580/02/O/N/04
+
+--- Page 9 ---
+9
+19
+
+For
+Examiner's
+Use
+
+35 m
+
+35 m
+
+NOT TO SCALE
+
+The diagram shows an athletics track with six lanes.
+The distance around the inside of the inner lane is 400 metres.
+The radius of each semicircular section of the inside of the inner lane is 35 metres.
+(a) Calculate the total length of the two straight sections at the inside of the inner lane.
+
+Answer(a)
+
+m [3]
+
+(b) Each lane is one metre wide.
+Calculate the difference in the distances around the outside of the outer lane and the inside of
+the inner lane.
+
+Answer(b)
+
+© UCLES 2004
+
+0580/02/O/N/04
+
+m [2]
+
+[Turn over
+
+--- Page 10 ---
+10
+20 A gardener plants seeds from a packet of 25 seeds.
+14 of the seeds will give red flowers and 11 will give yellow flowers.
+The gardener chooses two seeds at random.
+
+For
+Examiner's
+Use
+
+(a) Write the missing probabilities on the tree diagram below.
+First seed
+
+14
+25
+
+11
+25
+
+Second seed
+13
+24
+
+Red
+
+....
+
+Yellow
+
+....
+
+Red
+
+....
+
+Yellow
+
+Red
+
+Yellow
+
+[2]
+(b) What is the probability that the gardener chooses two seeds which will give
+(i) two red flowers,
+
+Answer(b)(i)
+
+[2]
+
+Answer(b)(ii)
+
+[2]
+
+(ii) two flowers of a different colour?
+
+© UCLES 2004
+
+0580/02/O/N/04
+
+--- Page 11 ---
+11
+21
+
+For
+Examiner's
+Use
+
+y
+8
+7
+6
+5
+4
+3
+2
+A
+
+1
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+x
+
+8
+
+(a) Using a scale of 1cm to represent 1 unit, draw the vectors
+=
+
+3
+and
+5
+
+=
+
+4
+on the grid above.
+0
+
+[2]
+
+(b) ABCD is a parallelogram.
+Write down the coordinates of D.
+Answer(b)
+(c) Calculate
+
+,
+
+)
+
+[2]
+
+.
+
+Answer(c)
+
+© UCLES 2004
+
+(
+
+0580/02/O/N/04
+
+[2]
+
+--- Page 12 ---
+12
+BLANK PAGE
+
+Every reasonable effort has been made to trace all copyright holders where the publishers (i.e. UCLES) are aware that third-party material has
+been reproduced. The publishers would be pleased to hear from anyone whose rights they have unwittingly infringed.
+University of Cambridge International Examinations is part of the University of Cambridge Local Examinations Syndicate (UCLES), which is itself a
+department of the University of Cambridge.
+
+0580/02/O/N/04
+
+===== FILE 0580_w05_qp_2.txt =====
+--- Page 1 ---
+w
+
+w
+ap
+eP
+
+m
+
+e
+tr
+.X
+
+w
+om
+
+c
+s.
+
+MATHEMATICS
+
+er
+
+UNIVERSITY OF CAMBRIDGE INTERNATIONAL EXAMINATIONS
+International General Certificate of Secondary Education
+
+*058002*
+
+0580/02 0581/02
+
+Paper 2 (Extended)
+
+Candidates answer on the Question Paper.
+Additional Materials: Electronic calculator
+Geometrical instruments
+October/November 2005
+Mathematical tables (optional)
+Tracing paper (optional)
+1hour 30 minutes
+
+Candidate
+Name
+
+Centre
+Number
+
+Candidate
+Number
+
+READ THESE INSTRUCTIONS FIRST
+Write your Centre number, candidate number and name on all the work you hand in.
+Write in dark blue or black pen in the spaces provided on the Question Paper.
+You may use a pencil for any diagrams or graphs.
+Do not use staples, paper clips, highlighters, glue or correction fluid.
+DO NOT WRITE IN THE BARCODE.
+DO NOT WRITE IN THE GREY AREAS BETWEEN THE PAGES.
+Answer all questions.
+If working is needed for any question it must be shown below that question.
+The number of marks is given in brackets [ ] at the end of each question or part question.
+For Examiner's Use
+
+The total number of marks for this paper is 70.
+Electronic calculators should be used.
+If the degree of accuracy is not specified in the question, and if the answer is
+not exact, give the answer to three significant figures. Given answers in
+degrees to one decimal place.
+For π , use either your calculator value or 3.142.
+This document consists of 11 printed pages and 1 blank page.
+IB05 11_0580_02/9RP
+ UCLES 2005
+
+[Turn over
+
+--- Page 2 ---
+2
+1
+
+For
+Examiner's
+Use
+
+The number of tennis balls (T) in the diagram is given by the formula
+1
+
+T = 2 n(n+1),
+where n is the number of rows.
+The diagram above has 4 rows.
+How many tennis balls will there be in a diagram with 20 rows?
+
+2
+
+3
+
+4
+
+Calculate the value of
+
+Calculate
+
+6
+
+[1]
+
+Answer
+
+[1]
+
+Answer
+
+[2]
+
+2(sin15°)(cos15°).
+
+ 3 
+
+
+2)  2  .
+ − 12 
+
+
+
+Write down the next term in each of the following sequences.
+(a) 8.2,
+
+(b) 1,
+
+5
+
+(4
+
+Answer
+
+6.2,
+
+3,
+
+4.2,
+
+6,
+
+2.2,
+
+10,
+
+0.2, …
+
+15,
+
+Answer(a)
+
+[1]
+
+Answer(b)
+
+[1]
+
+…
+
+Celine invests $ 800 for 5 months at 3 % simple interest per year.
+Calculate the interest she receives.
+
+Answer $
+
+© UCLES 2005
+
+0580/02, 0581/02 Nov 2005
+
+[2]
+
+--- Page 3 ---
+3
+
+6
+
+1
+2
+
+(0.8) ,
+From the numbers above, write down
+
+0.8,
+
+0.8 ,
+
+(0.8)−1,
+
+For
+Examiner's
+Use
+
+(0.8)2.
+
+(a) the smallest,
+
+Answer(a)
+
+[1]
+
+Answer(b)
+
+[1]
+
+Answer(a)
+
+[1]
+
+Answer(b)
+
+[1]
+
+(b) the largest.
+
+7
+
+f(x) = 10x.
+(a) Calculate f(0.5).
+
+(b) Write down the value of f −1(1).
+
+8
+
+C
+
+B
+
+c
+
+O
+
+= a and
+OABC is a parallelogram.
+M is the mid-point of OB.
+in terms of a and c.
+Find
+
+M
+
+a
+
+A
+Answer
+
+9
+
+= c.
+
+=
+
+[2]
+
+Write the number 2381.597 correct to
+(a) 3 significant figures,
+Answer(a)
+
+[1]
+
+Answer(b)
+
+[1]
+
+Answer(c)
+
+[1]
+
+(b) 2 decimal places,
+
+(c) the nearest hundred.
+
+© UCLES 2005
+
+0580/02, 0581/02 Nov 2005
+
+[Turn over
+
+--- Page 4 ---
+4
+10 The mass of the Earth is
+
+1
+of the mass of the planet Saturn.
+95
+
+The mass of the Earth is 5.97 × 1024 kilograms.
+Calculate the mass of the planet Saturn, giving your answer in standard form, correct to 2 significant
+figures.
+
+Answer
+
+kg [3]
+
+11 A large conference table is made from four rectangular sections and four corner sections.
+Each rectangular section is 4 m long and 1.2 m wide.
+Each corner section is a quarter circle, radius 1.2 m.
+
+NOT TO
+SCALE
+
+Each person sitting at the conference table requires one metre of its outside perimeter.
+Calculate the greatest number of people who can sit around the outside of the table.
+Show all your working.
+
+Answer
+© UCLES 2005
+
+0580/02, 0581/02 Nov 2005
+
+[3]
+
+For
+Examiner's
+Use
+
+--- Page 5 ---
+5
+12 Make d the subject of the formula
+c=
+
+d3
+2
+
+For
+Examiner's
+Use
+
++5.
+
+Answer d =
+
+[3]
+
+13 The force of attraction (F) between two objects is inversely proportional to the square of the distance
+(d) between them.
+When d = 4, F = 30.
+Calculate F when d = 8.
+
+Answer F =
+
+[3]
+
+Answer(a)
+
+[1]
+
+Answer(b)
+
+[2]
+
+14 Factorise completely
+(a) 7ac + 14a,
+
+(b) 12ax3 + 18xa3.
+
+© UCLES 2005
+
+0580/02, 0581/02 Nov 2005
+
+[Turn over
+
+--- Page 6 ---
+6
+15
+
+D
+
+A
+
+B
+
+48o
+
+For
+Examiner's
+Use
+
+E
+O
+NOT TO
+SCALE
+126o
+C
+
+F
+
+A, B, C and D lie on a circle centre O. AC is a diameter of the circle.
+AD, BE and CF are parallel lines. Angle ABE = 48° and angle ACF = 126°.
+Find
+(a) angle DAE,
+
+Answer(a) Angle DAE =
+
+[1]
+
+Answer(b) Angle EBC =
+
+[1]
+
+Answer(c) Angle BAE =
+
+[1]
+
+(b) angle EBC,
+
+(c) angle BAE.
+
+16 Solve the inequality
+4 −5x < 2(x + 4).
+
+Answer
+
+© UCLES 2005
+
+0580/02, 0581/02 Nov 2005
+
+[3]
+
+--- Page 7 ---
+7
+17
+
+For
+Examiner's
+Use
+
+B
+
+A
+
+C
+
+NOT TO
+SCALE
+
+D
+
+E
+
+F
+
+ABCDE is a regular pentagon.
+DEF is a straight line.
+Calculate
+(a) angle AEF,
+
+Answer(a) Angle AEF =
+
+[2]
+
+Answer(b) Angle DAE =
+
+[1]
+
+Answer(a)
+
+[2]
+
+Answer(b)
+
+[2]
+
+(b) angle DAE.
+
+18 Simplify
+2
+
+ x 27  3
+ ,
+(a) 
+27
+
+
+
+−
+
+1
+
+ x −2  2
+ .
+(b) 
+ 4 
+
+© UCLES 2005
+
+0580/02, 0581/02 Nov 2005
+
+[Turn over
+
+--- Page 8 ---
+8
+19
+
+For
+Examiner's
+Use
+
+y
+NOT TO
+SCALE
+
+5
+l
+
+x
+
+0
+
+10
+
+(a) Calculate the gradient of the line l.
+
+Answer(a)
+
+[2]
+
+Answer(b)
+
+[2]
+
+(b) Write down the equation of the line l.
+
+© UCLES 2005
+
+0580/02, 0581/02 Nov 2005
+
+--- Page 9 ---
+9
+20
+
+For
+Examiner's
+Use
+
+12.4
+
+Speed
+(m / s)
+
+NOT TO
+SCALE
+
+0
+
+3
+
+8
+
+10
+
+Time (seconds)
+
+An athlete, in a race, accelerates to a speed of 12.4 metres per second in 3 seconds.
+He runs at this speed for the next 5 seconds and slows down over the last 2 seconds as shown in the
+speed-time graph above.
+He crosses the finish line after 10 seconds.
+The total distance covered is 100 m.
+(a) Calculate the distance he runs in the first 8 seconds.
+
+Answer(a)
+
+m [2]
+
+(b) Calculate his speed when he crosses the finish line.
+
+Answer(b)
+
+© UCLES 2005
+
+0580/02, 0581/02 Nov 2005
+
+m/s [2]
+
+[Turn over
+
+--- Page 10 ---
+10
+21
+
+For
+Examiner's
+Use
+
+A
+
+E
+
+B
+NOT TO
+SCALE
+
+O
+D
+
+C
+
+A,B,C and D lie on a circle, centre O, radius 8 cm.
+AB and CD are tangents to a circle, centre O, radius 4 cm.
+ABCD is a rectangle.
+(a) Calculate the distance AE.
+
+Answer(a) AE =
+
+cm [2]
+
+Answer(b)
+
+cm2 [3]
+
+(b) Calculate the shaded area.
+
+© UCLES 2005
+
+0580/02, 0581/02 Nov 2005
+
+--- Page 11 ---
+11
+22
+
+For
+Examiner's
+Use
+
+A
+
+B
+
+C
+
+(a) In this part of the question use a straight edge and compasses only.
+Leaving in your construction lines,
+(i) construct the angle bisector of angle ACB,
+
+[2]
+
+(ii) construct the perpendicular bisector of AC.
+
+[2]
+
+(b) Draw the locus of all the points inside the triangle ABC which are 7 cm from C.
+
+[1]
+
+(c) Shade the region inside the triangle which is nearer to A than C, nearer to BC than AC and less
+[1]
+than 7 cm from C.
+23 Showing all your working, solve
+(a)
+
+5x
+2
+
+– 9 = 0,
+
+Answer(a) x =
+
+[2]
+
+(b) x2 + 12x + 3 = 0, giving your answers correct to 1 decimal place.
+
+Answer(b) x =
+
+© UCLES 2005
+
+0580/02, 0581/02 Nov 2005
+
+or x =
+
+[4]
+
+--- Page 12 ---
+12
+BLANK PAGE
+
+Permission to reproduce items where third-party owned material protected by copyright is included has been sought and cleared where possible. Every
+reasonable effort has been made by the publisher (UCLES) to trace copyright holders, but if any items requiring clearance have unwittingly been included,
+the publisher will be pleased to make amends at the earliest possible opportunity.
+University of Cambridge International Examinations is part of the University of Cambridge Local Examinations Syndicate (UCLES), which is itself a
+department of the University of Cambridge.
+
+0580/02, 0581/02 Nov 2005
+
+===== FILE 0580_s03_qp_4.txt =====
+--- Page 1 ---
+w
+
+w
+ap
+eP
+
+m
+
+e
+tr
+.X
+
+w
+
+0580/04
+0581/04
+
+MATHEMATICS
+Paper 4
+
+May/June 2003
+2 hours 30 minutes
+Additional Materials:
+
+Answer Booklet/Paper
+Electronic calculator
+Geometric instruments
+Graph paper (2 sheets)
+Mathematical tables (optional)
+Tracing paper (optional)
+
+READ THESE INSTRUCTIONS FIRST
+Write your answers and working on the separate Answer Booklet/Paper provided.
+Write your Centre number, candidate number and name on all the work you hand in.
+Write in dark blue or black pen on both sides of the paper.
+You may use a soft pencil for any diagrams or graphs.
+Do not use staples, paper clips, highlighters, glue or correction fluid.
+Answer all questions.
+At the end of the examination, fasten all your work securely together.
+The number of marks is given in brackets [ ] at the end of each question or part question.
+All working must be clearly shown. It should be done on the same sheet as the rest of the answer.
+Marks will be given for working which shows that you know how to solve the problem even if you get the
+answer wrong.
+The total of the marks for this paper is 130.
+Electronic calculators should be used.
+If the degree of accuracy is not specified in the question and if the answer is not exact, give the answer to
+three significant figures. Give answers in degrees to one decimal place.
+For π, use either your calculator value or 3.142.
+
+This document consists of 8 printed pages.
+MCSA-UCB216-S34078/4
+© CIE 2003
+
+[Turn over
+
+om
+
+c
+s.
+
+er
+
+CAMBRIDGE INTERNATIONAL EXAMINATIONS
+International General Certificate of Secondary Education
+
+--- Page 2 ---
+2
+1
+
+Tickets for the theatre cost either $10 or $16.
+(a) Calculate the total cost of 197 tickets at $10 each and 95 tickets at $16 each.
+
+[1]
+
+(b) On Monday, 157 tickets at $10 and n tickets at $16 were sold. The total cost was $4018.
+Calculate the value of n.
+[2]
+(c) On Tuesday, 319 tickets were sold altogether. The total cost was $3784.
+Using x for the number of $10 tickets sold and y for the number of $16 tickets sold, write down
+two equations in x and y.
+Solve your equations to find the number of $10 tickets and the number of $16 tickets sold. [5]
+(d) On Wednesday, the cost of a $16 ticket was reduced by 15%. Calculate this new reduced cost.
+[2]
+(e) The $10 ticket costs 25% more than it did last year. Calculate the cost last year.
+
+2
+
+C
+
+[2]
+
+NOT TO
+SCALE
+
+120 m
+
+55
+
+m
+
+B
+60 m
+
+77 m
+
+x°
+
+45°
+
+A
+
+y°
+
+D
+
+In quadrilateral ABCD, AB # 77 m, BC # 120 m, CD # 60 m and diagonal AC # 55 m.
+Angle CAD # 45°, angle BAC # x° and angle ADC # y°.
+(a) Calculate the value of x.
+
+[4]
+
+(b) Calculate the value of y.
+
+[4]
+
+(c) The bearing of D from A is 090°.
+Find the bearing of
+A from C,
+
+[2]
+
+(ii) B from A.
+
+[2]
+
+(i)
+
+0580/4, 0581/4 Jun/03
+
+--- Page 3 ---
+3
+3
+
+There are 2 sets of road signals on the direct 12 kilometre route from Acity to Beetown.
+The signals say either “GO” or “STOP”.
+The probabilities that the signals are “GO” when a car arrives are shown in the tree diagram.
+(a) Copy and complete the tree diagram for a car driver travelling along this route.
+2nd signal
+
+1st signal
+
+GO
+
+STOP
+
+0.45
+
+GO
+
+STOP
+
+GO
+
+0.4
+
+0.65
+
+STOP
+
+[3]
+(b) Find the probability that a car driver
+(i)
+
+finds both signals are “GO”,
+
+[2]
+
+(ii) finds exactly one of the two signals is “GO”,
+
+[3]
+
+(iii) does not find two “STOP” signals.
+
+[2]
+
+(c) With no stops, Damon completes the 12 kilometre journey at an average speed
+of 40 kilometres per hour.
+(i)
+
+Find the time taken in minutes for this journey.
+
+[1]
+
+(ii) When Damon has to stop at a signal it adds 3 minutes to this journey time.
+Calculate his average speed, in kilometres per hour, if he stops at both road signals.
+
+[2]
+
+(d) Elsa takes a different route from Acity to Beetown.
+This route is 15 kilometres and there are no road signals.
+Elsa’s average speed for this journey is 40 kilometres per hour.
+Find
+(i)
+
+the time taken in minutes for this journey,
+
+[1]
+
+(ii) the probability that Damon takes more time than this on his 12 kilometre journey.
+
+0580/4, 0581/4 Jun/03
+
+[2]
+
+[Turn over
+
+--- Page 4 ---
+4
+4
+
+Answer the whole of this question on a sheet of graph paper.
+x
+
+04
+
+03
+
+02
+
+01
+
+0
+
+1
+
+2
+
+3
+
+4
+
+f(x)
+
+08
+
+4.5
+
+8
+
+5.5
+
+0
+
+05.5
+
+08
+
+04.5
+
+8
+
+(a) Using a scale of 2 cm to represent 1 unit on the x-axis and 2 cm to represent 4 units on the
+y-axis, draw axes for 04 ≤ x ≤ 4 and 08 ≤ y ≤ 8.
+Draw the curve y # f(x) using the table of values given above.
+[5]
+(b) Use your graph to solve the equation f(x) # 0.
+
+[2]
+
+(c) On the same grid, draw y # g(x) for 04 ≤ x ≤ 4, where g(x) # x ! 1.
+
+[2]
+
+(d) Write down the value of
+(i)
+
+g(1),
+
+(ii) fg(1),
+(iii) g01(4),
+(iv) the positive solution of f(x) # g(x).
+
+[4]
+
+(e) Draw the tangent to y # f(x) at x # 3. Use it to calculate an estimate of the gradient of the curve
+at this point.
+[3]
+
+5
+
+(a) Calculate the area of an equilateral triangle with sides 10 cm.
+
+[2]
+
+(b) Calculate the radius of a circle with circumference 10 cm.
+
+[2]
+
+(c)
+
+10 cm
+
+10 cm
+Diagram 1
+
+Diagram 2
+
+Diagram 3
+
+The diagrams represent the nets of 3 solids. Each straight line is 10 cm long. Each circle has
+circumference 10 cm. The arc length in Diagram 3 is 10 cm.
+(i)
+
+Name the solid whose net is Diagram 1. Calculate its surface area.
+
+[3]
+
+(ii) Name the solid whose net is Diagram 2. Calculate its volume.
+
+[4]
+
+(iii) Name the solid whose net is Diagram 3. Calculate its perpendicular height.
+
+[4]
+
+0580/4, 0581/4 Jun/03
+
+--- Page 5 ---
+5
+6
+
+(x + 1) cm
+
+(x + 4) cm
+
+NOT TO
+SCALE
+2x cm
+
+A rectangular-based open box has external dimensions of 2x cm, (x ! 4) cm and (x ! 1) cm.
+(a) (i)
+
+Write down the volume of a cuboid with these dimensions.
+
+(ii) Expand and simplify your answer.
+
+[1]
+[1]
+
+(b) The box is made from wood 1 cm thick.
+(i)
+
+Write down the internal dimensions of the box in terms of x.
+
+[3]
+
+(ii) Find the volume of the inside of the box and show that the volume of the wood
+[3]
+is 8x2 ! 12x cubic centimetres.
+(c) The volume of the wood is 1980 cm3.
+(i)
+
+Show that
+
+2x2 ! 3x 0 495 # 0
+
+and solve this equation.
+
+(ii) Write down the external dimensions of the box.
+
+0580/4, 0581/4 Jun/03
+
+[5]
+[2]
+
+[Turn over
+
+--- Page 6 ---
+6
+Q
+
+7
+
+D
+
+C
+
+P
+
+B
+
+R
+
+E
+
+X
+
+b
+O
+
+a
+
+F
+
+A
+
+S
+
+T
+A star is made up of a regular hexagon, centre X, surrounded by 6 equilateral triangles.
+{O|A # a and {O|B # b.
+(a) Write the following vectors in terms of a andor b, giving your answers in their simplest form.
+{O|S,
+
+[1]
+
+(ii) {A|B,
+
+[1]
+
+(iii) {C|D,
+
+[1]
+
+(iv) {O|R,
+
+[2]
+
+(v) {C|F.
+
+[2]
+
+(i)
+
+(b) When | a | # 5, write down the value of
+| b |,
+
+[1]
+
+(ii) | a 0 b |.
+
+[1]
+
+(i)
+
+(c) Describe fully a single transformation which maps
+(i)
+
+triangle OBA onto triangle OQS,
+
+(ii) triangle OBA onto triangle RDE, with O mapped onto R and B mapped onto D.
+(d) (i)
+
+How many lines of symmetry does the star have?
+
+[2]
+[2]
+[1]
+
+(ii) When triangle OQS is rotated clockwise about X, it lies on triangle PRT, with O on P.
+Write down the angle of rotation.
+[1]
+
+0580/4, 0581/4 Jun/03
+
+--- Page 7 ---
+7
+8
+
+Answer the whole of this question on a sheet of graph paper.
+In a survey, 200 shoppers were asked how much they had just spent in a supermarket.
+The results are shown in the table.
+Amount($x)
+Number of shoppers
+(a) (i)
+
+0 ` x ≤ 20 20 ` x ≤ 40 40 ` x ≤ 60 60 ` x ≤ 80 80 ` x ≤ 100 100 ` x ≤ 140
+10
+
+32
+
+48
+
+54
+
+36
+
+Write down the modal class.
+
+20
+[1]
+
+(ii) Calculate an estimate of the mean amount, giving your answer correct to 2 decimal
+places.
+[4]
+(b) (i)
+
+Make a cumulative frequency table for these 200 shoppers.
+
+[2]
+
+(ii) Using a scale of 2 cm to represent $20 on the horizontal axis and 2 cm to represent
+20 shoppers on the vertical axis, draw a cumulative frequency diagram for this data.
+[4]
+(c) Use your cumulative frequency diagram to find
+the median amount,
+
+[1]
+
+(ii) the upper quartile,
+
+[1]
+
+(iii) the interquartile range,
+
+[1]
+
+(iv) how many shoppers spent at least $75.
+
+[2]
+
+(i)
+
+Question 9 is on the next page
+
+0580/4, 0581/4 Jun/03
+
+[Turn over
+
+--- Page 8 ---
+8
+9
+
+(a)
+4
+
+1
+
+1
+
+1
+3
+1
+1
+
+3
+
+1
+
+Diagram 1
+
+3
+Diagram 2
+
+Diagram 3
+
+Diagram 4
+
+Diagram 1 shows a triangle with its base divided in the ratio 1 : 3.
+Diagram 2 shows a parallelogram with its base divided in the ratio 1 : 3.
+Diagram 3 shows a kite with a diagonal divided in the ratio 1 : 3.
+Diagram 4 shows two congruent triangles and a trapezium each of height 1 unit.
+For each of the four diagrams, write down the percentage of the total area which is shaded. [7]
+(b)
+1
+2
+
+80°
+
+80°
+
+O
+
+O
+
+Diagram 5
+
+Diagram 6
+
+Diagram 7
+
+Diagram 5 shows a semicircle, centre O.
+Diagram 6 shows two circles with radii 1 unit and 5 units.
+Diagram 7 shows two sectors, centre O, with radii 2 units and 3 units.
+For each of diagrams 5, 6 and 7, write down the fraction of the total area which is shaded. [6]
+
+0580/4, 0581/4 Jun/03
+
+===== FILE 0580_s04_qp_4.txt =====
+--- Page 1 ---
+w
+
+w
+ap
+eP
+
+m
+
+e
+tr
+.X
+
+w
+
+0580/04
+0581/04
+
+MATHEMATICS
+
+Paper 4 (Extended)
+May/June 2004
+Additional Materials:
+
+Answer Booklet/Paper
+Electronic calculator
+Geometrical instruments
+Graph paper (2 sheets)
+Mathematical tables (optional)
+Tracing paper (optional)
+
+2 hours 30 minutes
+
+READ THESE INSTRUCTIONS FIRST
+Write your answers and working on the separate Answer Booklet/Paper provided.
+Write your name, Centre number and candidate number on all the work you hand in.
+Write in dark blue or black pen on both sides of the paper.
+You may use a soft pencil for any diagrams or graphs.
+Do not use staples, paper clips, highlighters, glue or correction fluid.
+Answer all questions.
+At the end of the examination, fasten all your work securely together.
+The number of marks is given in brackets [ ] at the end of each question or part question.
+All working must be clearly shown. It should be done on the same sheet as the rest of the answer.
+Marks will be given for working which shows that you know how to solve the problem even if you get the
+answer wrong.
+The total of the marks for this paper is 130.
+Electronic calculators should be used.
+If the degree of accuracy is not specified in the question, and if the answer is not exact, give the answer to
+three significant figures.
+Answers in degrees should be given to one decimal place.
+For p use either your calculator value or 3.142.
+
+This document consists of 9 printed pages and 3 blank pages.
+IB04 06_0580_04/4RP
+Ó UCLES 2004
+
+[Turn over
+
+om
+
+c
+s.
+
+er
+
+UNIVERSITY OF CAMBRIDGE INTERNATIONAL EXAMINATIONS
+International General Certificate of Secondary Education
+
+--- Page 2 ---
+2
+1
+
+Fatima and Mohammed each buys a bike.
+(a) Fatima buys a city-bike which has a price of $120.
+She pays 60 % of this price and then pays $10 per month for 6 months.
+(i) How much does Fatima pay altogether?
+
+[2]
+
+(ii) Work out your answer to part (a)(i) as a percentage of the original price of $120.
+
+[2]
+
+(b) Mohammed pays $159.10 for a mountain-bike in a sale.
+The original price had been reduced by 14 %.
+Calculate the original price of the mountain-bike.
+
+[2]
+
+(c) Mohammed’s height is 169 cm and Fatima’s height is 156 cm.
+The frame sizes of their bikes are in the same ratio as their heights.
+The frame size of Mohammed’s bike is 52 cm.
+Calculate the frame size of Fatima’s bike.
+
+[2]
+
+(d) Fatima and Mohammed are members of a school team which takes part in a bike ride for charity.
+(i) Fatima and Mohammed ride a total distance of 36 km.
+The ratio distance Fatima rides : distance Mohammed rides is 11 : 9.
+Work out the distance Fatima rides.
+
+[2]
+
+2
+(ii) The distance of 36 km is only 23
+of the total distance the team rides.
+
+Calculate this total distance.
+
+Ó UCLES 2004
+
+[2]
+
+0580/4, 0581/4 Jun/04
+
+--- Page 3 ---
+3
+2
+
+Answer all of this question on a sheet of graph paper.
+2
+
+(a) f ( x ) = x - x - 3 .
+x
+
+-3
+
+-2
+
+-1
+
+0
+
+1
+
+2
+
+3
+
+4
+
+f(x)
+
+p
+
+3
+
+-1
+
+-3
+
+q
+
+-1
+
+3
+
+r
+
+(i) Find the values of p, q and r.
+
+[3]
+
+(ii) Draw the graph of y = f ( x ) for - 3 x 4.
+Use a scale of 1 cm to represent 1 unit on each axis.
+
+[4]
+
+(iii) By drawing a suitable line, estimate the gradient of the graph at the point where x = - 1 .
+
+[3]
+
+(b) g ( x ) = 6 -
+
+x
+3
+
+3
+
+.
+
+x
+
+-2
+
+-1
+
+0
+
+1
+
+2
+
+3
+
+g(x)
+
+8.67
+
+u
+
+v
+
+5.67
+
+3.33
+
+-3
+
+(i) Find the values of u and v.
+
+[2]
+
+(ii) On the same grid as part (a) (ii) draw the graph of y = g ( x ) for –2
+
+x
+
+3.
+
+(c) (i) Show that the equation f(x) = g(x) simplifies to x3 + 3x2 – 3x - 27 = 0.
+(ii) Use your graph to write down a solution of the equation x3 + 3x2 – 3x - 27 = 0.
+
+Ó UCLES 2004
+
+0580/4, 0581/4 Jun/04
+
+[4]
+[1]
+[1]
+
+[Turn over
+
+--- Page 4 ---
+4
+3
+
+The depth, d centimetres, of a river was recorded each day during a period of one year (365 days).
+The results are shown by the cumulative frequency curve.
+
+400
+
+300
+
+cumulative
+frequency 200
+
+100
+
+0
+0
+
+10
+
+20
+
+30
+
+40
+
+50
+
+60
+
+70
+
+depth, d (cm)
+(a) Use the cumulative frequency curve to find
+(i) the median depth,
+
+[1]
+
+(ii) the inter-quartile range,
+
+[2]
+
+(iii) the depth at the 40th percentile,
+
+[2]
+
+(iv) the number of days when the depth of the river was at least 25 cm.
+
+[2]
+
+(b)
+d
+
+0<d 10
+
+10<d 20
+
+20<d 30
+
+30<d 40
+
+40<d 50
+
+50<d 60
+
+60<d 70
+
+Number of days
+
+17
+
+41
+
+62
+
+98
+
+85
+
+p
+
+q
+
+(i) Show that p = 47 and q = 15.
+
+[2]
+
+(ii) Use the information in the table and the values of p and q to calculate an estimate of the mean
+depth of the river.
+[4]
+
+Ó UCLES 2004
+
+0580/4, 0581/4 Jun/04
+
+--- Page 5 ---
+5
+(c) The following information comes from the table in part (b).
+d
+
+0<d 20
+
+20<d 40
+
+40<d 70
+
+Number of days
+
+58
+
+160
+
+147
+
+A histogram was drawn to show this information.
+The height of the column for the interval 20 < d 40 was 8 cm.
+Calculate the height of each of the other two columns.
+[Do not draw the histogram.]
+
+[3]
+
+4
+
+C
+NOT TO
+SCALE
+
+D
+11.1 cm
+37o
+E
+A
+70o
+
+9.5 cm
+
+B
+
+ABCD is a cyclic quadrilateral.
+AB = 9.5 cm, BC = 11.1 cm, angle ABC = 70o and angle CAD = 37o.
+(a) Calculate the length of AC.
+
+[4]
+
+(b) Explain why angle ADC = 110o.
+
+[1]
+
+(c) Calculate the length of AD.
+
+[4]
+
+(d) A point E lies on the circle such that triangle ACE is isosceles, with EA = EC.
+(i) Write down the size of angle AEC.
+
+[1]
+
+(ii) Calculate the area of triangle ACE.
+
+[3]
+
+Ó UCLES 2004
+
+0580/4, 0581/4 Jun/04
+
+[Turn over
+
+--- Page 6 ---
+6
+5
+
+Maria walks 10 kilometres to a waterfall at an average speed of x kilometres per hour.
+(a) Write down, in terms of x, the time taken in hours.
+
+[1]
+
+(b) Maria returns from the waterfall but this time she walks the 10 kilometres at an average speed of
+(x + 1) kilometres per hour. The time of the return journey is 30 minutes less than the time of the first
+journey.
+Write down an equation in x and show that it simplifies to x2 + x – 20 = 0.
+[4]
+(c) Solve the equation x2 + x – 20 = 0.
+
+[2]
+
+(d) Find the time Maria takes to walk to the waterfall.
+
+[2]
+
+6
+
+NOT TO
+SCALE
+
+13 cm
+
+7 cm
+
+The diagram shows a solid made up of a hemisphere and a cone.
+The base radius of the cone and the radius of the hemisphere are each 7 cm.
+The height of the cone is 13 cm.
+(a) (i) Calculate the total volume of the solid.
+[The volume of a hemisphere of radius r is given by V = 32 πr .]
+3
+
+[The volume of a cone of radius r and height h is given by V = 13 πr h .]
+
+[2]
+
+(ii) The solid is made of wood and 1 cm3 of this wood has a mass of 0.94 g.
+Calculate the mass of the solid, in kilograms, correct to 1 decimal place.
+
+[3]
+
+2
+
+(b) Calculate the curved surface area of the cone.
+[The curved surface area of a cone of radius r and sloping edge l is given by A = πrl .]
+
+[3]
+
+(c) The cost of covering all the solid with gold plate is $411.58.
+Calculate the cost of this gold plate per square centimetre.
+2
+
+[The curved surface area of a hemisphere is given by A = 2 πr .]
+
+Ó UCLES 2004
+
+0580/4, 0581/4 Jun/04
+
+[5]
+
+--- Page 7 ---
+7
+7
+
+(a) There are 30 students in a class.
+20 study Physics, 15 study Chemistry and 3 study neither Physics nor Chemistry.
+
+P
+
+C
+
+(i) Copy and complete the Venn diagram to show this information.
+
+[2]
+
+(ii) Find the number of students who study both Physics and Chemistry.
+
+[1]
+
+(iii) A student is chosen at random. Find the probability that the student studies Physics but not
+Chemistry.
+[2]
+(iv) A student who studies Physics is chosen at random. Find the probability that this student
+does not study Chemistry.
+
+[2]
+
+(b)
+
+A
+
+B
+
+Bag A contains 6 white beads and 3 black beads.
+Bag B contains 6 white beads and 4 black beads.
+One bead is chosen at random from each bag.
+Find the probability that
+(i) both beads are black,
+
+[2]
+
+(ii) at least one of the two beads is white.
+
+[2]
+
+The beads are not replaced.
+A second bead is chosen at random from each bag.
+Find the probability that
+(iii) all four beads are white,
+
+[3]
+
+(iv) the beads are not all the same colour.
+
+[3]
+
+Ó UCLES 2004
+
+0580/4, 0581/4 Jun/04
+
+[Turn over
+
+--- Page 8 ---
+8
+8
+y
+6
+5
+F
+4
+
+G
+
+3
+B
+
+2
+A
+
+1
+_
+
+5
+
+_
+
+4
+
+_
+
+3
+
+_
+
+2
+
+_
+
+0
+
+1
+
+x
+1
+
+2
+
+3
+
+4
+
+5
+
+_
+
+1
+
+_
+
+2
+
+D
+C
+
+_
+
+3
+
+_
+
+4
+
+E
+
+_
+
+5
+
+(a) Describe fully the single transformation which maps
+(i) shape A onto shape B,
+
+[2]
+
+(ii) shape B onto shape C,
+
+[2]
+
+(iii) shape A onto shape D,
+
+[2]
+
+(iv) shape B onto shape E,
+
+[2]
+
+(v) shape B onto shape F,
+
+[2]
+
+(vi) shape A onto shape G.
+
+[2]
+
+æ0 - 1ö
+(b) A transformation is represented by the matrix ç
+÷.
+è1 0ø
+Which shape above is the image of shape A after this transformation?
+
+[2]
+
+(c) Find the 2 by 2 matrix representing the transformation which maps
+(i) shape B onto shape D,
+
+[2]
+
+(ii) shape A onto shape G.
+
+[2]
+
+Ó UCLES 2004
+
+0580/4, 0581/4 Jun/04
+
+--- Page 9 ---
+9
+9
+
+Answer all of this question on a sheet of graph paper.
+A shop buys x pencils and y pens.
+Pencils cost 15 cents each and pens cost 25 cents each.
+(a) There is a maximum of $20 to spend.
+Show that 3 x + 5 y 400.
+
+[1]
+
+(b) The number of pens must not be greater than the number of pencils.
+Write down an inequality, in terms of x and y, to show this information.
+
+[2]
+
+(c) There must be at least 35 pens.
+Write down an inequality to show this information.
+
+[1]
+
+(d) (i) Using a scale of 1 cm to represent 10 units on each axis, draw an x-axis for 0
+and a y-axis for 0 y 100.
+(ii) Draw three lines on your graph to show the inequalities in parts (a), (b) and (c).
+Shade the unwanted regions.
+
+x
+
+150
+[1]
+[5]
+
+(e) When 70 pencils are bought, what is the largest possible number of pens?
+
+[1]
+
+(f) The profit on each pencil is 5 cents and the profit on each pen is 7 cents.
+Find the largest possible profit.
+
+[3]
+
+© UCLES 2004
+
+0580/4, 0581/4 Jun/04
+
+--- Page 10 ---
+10
+BLANK PAGE
+
+0580/4, 0581/4 Jun/04
+
+--- Page 11 ---
+11
+BLANK PAGE
+
+0580/4, 0581/4 Jun/04
+
+--- Page 12 ---
+12
+BLANK PAGE
+
+University of Cambridge International Examinations is part of the University of Cambridge Local Examinations Syndicate (UCLES), which is itself a department of the
+University of Cambridge.
+
+0580/4, 0581/4 Jun/04
+
+===== FILE 0580_s05_qp_4.txt =====
+--- Page 1 ---
+w
+
+w
+ap
+eP
+
+m
+
+e
+tr
+.X
+
+w
+
+0580/04
+0581/04
+
+MATHEMATICS
+
+Paper 4 (Extended)
+May/June 2005
+Additional Materials:
+
+Answer Booklet/Paper
+Electronic calculator
+Geometrical instruments
+Graph paper (3 sheets)
+Mathematical tables (optional)
+Tracing paper (optional)
+
+2 hours 30 minutes
+
+READ THESE INSTRUCTIONS FIRST
+Write your answers and working on the separate Answer Booklet/Paper provided.
+Write your name, Centre number and candidate number on all the work you hand in.
+Write in dark blue or black pen on both sides of the paper.
+You may use a soft pencil for any diagrams or graphs.
+Do not use staples, paper clips, highlighters, glue or correction fluid.
+Answer all questions.
+At the end of the examination, fasten all your work securely together.
+The number of marks is given in brackets [ ] at the end of each question or part question.
+All working must be clearly shown. It should be done on the same sheet as the rest of the answer.
+Marks will be given for working which shows that you know how to solve the problem even if you get the
+answer wrong.
+The total of the marks for this paper is 130.
+Electronic calculators should be used.
+If the degree of accuracy is not specified in the question, and if the answer is not exact, give the answer to
+three significant figures.
+Give answers in degrees to one decimal place.
+For π use either your calculator value or 3.142.
+
+This document consists of 8 printed pages.
+IB05 06_0580_04/6RP
+ UCLES 2005
+
+[Turn over
+
+om
+
+c
+s.
+
+er
+
+UNIVERSITY OF CAMBRIDGE INTERNATIONAL EXAMINATIONS
+International General Certificate of Secondary Education
+
+--- Page 2 ---
+2
+1
+
+Hassan sells fruit and vegetables at the market.
+(a) The mass of fruit and vegetables he sells is in the ratio
+fruit : vegetables = 5 : 7.
+Hassan sells 1.33 tonnes of vegetables.
+How many kilograms of fruit does he sell?
+
+[3]
+
+(b) The amount of money Hassan receives from selling fruit and vegetables is in the ratio
+fruit : vegetables = 9 : 8.
+Hassan receives a total of $765 from selling fruit and vegetables.
+Calculate how much Hassan receives from selling fruit.
+
+[2]
+
+(c) Calculate the average price of Hassan’s fruit, in dollars per kilogram.
+
+[2]
+
+(d) (i) Hassan sells oranges for $0.35 per kilogram.
+He reduces this price by 40%.
+Calculate the new price per kilogram.
+
+[2]
+
+(ii) The price of $0.35 per kilogram of oranges is an increase of 25% on the previous day’s price.
+Calculate the previous day’s price.
+[2]
+
+2
+
+Answer the whole of this question on a new page.
+D
+
+9 cm
+
+C
+NOT TO
+SCALE
+
+7 cm
+
+A
+
+12 cm
+
+B
+
+The diagram shows a trapezium ABCD.
+AB = 12 cm, DC = 9 cm and the perpendicular distance between these parallel sides is 7 cm.
+AD = BC.
+(a) Approximately halfway down your page, draw a line AB of length 12 cm.
+
+[1]
+
+(b) Using a straight edge and compasses only, construct the perpendicular bisector of AB.
+
+[2]
+
+(c) Complete an accurate drawing of the trapezium ABCD.
+
+[2]
+
+(d) Measure angle ABC, giving your answer correct to the nearest degree.
+
+[1]
+
+(e) Use trigonometry to calculate angle ABC.
+Show all your working and give your answer correct to 1 decimal place.
+
+[2]
+
+(f) On your diagram,
+(i) draw the locus of points inside the trapezium which are 5 cm from D,
+[1]
+(ii) using a straight edge and compasses only, construct the locus of points equidistant from DA
+and from DC,
+[2]
+(iii) shade the region inside the trapezium containing points which are less than 5 cm from D and
+nearer to DA than to DC.
+[1]
+
+© UCLES 2005
+
+0580/04, 0581/04 Jun 05
+
+--- Page 3 ---
+3
+3
+y
+6
+P
+5
+S
+
+X
+4
+3
+2
+
+R
+1
+
+–6
+
+–5
+
+–4
+
+–3
+
+–2
+
+–1
+
+0
+
+x
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+–1
+Q
+–2
+–3
+–4
+–5
+–6
+
+(a) Describe fully the single transformation which maps
+(i) triangle X onto triangle P,
+(ii) triangle X onto triangle Q,
+(iii) triangle X onto triangle R,
+(iv) triangle X onto triangle S.
+
+[2]
+[2]
+[3]
+[3]
+
+(b) Find the 2 by 2 matrix which represents the transformation that maps
+(i) triangle X onto triangle Q,
+(ii) triangle X onto triangle S.
+
+[2]
+[2]
+
+© UCLES 2005
+
+0580/04, 0581/04 Jun 05
+
+[Turn over
+
+--- Page 4 ---
+4
+4
+
+Answer the whole of this question on a sheet of graph paper.
+f(x) = 2x, for – 2
+
+The table gives values of
+
+x
+
+4.
+
+x
+
+-2
+
+-1
+
+0
+
+1
+
+2
+
+3
+
+4
+
+f(x)
+
+p
+
+0.5
+
+q
+
+2
+
+4
+
+r
+
+16
+
+(a) Find the values of p, q and r.
+
+[3]
+
+(b) Using a scale of 2 cm to 1 unit on the x-axis and 1 cm to 1 unit on the y-axis, draw the graph of
+y = f(x) for – 2 x 4.
+
+[5]
+
+(c) Use your graph to solve the equation 2x = 7.
+
+[1]
+
+(d) What value does f(x) approach as x decreases?
+
+[1]
+
+(e) By drawing a tangent, estimate the gradient of the graph of y = f(x) when x = 1.5.
+
+[3]
+
+(f) On the same grid draw the graph of y = 2x + 1 for 0
+
+x
+
+4.
+
+[2]
+
+(g) Use your graph to find the non-integer solution of 2x = 2x + 1.
+
+5
+
+[2]
+
+C
+D
+
+B
+d
+
+NOT TO
+SCALE
+
+c
+
+E
+
+A
+O
+
+OABCDE is a regular hexagon.
+With O as origin the position vector of C is c and the position vector of D is d.
+(a) Find, in terms of c and d,
+(i)
+
+,
+
+[1]
+
+(ii)
+
+,
+
+[2]
+
+(iii) the position vector of B.
+
+[2]
+
+(b) The sides of the hexagon are each of length 8 cm.
+Calculate
+(i) the size of angle ABC,
+
+[1]
+
+(ii) the area of triangle ABC,
+
+[2]
+
+(iii) the length of the straight line AC,
+
+[3]
+
+(iv) the area of the hexagon.
+
+[3]
+
+© UCLES 2005
+
+0580/04, 0581/04 Jun 05
+
+--- Page 5 ---
+5
+6
+NOT TO SCALE
+l
+0.7 cm
+
+h
+16.5 cm
+
+1.5 cm
+
+The diagram shows a pencil of length 18 cm.
+It is made from a cylinder and a cone.
+The cylinder has diameter 0.7 cm and length 16.5 cm.
+The cone has diameter 0.7 cm and length 1.5 cm.
+(a) Calculate the volume of the pencil.
+[The volume, V, of a cone of radius r and height h is given by V = 1 πr 2h.]
+
+[3]
+
+3
+
+(b)
+NOT TO
+SCALE
+
+18 cm
+
+x cm
+w cm
+
+Twelve of these pencils just fit into a rectangular box of length 18 cm, width w cm and height x cm.
+The pencils are in 2 rows of 6 as shown in the diagram.
+(i) Write down the values of w and x.
+
+[2]
+
+(ii) Calculate the volume of the box.
+
+[2]
+
+(iii) Calculate the percentage of the volume of the box occupied by the pencils.
+
+[2]
+
+(c) Showing all your working, calculate
+(i) the slant height, l, of the cone,
+
+[2]
+
+(ii) the total surface area of one pencil, giving your answer correct to 3 significant figures.
+[The curved surface area, A, of a cone of radius r and slant height l is given by A = πrl .]
+
+[6]
+
+© UCLES 2005
+
+0580/04, 0581/04 Jun 05
+
+[Turn over
+
+--- Page 6 ---
+6
+7
+
+The speeds (v kilometres/hour) of 150 cars passing a 50 km/h speed limit sign are recorded.
+A cumulative frequency curve to show the results is drawn below.
+
+150
+140
+130
+120
+110
+100
+90
+Cumulative
+frequency
+
+80
+70
+60
+50
+40
+30
+20
+10
+0
+
+30
+
+35
+
+40
+
+45
+
+50
+
+55
+
+60
+
+Speed (v kilometres / hour)
+(a) Use the graph to find
+(i) the median speed,
+
+[1]
+
+(ii) the inter-quartile range of the speeds,
+
+[2]
+
+(iii) the number of cars travelling with speeds of more than 50 km/h.
+
+[2]
+
+© UCLES 2005
+
+0580/04, 0581/04 Jun 05
+
+--- Page 7 ---
+7
+(b) A frequency table showing the speeds of the cars is
+Speed (v km/h)
+
+30<v 35
+
+35<v 40
+
+40<v 45
+
+45<v 50
+
+50<v 55
+
+55<v 60
+
+Frequency
+
+10
+
+17
+
+33
+
+42
+
+n
+
+16
+
+(i) Find the value of n.
+
+[1]
+
+(ii) Calculate an estimate of the mean speed.
+
+[4]
+
+(c) Answer this part of this question on a sheet of graph paper.
+Another frequency table for the same speeds is
+Speed (v km/h)
+
+30<v 40
+
+40<v 55
+
+55<v 60
+
+Frequency
+
+27
+
+107
+
+16
+
+Draw an accurate histogram to show this information.
+Use 2 cm to represent 5 units on the speed axis and 1 cm to represent 1 unit on the frequency density
+[5]
+axis (so that 1 cm2 represents 2.5 cars).
+
+f(x) = x2 – 4x + 3
+
+8
+
+and
+
+g(x) = 2x – 1.
+
+(a) Solve f(x) = 0.
+
+[2]
+
+(b) Find g-1(x).
+
+[2]
+
+(c) Solve f(x) = g(x), giving your answers correct to 2 decimal places.
+
+[5]
+
+(d) Find the value of gf(–2).
+
+[2]
+
+(e) Find fg(x). Simplify your answer.
+
+[3]
+
+© UCLES 2005
+
+0580/04, 0581/04 Jun 05
+
+[Turn over
+
+--- Page 8 ---
+8
+9
+
+Answer the whole of this question on a sheet of graph paper.
+A taxi company has “SUPER” taxis and “MINI” taxis.
+One morning a group of 45 people needs taxis.
+For this group the taxi company uses x “SUPER” taxis and y “MINI” taxis.
+A “SUPER” taxi can carry 5 passengers and a “MINI” taxi can carry 3 passengers.
+So 5x + 3y 45.
+(a) The taxi company has 12 taxis.
+Write down another inequality in x and y to show this information.
+
+[1]
+
+(b) The taxi company always uses at least 4 “MINI” taxis.
+Write down an inequality in y to show this information.
+
+[1]
+
+(c) Draw x and y axes from 0 to 15 using 1 cm to represent 1 unit on each axis.
+
+[1]
+
+(d) Draw three lines on your graph to show the inequality 5x + 3y
+(a) and (b).
+Shade the unwanted regions.
+
+45 and the inequalities from parts
+[6]
+
+(e) The cost to the taxi company of using a “SUPER” taxi is $20 and the cost of using a “MINI” taxi is
+$10.
+The taxi company wants to find the cheapest way of providing “SUPER” and “MINI” taxis for this
+group of people.
+Find the two ways in which this can be done.
+[3]
+(f) The taxi company decides to use 11 taxis for this group.
+(i) The taxi company charges $30 for the use of each “SUPER” taxi and $16 for the use of each
+“MINI” taxi.
+Find the two possible total charges.
+[3]
+(ii) Find the largest possible profit the company can make, using 11 taxis.
+
+[1]
+
+Permission to reproduce items where third-party owned material protected by copyright is included has been sought and cleared where possible. Every
+reasonable effort has been made by the publisher (UCLES) to trace copyright holders, but if any items requiring clearance have unwittingly been included, the
+publisher will be pleased to make amends at the earliest possible opportunity.
+University of Cambridge International Examinations is part of the University of Cambridge Local Examinations Syndicate (UCLES), which is itself a department
+of the University of Cambridge.
+
+© UCLES 2005
+
+0580/04, 0581/04 Jun 05
+
+===== FILE 0580_w02_qp_4.txt =====
+--- Page 1 ---
+w
+
+w
+om
+
+c
+s.
+
+er
+
+ap
+eP
+
+m
+
+e
+tr
+.X
+
+w
+
+International General Certificate of Secondary Education
+UNIVERSITY OF CAMBRIDGE LOCAL EXAMINATIONS SYNDICATE
+
+MATHEMATICS
+
+0580/4, 0581/4
+
+PAPER 4
+OCTOBER/NOVEMBER SESSION 2002
+
+2 hours 30 minutes
+
+Additional materials:
+Answer paper
+Electronic calculator
+Geometrical instruments
+Graph paper (1 sheet)
+Mathematical tables (optional)
+Tracing paper (optional)
+
+TIME
+
+2 hours 30 minutes
+
+INSTRUCTIONS TO CANDIDATES
+Write your name, Centre number and candidate number in the spaces provided on the answer paper/
+answer booklet.
+Answer all questions.
+Write your answers on the separate answer paper provided.
+All working must be clearly shown. It should be done on the same sheet as the rest of the answer.
+Marks will be given for working which shows that you know how to solve the problem even if you get the
+answer wrong.
+If you use more than one sheet of paper, fasten the sheets together.
+INFORMATION FOR CANDIDATES
+The number of marks is given in brackets [ ] at the end of each question or part question.
+The total of the marks for this paper is 130.
+Electronic calculators should be used.
+If the degree of accuracy is not specified in the question, and if the answer is not exact, the answer
+should be given to three significant figures. Answers in degrees should be given to one decimal place.
+For π, use either your calculator value or 3.142.
+
+This question paper consists of 7 printed pages and 1 blank page.
+SJF2283/CG S14616/1
+© UCLES 2002
+
+[Turn over
+
+--- Page 2 ---
+2
+1
+
+(a) At an athletics meeting, Ben’s time for the 10 000 metres race was 33 minutes exactly and he finished
+at 15 17.
+(i)
+
+At what time did the race start?
+
+[1]
+
+(ii)
+
+What was Ben’s average speed for the race? Give your answer in kilometres per hour.
+
+[2]
+
+(iii)
+
+The winner finished 51.2 seconds ahead of Ben.
+How long did the winner take to run the 10 000 metres?
+
+[1]
+
+(b) The winning distance in the javelin competition was 80 metres.
+Otto’s throw was 95% of the winning distance.
+Calculate the distance of Otto’s throw.
+
+[2]
+
+(c) Pamela won the long jump competition with a jump of 6.16 metres.
+This was 10% further than Mona’s jump.
+How far did Mona jump?
+
+[2]
+
+2
+
+D
+
+B
+NOT TO SCALE
+cm
+
+10
+
+A
+
+6cm
+
+C
+
+8cm
+
+5cm
+
+E
+
+5cm
+
+F
+The diagram shows a sketch of the net of a solid tetrahedron (triangular prism).
+The right-angled triangle ABC is its base.
+AC = 8 cm, BC = 6 cm and AB = 10 cm. FC = CE = 5 cm.
+Show that BE = √61 cm.
+
+[1]
+
+(ii)
+
+Write down the length of DB.
+
+[1]
+
+(iii)
+
+Explain why DA = √89 cm.
+
+[2]
+
+(b) Calculate the size of angle DBA.
+
+[4]
+
+(c) Calculate the area of triangle DBA.
+
+[3]
+
+(d) Find the total surface area of the solid.
+
+[3]
+
+(e) Calculate the volume of the solid.
+[The volume of a tetrahedron is –1 (area of the base) × perpendicular height.]
+
+[3]
+
+(a) (i)
+
+3
+
+0580/4,0581/4/O/N02
+
+--- Page 3 ---
+3
+3
+
+y
+
+8
+
+P(6,6)
+
+6
+
+4
+
+2
+
+x
+-6
+
+-4
+
+-2
+
+0
+
+2
+
+4
+
+6
+
+8
+
+10
+
+Answer the whole of this question on a sheet of graph paper.
+(a) Using a scale of 1 cm to represent 1 unit on each axis, draw an x-axis for –6 ⭐ x ⭐ 10 and a y-axis for
+–8 ⭐ y ⭐ 8.
+Copy the word EXAM onto your grid so that it is exactly as it is in the diagram above.
+Mark the point P (6,6).
+[2]
+(b) Draw accurately the following transformations.
+
+(c)
+
+(i)
+
+Reflect the letter E in the line x = 0.
+
+[2]
+
+(ii)
+
+Enlarge the letter X by scale factor 3 about centre P (6,6).
+
+[2]
+
+(iii)
+
+Rotate the letter A 90° anticlockwise about the origin.
+
+[2]
+
+(iv)
+
+Stretch the letter M vertically with scale factor 2 and x-axis invariant.
+
+[2]
+
+(i)
+(ii)
+(iii)
+(iv)
+
+
+→ –3
+Mark and label the point Q so that PQ =  2 .
+
+→
+Calculate |PQ | correct to two decimal places.
+
+→
+Mark and label the point S so that PS –4 .
+–1
+Mark and label the point R so that PQRS is a parallelogram.
+
+0580/4,0581/4/O/N02
+
+[1]
+[2]
+[1]
+[1]
+
+[Turn over
+
+--- Page 4 ---
+4
+4
+
+3
+
+4
+
+2
+
+5
+
+1
+
+6
+
+10
+
+7
+9
+
+8
+
+A wheel is divided into 10 sectors numbered 1 to 10 as shown in the diagram.
+The sectors 1, 2, 3 and 4 are shaded.
+The wheel is spun and when it stops the fixed arrow points to one of the sectors.
+(Each sector is equally likely.)
+(a) The wheel is spun once so that one sector is selected. Find the probability that
+(i)
+
+the number in the sector is even,
+
+[1]
+
+(ii)
+
+the sector is shaded,
+
+[1]
+
+(iii)
+
+the number is even or the sector is shaded,
+
+[1]
+
+(iv)
+
+the number is odd and the sector is shaded.
+
+[1]
+
+(b) The wheel is spun twice so that each time a sector is selected. Find the probability that
+(i)
+
+both sectors are shaded,
+
+[2]
+
+(ii)
+
+one sector is shaded and one is not,
+
+[2]
+
+(iii)
+
+the sum of the numbers in the two sectors is greater than 20,
+
+[2]
+
+(iv)
+
+the sum of the numbers in the two sectors is less than 4,
+
+[2]
+
+(v)
+
+the product of the numbers in the two sectors is a square number.
+
+[3]
+
+0580/4,0581/4/O/N02
+
+--- Page 5 ---
+5
+5
+
+Answer the whole of this question on a sheet of graph paper.
+(a) The table gives values of f(x) =
+
+24
++ x2 for 0.8 ⭐ x ⭐ 6.
+x2
+
+x
+
+0.8
+
+1
+
+1.5
+
+2
+
+2.5
+
+3
+
+3.5
+
+4
+
+4.5
+
+5
+
+5.5
+
+6
+
+f(x)
+
+38.1
+
+25
+
+12.9
+
+10
+
+10.1
+
+11.7
+
+l
+
+m
+
+n
+
+26
+
+31
+
+36.7
+
+Calculate, correct to 1 decimal place, the values of l, m and n.
+
+[3]
+
+(b) Using a scale of 2 cm to represent 1 unit on the x-axis and 2 cm to represent 5 units on the y-axis, draw
+an x-axis for 0 ⭐ x ⭐ 6 and a y-axis for 0 ⭐ y ⭐ 40.
+Draw the graph of y = f(x) for 0.8 ⭐ x ⭐ 6.
+
+[6]
+
+(c) Draw the tangent to your graph at x = 1.5 and use it to calculate an estimate of the gradient of the curve
+at this point.
+[4]
+(d) (i)
+
+6
+
+Draw a straight line joining the points (0, 20) and (6, 32).
+
+[1]
+
+(ii)
+
+Write down the equation of this line in the form y = mx + c.
+
+[2]
+
+(iii)
+
+Use your graph to write down the x-values of the points of intersection of this line and the curve
+y = f(x).
+[2]
+
+(iv)
+
+Draw the tangent to the curve which has the same gradient as your line in part d(i).
+
+[1]
+
+(v)
+
+Write down the equation for the tangent in part d(iv).
+
+[2]
+
+(a) On 1st January 2000, Ashraf was x years old.
+Bukki was 5 years older than Ashraf and Claude was twice as old as Ashraf.
+(i)
+
+Write down in terms of x, the ages of Bukki and Claude on 1st January 2000.
+
+[2]
+
+(ii)
+
+Write down in terms of x, the ages of Ashraf, Bukki and Claude on 1st January 2002.
+
+[1]
+
+(iii)
+
+The product of Claude’s age and Ashraf’s age on 1st January 2002 is the same as the square of
+Bukki’s age on 1st January 2000.
+[4]
+Write down an equation in x and show that it simplifies to x2 – 4x – 21 = 0.
+
+(iv)
+
+Solve the equation x2 – 4x – 21 = 0.
+
+[2]
+
+(v) How old was Claude on 1st January 2002?
+
+[1]
+
+(b) Claude’s height, h metres, is one of the solutions of h2 + 8h – 17 = 0.
+(i)
+
+(ii)
+
+Solve the equation h2 + 8h – 17 = 0.
+Show all your working and give your answers correct to 2 decimal places.
+
+[4]
+
+Write down Claude’s height, to the nearest centimetre.
+
+[1]
+
+0580/4,0581/4/O/N02
+
+[Turn over
+
+--- Page 6 ---
+6
+7
+
+(a) A group of students sat an examination. Each student got one of the grades A, B, C or D.
+The pie chart shows these results.
+
+D
+A
+NOT TO SCALE
+
+108°
+C
+B
+
+36 students got grade A, shown by an angle of 108°.
+(i)
+
+Calculate the total number of students who sat the examination.
+
+[2]
+
+(ii)
+
+How many students did not get grade A?
+
+[1]
+
+(iii)
+
+The ratio of the number of students getting grades B, C or D is 4 : 5 : 3.
+Find the number of students getting each grade.
+
+[3]
+
+(iv)
+
+Work out the angles in the pie chart for grades B, C and D.
+
+[3]
+
+(v)
+
+Find the ratio, in its lowest terms,
+the number of students with grade A : the number of students with grade B.
+
+[1]
+
+(b) A group of children were asked how much money they had saved. The histogram and table show the
+results.
+
+Frequency
+Density
+
+0
+
+10
+
+20
+
+30
+40
+50
+60
+70
+Money saved in dollars (m)
+
+m
+
+80
+
+Money saved ($m)
+
+0 < m ⭐ 20
+
+20 < m ⭐ 30
+
+30 < m ⭐ 40
+
+40 < m ⭐ 70
+
+Frequency
+
+25
+
+p
+
+q
+
+r
+
+Use the histogram to calculate the values of p, q and r.
+
+0580/4,0581/4/O/N02
+
+[4]
+
+--- Page 7 ---
+7
+8
+
+NOT TO SCALE
+
+3h
+r
+
+h
+
+STANDARD
+
+3r
+
+3h
+
+h
+
+A
+
+3r
+
+r
+B
+
+C
+
+Sarah investigates cylindrical plant pots.
+The standard pot has base radius r cm and height h cm.
+Pot A has radius 3r and height h. Pot B has radius r and height 3h. Pot C has radius 3r and height 3h.
+Write down the volumes of pots A, B and C in terms of π , r and h.
+
+[3]
+
+(ii)
+
+Find in its lowest terms the ratio of the volumes of A : B : C.
+
+[2]
+
+(iii)
+
+Which one of the pots A, B or C is mathematically similar to the standard pot?
+Explain your answer.
+
+[2]
+
+(a) (i)
+
+(iv)
+
+The surface area of the standard pot is S cm2. Write down in terms of S the surface area of the
+similar pot.
+[2]
+
+(b) Sarah buys a cylindrical plant pot with radius 15 cm and height 20 cm. She wants to paint its outside
+surface (base and curved surface area).
+
+9
+
+(i)
+
+Calculate the area she wants to paint.
+
+[2]
+
+(ii)
+
+Sarah buys a tin of paint which will cover 30 m2.
+How many plant pots of this size could be painted on their outside surfaces completely using this
+tin of paint?
+[4]
+
+(a) Write down the 10th term and the nth term of the following sequences.
+(i)
+
+1, 2, 3, 4, 5 …, …,
+
+[1]
+
+(ii)
+
+7, 8, 9, 10, 11 …, …,
+
+[1]
+
+(iii)
+
+8, 10, 12, 14, 16 …, … .
+
+[3]
+
+(b) Consider the sequence
+1(8 – 7), 2(10 – 8), 3(12 – 9), 4(14 – 10), …………, ………… .
+(i)
+
+Write down the next term and the 10th term of this sequence in the form a(b – c) where a, b and c
+are integers.
+[3]
+
+(ii)
+
+Write down the nth term in the form a(b – c) and then simplify your answer.
+
+0580/4,0581/4/O/N02
+
+[2]
+
+--- Page 8 ---
+8
+BLANK PAGE
+
+0580/4,0581/4/O/N02
+
+===== FILE 0580_w03_qp_4.txt =====
+--- Page 1 ---
+w
+
+w
+ap
+eP
+
+m
+
+e
+tr
+.X
+
+w
+
+0580/04
+0581/04
+
+Paper 4
+October/November 2003
+2 hours 30 minutes
+Additional Materials: Answer Booklet/Paper
+Electronic calculator
+Geometrical instruments
+Graph paper (2 sheets)
+Mathematical tables (optional)
+Tracing paper (optional)
+
+READ THESE INSTRUCTIONS FIRST
+Write your answers and working on the separate Answer Booklet/Paper provided.
+Write your Centre number, candidate number and name on all the work you hand in.
+Write in dark blue or black pen on both sides of the paper.
+You may use a pencil for any diagrams or graphs.
+Do not use staples, paper clips, highlighters, glue or correction fluid.
+Answer all questions
+At the end of the examination, fasten all your work securely together.
+The number of marks is given in brackets [ ] at the end of each question or part question.
+All working must be clearly shown. It should be done on the same sheet as the rest of the answer.
+Marks will be given for working which shows that you know how to solve the problem even if you get the
+answer wrong.
+The total of the marks for this paper is 130.
+Electronic calculators should be used.
+If the degree of accuracy is not specified in the question, and if the answer is not exact, give the answer to
+three significant figures. Answers in degrees should be given to one decimal place.
+For π, use either your calculator value or 3.142.
+
+This document consists of 7 printed pages and 1 blank page.
+MCS-UCH161-S40981/3
+© CIE 2003
+
+[Turn over
+
+om
+
+c
+s.
+
+MATHEMATICS
+
+er
+
+CAMBRIDGE INTERNATIONAL EXAMINATIONS
+International General Certificate of Secondary Education
+
+--- Page 2 ---
+2
+1
+
+A train starts its journey with 240 passengers.
+144 of the passengers are adults and the rest are children.
+(a) Write the ratio
+
+Adults : Children
+
+in its lowest terms.
+
+[2]
+
+(b) At the first stop, 3721 % of the adults and 31  of the children get off the train.
+20 adults and x children get onto the train.
+The total number of passengers on the train is now 200.
+(i)
+
+How many children got off the train?
+
+[1]
+
+(ii) How many adults got off the train?
+
+[1]
+
+(iii) How many adult passengers are on the train as it sets off again?
+
+[1]
+
+(iv) What is the value of x?
+
+[1]
+
+(c) After a second stop, there are 300 passengers on the train and the ratio
+Men : Women : Children
+
+is 6 : 5 : 4.
+
+Calculate the number of children now on the train.
+
+[2]
+
+(d) On Tuesday the train journey took 7 hours and 20 minutes and began at 13 53.
+(i)
+
+At what time did the train journey end?
+
+(ii) Tuesday’s time of 7 hours 20 minutes was 10% more than Monday’s journey time.
+How many minutes longer was Tuesday’s journey?
+
+2
+
+[1]
+[2]
+
+(a) The surface area of a person’s body, A square metres, is given by the formula
+A=
+
+√
+
+hm
+3600
+
+where h is the height in centimetres and m is the mass in kilograms.
+(i)
+
+Dolores is 167 cm high and has a mass of 70 kg. Calculate the surface area of her body.
+[1]
+
+(ii) Erik has a mass of 80 kg. Find his height if A # 1.99.
+
+[2]
+
+(iii) Make h the subject of the formula.
+
+[3]
+
+(b) Factorise
+x2 0 16,
+
+[1]
+
+(ii) x2 0 16x,
+
+[1]
+
+(iii) x2 0 9x ! 8.
+
+[2]
+
+(i)
+
+0580/04/0581/04/O/N/03
+
+--- Page 3 ---
+3
+(c) Erik runs a race at an average speed of x ms.
+His time is (3x 0 9) seconds and the race distance is (2x2 0 8) metres.
+(i)
+
+Write down an equation in x and show that it simplifies to
+x2 0 9x ! 8 # 0.
+
+[2]
+
+(ii) Solve x2 0 9x ! 8 # 0.
+
+[2]
+
+(iii) Write down Erik’s time and the race distance.
+
+[2]
+
+North
+
+3
+
+B
+17
+
+F
+
+NOT TO
+SCALE
+
+m
+
+40°
+
+32 m
+T
+Felipe (F) stands 17 metres from a bridge (B) and 32 metres from a tree (T).
+The points F, B and T are on level ground and angle BFT # 40°.
+(a) Calculate
+the distance BT,
+
+[4]
+
+(ii) the angle BTF.
+
+[3]
+
+(i)
+
+(b) The bearing of B from F is 085°. Find the bearing of
+T from F,
+
+[1]
+
+(ii) F from T,
+
+[1]
+
+(iii) B from T.
+
+[1]
+
+(i)
+
+(c) The top of the tree is 30 metres vertically above T.
+Calculate the angle of elevation of the top of the tree from F.
+
+0580/04/0581/04/O/N/03
+
+[2]
+
+[Turn over
+
+--- Page 4 ---
+4
+4
+
+Answer the whole of this question on a sheet of graph paper.
+t
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+f(t)
+
+0
+
+25
+
+37.5
+
+43.8
+
+46.9
+
+48.4
+
+49.2
+
+49.6
+
+(a) Using a scale of 2 cm to represent 1 unit on the horizontal t-axis and 2 cm to represent 10 units
+on the y-axis, draw axes for 0 ≤ t ≤ 7 and 0 ≤ y ≤ 60.
+Draw the graph of the curve y # f(t) using the table of values above.
+[5]
+(b) f(t) # 50(1 0 20t).
+(i)
+
+Calculate the value of f(8) and the value of f(9).
+
+[2]
+
+(ii) Estimate the value of f(t) when t is large.
+(c) (i)
+
+[1]
+
+Draw the tangent to y # f(t) at t # 2 and use it to calculate an estimate of the gradient of the
+curve at this point.
+[3]
+
+(ii) The function f(t) represents the speed of a particle at time t.
+Write down what quantity the gradient gives.
+(d) (i)
+
+[1]
+
+On the same grid, draw y # g(t) where g(t) # 6t ! 10, for 0 ≤ t ≤ 7.
+
+[2]
+
+(ii) Write down the range of values for t where f(t) p g(t).
+
+[2]
+
+(iii) The function g(t) represents the speed of a second particle at time t.
+State whether the first or second particle travels the greater distance for 0 ≤ t ≤ 7.
+You must give a reason for your answer.
+
+[2]
+
+5
+
+A
+
+D
+
+A
+
+M
+
+D
+
+A
+
+N
+
+I
+
+E
+
+L
+
+Adam writes his name on four red cards and Daniel writes his name on six white cards.
+(a) One of the ten cards is chosen at random. Find the probability that
+(i)
+
+the letter on the card is D,
+
+[1]
+
+(ii) the card is red,
+
+[1]
+
+(iii) the card is red or the letter on the card is D,
+
+[1]
+
+(iv) the card is red and the letter on the card is D,
+
+[1]
+
+(v) the card is red and the letter on the card is N.
+
+[1]
+
+0580/04/0581/04/O/N/03
+
+--- Page 5 ---
+5
+(b) Adam chooses a card at random and then Daniel chooses one of the remaining 9 cards at
+random.
+Giving your answers as fractions, find the probability that the letters on the two cards are
+both D,
+
+[2]
+
+(ii) both A,
+
+[2]
+
+(iii) the same,
+
+[2]
+
+(iv) different.
+
+[2]
+
+(i)
+
+6
+
+(a) Calculate the volume of a cylinder with radius 30 cm and height 50 cm.
+
+[2]
+
+(b)
+NOT TO
+SCALE
+
+O
+30
+
+cm
+
+X
+
+A
+
+B
+
+12 cm
+Y
+
+50 cm
+
+A cylindrical tank, radius 30 cm and length 50 cm, lies on its side.
+It is partially filled with water.
+The shaded segment AXBY in the diagram shows the cross-section of the water.
+The greatest depth, XY, is 12 cm.
+OA # OB # 30 cm.
+(i)
+
+Write down the length of OX.
+
+[1]
+
+(ii) Calculate the angle AOB correct to two decimal places, showing all your working.
+
+[3]
+
+(c) Using angle AOB # 106.3°, find
+(i)
+
+the area of the sector AOBY,
+
+[3]
+
+(ii) the area of triangle AOB,
+
+[2]
+
+(iii) the area of the shaded segment AXBY.
+
+[1]
+
+(d) Calculate the volume of water in the cylinder, giving your answer
+(i)
+
+in cubic centimetres,
+
+[2]
+
+(ii) in litres.
+
+[1]
+
+(e) How many more litres must be added to make the tank half full?
+
+0580/04/0581/04/O/N/03
+
+[2]
+
+[Turn over
+
+--- Page 6 ---
+6
+7
+
+y
+
+(a)
+
+6
+
+C
+
+4
+
+B
+2
+T
+
+D
+
+–4
+
+–2
+
+2
+
+0
+
+A
+
+4
+
+6
+
+8
+
+10
+
+12 x
+
+–2
+F
+E
+–4
+Use one of the letters A, B, C, D, E or F to answer the following questions.
+Which triangle is T mapped onto by a translation? Write down the translation vector. [2]
+
+(i)
+
+(ii) Which triangle is T mapped onto by a reflection? Write down the equation of the mirror
+line.
+[2]
+(iii) Which triangle is T mapped onto by a rotation? Write down the coordinates of the centre
+of rotation.
+[2]
+(iv) Which triangle is T mapped onto by a stretch with the x-axis invariant?
+Write down the scale factor of the stretch.
+(v) M =
+
+1
+0
+
+4
+.
+1
+
+ 
+
+[2]
+
+Which triangle is T mapped onto by M?
+
+Write down the name of this transformation.
+
+[2]
+
+
+1
+(b) P =
+5
+
+3
+,Q # ( 01 0 2),R # (123),S =
+7
+
+ 
+
+−1
+2 .
+3
+
+
+
+Only some of the following matrix operations are possible with matrices P, Q, R and S above.
+PQ,
+
+QP,
+
+P ! Q,
+
+PR,
+
+RS
+
+Write down and calculate each matrix operation that is possible.
+
+0580/04/0581/04/O/N/03
+
+[6]
+
+--- Page 7 ---
+7
+8
+
+Answer the whole of this question on a sheet of graph paper.
+120 passengers on an aircraft had their baggage weighed. The results are shown in the table.
+Mass of baggage (M kg)
+
+0 ` M ≤ 10
+
+10 ` M ≤ 15
+
+15 ` M ≤ 20
+
+20 ` M ≤ 25
+
+25 ` M ≤ 40
+
+Number of passengers
+
+12
+
+32
+
+28
+
+24
+
+24
+
+Write down the modal class.
+
+(a) (i)
+
+[1]
+
+(ii) Calculate an estimate of the mean mass of baggage for the 120 passengers. Show all your
+working.
+[4]
+(iii) Sophia draws a pie chart to show the data.
+What angle should she have in the 0 ` M ≤ 10 sector?
+
+[1]
+
+(b) Using a scale of 2 cm to represent 5 kg, draw a horizontal axis for 0 ` M ≤ 40.
+Using an area scale of 1 cm2 to represent 1 passenger, draw a histogram for this data.
+
+9
+
+In each of the diagrams below, triangle ABC is an isosceles right-angled triangle.
+AB # AC # 6 cm.
+A straight line or a circular arc divides the triangle into two parts, one of which is shaded.
+
+B
+
+B
+
+6
+
+B
+
+B
+
+3
+
+3
+
+B
+6 x° x°
+
+6
+3
+
+3
+A
+
+[7]
+
+3
+
+C
+
+3
+
+Diagram 1
+
+A
+
+3
+
+3
+
+Diagram 2
+
+C
+
+A
+
+6
+
+C
+
+A
+
+Diagram 3
+
+3
+
+3
+
+Diagram 4
+
+C
+
+A
+
+C
+
+6
+Diagram 5
+
+(a) Which diagram has a shaded region showing all the points in the triangle which are
+closer to BC than to BA,
+
+[1]
+
+(ii) more than 3 cm from A,
+
+[1]
+
+(iii) closer to C than to A?
+
+[1]
+
+(i)
+
+(b) For each of the five diagrams, calculate the shaded area.
+
+0580/04/0581/04/O/N/03
+
+[11]
+
+--- Page 8 ---
+8
+BLANK PAGE
+
+0580/04/0581/04/O/N/03
+
+===== FILE 0580_w04_qp_4.txt =====
+--- Page 1 ---
+w
+
+w
+ap
+eP
+
+m
+
+e
+tr
+.X
+
+w
+
+0580/04
+0581/04
+
+MATHEMATICS
+
+Paper 4 (Extended)
+October/November 2004
+Additional Materials:
+
+Answer Booklet/Paper
+Electronic calculator
+Geometrical instruments
+Graph paper (2 sheets)
+Mathematical tables (optional)
+Tracing paper (optional)
+
+2 hours 30 minutes
+
+READ THESE INSTRUCTIONS FIRST
+Write your answers and working on the separate Answer Booklet/Paper provided.
+Write your Centre number, candidate number and name on all the work you hand in.
+Write in dark blue or black pen on both sides of the paper.
+You may use a soft pencil for any diagrams or graphs.
+Do not use staples, paper clips, highlighters, glue or correction fluid.
+Answer all questions.
+At the end of the examination, fasten all your work securely together.
+The number of marks is given in brackets [ ] at the end of each question or part question.
+All working must be clearly shown. It should be done on the same sheet as the rest of the answer.
+Marks will be given for working which shows that you know how to solve the problem even if you get the
+answer wrong.
+The total of the marks for this paper is 130.
+Electronic calculators should be used.
+If the degree of accuracy is not specified in the question, and if the answer is not exact, give the answer to
+three significant figures.
+Answers in degrees should be given to one decimal place.
+For π use either your calculator value or 3.142.
+
+This document consists of 8 printed pages.
+IB04 11_0580_04/2RP
+ UCLES 2004
+
+[Turn over
+
+om
+
+c
+s.
+
+er
+
+UNIVERSITY OF CAMBRIDGE INTERNATIONAL EXAMINATIONS
+International General Certificate of Secondary Education
+
+--- Page 2 ---
+2
+1
+
+2
+
+The population of Newtown is 45 000.
+The population of Villeneuve is 39 000.
+(a) Calculate the ratio of these populations in its simplest form.
+
+[1]
+
+(b) In Newtown, 28% of the population are below the age of twenty.
+Calculate how many people in Newtown are below the age of twenty.
+
+[2]
+
+(c) In Villeneuve, 16 000 people are below the age of twenty.
+Calculate the percentage of people in Villeneuve below the age of twenty.
+
+[2]
+
+(d) The population of Newtown is 125% greater than it was fifty years ago.
+Calculate the population of Newtown fifty years ago.
+
+[2]
+
+(e) The two towns are combined and made into one city called Monocity.
+In Monocity the ratio of
+men : women :children
+is
+12 : 13 : 5.
+Calculate the number of children in Monocity.
+
+[2]
+
+Answer the whole of this question on a sheet of graph paper.
+f(x) =
+
+(a)
+
+12
+x +1
+
+x
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+f(x)
+
+p
+
+6
+
+4
+
+3
+
+2.4
+
+2
+
+1.71
+
+q
+
+1.33
+
+r
+
+1.09
+
+1
+
+(i) Calculate the values of p, q and r.
+
+[3]
+
+(ii) Draw the graph of y = f(x) for 0 x 11.
+Use a scale of 1cm to 1 unit on each axis.
+
+[5]
+
+(iii) By drawing a suitable line, find an estimate of the gradient of the graph at the point (3, 3).
+
+[3]
+
+(b) On the same grid draw the graph of y = 8 − x for 0
+
+x
+
+8.
+
+(c) (i) Show that the equation f(x) = 8 − x simplifies to x2 − 7 x + 4 = 0 .
+(ii) Use your graph to solve this equation, giving your answers correct to 1 decimal place.
+
+© UCLES 2004
+
+0580/04/O/N/04
+
+[2]
+
+[2]
+[2]
+
+--- Page 3 ---
+3
+3
+
+4
+
+Water flows through a pipe into an empty cylindrical tank.
+The tank has a radius of 40 cm and a height of 110 cm.
+(a) Calculate the volume of the tank.
+
+[2]
+
+(b) The pipe has a cross-sectional area of 1.6 cm2.
+The water comes out of the pipe at a speed of 14 cm/s.
+How long does it take to fill the tank?
+Give your answer in hours and minutes, correct to the nearest minute.
+
+[4]
+
+(c) All the water from the tank is added to a pond which has a surface area of 70 m2.
+Work out the increase in the depth of water in the pond.
+Give your answer in millimetres, correct to the nearest millimetre.
+
+[4]
+
+Answer the whole of this question on a sheet of graph paper.
+(a) Draw x- and y-axes from –8 to 8 using a scale of 1cm to 1 unit.
+Draw triangle ABC with A (2, 2), B (5, 2) and C (5, 4).
+(b) Draw the image of triangle ABC under a translation of
+
+[2]
+
+−9
+.
+3
+
+Label it A1B1C1.
+
+[2]
+
+(c) Draw the image of triangle ABC under a reflection in the line y = −1.
+Label it A2B2C2.
+
+[2]
+
+(d) Draw the image of triangle ABC under an enlargement, scale factor 2, centre (6,0).
+Label it A3B3C3.
+
+[2]
+
+(e) The matrix
+
+(f)
+
+0 −1
+represents a transformation.
+−1
+0
+
+(i) Draw the image of triangle ABC under this transformation. Label it A4B4C4.
+
+[2]
+
+(ii) Describe fully this single transformation.
+
+[2]
+
+(i) Draw the image of triangle ABC under a stretch, factor 1.5, with the y-axis invariant.
+Label it A5B5C5.
+
+[2]
+
+(ii) Find the 2 by 2 matrix which represents this transformation.
+
+[2]
+
+© UCLES 2004
+
+0580/04/O/N/04
+
+[Turn over
+
+--- Page 4 ---
+4
+5
+y
+
+NOT TO
+SCALE
+D
+
+North
+
+B
+
+32
+
+54o C
+
+o
+
+40 m
+
+45 m
+
+70 m
+
+A
+
+x
+
+O
+
+(a) During a soccer match a player runs from A to B and then from B to C as shown in the diagram.
+AB = 40 m, BC = 45 m and AC = 70 m.
+(i) Show by calculation that angle BAC = 37°, correct to the nearest degree.
+
+[3]
+
+(ii) The bearing of C from A is 051°. Find the bearing of B from A.
+
+[1]
+
+(iii) Calculate the area of triangle ABC.
+
+[3]
+
+(b) x- and y-axes are shown in the diagram.
+ p
+=   , where p and q are measured in metres.
+q
+(i) Show that p = 54.4.
+
+[2]
+
+(ii) Find the value of q.
+
+[2]
+
+(c) Another player is standing at D.
+BC = 45 m, angle BCD = 54° and angle DBC = 32°.
+Calculate the length of BD.
+
+© UCLES 2004
+
+0580/04/O/N/04
+
+[4]
+
+--- Page 5 ---
+5
+6
+
+(a) Students are given marks 0, 1, 2, 3 or 4 for a piece of work.
+The table shows the number of students getting each mark.
+Mark
+
+0
+
+1
+
+2
+
+3
+
+4
+
+Frequency
+
+3
+
+10
+
+12
+
+9
+
+x
+
+(i) The mean mark is 2.125.
+Find the value of x.
+
+[4]
+
+(ii) Write down the lower quartile mark.
+
+[1]
+
+(b) The heights (h centimetres) of flowers in a shop are shown in the histogram below.
+All the flowers are less than 60 cm high.
+One bar has not been drawn on the histogram.
+
+5
+4
+Frequency
+density
+
+3
+2
+1
+0
+
+10
+
+20
+
+30
+
+40
+
+50
+
+60
+
+Height (h cm)
+
+(i) There are 25 flowers in the interval 20< h 25.
+How many flowers are there in the intervals
+(a) 25 < h
+
+30,
+
+[1]
+
+(b) 10 < h
+
+20?
+
+[1]
+
+(ii) There are 42 flowers in the interval 30 < h 60.
+This can be shown by a single bar on the histogram.
+Calculate the height of this bar.
+
+[2]
+
+(iii) Calculate an estimate of the mean height of the flowers.
+
+[3]
+
+© UCLES 2004
+
+0580/04/O/N/04
+
+[Turn over
+
+--- Page 6 ---
+6
+7
+
+2
+
+A sketch of the graph of the quadratic function y = px + qx + r is shown in the diagram.
+
+line of
+symmetry
+
+K
+
+L
+
+x
+
+M
+The graph cuts the x-axis at K and L.
+The point M lies on the graph and on the line of symmetry.
+(a) When p = 1,
+
+q = −2, r = −3 , find
+
+(i) the y-coordinate of the point where x = 4,
+
+[1]
+
+(ii) the coordinates of K and L,
+
+[3]
+
+(iii) the coordinates of M.
+
+[2]
+
+(b) Describe how the above sketch of the graph would change in each of the following cases.
+(i) p is negative.
+(ii)
+
+[1]
+
+p = 1, q = r = 0 .
+
+[1]
+2
+
+(c) Another quadratic function is y = ax + bx + c .
+(i) Its graph passes through the origin.
+Write down the value of c.
+
+[1]
+
+(ii) The graph also passes through the points (3, 0) and (4, 8).
+Find the values of a and b.
+
+[4]
+
+© UCLES 2004
+
+0580/04/O/N/04
+
+--- Page 7 ---
+7
+8
+
+(a) The technical data of a car includes the following information.
+Type of road
+
+Petrol used per 100 km
+
+Main roads
+
+9.2 litres
+
+Other roads
+
+8.0 litres
+
+(i) How much petrol is used on a journey of 350 km on a main road?
+
+[1]
+
+(ii) On other roads, how far can the car travel on 44 litres of petrol?
+
+[1]
+
+(iii) A journey consists of 200 km on a main road and 160 km on other roads.
+(a) How much petrol is used?
+
+[2]
+
+(b) Work out the amount of petrol used per 100 km of this journey.
+
+[1]
+
+(b) A model of a car has a scale of 1 : 25.
+
+9
+
+(i) The length of the car is 3.95 m.
+Calculate the length of the model.
+Give your answer in centimetres.
+
+[3]
+
+(ii) The painted surface area of the model is 128 cm2.
+Calculate the painted surface area of the car, giving your answer in square centimetres.
+
+[2]
+
+(iii) The size of the luggage space of the car is 250 litres.
+Calculate the size of the luggage space of the model, giving your answer in millilitres.
+
+[3]
+
+(a) f(x) = 2 – 3x and g(x) = x2.
+(i) Solve the equation f(x) = 7 – x.
+
+[2]
+
+(ii) Find f—1 (x).
+
+[2]
+
+(iii) Find the value of gf(2) – fg(2).
+
+[3]
+
+(iv) Find fg(x).
+
+[1]
+
+(b) h(x) = xx.
+(i) Find the value of h(2).
+
+[1]
+
+(ii) Find the value of h(−3), giving your answer as a fraction.
+
+[1]
+
+(iii) Find the value of h(7.5), giving your answer in standard form.
+
+[2]
+
+(iv) h(−0.5) is not a real number. Explain why.
+
+[1]
+
+(v) Find the integer value for which h(x) = 3125.
+
+[1]
+
+© UCLES 2004
+
+0580/04/O/N/04
+
+[Turn over
+
+--- Page 8 ---
+8
+10 Quadrilaterals P and Q each have diagonals which
+•
+•
+
+are unequal,
+intersect at right angles.
+
+P has two lines of symmetry. Q has one line of symmetry.
+(a) (i) Sketch quadrilateral P.
+Write down its geometrical name.
+
+[2]
+
+(ii) Sketch quadrilateral Q.
+Write down its geometrical name.
+
+[2]
+
+(b) In quadrilateral P, an angle between one diagonal and a side is x°.
+Write down, in terms of x, the four angles of quadrilateral P.
+
+[2]
+
+(c) The diagonals of quadrilateral Q have lengths 20 cm and 12 cm.
+Calculate the area of quadrilateral Q.
+
+[2]
+
+(d) Quadrilateral P has the same area as quadrilateral Q.
+The lengths of the diagonals and sides of quadrilateral P are all integer values.
+Find the length of a side of quadrilateral P.
+
+[3]
+
+Every reasonable effort has been made to trace all copyright holders. The publishers would be pleased to hear from anyone whose rights we have unwittingly infringed.
+University of Cambridge International Examinations is part of the University of Cambridge Local Examinations Syndicate (UCLES), which is itself a department of the
+University of Cambridge.
+
+© UCLES 2004
+
+0580/04/O/N/04
+
+===== FILE 0580_w05_qp_4.txt =====
+--- Page 1 ---
+w
+
+w
+ap
+eP
+
+m
+
+e
+tr
+.X
+
+w
+
+0580/04
+0581/04
+
+MATHEMATICS
+
+Paper 4 (Extended)
+October/November 2005
+Additional Materials:
+
+Answer Booklet/Paper
+Electronic calculator
+Geometrical instruments
+Graph paper (3 sheets)
+Mathematical tables (optional)
+Tracing paper (optional)
+
+2 hours 30 minutes
+
+READ THESE INSTRUCTIONS FIRST
+Write your answers and working on the separate Answer Booklet/Paper provided.
+Write your name, Centre number and candidate number on all the work you hand in.
+Write in dark blue or black pen on both sides of the paper.
+You may use a soft pencil for any diagrams or graphs.
+Do not use staples, paper clips, highlighters, glue or correction fluid.
+Answer all questions.
+At the end of the examination, fasten all your work securely together.
+The number of marks is given in brackets [ ] at the end of each question or part question.
+All working must be clearly shown. It should be done on the same sheet as the rest of the answer.
+Marks will be given for working which shows that you know how to solve the problem even if you get the
+answer wrong.
+The total of the marks for this paper is 130.
+Electronic calculators should be used.
+If the degree of accuracy is not specified in the question, and if the answer is not exact, give the answer to
+three significant figures.
+Give answers in degrees to one decimal place.
+For π use either your calculator value or 3.142.
+
+This document consists of 8 printed pages.
+IB05 11_0580_04/4RP
+ UCLES 2005
+
+[Turn over
+
+om
+
+c
+s.
+
+er
+
+UNIVERSITY OF CAMBRIDGE INTERNATIONAL EXAMINATIONS
+International General Certificate of Secondary Education
+
+--- Page 2 ---
+2
+1
+
+A Spanish family went to Scotland for a holiday.
+(a) The family bought 800 pounds (£) at a rate of £1 = 1.52 euros (€).
+How much did this cost in euros?
+
+[1]
+
+(b) The family returned home with £118 and changed this back into euros.
+They received €173.46.
+Calculate how many euros they received for each pound.
+
+[1]
+
+(c) A toy which costs €11.50 in Spain costs only €9.75 in Scotland.
+Calculate, as a percentage of the cost in Spain, how much less it costs in Scotland.
+
+[2]
+
+(d) The total cost of the holiday was €4347.00.
+In the family there were 2 adults and 3 children.
+The cost for one adult was double the cost for one child.
+Calculate the cost for one child.
+
+[2]
+
+(e) The original cost of the holiday was reduced by 10% to €4347.00.
+Calculate the original cost.
+
+[2]
+
+(f) The plane took 3 hours 15 minutes to return to Spain.
+The length of this journey was 2350 km.
+Calculate the average speed of the plane in
+(i) kilometres per hour,
+
+[2]
+
+(ii) metres per second.
+
+[1]
+
+2
+
+Answer the whole of this question on one sheet of graph paper.
+(a) Draw and label x and y axes from –8 to +8, using a scale of 1 cm to 1 unit on each axis.
+
+[1]
+
+(b) Draw and label triangle ABC with A (2, 2), B (5, 2) and C (5, 4).
+
+[1]
+
+(c) On your grid:
+
+ 3
+ and label this image A1B1C1;
+ −9 
+
+(i) translate triangle ABC by the vector 
+
+[2]
+
+(ii) reflect triangle ABC in the line x = −1 and label this image A2B2C2;
+
+[2]
+
+(iii) rotate triangle ABC by 180° about (0, 0) and label this image A3B3C3.
+
+[2]
+
+1.5 0 
+.
+ 0 1
+
+(d) A stretch is represented by the matrix 
+
+(i) Draw the image of triangle ABC under this transformation. Label this image A4B4C4.
+
+[3]
+
+(ii) Work out the inverse of the matrix 
+
+1.5 0 
+.
+ 0 1
+
+[2]
+
+(iii) Describe fully the single transformation represented by this inverse.
+
+[3]
+
+© UCLES 2005
+
+0580/04, 0581/04 Nov 2005
+
+--- Page 3 ---
+3
+3
+S
+
+North
+7 km
+30o
+NOT TO
+SCALE
+
+P
+
+55o
+
+R
+
+15 km
+
+14 km
+
+Q
+
+The quadrilateral PQRS shows the boundary of a forest.
+A straight 15 kilometre road goes due East from P to R.
+(a) The bearing of S from P is 030° and PS = 7 km.
+(i) Write down the size of angle SPR.
+
+[1]
+
+(ii) Calculate the length of RS.
+
+[4]
+
+(b) Angle RPQ = 55º and QR = 14 km.
+(i) Write down the bearing of Q from P.
+
+[1]
+
+(ii) Calculate the acute angle PQR.
+
+[3]
+
+(iii) Calculate the length of PQ.
+
+[3]
+
+(c) Calculate the area of the forest, correct to the nearest square kilometre.
+
+© UCLES 2005
+
+0580/04, 0581/04 Nov 2005
+
+[4]
+
+[Turn over
+
+--- Page 4 ---
+4
+4
+
+(a) All 24 students in a class are asked whether they like football and whether they like basketball.
+Some of the results are shown in the Venn diagram below.
+
+F
+
+B
+7
+
+12
+
+2
+
+= {students in the class}.
+F = {students who like football}.
+B = {students who like basketball}.
+(i) How many students like both sports?
+
+[1]
+
+(ii) How many students do not like either sport?
+
+[1]
+
+(iii) Write down the value of n(F∪B).
+
+[1]
+
+(iv) Write down the value of n(F ′∩B).
+
+[1]
+
+(v) A student from the class is selected at random.
+What is the probability that this student likes basketball?
+
+[1]
+
+(vi) A student who likes football is selected at random.
+What is the probability that this student likes basketball?
+
+[1]
+
+(b) Two students are selected at random from a group of 10 boys and 12 girls.
+Find the probability that
+
+5
+
+(i) they are both girls,
+
+[2]
+
+(ii) one is a boy and one is a girl.
+
+[3]
+
+Answer the whole of this question on one sheet of graph paper.
+f(x) = 1 −
+
+1
+x2
+
+, x ≠ 0.
+
+(a)
+x
+f(x)
+
+−3
+p
+
+−2
+0.75
+
+−1
+0
+
+−0.5 −0.4 −0.3
+−3 −5.25 q
+
+0.3 0.4 0.5
+q −5.25 −3
+
+1
+0
+
+2
+0.75
+
+3
+p
+
+Find the values of p and q.
+
+[2]
+
+(b) (i) Draw an x-axis for −3 x 3 using 2 cm to represent 1 unit and a y-axis for −11
+using 1 cm to represent 1 unit.
+(ii) Draw the graph of y = f(x) for −3
+
+x
+
+−0.3 and for 0.3
+
+(c) Write down an integer k such that f(x) = k has no solutions.
+
+© UCLES 2005
+
+0580/04, 0581/04 Nov 2005
+
+x
+
+3.
+
+y
+
+2
+[1]
+[5]
+[1]
+
+--- Page 5 ---
+5
+(d) On the same grid, draw the graph of y = 2x – 5 for –3
+
+x
+
+(e) (i) Use your graphs to find solutions of the equation 1 −
+(ii) Rearrange 1 −
+(f)
+
+1
+x2
+
+1
+x2
+
+3.
+
+[2]
+
+= 2x − 5 .
+
+[3]
+
+= 2 x − 5 into the form ax 3 + bx 2 + c = 0 , where a, b and c are integers.
+
+[2]
+
+(i) Draw a tangent to the graph of y = f(x) which is parallel to the line y = 2 x − 5 .
+
+[1]
+
+(ii) Write down the equation of this tangent.
+
+[2]
+
+6
+P
+
+D
+
+C
+3 cm
+
+NOT TO
+SCALE
+
+5 cm
+
+M
+
+F
+
+A
+
+6 cm
+
+B
+
+The diagram shows a pyramid on a rectangular base ABCD, with AB = 6 cm and AD = 5 cm.
+The diagonals AC and BD intersect at F.
+The vertical height FP = 3 cm.
+(a) How many planes of symmetry does the pyramid have?
+
+[1]
+
+(b) Calculate the volume of the pyramid.
+1
+
+[The volume of a pyramid is 3 × area of base × height.]
+
+[2]
+
+(c) The mid-point of BC is M.
+Calculate the angle between PM and the base.
+
+[2]
+
+(d) Calculate the angle between PB and the base.
+
+[4]
+
+(e) Calculate the length of PB.
+
+[2]
+
+© UCLES 2005
+
+0580/04, 0581/04 Nov 2005
+
+[Turn over
+
+--- Page 6 ---
+6
+7
+
+35 m
+1.1 m
+NOT TO
+SCALE
+
+24 m
+
+D
+
+C
+
+2.5 m
+B
+A
+The diagram shows a swimming pool of length 35 m and width 24 m.
+A cross-section of the pool, ABCD, is a trapezium with AD = 2.5 m and BC = 1.1 m.
+(a) Calculate
+(i) the area of the trapezium ABCD,
+
+[2]
+
+(ii) the volume of the pool,
+
+[2]
+
+(iii) the number of litres of water in the pool, when it is full.
+
+[1]
+
+(b) AB = 35.03 m correct to 2 decimal places.
+The sloping rectangular floor of the pool is painted.
+It costs $2.25 to paint one square metre.
+(i) Calculate the cost of painting the floor of the pool.
+
+[2]
+
+(ii) Write your answer to part (b)(i) correct to the nearest hundred dollars.
+
+[1]
+
+(c) (i) Calculate the volume of a cylinder, radius 12.5 cm and height 14 cm.
+(ii) When the pool is emptied, the water flows through a cylindrical pipe of radius 12.5 cm.
+The water flows along this pipe at a rate of 14 centimetres per second.
+Calculate the time taken to empty the pool.
+Give your answer in days and hours, correct to the nearest hour.
+
+© UCLES 2005
+
+0580/04, 0581/04 Nov 2005
+
+[2]
+
+[4]
+
+--- Page 7 ---
+7
+8
+
+(a) (i) The cost of a book is $x.
+Write down an expression in terms of x for the number of these books which are bought for
+$40.
+
+[1]
+
+(ii) The cost of each book is increased by $2.
+The number of books which are bought for $40 is now one less than before.
+Write down an equation in x and show that it simplifies to x 2 + 2 x − 80 = 0 .
+
+[4]
+
+(iii) Solve the equation x 2 + 2 x − 80 = 0 .
+
+[2]
+
+(iv) Find the original cost of one book.
+
+[1]
+
+(b) Magazines cost $m each and newspapers cost $n each.
+One magazine costs $2.55 more than one newspaper.
+The cost of two magazines is the same as the cost of five newspapers.
+(i) Write down two equations in m and n to show this information.
+
+[2]
+
+(ii) Find the values of m and n.
+
+[3]
+
+QUESTION 9 is on page 8.
+
+© UCLES 2005
+
+0580/04, 0581/04 Nov 2005
+
+[Turn over
+
+--- Page 8 ---
+8
+9
+Answer the whole of this question on one sheet of graph paper.
+The heights (h cm) of 270 students in a school are measured and the results are shown in the table.
+h
+120 < h
+130 < h
+140 < h
+150 < h
+160 < h
+170 < h
+180 < h
+190 < h
+
+Frequency
+15
+24
+36
+45
+50
+43
+37
+20
+
+130
+140
+150
+160
+170
+180
+190
+200
+
+(a) Write down the modal group.
+
+[1]
+
+(b) (i) Calculate an estimate of the mean height.
+
+[4]
+
+(ii) Explain why the answer to part (b)(i) is an estimate.
+
+[1]
+
+(c) The following table shows the cumulative frequencies for the heights of the students.
+
+h
+h
+h
+h
+h
+h
+h
+h
+h
+
+h
+120
+130
+140
+150
+160
+170
+180
+190
+200
+
+Cumulative frequency
+0
+p
+q
+r
+120
+170
+213
+250
+270
+
+Write down the values of p, q and r.
+
+[2]
+
+(d) Using a scale of 1cm to 5 units, draw a horizontal h-axis, starting at h = 120.
+Using a scale of 1cm to 20 units on the vertical axis, draw a cumulative frequency diagram.
+
+[5]
+
+(e) Use your diagram to find
+(i) the median height,
+
+[1]
+
+(ii) the upper quartile,
+
+[1]
+
+(iii) the inter-quartile range,
+
+[1]
+
+(iv) the 60th percentile.
+
+[1]
+
+(f) All the players in the school’s basketball team are chosen from the 30 tallest students.
+Use your diagram to find the least possible height of any player in the basketball team.
+
+[2]
+
+Permission to reproduce items where third-party owned material protected by copyright is included has been sought and cleared where possible. Every reasonable effort has
+been made by the publisher (UCLES) to trace copyright holders, but if any items requiring clearance have unwittingly been included, the publisher will be pleased to make
+amends at the earliest possible opportunity.
+University of Cambridge International Examinations is part of the University of Cambridge Local Examinations Syndicate (UCLES), which is itself a department of the
+University of Cambridge.
+
+© UCLES 2005
+
+0580/04, 0581/04 Nov 2005
