@@ -23,3 +23,33 @@ Implemented and committed the shared page CSV publisher, verifier, and standard-
 - Mapping review JSON is expected to have a top-level `chapters` object keyed by paths relative to each `papers_<SUBJECT>_text` directory; each chapter maps to rows using the exact schema in the task brief.
 - Page range verification requires a known PDF page count. The verifier discovers it through `pdfinfo` when available, or accepts explicit counts through its Python API. If neither supplies a count, positive page values can still be checked, but upper-bound verification cannot be established.
 - Publisher and verifier are implemented for Task 1; this task did not create subject mapping review files or publish real chapter CSV sidecars.
+
+## Round 1 fix
+
+Addressed both review findings:
+
+- Mapped rows now require nonempty `source_pdf`, `source_sha256`, and `evidence`. Null-page rows retain the existing behavior and require a limitation instead.
+- The verifier now requires the manifest provenance row list to match the CSV row count and checks each manifest question against the corresponding CSV question before checking hashes or page bounds.
+- Added regression coverage for each missing mapped-row provenance field and for both truncated and reordered manifest records.
+
+Command:
+
+```text
+python -m unittest tests.test_page_csvs -v
+```
+
+Output:
+
+```text
+test_publisher_rejects_missing_mapped_row_provenance (tests.test_page_csvs.PageCsvTests.test_publisher_rejects_missing_mapped_row_provenance) ... ok
+test_publisher_validates_six_inputs_before_writing_any_sidecar (tests.test_page_csvs.PageCsvTests.test_publisher_validates_six_inputs_before_writing_any_sidecar) ... ok
+test_publishes_and_verifies_all_six_subjects (tests.test_page_csvs.PageCsvTests.test_publishes_and_verifies_all_six_subjects) ... ok
+test_rejects_page_outside_known_pdf_page_count (tests.test_page_csvs.PageCsvTests.test_rejects_page_outside_known_pdf_page_count) ... ok
+test_round_trip_preserves_order_duplicates_quotes_and_blank_pages (tests.test_page_csvs.PageCsvTests.test_round_trip_preserves_order_duplicates_quotes_and_blank_pages) ... ok
+test_verifier_rejects_truncated_or_misaligned_manifest_rows (tests.test_page_csvs.PageCsvTests.test_verifier_rejects_truncated_or_misaligned_manifest_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.258s
+
+OK
+```

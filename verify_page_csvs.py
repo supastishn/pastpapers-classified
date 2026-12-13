@@ -42,7 +42,20 @@ def verify(root, manifest_path=None, page_counts=None):
             rows = read_page_csv(csv_path)
             if [row["question"] for row in rows] != expected:
                 errors.append(f"{csv_path}: references/order differ from chapter text")
-            for row, provenance in zip(rows, chapter.get("rows", [])):
+            provenance_rows = chapter.get("rows")
+            if not isinstance(provenance_rows, list):
+                errors.append(f"{csv_path}: manifest rows must be a list")
+                continue
+            if len(provenance_rows) != len(rows):
+                errors.append(
+                    f"{csv_path}: manifest row count {len(provenance_rows)} does not match CSV row count {len(rows)}"
+                )
+                continue
+            if any(not isinstance(provenance, dict) or provenance.get("question") != row["question"]
+                   for row, provenance in zip(rows, provenance_rows)):
+                errors.append(f"{csv_path}: manifest question sequence does not match CSV")
+                continue
+            for row, provenance in zip(rows, provenance_rows):
                 source = provenance.get("source_pdf", "")
                 source_hash = provenance.get("source_sha256", "")
                 if source_hash:

@@ -100,6 +100,10 @@ def _validate_input(subject_root, review_path):
                 raise ValueError(f"{review_path}: {relative} row {index + 1} needs a limitation for a blank page")
             if page is not None and row["limitation"]:
                 raise ValueError(f"{review_path}: {relative} mapped row must have empty limitation")
+            if page is not None and not all(row[field].strip() for field in ("source_pdf", "evidence", "source_sha256")):
+                raise ValueError(
+                    f"{review_path}: {relative} mapped row {index + 1} needs source_pdf, evidence, and source_sha256"
+                )
             actual.append(row["question"])
         if actual != expected:
             raise ValueError(f"{review_path}: reference sequence mismatch for {relative}")
