@@ -100,6 +100,7 @@ const classifiedState = {
   subjectCache: new Map(),
   chapterTextCache: new Map(),
   activeLines: [],
+  activeRows: [],
   clickedQuestions: loadClickedQuestions(),
 };
 function mapSessionToken(rawSession) {
@@ -221,7 +222,69 @@ function buildSearchTerm(questionNumber, useQPrefix) {
   }
   return useQPrefix ? `Q${questionNumber}` : questionNumber;
 }
-function buildPaperUrls(parsed, overrideDocType) {
+function buildChapterPdfUrl(basePdfUrl, question, page) {
+  const validPage = Number.isInteger(page) && page > 0;
+  return validPage ? `${basePdfUrl}#page=${page}` : `${basePdfUrl}#search=${encodeURIComponent(question)}`;
+}
+function parseChapterText(rawText) {
+  return rawText
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .filter((line) => line && !/^Chapter\s+\d+\s*:/i.test(line))
+    .map((reference) => ({ reference, page: null }));
+}
+function parseChapterCsv(csvText) {
+  const records = [];
+  let fields = [];
+  let field = "";
+  let quoted = false;
+  for (let index = 0; index < csvText.length; index += 1) {
+    const char = csvText[index];
+    if (quoted) {
+      if (char === '"' && csvText[index + 1] === '"') {
+        field += '"';
+        index += 1;
+      } else if (char === '"') {
+        quoted = false;
+      } else {
+        field += char;
+      }
+    } else if (char === '"') {
+      if (field) throw new Error("Unexpected quote in CSV field");
+      quoted = true;
+    } else if (char === ",") {
+      fields.push(field);
+      field = "";
+    } else if (char === "\n" || char === "\r") {
+      if (char === "\r" && csvText[index + 1] === "\n") index += 1;
+      fields.push(field);
+      if (fields.some((value) => value !== "") || records.length === 0) records.push(fields);
+      fields = [];
+      field = "";
+    } else {
+      field += char;
+    }
+  }
+  if (quoted) throw new Error("Unclosed quoted CSV field");
+  fields.push(field);
+  if (fields.some((value) => value !== "") || records.length === 0) records.push(fields);
+  if (records[0].length !== 2 || records[0][0].replace(/^\uFEFF/, "") !== "question" || records[0][1] !== "page") {
+    throw new Error('CSV header must be "question,page"');
+  }
+  return records.slice(1).map((row) => {
+    if (row.length !== 2 || !row[0]) throw new Error("CSV rows must contain a question and page cell");
+    if (row[1] !== "" && !/^[1-9]\d*$/.test(row[1])) throw new Error(`Invalid page value "${row[1]}"`);
+    return { reference: row[0], page: row[1] === "" ? null : Number(row[1]) };
+  });
+}
+function validateChapterCsv(csvText, textRows) {
+  const csvRows = parseChapterCsv(csvText);
+  if (csvRows.length !== textRows.length || csvRows.some((row, index) => row.reference !== textRows[index].reference)) {
+    throw new Error("CSV question sequence does not match the chapter text");
+  }
+  return csvRows;
+}
+function buildPaperUrls(parsed, overrideDocType, page) {
   const docType = overrideDocType || parsed.docType;
   if (parsed.board === "edexcel") {
     const sessionLabel = { jan: "JAN", jun: "M/J", nov: "O/N" }[parsed.sessionCode];
@@ -234,14 +297,18 @@ function buildPaperUrls(parsed, overrideDocType) {
       ? sourcePath
       : `https://www.physicsandmathstutor.com/past-papers/gcse-physics/edexcel-igcse-paper-${parsed.paperCode[0]}/`;
     return { filename: sourcePath ? sourcePath.split("/").pop() : filename, basePdfUrl,
-      viewerPdfUrl: searchTerm && sourcePath && docType === "qp" ? `${basePdfUrl}#search=${encodeURIComponent(searchTerm)}` : basePdfUrl,
+      viewerPdfUrl: page
+        ? buildChapterPdfUrl(basePdfUrl, searchTerm || parsed.rawQuestion || `Q${parsed.questionNumber}`, page)
+        : searchTerm && sourcePath && docType === "qp" ? `${basePdfUrl}#search=${encodeURIComponent(searchTerm)}` : basePdfUrl,
       downloadUrl: basePdfUrl, searchTerm, docType };
   }
   const requested = `${parsed.subjectCode}_${parsed.sessionCode}${parsed.yearTwoDigit}_${docType}_${parsed.paperCode}.pdf`;
   const filename = chemistryAliases.get(requested) || requested;
   const basePdfUrl = `${PAPACAMBRIDGE_UPLOAD_BASE}${filename}`;
   const searchTerm = buildSearchTerm(parsed.questionNumber, prefixQCheckbox.checked);
-  const viewerPdfUrl = searchTerm ? `${basePdfUrl}#search=${encodeURIComponent(searchTerm)}` : basePdfUrl;
+  const viewerPdfUrl = page
+    ? buildChapterPdfUrl(basePdfUrl, searchTerm || parsed.rawQuestion || `Q${parsed.questionNumber}`, page)
+    : searchTerm ? `${basePdfUrl}#search=${encodeURIComponent(searchTerm)}` : basePdfUrl;
   const downloadUrl = `${PAPACAMBRIDGE_DOWNLOAD_BASE}${encodeURIComponent(basePdfUrl)}`;
   return {
     filename,
@@ -808,12 +875,12 @@ function updateClickedCountBadge() {
 }
 function renderChapterQuestions() {
   const query = questionFilterInput.value.trim().toLowerCase();
-  const filteredLines = query
-    ? classifiedState.activeLines.filter((line) => line.toLowerCase().includes(query))
-    : classifiedState.activeLines;
+  const filteredRows = query
+    ? classifiedState.activeRows.filter((row) => row.reference.toLowerCase().includes(query))
+    : classifiedState.activeRows;
   chapterQuestionsList.textContent = "";
   chapterQuestionsCount.textContent = query
-    ? `${filteredLines.length} / ${classifiedState.activeLines.length}`
+    ? `${filteredRows.length} / ${classifiedState.activeRows.length}`
     : `${classifiedState.activeLines.length}`;
   updateClickedCountBadge();
   if (classifiedState.activeLines.length === 0) {
@@ -823,14 +890,15 @@ function renderChapterQuestions() {
     chapterQuestionsList.appendChild(note);
     return;
   }
-  if (filteredLines.length === 0) {
+  if (filteredRows.length === 0) {
     const note = document.createElement("div");
     note.className = "question-item-note";
     note.textContent = `No questions match "${questionFilterInput.value.trim()}".`;
     chapterQuestionsList.appendChild(note);
     return;
   }
-  for (const line of filteredLines) {
+  for (const row of filteredRows) {
+    const line = row.reference;
     const isClicked = classifiedState.clickedQuestions.has(line);
     const btn = document.createElement("button");
     btn.type = "button";
@@ -850,11 +918,29 @@ function renderChapterQuestions() {
       btn.classList.add("clicked");
       updateClickedCountBadge();
       paperInput.value = line;
-      updatePreviewFromInput();
-      openCurrentPaper();
+      openChapterQuestion(row);
     });
     chapterQuestionsList.appendChild(btn);
   }
+}
+function openChapterQuestion(row) {
+  const parsed = parsePaperReference(row.reference, getSelectedDocType());
+  if (!parsed || parsed.error) {
+    paperInput.value = row.reference;
+    openCurrentPaper();
+    return;
+  }
+  const urls = buildPaperUrls(parsed, undefined, row.page);
+  renderPreview(parsed);
+  saveHistoryItem(row.reference);
+  const openedWindow = window.open(urls.viewerPdfUrl, "_blank", "noopener");
+  if (!openedWindow) {
+    showStatus("Your browser blocked the new tab popup.", "warning", urls.viewerPdfUrl);
+    statusBanner.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    return;
+  }
+  const locationNote = row.page ? ` on PDF page ${row.page}` : ` with search "${urls.searchTerm}"`;
+  showStatus(`Opened ${urls.filename}${locationNote}.`, "success");
 }
 async function selectChapter(chapterObj, paperObj) {
   classifiedState.selectedChapterId = chapterObj.id;
@@ -886,13 +972,32 @@ async function selectChapter(chapterObj, paperObj) {
       }
       classifiedState.chapterTextCache.set(chapterObj.id, rawText);
     }
-    classifiedState.activeLines = rawText
-      .split(/\r?\n/)
-      .map((line) => line.trim())
-      .filter((line) => line && !/^Chapter\s+\d+\s*:/i.test(line));
+    const textRows = parseChapterText(rawText);
+    let rows = textRows;
+    try {
+      let csvText = null;
+      if (chapterObj.localCsvFile) {
+        csvText = await chapterObj.localCsvFile.text();
+      } else {
+        const csvUrl = chapterObj.url.replace(/\.txt(?=$|[?#])/i, ".csv");
+        const csvResponse = await fetch(csvUrl, { cache: "no-store" });
+        if (csvResponse.ok) {
+          const contentType = (csvResponse.headers.get("content-type") || "").toLowerCase();
+          if (!contentType.includes("text/html")) csvText = await csvResponse.text();
+        }
+      }
+      if (csvText !== null) {
+        rows = validateChapterCsv(csvText, textRows);
+      }
+    } catch (error) {
+      console.error(`Could not load page CSV for ${chapterObj.name}; using TXT list.`, error);
+    }
+    classifiedState.activeRows = rows;
+    classifiedState.activeLines = rows.map((row) => row.reference);
     renderChapterQuestions();
   } catch {
     classifiedState.activeLines = [];
+    classifiedState.activeRows = [];
     chapterQuestionsCount.textContent = "Unavailable";
     const note = document.createElement("div");
     note.className = "question-item-note";
@@ -1113,6 +1218,11 @@ async function openChapterDirectly() {
 function loadFromLocalFileList(fileList) {
   const files = Array.from(fileList || []);
   const grouped = new Map();
+  const localCsvFiles = new Map();
+  for (const file of files) {
+    const relPath = (file.webkitRelativePath || file.name).replace(/\\/g, "/");
+    if (/\.csv$/i.test(relPath)) localCsvFiles.set(relPath.toLowerCase(), file);
+  }
   for (const subject of classifiedState.subjects) {
     grouped.set(subject, new Map());
   }
@@ -1143,6 +1253,7 @@ function loadFromLocalFileList(fileList) {
       name: filename,
       label: formatChapterLabel(filename),
       localFile: file,
+      localCsvFile: localCsvFiles.get(relPath.replace(/\.txt$/i, ".csv").toLowerCase()) || null,
     });
   }
   classifiedState.usingLocalFiles = true;

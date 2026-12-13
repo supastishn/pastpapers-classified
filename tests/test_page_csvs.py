@@ -1,6 +1,8 @@
 import csv
 import hashlib
 import json
+import re
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
@@ -10,6 +12,72 @@ from verify_page_csvs import validate_page, verify
 
 
 class PageCsvTests(unittest.TestCase):
+    def test_viewer_csv_parser_and_page_url_builder(self):
+        app_source = (Path(__file__).parents[1] / "app.js").read_text(encoding="utf-8")
+
+        def function_source(name):
+            match = re.search(rf"function {name}\([^)]*\) \{{", app_source)
+            self.assertIsNotNone(match, f"{name} must be defined in app.js")
+            start = match.start()
+            depth = 0
+            for index in range(match.end() - 1, len(app_source)):
+                if app_source[index] == "{":
+                    depth += 1
+                elif app_source[index] == "}":
+                    depth -= 1
+                    if depth == 0:
+                        return app_source[start:index + 1]
+            self.fail(f"Could not find end of {name}")
+
+        functions = "\n".join(function_source(name) for name in ("parseChapterCsv", "validateChapterCsv", "parseChapterText", "buildChapterPdfUrl", "buildSearchTerm", "buildPaperUrls"))
+        script = functions + "\n" + r'''
+const PAPACAMBRIDGE_UPLOAD_BASE = 'https://archive.test/upload/';
+const PAPACAMBRIDGE_DOWNLOAD_BASE = 'https://archive.test/download?files=';
+const prefixQCheckbox = { checked: true };
+const chemistryAliases = new Map([['0620_s26_qp_42.pdf', 'bundled-0620_s26_qp_42.pdf']]);
+const physicsPaperSources = new Map([['4PH1/1P/M/J/26', { pdf: 'local/physics-variant-4ph1-1p-mj26.pdf' }]]);
+const rows = parseChapterCsv('question,page\r\n"0610/42/F/M/26 Q3, (a)",12\r\n0610/41/O/N/25 Q2,\r\n');
+if (rows.length !== 2 || rows[0].reference !== '0610/42/F/M/26 Q3, (a)' || rows[0].page !== 12 || rows[1].page !== null) throw new Error('CSV parser fixture failed');
+const expected = parseChapterText('Q1\nQ2\n');
+if (validateChapterCsv('question,page\nQ1,2\nQ2,\n', expected)[0].page !== 2) throw new Error('ordered CSV validation failed');
+let mismatched = false;
+try { validateChapterCsv('question,page\nQ2,2\nQ1,\n', expected); } catch { mismatched = true; }
+if (!mismatched) throw new Error('mismatched question order accepted');
+for (const bad of ['0', '-1', '1.5', 'abc']) {
+  let rejected = false;
+  try { parseChapterCsv('question,page\nQ1,' + bad + '\n'); } catch { rejected = true; }
+  if (!rejected) throw new Error('Malformed page accepted: ' + bad);
+}
+if (buildChapterPdfUrl('https://example.test/paper.pdf', 'Q1', 3) !== 'https://example.test/paper.pdf#page=3') throw new Error('page URL failed');
+if (buildChapterPdfUrl('https://example.test/paper.pdf', 'Q2(b)', null) !== 'https://example.test/paper.pdf#search=Q2(b)') throw new Error('blank page fallback failed');
+if (buildChapterPdfUrl('https://example.test/paper.pdf', 'Q2', 0) !== 'https://example.test/paper.pdf#search=Q2') throw new Error('invalid page fallback failed');
+const maths = buildPaperUrls({ subjectCode: '0580', paperCode: '42', sessionCode: 's', yearTwoDigit: '26', docType: 'qp', questionNumber: '3' }, undefined, 12);
+if (maths.viewerPdfUrl !== 'https://archive.test/upload/0580_s26_qp_42.pdf#page=12') throw new Error('Maths URL failed');
+const chemistry = buildPaperUrls({ subjectCode: '0620', paperCode: '42', sessionCode: 's', yearTwoDigit: '26', docType: 'qp', questionNumber: '3' }, undefined, 7);
+if (!chemistry.viewerPdfUrl.includes('bundled-0620_s26_qp_42.pdf#page=7')) throw new Error('Chemistry alias URL failed');
+const physics = buildPaperUrls({ board: 'edexcel', paperCode: '1P', sessionCode: 'jun', yearTwoDigit: '26', docType: 'qp', questionNumber: '3' }, undefined, 4);
+if (physics.viewerPdfUrl !== 'local/physics-variant-4ph1-1p-mj26.pdf#page=4') throw new Error('Physics manifest URL failed');
+'''
+        result = subprocess.run(["node", "-e", script], capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_text_reference_parser_keeps_legacy_order_and_duplicates(self):
+        app_source = (Path(__file__).parents[1] / "app.js").read_text(encoding="utf-8")
+        match = re.search(r"function parseChapterText\([^)]*\) \{", app_source)
+        self.assertIsNotNone(match, "parseChapterText must be defined in app.js")
+        start = match.start()
+        depth = 0
+        for index in range(match.end() - 1, len(app_source)):
+            if app_source[index] == "{": depth += 1
+            elif app_source[index] == "}":
+                depth -= 1
+                if depth == 0:
+                    function = app_source[start:index + 1]
+                    break
+        script = function + "\nconst rows = parseChapterText('Chapter 1: Example\\nQ2\\nQ1\\nQ1\\n'); if (JSON.stringify(rows.map(row => row.reference)) !== JSON.stringify(['Q2', 'Q1', 'Q1'])) throw new Error('legacy TXT order failed');"
+        result = subprocess.run(["node", "-e", script], capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+
     def test_round_trip_preserves_order_duplicates_quotes_and_blank_pages(self):
         rows = [
             {"question": '0610/42/F/M/26 Q3, "part a"', "page": 12},
