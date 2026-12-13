@@ -34,3 +34,21 @@ The full Python test verifies the shared publisher/verifier. The viewer behavior
 ## Commit
 
 The implementation, tests, and this report are included together in the Task 2 commit.
+
+## Round 1 review fix
+
+Physics page fragments now require a resolved `paper_sources.json` `sourcePath` for a question paper. Without that exact source, the viewer retains the prior generic Physics URL without applying the mapped page. The focused browser-independent URL fixture clears the Physics source map, supplies a page mapping, and checks that the generic URL has no fragment.
+
+Verification:
+
+```text
+$ python -m unittest tests.test_page_csvs.PageCsvTests.test_viewer_csv_parser_and_page_url_builder
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.091s
+
+OK
+
+$ node --check app.js
+[exit 0; no output]
+```

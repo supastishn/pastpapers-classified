@@ -297,7 +297,7 @@ function buildPaperUrls(parsed, overrideDocType, page) {
       ? sourcePath
       : `https://www.physicsandmathstutor.com/past-papers/gcse-physics/edexcel-igcse-paper-${parsed.paperCode[0]}/`;
     return { filename: sourcePath ? sourcePath.split("/").pop() : filename, basePdfUrl,
-      viewerPdfUrl: page
+      viewerPdfUrl: page && sourcePath && docType === "qp"
         ? buildChapterPdfUrl(basePdfUrl, searchTerm || parsed.rawQuestion || `Q${parsed.questionNumber}`, page)
         : searchTerm && sourcePath && docType === "qp" ? `${basePdfUrl}#search=${encodeURIComponent(searchTerm)}` : basePdfUrl,
       downloadUrl: basePdfUrl, searchTerm, docType };

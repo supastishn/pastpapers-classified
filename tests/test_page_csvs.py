@@ -57,6 +57,9 @@ const chemistry = buildPaperUrls({ subjectCode: '0620', paperCode: '42', session
 if (!chemistry.viewerPdfUrl.includes('bundled-0620_s26_qp_42.pdf#page=7')) throw new Error('Chemistry alias URL failed');
 const physics = buildPaperUrls({ board: 'edexcel', paperCode: '1P', sessionCode: 'jun', yearTwoDigit: '26', docType: 'qp', questionNumber: '3' }, undefined, 4);
 if (physics.viewerPdfUrl !== 'local/physics-variant-4ph1-1p-mj26.pdf#page=4') throw new Error('Physics manifest URL failed');
+physicsPaperSources.clear();
+const unresolvedPhysics = buildPaperUrls({ board: 'edexcel', paperCode: '1P', sessionCode: 'jun', yearTwoDigit: '26', docType: 'qp', questionNumber: '3' }, undefined, 4);
+if (unresolvedPhysics.viewerPdfUrl !== 'https://www.physicsandmathstutor.com/past-papers/gcse-physics/edexcel-igcse-paper-1/') throw new Error('Unresolved Physics source must preserve the generic URL without a page fragment');
 '''
         result = subprocess.run(["node", "-e", script], capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stderr)
