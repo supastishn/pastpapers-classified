@@ -35,7 +35,9 @@ class PageCsvTests(unittest.TestCase):
 const PAPACAMBRIDGE_UPLOAD_BASE = 'https://archive.test/upload/';
 const PAPACAMBRIDGE_DOWNLOAD_BASE = 'https://archive.test/download?files=';
 const prefixQCheckbox = { checked: true };
-const chemistryAliases = new Map([['0620_s26_qp_42.pdf', 'bundled-0620_s26_qp_42.pdf']]);
+const paperAliases = new Map([['0620_s26_qp_42.pdf', 'bundled-0620_s26_qp_42.pdf'], ['0610_s09_qp_32.pdf', '0610_s09_qp_3.pdf']]);
+const biology = buildPaperUrls({subjectCode:'0610', paperCode:'32', sessionCode:'s', yearTwoDigit:'09', docType:'qp', questionNumber:'1'}, undefined, 18);
+if (biology.viewerPdfUrl !== 'https://archive.test/upload/0610_s09_qp_3.pdf#page=18') throw new Error('Bundled Biology URL failed');
 const physicsPaperSources = new Map([['4PH1/1P/M/J/26', { pdf: 'local/physics-variant-4ph1-1p-mj26.pdf' }]]);
 const rows = parseChapterCsv('question,page\r\n"0610/42/F/M/26 Q3, (a)",12\r\n0610/41/O/N/25 Q2,\r\n');
 if (rows.length !== 2 || rows[0].reference !== '0610/42/F/M/26 Q3, (a)' || rows[0].page !== 12 || rows[1].page !== null) throw new Error('CSV parser fixture failed');
@@ -241,7 +243,7 @@ if (unresolvedPhysics.viewerPdfUrl !== 'https://www.physicsandmathstutor.com/pas
                 self.assertEqual(list(root.glob("papers_*_text/**/chapter1.csv")), [])
 
     def test_verifier_rejects_truncated_or_misaligned_manifest_rows(self):
-        for alteration in ("truncate", "reorder"):
+        for alteration in ("truncate", "reorder", "page"):
             with self.subTest(alteration=alteration), tempfile.TemporaryDirectory() as directory:
                 root = Path(directory)
                 reviews = {}
@@ -269,6 +271,8 @@ if (unresolvedPhysics.viewerPdfUrl !== 'https://www.physicsandmathstutor.com/pas
                 records = manifest["chapters"][0]["rows"]
                 if alteration == "truncate":
                     manifest["chapters"][0]["rows"] = records[:1]
+                elif alteration == "page":
+                    records[0]["page"] = 2
                 else:
                     manifest["chapters"][0]["rows"] = list(reversed(records))
                 manifest_path.write_text(json.dumps(manifest), encoding="utf-8")

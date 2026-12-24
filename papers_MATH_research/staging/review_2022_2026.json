@@ -398,9 +398,9 @@
     "ref": "0580/22/F/M/22 Q18",
     "paper_calculator_allowed": true,
     "recovered_completed_record": true,
-    "evidence": "--- Page 9 ---\n9\n19 y is inversely proportional to the square root of (x +4).\nWhen x = 5, y = 2.\nFind y when x = 77.\n\ny =  [3]\n20 Solve the simultaneous equations.\nYou must show all your working.\n3x + y = 11\nx 2 - 2y = 18\n\nx =  y = \nx =  y =  [5]\n© UCLES 2022\n\n0580/22/F/M/22\n\n[Turn over\n\n",
+    "evidence": "Mrs Kohli buys a jacket, 2 shirts and a hat.",
     "evidence_pages": [
-      9
+      8
     ],
     "evidence_scope": "Verbatim source pages containing the question and its parent context; extraction order is preserved.",
     "non_calculator_practice": false,
@@ -1538,9 +1538,9 @@
     "ref": "0580/22/F/M/24 Q11",
     "paper_calculator_allowed": true,
     "recovered_completed_record": true,
-    "evidence": "--- Page 6 ---\n6\n12 Farid spins a three-sided spinner with sides labelled A, B and C.\nThe probability that the spinner lands on C is 0.35 .\nFarid spins the spinner 40 times.\nCalculate the number of times he expects the spinner to land on C.\n\n [1]\n13 The bearing of B from A is 107°.\nCalculate the bearing of A from B.\n\n [2]\n14 A train, 1750 metres long, is travelling at 55 km/h.\nCalculate how long it will take for the whole train to completely cross a bridge that is 480 metres long.\nGive your answer in seconds, correct to the nearest second.\n\n s [3]\n\n© UCLES 2024\n\n0580/22/F/M/24\n\n",
+    "evidence": "Without using a calculator, work out",
     "evidence_pages": [
-      6
+      5
     ],
     "evidence_scope": "Verbatim source pages containing the question and its parent context; extraction order is preserved.",
     "non_calculator_practice": true,

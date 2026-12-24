@@ -1,0 +1,1287 @@
+{
+  "assigned_sources": 28,
+  "completed_sources": 28,
+  "complete": true,
+  "papers": [
+    {
+      "file": "0580_m18_qp_22.txt",
+      "source": "papers_MATH_text/paper2/0580_m18_qp_22.txt",
+      "status": "paper_audit",
+      "cover_component": "22",
+      "variant": "2",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/22",
+        "Paper 2 (Extended)",
+        "February/March 2018"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 22,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "limitations": [
+        "Diagram-only angle, triangle and unspecified transformation relationships unresolved."
+      ],
+      "question_instruction_exceptions": [
+        {
+          "question": "12",
+          "instruction": "Explicit question-level calculator prohibition",
+          "evidence": "Without using your calculator"
+        }
+      ],
+      "source_sha256": "e6dfff579de6632ff274227ff99c86273673e89c4103dff25f794068c7c8a9e8"
+    },
+    {
+      "file": "0580_m18_qp_42.txt",
+      "source": "papers_MATH_text/paper4/0580_m18_qp_42.txt",
+      "status": "paper_audit",
+      "cover_component": "42",
+      "variant": "2",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/42",
+        "Paper 4 (Extended)",
+        "February/March 2018"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 11,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "limitations": [],
+      "question_instruction_exceptions": [],
+      "source_sha256": "7782022d642789e28a2da34d20bb367914c191ab5064e02d8cdae74f930d8511"
+    },
+    {
+      "file": "0580_m19_qp_22.txt",
+      "source": "papers_MATH_text/paper2/0580_m19_qp_22.txt",
+      "status": "paper_audit",
+      "cover_component": "22",
+      "variant": "2",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/22",
+        "Paper 2 (Extended)",
+        "February/March 2019"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 24,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "limitations": [
+        "Q24 triangle connectivity absent from text."
+      ],
+      "question_instruction_exceptions": [
+        {
+          "question": "21",
+          "instruction": "Explicit question-level calculator prohibition",
+          "evidence": "Without using a calculator"
+        }
+      ],
+      "source_sha256": "ebb355c093507b3aa1825164fef3a2d9e3c7a91fbec9f3a92a1fe10960410b36"
+    },
+    {
+      "file": "0580_m19_qp_42.txt",
+      "source": "papers_MATH_text/paper4/0580_m19_qp_42.txt",
+      "status": "paper_audit",
+      "cover_component": "42",
+      "variant": "2",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/42",
+        "Paper 4 (Extended)",
+        "February/March 2019"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 11,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "limitations": [
+        "Q2(a) unspecified transformations unresolved because grid shapes are absent."
+      ],
+      "question_instruction_exceptions": [],
+      "source_sha256": "b0325a4accaff431f30a3b94a3269eeeed13484741f2061dc5020e8d3bca056c"
+    },
+    {
+      "file": "0580_s18_qp_21.txt",
+      "source": "papers_MATH_text/paper2/0580_s18_qp_21.txt",
+      "status": "paper_audit",
+      "cover_component": "21",
+      "variant": "1",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/21",
+        "Paper 2 (Extended)",
+        "May/June 2018"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 24,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "limitations": [
+        "Q7 missing triangle angle marking unresolved."
+      ],
+      "question_instruction_exceptions": [
+        {
+          "question": "13",
+          "instruction": "Explicit question-level calculator prohibition",
+          "evidence": "Without using your calculator"
+        }
+      ],
+      "source_sha256": "21f5c5db9ffd0ee82d01b411fae8d9b552d38e60adcd50d2a046c67f712b0bdf"
+    },
+    {
+      "file": "0580_s18_qp_22.txt",
+      "source": "papers_MATH_text/paper2/0580_s18_qp_22.txt",
+      "status": "paper_audit",
+      "cover_component": "22",
+      "variant": "2",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/22",
+        "Paper 2 (Extended)",
+        "May/June 2018"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 25,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "limitations": [],
+      "question_instruction_exceptions": [
+        {
+          "question": "6",
+          "evidence": "Without using your calculator"
+        }
+      ],
+      "source_sha256": "6843ff122a8eba70168c738755148365d22ebba346d6749e4e9118df42cdc837"
+    },
+    {
+      "file": "0580_s18_qp_23.txt",
+      "source": "papers_MATH_text/paper2/0580_s18_qp_23.txt",
+      "status": "paper_audit",
+      "cover_component": "23",
+      "variant": "3",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/23",
+        "Paper 2 (Extended)",
+        "May/June 2018"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 26,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "limitations": [
+        "Q23: Angle x depends on diagram connectivity lost in TXT; three lengths alone do not specify where x lies.",
+        "Q26(a): Unspecified transformation relies on grid shape geometry absent in TXT; cannot exclude removed shear/stretch."
+      ],
+      "question_instruction_exceptions": [
+        {
+          "question": "15",
+          "evidence": "Without using a calculator"
+        }
+      ],
+      "source_sha256": "2658344f9c96c03c9cccaaaafa4685ee1012e3e797b2ade06512b88a7936402a"
+    },
+    {
+      "file": "0580_s18_qp_41.txt",
+      "source": "papers_MATH_text/paper4/0580_s18_qp_41.txt",
+      "status": "paper_audit",
+      "cover_component": "41",
+      "variant": "1",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/41",
+        "Paper 4 (Extended)",
+        "May/June 2018"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 12,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "limitations": [
+        "Q4(a)(i): Unspecified transformation depends on lost triangle geometry; cannot rule out removed shear/stretch.",
+        "Q4(a)(ii): Unspecified transformation depends on lost triangle geometry; cannot rule out removed shear/stretch.",
+        "Q4(a)(iii): Unspecified transformation depends on lost triangle geometry; cannot rule out removed shear/stretch."
+      ],
+      "question_instruction_exceptions": [],
+      "source_sha256": "49a2fc637bb81085ee05b0b1cb6339999d72a700f2ce5ae3f401101dc439a6ec"
+    },
+    {
+      "file": "0580_s18_qp_42.txt",
+      "source": "papers_MATH_text/paper4/0580_s18_qp_42.txt",
+      "status": "paper_audit",
+      "cover_component": "42",
+      "variant": "2",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/42",
+        "Paper 4 (Extended)",
+        "May/June 2018"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 9,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "limitations": [
+        "Q3(b): Unspecified transformation depends on absent triangle grid geometry; cannot exclude removed shear/stretch."
+      ],
+      "question_instruction_exceptions": [],
+      "source_sha256": "c0bca6a2f9f24b7921ebf11a3a2259ca2502680cd1ab55d27cfe1e30388d738d"
+    },
+    {
+      "file": "0580_s18_qp_43.txt",
+      "source": "papers_MATH_text/paper4/0580_s18_qp_43.txt",
+      "status": "paper_audit",
+      "cover_component": "43",
+      "variant": "3",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/43",
+        "Paper 4 (Extended)",
+        "May/June 2018"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 10,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "limitations": [],
+      "question_instruction_exceptions": [],
+      "source_sha256": "1e1b7f45337f001bdd37cc75fb82db2bf8f73e9e1efafcdfec47326480f32dc4"
+    },
+    {
+      "file": "0580_s19_qp_21.txt",
+      "source": "papers_MATH_text/paper2/0580_s19_qp_21.txt",
+      "status": "paper_audit",
+      "cover_component": "21",
+      "variant": "1",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/21",
+        "Paper 2 (Extended)",
+        "May/June 2019"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 26,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "limitations": [],
+      "question_instruction_exceptions": [
+        {
+          "question": "14",
+          "evidence": "Without using a calculator"
+        }
+      ],
+      "source_sha256": "669a76312a9a7eb0d0a27b9a2440df346a93b6a336c68a43319d3108a0db9ed7"
+    },
+    {
+      "file": "0580_s19_qp_22.txt",
+      "source": "papers_MATH_text/paper2/0580_s19_qp_22.txt",
+      "status": "paper_audit",
+      "cover_component": "22",
+      "variant": "2",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/22",
+        "Paper 2 (Extended)",
+        "May/June 2019"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 25,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "limitations": [
+        "Q7: Triangle area relies on missing perpendicular height marking; cannot verify whether given lengths are base/height.",
+        "Q25(a): Unspecified transformation needs missing grid shape geometry; cannot exclude removed shear/stretch.",
+        "Q25(b): Unspecified transformation needs missing grid shape geometry; cannot exclude removed shear/stretch."
+      ],
+      "question_instruction_exceptions": [
+        {
+          "question": "13",
+          "evidence": "Without using a calculator"
+        }
+      ],
+      "source_sha256": "f65f777ca33806806c752e11be066ad14157514a7df0921576ce8cfbe1683d6e"
+    },
+    {
+      "file": "0580_s19_qp_23.txt",
+      "source": "papers_MATH_text/paper2/0580_s19_qp_23.txt",
+      "cover_component": "23",
+      "variant": "3",
+      "source_sha256": "dde857a6bd0126721afd8f5027d7745574b7329fe8d25cf4b6c639a24c636e02",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/23",
+        "Paper 2 (Extended)",
+        "May/June 2019"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 25,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "limitations": [],
+      "question_instruction_exceptions": [
+        {
+          "question": "9",
+          "evidence": "Without using a calculator"
+        }
+      ]
+    },
+    {
+      "file": "0580_s19_qp_41.txt",
+      "source": "papers_MATH_text/paper4/0580_s19_qp_41.txt",
+      "cover_component": "41",
+      "variant": "1",
+      "source_sha256": "ac7be74ebeb10916435340084bdcc6c10f0eb8035f1dd2f94a0c975fcdb196d8",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/41",
+        "Paper 4 (Extended)",
+        "May/June 2019"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 11,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "limitations": [
+        "Q3(a): Field perimeter depends on missing right angles and which length belongs to which edge; TXT does not establish geometry.",
+        "Q3(b): Angle ABD requires triangle edge connections absent from TXT.",
+        "Q3(c)(i): Angle CBD requires missing field geometry.",
+        "Q3(d): Field area requires missing right-angle and edge relationships; no reliable method from TXT."
+      ],
+      "question_instruction_exceptions": []
+    },
+    {
+      "file": "0580_w18_qp_21.txt",
+      "source": "papers_MATH_text/paper2/0580_w18_qp_21.txt",
+      "cover_component": "21",
+      "variant": "1",
+      "source_sha256": "65b750ce3b2536f9810c5346fb4cbfdd6a08a78a79af12b2a4611a28f7ee4959",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/21",
+        "Paper 2 (Extended)",
+        "October/November 2018"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 23,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "limitations": [],
+      "question_instruction_exceptions": [
+        {
+          "question": "14",
+          "evidence": "Without using your calculator, work out"
+        }
+      ]
+    },
+    {
+      "file": "0580_s19_qp_42.txt",
+      "source": "papers_MATH_text/paper4/0580_s19_qp_42.txt",
+      "cover_component": "42",
+      "variant": "2",
+      "source_sha256": "e96f2b9f2661b6842660d4caff7482509c8e6f9df2193ea51842df3e1833c1c1",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/42",
+        "Paper 4 (Extended)",
+        "May/June 2019"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 11,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "limitations": [
+        "Q4(b)(i): Line diagram coordinates are omitted; cannot recover equation from textual source."
+      ],
+      "question_instruction_exceptions": []
+    },
+    {
+      "file": "0580_s19_qp_43.txt",
+      "source": "papers_MATH_text/paper4/0580_s19_qp_43.txt",
+      "cover_component": "43",
+      "variant": "3",
+      "source_sha256": "d5c0982277cfc424c9948978767655c0eeef2929d79047c523a2377999839f3c",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/43",
+        "Paper 4 (Extended)",
+        "May/June 2019"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 11,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "limitations": [
+        "Q3(b): Unspecified transformation depends on missing diagram shape geometry; cannot exclude retired shear/stretch."
+      ],
+      "question_instruction_exceptions": []
+    },
+    {
+      "file": "0580_w18_qp_22.txt",
+      "source": "papers_MATH_text/paper2/0580_w18_qp_22.txt",
+      "cover_component": "22",
+      "variant": "2",
+      "source_sha256": "99b73f28ac44eeeef6355f6c2503efb58bd7cfbedf49580f3c3a15eab5f5aa6f",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/22",
+        "Paper 2 (Extended)",
+        "October/November 2018"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 25,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "limitations": [],
+      "question_instruction_exceptions": [
+        {
+          "question": "5",
+          "evidence": "Without using a calculator, work out"
+        }
+      ]
+    },
+    {
+      "file": "0580_w18_qp_23.txt",
+      "source": "papers_MATH_text/paper2/0580_w18_qp_23.txt",
+      "cover_component": "23",
+      "variant": "3",
+      "source_sha256": "69da4b174d414801cbc38790cce5ffe880a3cf0987411a22f1d3648fd7ea1717",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/23",
+        "Paper 2 (Extended)",
+        "October/November 2018"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 26,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "limitations": [],
+      "question_instruction_exceptions": [
+        {
+          "question": "9",
+          "evidence": "Without using a calculator, work out"
+        }
+      ]
+    },
+    {
+      "file": "0580_w18_qp_41.txt",
+      "source": "papers_MATH_text/paper4/0580_w18_qp_41.txt",
+      "cover_component": "41",
+      "variant": "1",
+      "source_sha256": "a31a5bfeab3915815f7d36c1727833018fcf1ac10c80ae05ce5e7e5a3f26b427",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/41",
+        "Paper 4 (Extended)",
+        "October/November 2018"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 11,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "limitations": [
+        "Q2(a)(i): Unspecified transformation depends on grid geometry omitted in TXT.",
+        "Q2(a)(ii): Unspecified transformation depends on grid geometry omitted in TXT.",
+        "Q2(a)(iii): Unspecified transformation depends on grid geometry omitted in TXT."
+      ],
+      "question_instruction_exceptions": []
+    },
+    {
+      "file": "0580_w18_qp_42.txt",
+      "source": "papers_MATH_text/paper4/0580_w18_qp_42.txt",
+      "cover_component": "42",
+      "variant": "2",
+      "source_sha256": "17f35bd25794d25de3c0ead3b8e1a133b07ca3e382297c51c1c25642a77a6480",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/42",
+        "Paper 4 (Extended)",
+        "October/November 2018"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 12,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "limitations": [
+        "Q3(a): Unspecified A-to-B transformation depends on triangle geometry absent from TXT."
+      ],
+      "question_instruction_exceptions": []
+    },
+    {
+      "file": "0580_w18_qp_43.txt",
+      "source": "papers_MATH_text/paper4/0580_w18_qp_43.txt",
+      "cover_component": "43",
+      "variant": "3",
+      "source_sha256": "828f404e8dfd95515983faf8045e27358e1fd53c618fc9b793cfc1dafdbce43d",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/43",
+        "Paper 4 (Extended)",
+        "October/November 2018"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 10,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "limitations": [
+        "Q1(a)(i): Transformation description relies on diagram geometry absent from TXT; cannot exclude removed shear/stretch."
+      ],
+      "question_instruction_exceptions": []
+    },
+    {
+      "file": "0580_w19_qp_21.txt",
+      "source": "papers_MATH_text/paper2/0580_w19_qp_21.txt",
+      "cover_component": "21",
+      "variant": "1",
+      "source_sha256": "15d58776bf42b7641740ccbc2b441b068d6d89ca9fc667d02395605a5ea0057b",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/21",
+        "Paper 2 (Extended)",
+        "October/November 2019"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 26,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "limitations": [
+        "Q21(a): Transformation is not named and requires coordinate-grid shapes omitted from TXT."
+      ],
+      "question_instruction_exceptions": [
+        {
+          "question": "8",
+          "evidence": "Without using a calculator, work out"
+        }
+      ]
+    },
+    {
+      "file": "0580_w19_qp_22.txt",
+      "source": "papers_MATH_text/paper2/0580_w19_qp_22.txt",
+      "cover_component": "22",
+      "variant": "2",
+      "source_sha256": "931dd6b5e17ebd5cc6e63e763e370920d4034f6c4bac81abcc88f2f9a5b2cad3",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/22",
+        "Paper 2 (Extended)",
+        "October/November 2019"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 23,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "limitations": [],
+      "question_instruction_exceptions": [
+        {
+          "question": "11",
+          "evidence": "Without using a calculator, work out"
+        }
+      ]
+    },
+    {
+      "file": "0580_w19_qp_23.txt",
+      "source": "papers_MATH_text/paper2/0580_w19_qp_23.txt",
+      "cover_component": "23",
+      "variant": "3",
+      "source_sha256": "1ecccc80e5690c42b3dc7303cd10ece60f1839f46bee5d010f55b2ab59ebc494",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/23",
+        "Paper 2 (Extended)",
+        "October/November 2019"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 23,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "limitations": [],
+      "question_instruction_exceptions": [
+        {
+          "question": "15",
+          "evidence": "Without using a calculator, work out"
+        }
+      ]
+    },
+    {
+      "file": "0580_w19_qp_41.txt",
+      "source": "papers_MATH_text/paper4/0580_w19_qp_41.txt",
+      "cover_component": "41",
+      "variant": "1",
+      "source_sha256": "9321701560efa2a4301b2640c173e7961e652588dea8b6111596189e39a0233a",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/41",
+        "Paper 4 (Extended)",
+        "October/November 2019"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 11,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "limitations": [],
+      "question_instruction_exceptions": []
+    },
+    {
+      "file": "0580_w19_qp_42.txt",
+      "source": "papers_MATH_text/paper4/0580_w19_qp_42.txt",
+      "cover_component": "42",
+      "variant": "2",
+      "source_sha256": "911cb399b9b04a8a264d565e852b1daf829fc09940f61db9bb733774b5b6aafd",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/42",
+        "Paper 4 (Extended)",
+        "October/November 2019"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 9,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "limitations": [],
+      "question_instruction_exceptions": []
+    },
+    {
+      "file": "0580_w19_qp_43.txt",
+      "source": "papers_MATH_text/paper4/0580_w19_qp_43.txt",
+      "cover_component": "43",
+      "variant": "3",
+      "source_sha256": "90da00a38002bc93cf52acd7501a5ac9dbd6a7adaa344c2a7f217ff14635e927",
+      "status": "paper_audit",
+      "qualification": "Cambridge IGCSE Mathematics 0580",
+      "tier": "Extended",
+      "cover_identity_verified": true,
+      "cover_proof": [
+        "Cambridge International General Certificate of Secondary Education",
+        "0580/43",
+        "Paper 4 (Extended)",
+        "October/November 2019"
+      ],
+      "calculator_instruction": "Electronic calculators should be used.",
+      "calculator_allowed": true,
+      "question_count": 11,
+      "reviewed_questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "limitations": [
+        "Q7(a): Unspecified transformation relies on shape-grid positions omitted from TXT; cannot exclude retired shear/stretch."
+      ],
+      "question_instruction_exceptions": []
+    }
+  ]
+}

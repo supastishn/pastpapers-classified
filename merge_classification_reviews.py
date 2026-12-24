@@ -9,7 +9,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-TOPICS = {"BUS": 6, "ISL": 6, "MATH": 9, "PHYS": 8}
+TOPICS = {"BUS": 6, "ISL": 8, "MATH": 9, "PHYS": 8}
 CODES = {"BUS": "0450", "ISL": "0493", "MATH": "0580", "PHYS": "4PH1"}
 MATH_TITLES = ["Number", "Algebra and graphs", "Coordinate geometry", "Geometry", "Mensuration", "Trigonometry", "Transformations and vectors", "Probability", "Statistics"]
 
@@ -82,9 +82,15 @@ def merge(subject, paths, validate_only=False):
             component = ref.split("/")[1]
             paper = int(component[0]) if component[0] != "0" else int(component)
             topics = row.get("topics", row.get("chapters", []))
-            assert bool(topics) == (status == "classified"), row
+            chapter_status = row.get("chapter_status")
+            publishable = status == "classified" or (
+                subject == "ISL" and status == "unresolved" and chapter_status == "classified"
+            )
+            if chapter_status is not None:
+                assert chapter_status in {"classified", "unresolved"}, row
+            assert bool(topics) == publishable, row
             assert all(isinstance(t, int) and 1 <= t <= TOPICS[subject] for t in topics), row
-            if status == "classified":
+            if publishable:
                 for topic in topics:
                     chapters[(paper, topic)].add(ref)
             outcomes.append(dict(row, reference=ref, source=str(source_path.relative_to(ROOT)),

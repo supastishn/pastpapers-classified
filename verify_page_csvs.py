@@ -33,6 +33,7 @@ def verify(root, manifest_path=None, page_counts=None):
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     errors = []
     resolved_page_counts = {}
+    source_hashes = {}
     for chapter in manifest.get("chapters", []):
         chapter_path = root / chapter["chapter"]
         csv_path = root / chapter["csv"]
@@ -57,6 +58,8 @@ def verify(root, manifest_path=None, page_counts=None):
                 errors.append(f"{csv_path}: manifest question sequence does not match CSV")
                 continue
             for row, provenance in zip(rows, provenance_rows):
+                if row["page"] != provenance.get("page"):
+                    errors.append(f"{csv_path}: {row['question']}: page differs from reviewed mapping")
                 source = provenance.get("source_pdf", "")
                 source_hash = provenance.get("source_sha256", "")
                 if source_hash:
@@ -65,8 +68,11 @@ def verify(root, manifest_path=None, page_counts=None):
                         source_path = root / source_path
                     if not source_path.is_file():
                         errors.append(f"{csv_path}: source PDF missing: {source}")
-                    elif sha256_file(source_path) != source_hash:
-                        errors.append(f"{csv_path}: source PDF hash changed: {source}")
+                    else:
+                        if source_path not in source_hashes:
+                            source_hashes[source_path] = sha256_file(source_path)
+                        if source_hashes[source_path] != source_hash:
+                            errors.append(f"{csv_path}: source PDF hash changed: {source}")
                 if row["page"] is not None:
                     count = (page_counts or {}).get(source)
                     if count is None and source:

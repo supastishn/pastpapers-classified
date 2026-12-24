@@ -1,0 +1,20 @@
+{
+  "subject": "MATH",
+  "review_files": [
+    "papers_MATH_research/staging/review_2002_2011.json",
+    "papers_MATH_research/staging/review_2022_2026.json",
+    "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "papers_MATH_research/staging/finish_2015_2017/records.json",
+    "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "papers_MATH_research/staging/finish_2020_2021/records.json"
+  ],
+  "source_texts": 250,
+  "question_outcomes": 10666,
+  "statuses": {
+    "classified": 10005,
+    "retired": 523,
+    "unresolved": 138
+  },
+  "published_entries": 10703,
+  "coverage_note": "Merge validation checks supplied records; compare batch coverage against the complete source inventory separately."
+}

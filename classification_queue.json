@@ -203,8 +203,48 @@
       "session": "ses_d9034878effe1qXAf85m00Y46n",
       "output": "papers_CHEM_text/audit/finish_theory_2014_2017",
       "state": "completed"
+    },
+    {
+      "subject": "MATH",
+      "years": [
+        2012,
+        2015
+      ],
+      "session": "ses_d8fec8d8fffe1Pi75whjrdJfEV",
+      "output": "papers_MATH_research/staging/finish_checkpoint_revalidate",
+      "state": "completed"
+    },
+    {
+      "subject": "MATH",
+      "years": [
+        2015,
+        2017
+      ],
+      "session": "ses_d8fec4371ffeKlbMoMunh7xt1m",
+      "output": "papers_MATH_research/staging/finish_2015_2017",
+      "state": "completed"
+    },
+    {
+      "subject": "MATH",
+      "years": [
+        2020,
+        2021
+      ],
+      "session": "ses_d8febc254ffeB2DP2uAFzDVLPl",
+      "output": "papers_MATH_research/staging/finish_2020_2021",
+      "state": "completed_after_repair"
+    },
+    {
+      "subject": "MATH",
+      "years": [
+        2018,
+        2019
+      ],
+      "session": "ses_d8fec067bffeiUAqqnDg3OKpmL",
+      "output": "papers_MATH_research/staging/finish_2018_2019",
+      "state": "completed"
     }
   ],
   "active": [],
-  "scope": "Chemistry only; preserve all completed records; five classification workers maximum."
+  "scope": "Finish remaining Mathematics 0580 sources; preserve prior source classifications until revalidated and merged."
 }

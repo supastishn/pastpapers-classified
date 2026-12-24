@@ -8,7 +8,7 @@ import shutil
 from datetime import datetime, timezone
 from pathlib import Path
 
-SUBJECTS = ("BIO", "BUS", "CHEM", "ISL", "MATH", "PHYS")
+SUBJECTS = ("BIO", "BUS", "CHEM", "ICT", "ISL", "MATH", "PHYS")
 REQUIRED_REVIEW_FIELDS = {"question", "page", "source_pdf", "evidence", "source_sha256", "limitation"}
 
 
@@ -94,11 +94,16 @@ def _validate_input(subject_root, review_path):
             page = row["page"]
             if page is not None and (isinstance(page, bool) or not isinstance(page, int) or page < 1):
                 raise ValueError(f"{review_path}: {relative} row {index + 1} page must be positive integer or null")
-            if not all(isinstance(row[field], str) for field in ("source_pdf", "evidence", "source_sha256", "limitation")):
+            if not all(isinstance(row[field], str) for field in ("source_pdf", "evidence", "source_sha256")):
                 raise ValueError(f"{review_path}: {relative} row {index + 1} has invalid provenance fields")
-            if page is None and not row["limitation"].strip():
+            limitation = row["limitation"]
+            if limitation is None and page is not None:
+                limitation = ""
+            if not isinstance(limitation, str):
+                raise ValueError(f"{review_path}: {relative} row {index + 1} has invalid limitation")
+            if page is None and not limitation.strip():
                 raise ValueError(f"{review_path}: {relative} row {index + 1} needs a limitation for a blank page")
-            if page is not None and row["limitation"]:
+            if page is not None and limitation:
                 raise ValueError(f"{review_path}: {relative} mapped row must have empty limitation")
             if page is not None and not all(row[field].strip() for field in ("source_pdf", "evidence", "source_sha256")):
                 raise ValueError(
@@ -116,22 +121,39 @@ def _validated_inputs(root, review_paths):
     root = Path(root)
     validated = []
     for subject in SUBJECTS:
+        subject_root = root / f"papers_{subject}_text"
+        if subject == "ICT" and subject not in review_paths and not subject_root.exists():
+            continue
         if subject not in review_paths:
             raise ValueError(f"missing review input for {subject}")
-        subject_root = root / f"papers_{subject}_text"
         validated.extend((subject, item) for item in _validate_input(subject_root, review_paths[subject]))
     return root, validated
 
 
 def validate_only(root, review_paths):
-    """Validate all six subject reviews without writing output files."""
+    """Validate every published subject review without writing output files."""
     _, validated = _validated_inputs(root, review_paths)
     return len(validated)
 
 
 def publish(root, review_paths):
-    """Validate all six subject reviews before backing up or writing any CSV."""
+    """Validate every published subject review before writing any CSV."""
     root, validated = _validated_inputs(root, review_paths)
+    aliases = {}
+    for subject, (_, rows, _) in validated:
+        if subject in ("ICT", "PHYS", "CHEM"):
+            continue  # These have dedicated source manifests.
+        for row in rows:
+            parts = row["question"].split()[0].split("/")
+            if len(parts) != 5 or not row["source_pdf"]:
+                continue
+            code, paper, month, _, year = parts
+            session = {"F": "m", "M": "s", "O": "w"}[month]
+            requested = f"{code}_{session}{year}_qp_{paper}.pdf"
+            actual = Path(row["source_pdf"]).name
+            if aliases.setdefault(requested, actual) != actual:
+                raise ValueError(f"Conflicting source PDFs for {requested}")
+    aliases = {key: value for key, value in aliases.items() if key != value}
     timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     existing = [(subject, path, sha256_file(path)) for subject, (path, _, _) in validated if path.exists()]
     backups = root / ".page_csv_backups" / timestamp
@@ -151,6 +173,7 @@ def publish(root, review_paths):
         audit.append({"subject": subject, "chapter": str(chapter_path.relative_to(root)),
                       "csv": str(csv_path.relative_to(root)), "chapter_sha256": sha256_file(chapter_path),
                       "rows": [{**row, "source_sha256": row["source_sha256"]} for row in rows]})
+    (root / "page_pdf_aliases.json").write_text(json.dumps(aliases, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     manifest_path = root / "page_csv_manifest.json"
     manifest_path.write_text(json.dumps({"created_utc": timestamp, "chapters": audit}, indent=2) + "\n", encoding="utf-8")
     return manifest_path

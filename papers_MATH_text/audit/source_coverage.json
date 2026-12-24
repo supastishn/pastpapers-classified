@@ -1,0 +1,3007 @@
+{
+  "qualification": "Cambridge IGCSE Mathematics 0580 Extended",
+  "scope": "All 250 locally acquired available source TXT papers, 2002\u20132026; archive availability is not every issued examination.",
+  "available_source_count": 250,
+  "reviewed_source_count": 250,
+  "missing_sources": [],
+  "year_coverage": {
+    "2002": {
+      "available_sources": 2,
+      "reviewed_sources": 2
+    },
+    "2003": {
+      "available_sources": 4,
+      "reviewed_sources": 4
+    },
+    "2004": {
+      "available_sources": 4,
+      "reviewed_sources": 4
+    },
+    "2005": {
+      "available_sources": 4,
+      "reviewed_sources": 4
+    },
+    "2006": {
+      "available_sources": 4,
+      "reviewed_sources": 4
+    },
+    "2007": {
+      "available_sources": 4,
+      "reviewed_sources": 4
+    },
+    "2008": {
+      "available_sources": 4,
+      "reviewed_sources": 4
+    },
+    "2009": {
+      "available_sources": 5,
+      "reviewed_sources": 5
+    },
+    "2010": {
+      "available_sources": 12,
+      "reviewed_sources": 12
+    },
+    "2011": {
+      "available_sources": 12,
+      "reviewed_sources": 12
+    },
+    "2012": {
+      "available_sources": 12,
+      "reviewed_sources": 12
+    },
+    "2013": {
+      "available_sources": 12,
+      "reviewed_sources": 12
+    },
+    "2014": {
+      "available_sources": 12,
+      "reviewed_sources": 12
+    },
+    "2015": {
+      "available_sources": 12,
+      "reviewed_sources": 12
+    },
+    "2016": {
+      "available_sources": 14,
+      "reviewed_sources": 14
+    },
+    "2017": {
+      "available_sources": 14,
+      "reviewed_sources": 14
+    },
+    "2018": {
+      "available_sources": 14,
+      "reviewed_sources": 14
+    },
+    "2019": {
+      "available_sources": 14,
+      "reviewed_sources": 14
+    },
+    "2020": {
+      "available_sources": 14,
+      "reviewed_sources": 14
+    },
+    "2021": {
+      "available_sources": 14,
+      "reviewed_sources": 14
+    },
+    "2022": {
+      "available_sources": 14,
+      "reviewed_sources": 14
+    },
+    "2023": {
+      "available_sources": 14,
+      "reviewed_sources": 14
+    },
+    "2024": {
+      "available_sources": 14,
+      "reviewed_sources": 14
+    },
+    "2025": {
+      "available_sources": 14,
+      "reviewed_sources": 14
+    },
+    "2026": {
+      "available_sources": 7,
+      "reviewed_sources": 7
+    }
+  },
+  "review_leaf_status_counts": {
+    "classified": 10013,
+    "retired": 549,
+    "unresolved": 514
+  },
+  "published_audit_status_counts": {
+    "classified": 10005,
+    "retired": 523,
+    "unresolved": 138
+  },
+  "held_recent_leaf_status_counts": {
+    "unresolved": 376,
+    "classified": 8,
+    "retired": 26
+  },
+  "held_recent_leaves": [
+    {
+      "file": "0580_m22_qp_22.txt",
+      "question": "17",
+      "status": "unresolved",
+      "reason": "Rectangle and sector described; shaded region not preserved.",
+      "ref": "0580/22/F/M/22 Q17"
+    },
+    {
+      "file": "0580_s22_qp_21.txt",
+      "question": "7",
+      "status": "unresolved",
+      "reason": "Operation between 3/7 and 2/21 missing.",
+      "ref": "0580/21/M/J/22 Q7"
+    },
+    {
+      "file": "0580_s22_qp_21.txt",
+      "question": "16",
+      "status": "unresolved",
+      "reason": "Triangles T,P not preserved on grid.",
+      "ref": "0580/21/M/J/22 Q16"
+    },
+    {
+      "file": "0580_s22_qp_21.txt",
+      "question": "18",
+      "status": "unresolved",
+      "reason": "Circle-angle labels lack recoverable ray associations.",
+      "ref": "0580/21/M/J/22 Q18"
+    },
+    {
+      "file": "0580_s22_qp_21.txt",
+      "question": "19(angle statements)",
+      "status": "classified",
+      "reason": "Alternate and vertically opposite angles.",
+      "ref": "0580/21/M/J/22 Q19"
+    },
+    {
+      "file": "0580_s22_qp_21.txt",
+      "question": "19(congruency criterion)",
+      "status": "retired",
+      "reason": "Named triangle congruence criterion removed for 2025.",
+      "ref": "0580/21/M/J/22 Q19"
+    },
+    {
+      "file": "0580_s22_qp_21.txt",
+      "question": "19(PX equality)",
+      "status": "classified",
+      "reason": "Corresponding sides of given congruent triangles.",
+      "ref": "0580/21/M/J/22 Q19"
+    },
+    {
+      "file": "0580_s22_qp_23.txt",
+      "question": "2",
+      "status": "unresolved",
+      "reason": "Expression between m and k\u00b3 is garbled.",
+      "ref": "0580/23/M/J/22 Q2"
+    },
+    {
+      "file": "0580_s22_qp_23.txt",
+      "question": "7(a)",
+      "status": "unresolved",
+      "reason": "Point for 410 visitors missing.",
+      "ref": "0580/23/M/J/22 Q7(a)"
+    },
+    {
+      "file": "0580_s22_qp_23.txt",
+      "question": "7(c)",
+      "status": "unresolved",
+      "reason": "Original points needed for best-fit line absent.",
+      "ref": "0580/23/M/J/22 Q7(c)"
+    },
+    {
+      "file": "0580_s22_qp_23.txt",
+      "question": "7(d)",
+      "status": "unresolved",
+      "reason": "Missing scatter distribution prevents estimate.",
+      "ref": "0580/23/M/J/22 Q7(d)"
+    },
+    {
+      "file": "0580_s22_qp_23.txt",
+      "question": "10",
+      "status": "unresolved",
+      "reason": "Venn number-to-region placement not preserved.",
+      "ref": "0580/23/M/J/22 Q10"
+    },
+    {
+      "file": "0580_s22_qp_23.txt",
+      "question": "11",
+      "status": "unresolved",
+      "reason": "Triangle angle and vertex associations lost.",
+      "ref": "0580/23/M/J/22 Q11"
+    },
+    {
+      "file": "0580_s22_qp_23.txt",
+      "question": "16",
+      "status": "unresolved",
+      "reason": "Speed\u2013time sections A\u2013D lack plotted segments.",
+      "ref": "0580/23/M/J/22 Q16"
+    },
+    {
+      "file": "0580_s22_qp_23.txt",
+      "question": "17(angle and common-side blanks)",
+      "status": "classified",
+      "reason": "Perpendicular angles and common side AD.",
+      "ref": "0580/23/M/J/22 Q17"
+    },
+    {
+      "file": "0580_s22_qp_23.txt",
+      "question": "17(congruency criterion)",
+      "status": "retired",
+      "reason": "Named triangle congruence criterion removed.",
+      "ref": "0580/23/M/J/22 Q17"
+    },
+    {
+      "file": "0580_s22_qp_23.txt",
+      "question": "20",
+      "status": "unresolved",
+      "reason": "Sector and square described but shading missing.",
+      "ref": "0580/23/M/J/22 Q20"
+    },
+    {
+      "file": "0580_s23_qp_21.txt",
+      "question": "3",
+      "status": "unresolved",
+      "reason": "Parallel-line angle positions missing.",
+      "ref": "0580/21/M/J/23 Q3"
+    },
+    {
+      "file": "0580_s23_qp_21.txt",
+      "question": "12(a)",
+      "status": "retired",
+      "reason": "Select triangle congruence criterion.",
+      "ref": "0580/21/M/J/23 Q12(a)"
+    },
+    {
+      "file": "0580_s23_qp_22.txt",
+      "question": "13",
+      "status": "unresolved",
+      "reason": "Location of x angle not recoverable.",
+      "ref": "0580/22/M/J/23 Q13"
+    },
+    {
+      "file": "0580_s23_qp_23.txt",
+      "question": "8",
+      "status": "unresolved",
+      "reason": "Triangle vertices absent.",
+      "ref": "0580/23/M/J/23 Q8"
+    },
+    {
+      "file": "0580_s24_qp_21.txt",
+      "question": "1",
+      "status": "unresolved",
+      "reason": "Parallelogram point coordinates absent from grid.",
+      "ref": "0580/21/M/J/24 Q1"
+    },
+    {
+      "file": "0580_s24_qp_21.txt",
+      "question": "6",
+      "status": "unresolved",
+      "reason": "Five-kite arrangement and x location absent.",
+      "ref": "0580/21/M/J/24 Q6"
+    },
+    {
+      "file": "0580_s24_qp_21.txt",
+      "question": "11",
+      "status": "unresolved",
+      "reason": "Region boundaries and shading absent.",
+      "ref": "0580/21/M/J/24 Q11"
+    },
+    {
+      "file": "0580_s24_qp_21.txt",
+      "question": "16(b)",
+      "status": "unresolved",
+      "reason": "Three-set count positions absent.",
+      "ref": "0580/21/M/J/24 Q16(b)"
+    },
+    {
+      "file": "0580_s24_qp_22.txt",
+      "question": "12",
+      "status": "unresolved",
+      "reason": "Triangle side-to-angle and right-angle positions absent.",
+      "ref": "0580/22/M/J/24 Q12"
+    },
+    {
+      "file": "0580_s24_qp_22.txt",
+      "question": "15",
+      "status": "unresolved",
+      "reason": "Equilateral towns have two possible orientations; drawing lost.",
+      "ref": "0580/22/M/J/24 Q15"
+    },
+    {
+      "file": "0580_s24_qp_23.txt",
+      "question": "9",
+      "status": "unresolved",
+      "reason": "Right-angle and 8cm side associations absent.",
+      "ref": "0580/23/M/J/24 Q9"
+    },
+    {
+      "file": "0580_s24_qp_23.txt",
+      "question": "13(b)",
+      "status": "unresolved",
+      "reason": "Required existing shading absent.",
+      "ref": "0580/23/M/J/24 Q13(b)"
+    },
+    {
+      "file": "0580_s24_qp_23.txt",
+      "question": "23",
+      "status": "unresolved",
+      "reason": "Operator between algebraic fractions missing.",
+      "ref": "0580/23/M/J/24 Q23"
+    },
+    {
+      "file": "0580_w22_qp_21.txt",
+      "question": "5",
+      "status": "unresolved",
+      "reason": "Intersecting-line angle associations lost.",
+      "ref": "0580/21/O/N/22 Q5"
+    },
+    {
+      "file": "0580_w22_qp_21.txt",
+      "question": "14",
+      "status": "unresolved",
+      "reason": "Triangles A,B absent from grid.",
+      "ref": "0580/21/O/N/22 Q14"
+    },
+    {
+      "file": "0580_w22_qp_21.txt",
+      "question": "16",
+      "status": "unresolved",
+      "reason": "Chord network and angle positions absent.",
+      "ref": "0580/21/O/N/22 Q16"
+    },
+    {
+      "file": "0580_w22_qp_21.txt",
+      "question": "23",
+      "status": "unresolved",
+      "reason": "Radical or denominator after inverse proportionality missing.",
+      "ref": "0580/21/O/N/22 Q23"
+    },
+    {
+      "file": "0580_w22_qp_22.txt",
+      "question": "1",
+      "status": "unresolved",
+      "reason": "Isosceles equal-side markers and angle positions absent.",
+      "ref": "0580/22/O/N/22 Q1"
+    },
+    {
+      "file": "0580_w22_qp_22.txt",
+      "question": "9(a)",
+      "status": "unresolved",
+      "reason": "Side/angle placement needed to identify congruent triangles missing.",
+      "ref": "0580/22/O/N/22 Q9(a)"
+    },
+    {
+      "file": "0580_w22_qp_22.txt",
+      "question": "9(b)",
+      "status": "retired",
+      "reason": "Select named triangle congruence criterion.",
+      "ref": "0580/22/O/N/22 Q9(b)"
+    },
+    {
+      "file": "0580_w22_qp_22.txt",
+      "question": "14",
+      "status": "retired",
+      "reason": "Read box-and-whisker plots to estimate certificate counts.",
+      "ref": "0580/22/O/N/22 Q14"
+    },
+    {
+      "file": "0580_w22_qp_22.txt",
+      "question": "16(b)",
+      "status": "unresolved",
+      "reason": "Existing Venn counts not assigned to recoverable regions.",
+      "ref": "0580/22/O/N/22 Q16(b)"
+    },
+    {
+      "file": "0580_w23_qp_21.txt",
+      "question": "1",
+      "status": "unresolved",
+      "reason": "Isosceles side markers and target-angle placement absent.",
+      "ref": "0580/21/O/N/23 Q1"
+    },
+    {
+      "file": "0580_w23_qp_21.txt",
+      "question": "6(a)",
+      "status": "unresolved",
+      "reason": "Point at salary $28000 missing.",
+      "ref": "0580/21/O/N/23 Q6(a)"
+    },
+    {
+      "file": "0580_w23_qp_21.txt",
+      "question": "6(c)",
+      "status": "unresolved",
+      "reason": "Missing points prevent correlation assessment.",
+      "ref": "0580/21/O/N/23 Q6(c)"
+    },
+    {
+      "file": "0580_w23_qp_21.txt",
+      "question": "14(a)",
+      "status": "unresolved",
+      "reason": "Counts 15,5x,x+5,12\u2212x lack region placement.",
+      "ref": "0580/21/O/N/23 Q14(a)"
+    },
+    {
+      "file": "0580_w23_qp_21.txt",
+      "question": "17",
+      "status": "unresolved",
+      "reason": "Target x angle and ray connections not preserved.",
+      "ref": "0580/21/O/N/23 Q17"
+    },
+    {
+      "file": "0580_w23_qp_21.txt",
+      "question": "18",
+      "status": "unresolved",
+      "reason": "Sides opposite 105\u00b0 and y not reliably associated.",
+      "ref": "0580/21/O/N/23 Q18"
+    },
+    {
+      "file": "0580_w23_qp_21.txt",
+      "question": "22",
+      "status": "unresolved",
+      "reason": "Rhombus sectors described; shaded area not identified.",
+      "ref": "0580/21/O/N/23 Q22"
+    },
+    {
+      "file": "0580_w23_qp_22.txt",
+      "question": "5",
+      "status": "unresolved",
+      "reason": "Intersecting-line angle placement absent.",
+      "ref": "0580/22/O/N/23 Q5"
+    },
+    {
+      "file": "0580_w23_qp_22.txt",
+      "question": "7",
+      "status": "unresolved",
+      "reason": "39\u00b0 ray orientation relative to east not preserved.",
+      "ref": "0580/22/O/N/23 Q7"
+    },
+    {
+      "file": "0580_w24_qp_21.txt",
+      "question": "3",
+      "status": "unresolved",
+      "reason": "Compared numbers interleaved and corrupted.",
+      "ref": "0580/21/O/N/24 Q3"
+    },
+    {
+      "file": "0580_w24_qp_21.txt",
+      "question": "15(a)",
+      "status": "retired",
+      "reason": "Construct box-and-whisker plot.",
+      "ref": "0580/21/O/N/24 Q15(a)"
+    },
+    {
+      "file": "0580_w24_qp_21.txt",
+      "question": "20",
+      "status": "unresolved",
+      "reason": "Lengths 4,18,9 lack reliable segment associations.",
+      "ref": "0580/21/O/N/24 Q20"
+    },
+    {
+      "file": "0580_w24_qp_22.txt",
+      "question": "2",
+      "status": "unresolved",
+      "reason": "Isosceles equal-side and angle positions absent.",
+      "ref": "0580/22/O/N/24 Q2"
+    },
+    {
+      "file": "0580_w24_qp_22.txt",
+      "question": "4(a)",
+      "status": "unresolved",
+      "reason": "Point for 67 rooms absent.",
+      "ref": "0580/22/O/N/24 Q4(a)"
+    },
+    {
+      "file": "0580_w24_qp_22.txt",
+      "question": "4(d)",
+      "status": "unresolved",
+      "reason": "Missing scatter distribution prevents correlation reading.",
+      "ref": "0580/22/O/N/24 Q4(d)"
+    },
+    {
+      "file": "0580_w24_qp_22.txt",
+      "question": "6",
+      "status": "unresolved",
+      "reason": "Trapezium height/parallel-side assignments missing.",
+      "ref": "0580/22/O/N/24 Q6"
+    },
+    {
+      "file": "0580_w24_qp_22.txt",
+      "question": "12",
+      "status": "unresolved",
+      "reason": "Radical extent in square root of x+1 not preserved.",
+      "ref": "0580/22/O/N/24 Q12"
+    },
+    {
+      "file": "0580_w24_qp_22.txt",
+      "question": "16",
+      "status": "unresolved",
+      "reason": "Car/job count-to-region placement absent.",
+      "ref": "0580/22/O/N/24 Q16"
+    },
+    {
+      "file": "0580_w24_qp_23.txt",
+      "question": "6",
+      "status": "unresolved",
+      "reason": "Three-line arrangement and w position missing.",
+      "ref": "0580/23/O/N/24 Q6"
+    },
+    {
+      "file": "0580_w24_qp_23.txt",
+      "question": "19",
+      "status": "unresolved",
+      "reason": "Inverse-proportion denominator/radical notation incomplete.",
+      "ref": "0580/23/O/N/24 Q19"
+    },
+    {
+      "file": "0580_m23_qp_42.txt",
+      "question": "8(a)",
+      "status": "unresolved",
+      "reason": "9cm and 12cm lack base/height or angle markers.",
+      "ref": "0580/42/F/M/23 Q8(a)"
+    },
+    {
+      "file": "0580_m24_qp_42.txt",
+      "question": "5(c)",
+      "status": "unresolved",
+      "reason": "Operator between rational terms missing.",
+      "ref": "0580/42/F/M/24 Q5(c)"
+    },
+    {
+      "file": "0580_s22_qp_41.txt",
+      "question": "8(a)(i)",
+      "status": "unresolved",
+      "reason": "Shaded Venn region absent.",
+      "ref": "0580/41/M/J/22 Q8(a)(i)"
+    },
+    {
+      "file": "0580_s22_qp_42.txt",
+      "question": "9(a)",
+      "status": "unresolved",
+      "reason": "Triangle PMR/MSR right-angle or equal-angle markers absent.",
+      "ref": "0580/42/M/J/22 Q9(a)"
+    },
+    {
+      "file": "0580_s22_qp_42.txt",
+      "question": "10(b)(ii)",
+      "status": "retired",
+      "reason": "Maximise linear objective over feasible integer region.",
+      "ref": "0580/42/M/J/22 Q10(b)(ii)"
+    },
+    {
+      "file": "0580_s22_qp_43.txt",
+      "question": "6(c)",
+      "status": "unresolved",
+      "reason": "Operator between algebraic fractions missing.",
+      "ref": "0580/43/M/J/22 Q6(c)"
+    },
+    {
+      "file": "0580_s23_qp_41.txt",
+      "question": "5(a)(ii)(a)",
+      "status": "retired",
+      "reason": "Construct box-and-whisker plot.",
+      "ref": "0580/41/M/J/23 Q5(a)(ii)(a)"
+    },
+    {
+      "file": "0580_s23_qp_41.txt",
+      "question": "7(b)",
+      "status": "unresolved",
+      "reason": "Operator between rational terms absent.",
+      "ref": "0580/41/M/J/23 Q7(b)"
+    },
+    {
+      "file": "0580_s23_qp_41.txt",
+      "question": "8(d)",
+      "status": "retired",
+      "reason": "Maximise linear profit over feasible region.",
+      "ref": "0580/41/M/J/23 Q8(d)"
+    },
+    {
+      "file": "0580_s23_qp_43.txt",
+      "question": "3(a)(i)",
+      "status": "unresolved",
+      "reason": "Angle ABC cannot be measured from text.",
+      "ref": "0580/43/M/J/23 Q3(a)(i)"
+    },
+    {
+      "file": "0580_s23_qp_43.txt",
+      "question": "3(a)(ii)",
+      "status": "unresolved",
+      "reason": "BC drawing absent for marking X.",
+      "ref": "0580/43/M/J/23 Q3(a)(ii)"
+    },
+    {
+      "file": "0580_s23_qp_43.txt",
+      "question": "4(c)(radius/tangent reason)",
+      "status": "classified",
+      "reason": "Radius perpendicular to tangent.",
+      "ref": "0580/43/M/J/23 Q4"
+    },
+    {
+      "file": "0580_s23_qp_43.txt",
+      "question": "4(c)(equal tangents reason)",
+      "status": "classified",
+      "reason": "Tangents from one external point are equal.",
+      "ref": "0580/43/M/J/23 Q4"
+    },
+    {
+      "file": "0580_s23_qp_43.txt",
+      "question": "4(c)(congruence criterion)",
+      "status": "retired",
+      "reason": "Name triangle congruence criterion.",
+      "ref": "0580/43/M/J/23 Q4"
+    },
+    {
+      "file": "0580_s23_qp_43.txt",
+      "question": "4(c)(remaining angle/parallel blanks)",
+      "status": "classified",
+      "reason": "Central/isosceles angles establish parallel lines.",
+      "ref": "0580/43/M/J/23 Q4"
+    },
+    {
+      "file": "0580_s23_qp_43.txt",
+      "question": "7(a)",
+      "status": "unresolved",
+      "reason": "Function curve absent for identification.",
+      "ref": "0580/43/M/J/23 Q7(a)"
+    },
+    {
+      "file": "0580_s24_qp_41.txt",
+      "question": "3(b)",
+      "status": "unresolved",
+      "reason": "Operator between algebraic fractions absent.",
+      "ref": "0580/41/M/J/24 Q3(b)"
+    },
+    {
+      "file": "0580_s24_qp_41.txt",
+      "question": "3(d)",
+      "status": "unresolved",
+      "reason": "Fractional exponent and base layout severely interleaved.",
+      "ref": "0580/41/M/J/24 Q3(d)"
+    },
+    {
+      "file": "0580_s24_qp_41.txt",
+      "question": "4(a)(i)",
+      "status": "retired",
+      "reason": "Read median from box plot.",
+      "ref": "0580/41/M/J/24 Q4(a)(i)"
+    },
+    {
+      "file": "0580_s24_qp_41.txt",
+      "question": "4(a)(ii)",
+      "status": "retired",
+      "reason": "Read IQR directly from box plot.",
+      "ref": "0580/41/M/J/24 Q4(a)(ii)"
+    },
+    {
+      "file": "0580_s24_qp_41.txt",
+      "question": "4(a)(iii)",
+      "status": "unresolved",
+      "reason": "Speed calculation needs missing box-plot endpoint times.",
+      "ref": "0580/41/M/J/24 Q4(a)(iii)"
+    },
+    {
+      "file": "0580_s24_qp_41.txt",
+      "question": "6(a)",
+      "status": "unresolved",
+      "reason": "55\u00b0 orientation relative to harbour north not explicit in text.",
+      "ref": "0580/41/M/J/24 Q6(a)"
+    },
+    {
+      "file": "0580_s24_qp_41.txt",
+      "question": "6(b)(i)",
+      "status": "unresolved",
+      "reason": "25\u00b0 and 55\u00b0 ray associations absent.",
+      "ref": "0580/41/M/J/24 Q6(b)(i)"
+    },
+    {
+      "file": "0580_s24_qp_41.txt",
+      "question": "6(c)",
+      "status": "unresolved",
+      "reason": "A-related distance and angle placements not recoverable.",
+      "ref": "0580/41/M/J/24 Q6(c)"
+    },
+    {
+      "file": "0580_s24_qp_42.txt",
+      "question": "2(a)",
+      "status": "unresolved",
+      "reason": "Parallel-line target-angle positions absent.",
+      "ref": "0580/42/M/J/24 Q2(a)"
+    },
+    {
+      "file": "0580_s24_qp_42.txt",
+      "question": "2(c)",
+      "status": "unresolved",
+      "reason": "f,g and 56\u00b0 ray associations missing.",
+      "ref": "0580/42/M/J/24 Q2(c)"
+    },
+    {
+      "file": "0580_s24_qp_42.txt",
+      "question": "2(d)",
+      "status": "unresolved",
+      "reason": "Cyclic-quadrilateral diagonal/angle layout absent.",
+      "ref": "0580/42/M/J/24 Q2(d)"
+    },
+    {
+      "file": "0580_s24_qp_42.txt",
+      "question": "3(b)(ii)",
+      "status": "retired",
+      "reason": "Construct box-and-whisker plot.",
+      "ref": "0580/42/M/J/24 Q3(b)(ii)"
+    },
+    {
+      "file": "0580_s24_qp_42.txt",
+      "question": "8(c)",
+      "status": "retired",
+      "reason": "Maximise linear earnings objective.",
+      "ref": "0580/42/M/J/24 Q8(c)"
+    },
+    {
+      "file": "0580_s24_qp_43.txt",
+      "question": "5(b)(ii)",
+      "status": "unresolved",
+      "reason": "Missing curve prevents graphical intersection reading.",
+      "ref": "0580/43/M/J/24 Q5(b)(ii)"
+    },
+    {
+      "file": "0580_s24_qp_43.txt",
+      "question": "5(c)",
+      "status": "unresolved",
+      "reason": "Graph needed to establish c absent.",
+      "ref": "0580/43/M/J/24 Q5(c)"
+    },
+    {
+      "file": "0580_w22_qp_41.txt",
+      "question": "3(a)",
+      "status": "unresolved",
+      "reason": "Number-line shading and endpoint types absent.",
+      "ref": "0580/41/O/N/22 Q3(a)"
+    },
+    {
+      "file": "0580_w22_qp_43.txt",
+      "question": "6(c)(ii)",
+      "status": "retired",
+      "reason": "Maximise linear objective 2x+y over integer region.",
+      "ref": "0580/43/O/N/22 Q6(c)(ii)"
+    },
+    {
+      "file": "0580_w23_qp_42.txt",
+      "question": "1(a)(i)",
+      "status": "unresolved",
+      "reason": "Triangle T vertices absent.",
+      "ref": "0580/42/O/N/23 Q1(a)(i)"
+    },
+    {
+      "file": "0580_w23_qp_42.txt",
+      "question": "1(b)",
+      "status": "unresolved",
+      "reason": "Triangle T missing for reflection.",
+      "ref": "0580/42/O/N/23 Q1(b)"
+    },
+    {
+      "file": "0580_w23_qp_42.txt",
+      "question": "1(c)",
+      "status": "unresolved",
+      "reason": "Triangle T missing for rotation.",
+      "ref": "0580/42/O/N/23 Q1(c)"
+    },
+    {
+      "file": "0580_w23_qp_42.txt",
+      "question": "1(d)(i)",
+      "status": "unresolved",
+      "reason": "Triangle T missing for enlargement.",
+      "ref": "0580/42/O/N/23 Q1(d)(i)"
+    },
+    {
+      "file": "0580_w23_qp_42.txt",
+      "question": "6",
+      "status": "unresolved",
+      "reason": "Right-angle position and side 2t+3 association not preserved.",
+      "ref": "0580/42/O/N/23 Q6"
+    },
+    {
+      "file": "0580_w23_qp_42.txt",
+      "question": "10(b)(radius and angle blanks)",
+      "status": "classified",
+      "reason": "Equal radii and radius\u2013tangent right angles.",
+      "ref": "0580/42/O/N/23 Q10"
+    },
+    {
+      "file": "0580_w23_qp_42.txt",
+      "question": "10(b)(criterion blank)",
+      "status": "retired",
+      "reason": "Name triangle congruence criterion.",
+      "ref": "0580/42/O/N/23 Q10"
+    },
+    {
+      "file": "0580_w23_qp_42.txt",
+      "question": "10(b)(tangent conclusion)",
+      "status": "classified",
+      "reason": "Equal tangents from common external point.",
+      "ref": "0580/42/O/N/23 Q10"
+    },
+    {
+      "file": "0580_w23_qp_43.txt",
+      "question": "4(b)",
+      "status": "unresolved",
+      "reason": "Chord network and w,x,y,z ray associations absent.",
+      "ref": "0580/43/O/N/23 Q4(b)"
+    },
+    {
+      "file": "0580_w23_qp_43.txt",
+      "question": "5(a)",
+      "status": "unresolved",
+      "reason": "Two frequencies require missing histogram bar heights.",
+      "ref": "0580/43/O/N/23 Q5(a)"
+    },
+    {
+      "file": "0580_w23_qp_43.txt",
+      "question": "5(b)",
+      "status": "unresolved",
+      "reason": "Mean depends on unrecovered histogram frequencies.",
+      "ref": "0580/43/O/N/23 Q5(b)"
+    },
+    {
+      "file": "0580_w23_qp_43.txt",
+      "question": "5(d)",
+      "status": "unresolved",
+      "reason": "Three-worker probability depends on unrecovered frequencies.",
+      "ref": "0580/43/O/N/23 Q5(d)"
+    },
+    {
+      "file": "0580_w24_qp_41.txt",
+      "question": "2(b)",
+      "status": "unresolved",
+      "reason": "Triangles A,B outlines missing.",
+      "ref": "0580/41/O/N/24 Q2(b)"
+    },
+    {
+      "file": "0580_w24_qp_41.txt",
+      "question": "3(b)",
+      "status": "unresolved",
+      "reason": "Existing histogram bars absent; missing block frequency unavailable.",
+      "ref": "0580/41/O/N/24 Q3(b)"
+    },
+    {
+      "file": "0580_w24_qp_41.txt",
+      "question": "7(d)",
+      "status": "retired",
+      "reason": "Maximise linear daily-profit objective.",
+      "ref": "0580/41/O/N/24 Q7(d)"
+    },
+    {
+      "file": "0580_w24_qp_43.txt",
+      "question": "7(a)(i)",
+      "status": "unresolved",
+      "reason": "13,8,9cm lack reliable height/parallel-side associations.",
+      "ref": "0580/43/O/N/24 Q7(a)(i)"
+    },
+    {
+      "file": "0580_w24_qp_43.txt",
+      "question": "7(c)",
+      "status": "unresolved",
+      "reason": "Arc endpoints and straight-edge connections of ABQP absent.",
+      "ref": "0580/43/O/N/24 Q7(c)"
+    },
+    {
+      "file": "0580_m25_qp_22.txt",
+      "question": "6",
+      "status": "unresolved",
+      "reason": "Trapezium area requested, but extracted labels do not establish parallel sides and perpendicular height.",
+      "ref": "0580/22/F/M/25 Q6"
+    },
+    {
+      "file": "0580_m25_qp_22.txt",
+      "question": "7",
+      "status": "unresolved",
+      "reason": "Number-line interval, endpoint markers and shading are absent.",
+      "ref": "0580/22/F/M/25 Q7"
+    },
+    {
+      "file": "0580_m25_qp_22.txt",
+      "question": "11(b)",
+      "status": "unresolved",
+      "reason": "February shop-sales percentage is encoded in missing bar segments.",
+      "ref": "0580/22/F/M/25 Q11(b)"
+    },
+    {
+      "file": "0580_m25_qp_22.txt",
+      "question": "18(a)",
+      "status": "unresolved",
+      "reason": "Proof CD=10 depends on missing triangle orientation and angle placement.",
+      "ref": "0580/22/F/M/25 Q18(a)"
+    },
+    {
+      "file": "0580_m25_qp_22.txt",
+      "question": "18(b)",
+      "status": "unresolved",
+      "reason": "Exact perimeter depends on unrecovered triangle geometry; radical answer notation is also degraded.",
+      "ref": "0580/22/F/M/25 Q18(b)"
+    },
+    {
+      "file": "0580_m25_qp_22.txt",
+      "question": "19",
+      "status": "unresolved",
+      "reason": "Venn operation glyphs are extracted as commas and l; intended region is ambiguous.",
+      "ref": "0580/22/F/M/25 Q19"
+    },
+    {
+      "file": "0580_m25_qp_22.txt",
+      "question": "20(a)",
+      "status": "unresolved",
+      "reason": "Expression appears as 300+48 with missing radical glyphs; exact operands are uncertain.",
+      "ref": "0580/22/F/M/25 Q20(a)"
+    },
+    {
+      "file": "0580_m25_qp_22.txt",
+      "question": "23(a)",
+      "status": "unresolved",
+      "reason": "Fractional power and fraction layout are scrambled, preventing reliable reconstruction.",
+      "ref": "0580/22/F/M/25 Q23(a)"
+    },
+    {
+      "file": "0580_m26_qp_22.txt",
+      "question": "9",
+      "status": "unresolved",
+      "reason": "Trapezium perimeter depends on absent side orientation and right-angle information.",
+      "ref": "0580/22/F/M/26 Q9"
+    },
+    {
+      "file": "0580_m26_qp_22.txt",
+      "question": "11(b)",
+      "status": "unresolved",
+      "reason": "Triangle outlines and vertices are absent; A-to-B transformation cannot be identified.",
+      "ref": "0580/22/F/M/26 Q11(b)"
+    },
+    {
+      "file": "0580_m26_qp_22.txt",
+      "question": "15",
+      "status": "unresolved",
+      "reason": "Only 40+160 remains; missing radical notation prevents a faithful expression reading.",
+      "ref": "0580/22/F/M/26 Q15"
+    },
+    {
+      "file": "0580_m26_qp_22.txt",
+      "question": "16(a)",
+      "status": "unresolved",
+      "reason": "Positions of x and y relative to circle chords/tangent are not retained.",
+      "ref": "0580/22/F/M/26 Q16(a)"
+    },
+    {
+      "file": "0580_s25_qp_21.txt",
+      "question": "2",
+      "status": "unresolved",
+      "reason": "Parallel-line diagram loses connectivity and locations of w, x and y.",
+      "ref": "0580/21/M/J/25 Q2"
+    },
+    {
+      "file": "0580_s25_qp_21.txt",
+      "question": "15(a)",
+      "status": "unresolved",
+      "reason": "Radical glyphs are missing from the two numerical binomials.",
+      "ref": "0580/21/M/J/25 Q15(a)"
+    },
+    {
+      "file": "0580_s25_qp_21.txt",
+      "question": "20",
+      "status": "unresolved",
+      "reason": "Exact-length triangle task loses right-angle marker and side assignments.",
+      "ref": "0580/21/M/J/25 Q20"
+    },
+    {
+      "file": "0580_s25_qp_22.txt",
+      "question": "3",
+      "status": "unresolved",
+      "reason": "Parallel-line connections and x/y angle locations are missing.",
+      "ref": "0580/22/M/J/25 Q3"
+    },
+    {
+      "file": "0580_s25_qp_22.txt",
+      "question": "5(b)",
+      "status": "unresolved",
+      "reason": "Triangle outlines are absent, so the T-to-U transformation is undetermined.",
+      "ref": "0580/22/M/J/25 Q5(b)"
+    },
+    {
+      "file": "0580_s25_qp_22.txt",
+      "question": "12",
+      "status": "unresolved",
+      "reason": "74\u00b0 label is not attached to a named angle in the extraction.",
+      "ref": "0580/22/M/J/25 Q12"
+    },
+    {
+      "file": "0580_s25_qp_22.txt",
+      "question": "18(b)",
+      "status": "unresolved",
+      "reason": "Missing radical glyphs make the binomials and c+k\u221a2 target uncertain.",
+      "ref": "0580/22/M/J/25 Q18(b)"
+    },
+    {
+      "file": "0580_s25_qp_23.txt",
+      "question": "2",
+      "status": "unresolved",
+      "reason": "Angle labels and equal-side markings are not sufficiently attached to the quadrilateral/triangle diagram.",
+      "ref": "0580/23/M/J/25 Q2"
+    },
+    {
+      "file": "0580_s25_qp_23.txt",
+      "question": "5(a)",
+      "status": "unresolved",
+      "reason": "Triangle vertices are missing, preventing identification of A-to-B transformation.",
+      "ref": "0580/23/M/J/25 Q5(a)"
+    },
+    {
+      "file": "0580_s25_qp_23.txt",
+      "question": "7(a)",
+      "status": "unresolved",
+      "reason": "Operator between 5/6 and 7/12 is missing.",
+      "ref": "0580/23/M/J/25 Q7(a)"
+    },
+    {
+      "file": "0580_s25_qp_23.txt",
+      "question": "15(a)",
+      "status": "unresolved",
+      "reason": "Missing radical signs leave the intended 27 and 12 expression uncertain.",
+      "ref": "0580/23/M/J/25 Q15(a)"
+    },
+    {
+      "file": "0580_s25_qp_23.txt",
+      "question": "15(b)",
+      "status": "unresolved",
+      "reason": "Radicals and fraction/operator layout are missing from the equation defining k.",
+      "ref": "0580/23/M/J/25 Q15(b)"
+    },
+    {
+      "file": "0580_s25_qp_23.txt",
+      "question": "23(b)",
+      "status": "unresolved",
+      "reason": "Common-side layout, right-angle positions and assignments of n and x are missing.",
+      "ref": "0580/23/M/J/25 Q23(b)"
+    },
+    {
+      "file": "0580_s26_qp_21.txt",
+      "question": "9",
+      "status": "unresolved",
+      "reason": "Requested Venn region uses corrupted complement/operation glyphs.",
+      "ref": "0580/21/M/J/26 Q9"
+    },
+    {
+      "file": "0580_s26_qp_21.txt",
+      "question": "17(b)",
+      "status": "unresolved",
+      "reason": "Shape outlines are absent; A-to-B transformation cannot be determined.",
+      "ref": "0580/21/M/J/26 Q17(b)"
+    },
+    {
+      "file": "0580_s26_qp_22.txt",
+      "question": "1(b)",
+      "status": "unresolved",
+      "reason": "Original scatter points are absent, so correlation cannot be read.",
+      "ref": "0580/22/M/J/26 Q1(b)"
+    },
+    {
+      "file": "0580_s26_qp_22.txt",
+      "question": "1(c)",
+      "status": "unresolved",
+      "reason": "Original scatter points needed to draw best-fit line are missing.",
+      "ref": "0580/22/M/J/26 Q1(c)"
+    },
+    {
+      "file": "0580_s26_qp_22.txt",
+      "question": "1(d)",
+      "status": "unresolved",
+      "reason": "Fuel-consumption estimate depends on unavailable scatter points and best-fit line.",
+      "ref": "0580/22/M/J/26 Q1(d)"
+    },
+    {
+      "file": "0580_s26_qp_22.txt",
+      "question": "5(b)",
+      "status": "unresolved",
+      "reason": "Shape vertices are not retained; A-to-B transformation cannot be identified.",
+      "ref": "0580/22/M/J/26 Q5(b)"
+    },
+    {
+      "file": "0580_s26_qp_22.txt",
+      "question": "17(a)",
+      "status": "unresolved",
+      "reason": "Missing radical signs make the numerical binomials uncertain.",
+      "ref": "0580/22/M/J/26 Q17(a)"
+    },
+    {
+      "file": "0580_s26_qp_23.txt",
+      "question": "3",
+      "status": "unresolved",
+      "reason": "Number-line shading and endpoint symbols are absent.",
+      "ref": "0580/23/M/J/26 Q3"
+    },
+    {
+      "file": "0580_s26_qp_23.txt",
+      "question": "8(a)",
+      "status": "unresolved",
+      "reason": "Line L is absent from the text grid; its gradient cannot be read.",
+      "ref": "0580/23/M/J/26 Q8(a)"
+    },
+    {
+      "file": "0580_s26_qp_23.txt",
+      "question": "12(a)(i)",
+      "status": "unresolved",
+      "reason": "Missing triangle vertices prevent identification of A-to-B transformation.",
+      "ref": "0580/23/M/J/26 Q12(a)(i)"
+    },
+    {
+      "file": "0580_s26_qp_23.txt",
+      "question": "12(a)(ii)",
+      "status": "unresolved",
+      "reason": "Missing triangle vertices prevent identification of A-to-C transformation.",
+      "ref": "0580/23/M/J/26 Q12(a)(ii)"
+    },
+    {
+      "file": "0580_s26_qp_23.txt",
+      "question": "18(a)",
+      "status": "unresolved",
+      "reason": "Shaded region and dimension placement are missing, so the area equation cannot be verified.",
+      "ref": "0580/23/M/J/26 Q18(a)"
+    },
+    {
+      "file": "0580_s26_qp_23.txt",
+      "question": "19",
+      "status": "unresolved",
+      "reason": "Triangle shape, right-angle marker and side placement are missing from the exact-length task.",
+      "ref": "0580/23/M/J/26 Q19"
+    },
+    {
+      "file": "0580_s26_qp_23.txt",
+      "question": "21(a)",
+      "status": "unresolved",
+      "reason": "Expression (0.1)\u00b2 may have lost a radical sign; exact base is uncertain.",
+      "ref": "0580/23/M/J/26 Q21(a)"
+    },
+    {
+      "file": "0580_s26_qp_23.txt",
+      "question": "25(b)",
+      "status": "unresolved",
+      "reason": "Intersection/union and complement expression is corrupted as A+B+Cl.",
+      "ref": "0580/23/M/J/26 Q25(b)"
+    },
+    {
+      "file": "0580_w25_qp_21.txt",
+      "question": "2",
+      "status": "unresolved",
+      "reason": "148\u00b0 and 82\u00b0 angle placements and exterior-line structure are missing.",
+      "ref": "0580/21/O/N/25 Q2"
+    },
+    {
+      "file": "0580_w25_qp_21.txt",
+      "question": "5(a)",
+      "status": "unresolved",
+      "reason": "Triangle outlines are absent; T-to-P transformation cannot be identified.",
+      "ref": "0580/21/O/N/25 Q5(a)"
+    },
+    {
+      "file": "0580_w25_qp_21.txt",
+      "question": "7(b)",
+      "status": "unresolved",
+      "reason": "Operator between the two algebraic fractions is missing.",
+      "ref": "0580/21/O/N/25 Q7(b)"
+    },
+    {
+      "file": "0580_w25_qp_21.txt",
+      "question": "16",
+      "status": "unresolved",
+      "reason": "Region boundaries and shading are absent; defining inequalities cannot be read.",
+      "ref": "0580/21/O/N/25 Q16"
+    },
+    {
+      "file": "0580_w25_qp_21.txt",
+      "question": "18",
+      "status": "unresolved",
+      "reason": "Target polynomial is extracted as ax\u00b2+bc+c, leaving coefficient comparison ambiguous.",
+      "ref": "0580/21/O/N/25 Q18"
+    },
+    {
+      "file": "0580_w25_qp_21.txt",
+      "question": "21(a)",
+      "status": "unresolved",
+      "reason": "Radical signs are missing from numerical binomials and target expression.",
+      "ref": "0580/21/O/N/25 Q21(a)"
+    },
+    {
+      "file": "0580_w25_qp_22.txt",
+      "question": "12(b)(ii)",
+      "status": "unresolved",
+      "reason": "Set-operation glyph in P(S+C) is corrupted.",
+      "ref": "0580/22/O/N/25 Q12(b)(ii)"
+    },
+    {
+      "file": "0580_w25_qp_22.txt",
+      "question": "12(b)(iii)",
+      "status": "unresolved",
+      "reason": "Operation/complement glyphs in P(S,Cl) are corrupted.",
+      "ref": "0580/22/O/N/25 Q12(b)(iii)"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "1",
+      "status": "unresolved",
+      "reason": "Isosceles equal-side markings and x/25\u00b0 locations are absent.",
+      "ref": "0580/23/O/N/25 Q1"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "3",
+      "status": "unresolved",
+      "reason": "Dice-net square arrangement and placement of existing face numbers are missing.",
+      "ref": "0580/23/O/N/25 Q3"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "4",
+      "status": "unresolved",
+      "reason": "Joined-rectangle arrangement and shared edge length are absent; perimeter is undetermined.",
+      "ref": "0580/23/O/N/25 Q4"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "5",
+      "status": "unresolved",
+      "reason": "12\u00b0 and x/y angle placements relative to rectangle and equilateral triangle are missing.",
+      "ref": "0580/23/O/N/25 Q5"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "6(a)",
+      "status": "unresolved",
+      "reason": "Scatter points are absent; under-valued painting cannot be identified.",
+      "ref": "0580/23/O/N/25 Q6(a)"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "6(c)",
+      "status": "unresolved",
+      "reason": "Missing scatter points prevent counting paintings below $53000.",
+      "ref": "0580/23/O/N/25 Q6(c)"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "6(d)",
+      "status": "unresolved",
+      "reason": "Correlation cannot be read without the original scatter points.",
+      "ref": "0580/23/O/N/25 Q6(d)"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "13",
+      "status": "unresolved",
+      "reason": "Angle x location and chord/tangent diagram connections are not sufficiently preserved.",
+      "ref": "0580/23/O/N/25 Q13"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "21",
+      "status": "unresolved",
+      "reason": "Cyclic-quadrilateral vertex order and y,m,p angle placements are absent.",
+      "ref": "0580/23/O/N/25 Q21"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "23",
+      "status": "unresolved",
+      "reason": "30\u00b0 and 6/10 cm labels lack unambiguous side-angle associations for triangle area.",
+      "ref": "0580/23/O/N/25 Q23"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "24(a)",
+      "status": "unresolved",
+      "reason": "Radical signs are missing from expression displayed as 125\u221220.",
+      "ref": "0580/23/O/N/25 Q24(a)"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "24(b)",
+      "status": "unresolved",
+      "reason": "Rectangle side labels lose radical signs, so k cannot be read reliably.",
+      "ref": "0580/23/O/N/25 Q24(b)"
+    },
+    {
+      "file": "0580_m25_qp_42.txt",
+      "question": "4",
+      "status": "unresolved",
+      "reason": "Numerical expression contains ambiguous '3 30' with missing root/index notation.",
+      "ref": "0580/42/F/M/25 Q4"
+    },
+    {
+      "file": "0580_m25_qp_42.txt",
+      "question": "5",
+      "status": "unresolved",
+      "reason": "Arrangement and shared vertices of three rotated rectangles are absent; C and D cannot be located.",
+      "ref": "0580/42/F/M/25 Q5"
+    },
+    {
+      "file": "0580_m25_qp_42.txt",
+      "question": "8(a)",
+      "status": "unresolved",
+      "reason": "Boat separation is only in an unmeasurable extracted scale drawing.",
+      "ref": "0580/42/F/M/25 Q8(a)"
+    },
+    {
+      "file": "0580_m25_qp_42.txt",
+      "question": "10(b)",
+      "status": "unresolved",
+      "reason": "Triangle vertices are absent; A-to-B transformation cannot be identified.",
+      "ref": "0580/42/F/M/25 Q10(b)"
+    },
+    {
+      "file": "0580_m25_qp_42.txt",
+      "question": "17(a)",
+      "status": "unresolved",
+      "reason": "Side of CA on which B lies is encoded in missing drawing, affecting bearing from C.",
+      "ref": "0580/42/F/M/25 Q17(a)"
+    },
+    {
+      "file": "0580_m25_qp_42.txt",
+      "question": "17(c)",
+      "status": "unresolved",
+      "reason": "Obtuse BAC can be calculated, but missing orientation leaves the bearing branch ambiguous.",
+      "ref": "0580/42/F/M/25 Q17(c)"
+    },
+    {
+      "file": "0580_m26_qp_42.txt",
+      "question": "2",
+      "status": "unresolved",
+      "reason": "Locations of x and y and the right-angle vertex are not reliably retained.",
+      "ref": "0580/42/F/M/26 Q2"
+    },
+    {
+      "file": "0580_m26_qp_42.txt",
+      "question": "3",
+      "status": "unresolved",
+      "reason": "Expression containing '73', fraction 8 and multiplier 2 has scrambled power layout.",
+      "ref": "0580/42/F/M/26 Q3"
+    },
+    {
+      "file": "0580_m26_qp_42.txt",
+      "question": "10",
+      "status": "unresolved",
+      "reason": "Algebraic angle labels are not unambiguously attached to rhombus vertices, so equations cannot be formed faithfully.",
+      "ref": "0580/42/F/M/26 Q10"
+    },
+    {
+      "file": "0580_m26_qp_42.txt",
+      "question": "11(b)",
+      "status": "unresolved",
+      "reason": "Speed-time segment from 48 to 65 seconds is not retained, preventing total area calculation.",
+      "ref": "0580/42/F/M/26 Q11(b)"
+    },
+    {
+      "file": "0580_m26_qp_42.txt",
+      "question": "13",
+      "status": "unresolved",
+      "reason": "Region R boundary lines, shading and line styles are missing.",
+      "ref": "0580/42/F/M/26 Q13"
+    },
+    {
+      "file": "0580_s25_qp_41.txt",
+      "question": "4(a)(i)",
+      "status": "unresolved",
+      "reason": "Missing shape outlines prevent identification of A-to-B transformation.",
+      "ref": "0580/41/M/J/25 Q4(a)(i)"
+    },
+    {
+      "file": "0580_s25_qp_41.txt",
+      "question": "4(a)(ii)",
+      "status": "unresolved",
+      "reason": "Missing shape outlines prevent identification of A-to-C transformation.",
+      "ref": "0580/41/M/J/25 Q4(a)(ii)"
+    },
+    {
+      "file": "0580_s25_qp_41.txt",
+      "question": "7",
+      "status": "unresolved",
+      "reason": "Number-line shading and endpoint markers are missing.",
+      "ref": "0580/41/M/J/25 Q7"
+    },
+    {
+      "file": "0580_s25_qp_41.txt",
+      "question": "12",
+      "status": "unresolved",
+      "reason": "12.5 cm and 115\u00b0/42\u00b0 labels are detached from named sides and vertices.",
+      "ref": "0580/41/M/J/25 Q12"
+    },
+    {
+      "file": "0580_s25_qp_42.txt",
+      "question": "2",
+      "status": "unresolved",
+      "reason": "Solid's net is absent, leaving no evidence for its identity.",
+      "ref": "0580/42/M/J/25 Q2"
+    },
+    {
+      "file": "0580_s25_qp_42.txt",
+      "question": "4",
+      "status": "unresolved",
+      "reason": "Trapezium's 8 cm label lacks a retained perpendicular-height marker.",
+      "ref": "0580/42/M/J/25 Q4"
+    },
+    {
+      "file": "0580_s25_qp_42.txt",
+      "question": "13(a)",
+      "status": "unresolved",
+      "reason": "Triangle side labels and correspondence are not reliably retained.",
+      "ref": "0580/42/M/J/25 Q13(a)"
+    },
+    {
+      "file": "0580_s25_qp_42.txt",
+      "question": "13(b)",
+      "status": "unresolved",
+      "reason": "Prism volume scale depends on unrecovered corresponding triangle sides.",
+      "ref": "0580/42/M/J/25 Q13(b)"
+    },
+    {
+      "file": "0580_s25_qp_42.txt",
+      "question": "18",
+      "status": "unresolved",
+      "reason": "Circle-angle locations for x,y,z and numerical givens are missing.",
+      "ref": "0580/42/M/J/25 Q18"
+    },
+    {
+      "file": "0580_s25_qp_43.txt",
+      "question": "4",
+      "status": "unresolved",
+      "reason": "Arrangement of congruent trapeziums and placement of x,11.4,14 are missing.",
+      "ref": "0580/43/M/J/25 Q4"
+    },
+    {
+      "file": "0580_s25_qp_43.txt",
+      "question": "7(b)",
+      "status": "unresolved",
+      "reason": "Set-operation glyph in E+M is corrupted.",
+      "ref": "0580/43/M/J/25 Q7(b)"
+    },
+    {
+      "file": "0580_s25_qp_43.txt",
+      "question": "7(c)",
+      "status": "unresolved",
+      "reason": "Membership, union/intersection and complement glyphs are degraded.",
+      "ref": "0580/43/M/J/25 Q7(c)"
+    },
+    {
+      "file": "0580_s25_qp_43.txt",
+      "question": "17",
+      "status": "unresolved",
+      "reason": "Venn-region operation and complement glyphs are corrupted.",
+      "ref": "0580/43/M/J/25 Q17"
+    },
+    {
+      "file": "0580_s25_qp_43.txt",
+      "question": "18(c)",
+      "status": "unresolved",
+      "reason": "AB endpoints and vertical/base dimension assignments are not reliably retained.",
+      "ref": "0580/43/M/J/25 Q18(c)"
+    },
+    {
+      "file": "0580_s25_qp_43.txt",
+      "question": "21",
+      "status": "unresolved",
+      "reason": "Shading is absent, so whether the required area is sector, complement or another region cannot be established.",
+      "ref": "0580/43/M/J/25 Q21"
+    },
+    {
+      "file": "0580_s26_qp_42.txt",
+      "question": "11",
+      "status": "unresolved",
+      "reason": "Triangle's right-angle marker and angle/side associations are missing.",
+      "ref": "0580/42/M/J/26 Q11"
+    },
+    {
+      "file": "0580_s26_qp_42.txt",
+      "question": "18(a)",
+      "status": "unresolved",
+      "reason": "Side x, side 2x and angle 30\u00b0 placements are not unambiguously connected.",
+      "ref": "0580/42/M/J/26 Q18(a)"
+    },
+    {
+      "file": "0580_s26_qp_42.txt",
+      "question": "18(b)",
+      "status": "unresolved",
+      "reason": "Triangle DEF's perpendicular-height information is absent, preventing verification of the area equation.",
+      "ref": "0580/42/M/J/26 Q18(b)"
+    },
+    {
+      "file": "0580_s26_qp_43.txt",
+      "question": "10(a)",
+      "status": "unresolved",
+      "reason": "Speed-time curve is absent, so tangent gradient at t=2 cannot be estimated.",
+      "ref": "0580/43/M/J/26 Q10(a)"
+    },
+    {
+      "file": "0580_s26_qp_43.txt",
+      "question": "21",
+      "status": "unresolved",
+      "reason": "Frustum shape and whether 8,9,12 label radii, diameters or heights are absent.",
+      "ref": "0580/43/M/J/26 Q21"
+    },
+    {
+      "file": "0580_w25_qp_41.txt",
+      "question": "3",
+      "status": "unresolved",
+      "reason": "Parallel lines, transversal and x/55\u00b0 angle positions are missing.",
+      "ref": "0580/41/O/N/25 Q3"
+    },
+    {
+      "file": "0580_w25_qp_41.txt",
+      "question": "7(a)",
+      "status": "unresolved",
+      "reason": "Number-line interval and endpoint markers are absent.",
+      "ref": "0580/41/O/N/25 Q7(a)"
+    },
+    {
+      "file": "0580_w25_qp_41.txt",
+      "question": "15",
+      "status": "unresolved",
+      "reason": "67\u00b0 label is not attached to a named chord/radius angle, preventing tangent-angle calculation.",
+      "ref": "0580/41/O/N/25 Q15"
+    },
+    {
+      "file": "0580_w25_qp_41.txt",
+      "question": "25(a)",
+      "status": "unresolved",
+      "reason": "Light-parcel bar height is absent from the extracted histogram.",
+      "ref": "0580/41/O/N/25 Q25(a)"
+    },
+    {
+      "file": "0580_w25_qp_42.txt",
+      "question": "8(b)",
+      "status": "unresolved",
+      "reason": "Shape outlines are missing; A-to-B transformation cannot be identified.",
+      "ref": "0580/42/O/N/25 Q8(b)"
+    },
+    {
+      "file": "0580_w25_qp_42.txt",
+      "question": "9",
+      "status": "unresolved",
+      "reason": "Speed-time graph segments are absent; speed labels alone do not specify area.",
+      "ref": "0580/42/O/N/25 Q9"
+    },
+    {
+      "file": "0580_w25_qp_43.txt",
+      "question": "5(a)",
+      "status": "unresolved",
+      "reason": "Position of angle d relative to decagon symmetry line AB is absent.",
+      "ref": "0580/43/O/N/25 Q5(a)"
+    },
+    {
+      "file": "0580_w25_qp_43.txt",
+      "question": "22(a)",
+      "status": "unresolved",
+      "reason": "Corresponding sides of the two triangles are not preserved in the extraction.",
+      "ref": "0580/43/O/N/25 Q22(a)"
+    },
+    {
+      "file": "0580_m22_qp_22.txt",
+      "question": "8(a)(i)",
+      "status": "unresolved",
+      "reason": "Triangle vertices absent from extracted grid. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/F/M/22 Q8(a)(i)"
+    },
+    {
+      "file": "0580_m22_qp_22.txt",
+      "question": "8(a)(ii)",
+      "status": "unresolved",
+      "reason": "Triangle vertices absent from extracted grid. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/F/M/22 Q8(a)(ii)"
+    },
+    {
+      "file": "0580_m22_qp_22.txt",
+      "question": "8(b)",
+      "status": "unresolved",
+      "reason": "Triangle vertices absent from extracted grid. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/F/M/22 Q8(b)"
+    },
+    {
+      "file": "0580_m24_qp_22.txt",
+      "question": "15(a)(i)",
+      "status": "unresolved",
+      "reason": "Triangle outlines and vertices absent. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/F/M/24 Q15(a)(i)"
+    },
+    {
+      "file": "0580_m24_qp_22.txt",
+      "question": "15(a)(ii)",
+      "status": "unresolved",
+      "reason": "Triangle outlines and vertices absent. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/F/M/24 Q15(a)(ii)"
+    },
+    {
+      "file": "0580_m24_qp_22.txt",
+      "question": "15(b)",
+      "status": "unresolved",
+      "reason": "Triangle outlines and vertices absent. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/F/M/24 Q15(b)"
+    },
+    {
+      "file": "0580_s22_qp_21.txt",
+      "question": "20(a)",
+      "status": "unresolved",
+      "reason": "Speed\u2013time segments missing. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/M/J/22 Q20(a)"
+    },
+    {
+      "file": "0580_s22_qp_21.txt",
+      "question": "20(b)",
+      "status": "unresolved",
+      "reason": "Speed\u2013time segments missing. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/M/J/22 Q20(b)"
+    },
+    {
+      "file": "0580_s22_qp_22.txt",
+      "question": "16(a)",
+      "status": "unresolved",
+      "reason": "Venn shading and regional number placement lost. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/22 Q16(a)"
+    },
+    {
+      "file": "0580_s22_qp_22.txt",
+      "question": "16(b)",
+      "status": "unresolved",
+      "reason": "Venn shading and regional number placement lost. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/22 Q16(b)"
+    },
+    {
+      "file": "0580_s22_qp_22.txt",
+      "question": "16(c)",
+      "status": "unresolved",
+      "reason": "Venn shading and regional number placement lost. Printed subpart (c) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/22 Q16(c)"
+    },
+    {
+      "file": "0580_s23_qp_21.txt",
+      "question": "11(a)",
+      "status": "unresolved",
+      "reason": "Triangle vertices absent from transformation grid. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/M/J/23 Q11(a)"
+    },
+    {
+      "file": "0580_s23_qp_21.txt",
+      "question": "11(b)",
+      "status": "unresolved",
+      "reason": "Triangle vertices absent from transformation grid. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/M/J/23 Q11(b)"
+    },
+    {
+      "file": "0580_s23_qp_22.txt",
+      "question": "10(a)",
+      "status": "unresolved",
+      "reason": "Shape A,B vertices missing. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/23 Q10(a)"
+    },
+    {
+      "file": "0580_s23_qp_22.txt",
+      "question": "10(b)",
+      "status": "unresolved",
+      "reason": "Shape A,B vertices missing. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/23 Q10(b)"
+    },
+    {
+      "file": "0580_s23_qp_22.txt",
+      "question": "10(c)",
+      "status": "unresolved",
+      "reason": "Shape A,B vertices missing. Printed subpart (c) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/23 Q10(c)"
+    },
+    {
+      "file": "0580_s23_qp_23.txt",
+      "question": "1(a)",
+      "status": "unresolved",
+      "reason": "Symmetry diagram wholly absent. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/M/J/23 Q1(a)"
+    },
+    {
+      "file": "0580_s23_qp_23.txt",
+      "question": "1(b)",
+      "status": "unresolved",
+      "reason": "Symmetry diagram wholly absent. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/M/J/23 Q1(b)"
+    },
+    {
+      "file": "0580_s23_qp_23.txt",
+      "question": "9(a)",
+      "status": "unresolved",
+      "reason": "Distance\u2013time journey line absent; arrival data unavailable. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/M/J/23 Q9(a)"
+    },
+    {
+      "file": "0580_s23_qp_23.txt",
+      "question": "9(b)",
+      "status": "unresolved",
+      "reason": "Distance\u2013time journey line absent; arrival data unavailable. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/M/J/23 Q9(b)"
+    },
+    {
+      "file": "0580_s24_qp_22.txt",
+      "question": "9(a)",
+      "status": "unresolved",
+      "reason": "Triangle vertices missing for both transformation parts. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/24 Q9(a)"
+    },
+    {
+      "file": "0580_s24_qp_22.txt",
+      "question": "9(b)",
+      "status": "unresolved",
+      "reason": "Triangle vertices missing for both transformation parts. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/24 Q9(b)"
+    },
+    {
+      "file": "0580_s24_qp_22.txt",
+      "question": "16(a)",
+      "status": "unresolved",
+      "reason": "Speed\u2013time segments absent. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/24 Q16(a)"
+    },
+    {
+      "file": "0580_s24_qp_22.txt",
+      "question": "16(b)",
+      "status": "unresolved",
+      "reason": "Speed\u2013time segments absent. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/24 Q16(b)"
+    },
+    {
+      "file": "0580_s24_qp_22.txt",
+      "question": "18(a)",
+      "status": "unresolved",
+      "reason": "Curve missing; no defining function supplied. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/24 Q18(a)"
+    },
+    {
+      "file": "0580_s24_qp_22.txt",
+      "question": "18(b)",
+      "status": "unresolved",
+      "reason": "Curve missing; no defining function supplied. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/24 Q18(b)"
+    },
+    {
+      "file": "0580_s24_qp_22.txt",
+      "question": "22(a)(i)",
+      "status": "unresolved",
+      "reason": "Both function curves absent. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/24 Q22(a)(i)"
+    },
+    {
+      "file": "0580_s24_qp_22.txt",
+      "question": "22(a)(ii)",
+      "status": "unresolved",
+      "reason": "Both function curves absent. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/24 Q22(a)(ii)"
+    },
+    {
+      "file": "0580_s24_qp_22.txt",
+      "question": "23(a)",
+      "status": "unresolved",
+      "reason": "Venn regional count associations absent. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/24 Q23(a)"
+    },
+    {
+      "file": "0580_s24_qp_22.txt",
+      "question": "23(b)",
+      "status": "unresolved",
+      "reason": "Venn regional count associations absent. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/24 Q23(b)"
+    },
+    {
+      "file": "0580_s24_qp_23.txt",
+      "question": "15(a)",
+      "status": "unresolved",
+      "reason": "Cumulative-frequency curve absent. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/M/J/24 Q15(a)"
+    },
+    {
+      "file": "0580_s24_qp_23.txt",
+      "question": "15(b)",
+      "status": "unresolved",
+      "reason": "Cumulative-frequency curve absent. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/M/J/24 Q15(b)"
+    },
+    {
+      "file": "0580_s24_qp_23.txt",
+      "question": "19(a)",
+      "status": "unresolved",
+      "reason": "Triangle outlines absent. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/M/J/24 Q19(a)"
+    },
+    {
+      "file": "0580_s24_qp_23.txt",
+      "question": "19(b)",
+      "status": "unresolved",
+      "reason": "Triangle outlines absent. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/M/J/24 Q19(b)"
+    },
+    {
+      "file": "0580_w22_qp_21.txt",
+      "question": "7(a)",
+      "status": "unresolved",
+      "reason": "Letter placement within Venn regions lost. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/O/N/22 Q7(a)"
+    },
+    {
+      "file": "0580_w22_qp_21.txt",
+      "question": "7(b)",
+      "status": "unresolved",
+      "reason": "Letter placement within Venn regions lost. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/O/N/22 Q7(b)"
+    },
+    {
+      "file": "0580_w22_qp_21.txt",
+      "question": "13(a)",
+      "status": "unresolved",
+      "reason": "Speed\u2013time plotted segments absent. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/O/N/22 Q13(a)"
+    },
+    {
+      "file": "0580_w22_qp_21.txt",
+      "question": "13(b)",
+      "status": "unresolved",
+      "reason": "Speed\u2013time plotted segments absent. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/O/N/22 Q13(b)"
+    },
+    {
+      "file": "0580_w23_qp_22.txt",
+      "question": "12(a)",
+      "status": "unresolved",
+      "reason": "Speed\u2013time plotted lines missing. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/O/N/23 Q12(a)"
+    },
+    {
+      "file": "0580_w23_qp_22.txt",
+      "question": "12(b)",
+      "status": "unresolved",
+      "reason": "Speed\u2013time plotted lines missing. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/O/N/23 Q12(b)"
+    },
+    {
+      "file": "0580_w23_qp_23.txt",
+      "question": "14(a)",
+      "status": "retired",
+      "reason": "Read maximum and IQR directly from box plot. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/23 Q14(a)"
+    },
+    {
+      "file": "0580_w23_qp_23.txt",
+      "question": "14(b)",
+      "status": "retired",
+      "reason": "Read maximum and IQR directly from box plot. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/23 Q14(b)"
+    },
+    {
+      "file": "0580_w24_qp_21.txt",
+      "question": "6(a)",
+      "status": "unresolved",
+      "reason": "Triangle/quadrilateral angle-ray associations absent. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/O/N/24 Q6(a)"
+    },
+    {
+      "file": "0580_w24_qp_21.txt",
+      "question": "6(b)",
+      "status": "unresolved",
+      "reason": "Triangle/quadrilateral angle-ray associations absent. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/O/N/24 Q6(b)"
+    },
+    {
+      "file": "0580_w24_qp_21.txt",
+      "question": "6(c)",
+      "status": "unresolved",
+      "reason": "Triangle/quadrilateral angle-ray associations absent. Printed subpart (c) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/O/N/24 Q6(c)"
+    },
+    {
+      "file": "0580_w24_qp_22.txt",
+      "question": "3(a)",
+      "status": "unresolved",
+      "reason": "List lacks a clearly extracted irrational candidate. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/O/N/24 Q3(a)"
+    },
+    {
+      "file": "0580_w24_qp_22.txt",
+      "question": "3(b)",
+      "status": "unresolved",
+      "reason": "List lacks a clearly extracted irrational candidate. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/O/N/24 Q3(b)"
+    },
+    {
+      "file": "0580_w24_qp_22.txt",
+      "question": "3(c)",
+      "status": "unresolved",
+      "reason": "List lacks a clearly extracted irrational candidate. Printed subpart (c) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/O/N/24 Q3(c)"
+    },
+    {
+      "file": "0580_w24_qp_22.txt",
+      "question": "4(c)(i)",
+      "status": "unresolved",
+      "reason": "Missing original scatter distribution prevents best fit and prediction. Printed subpart (c)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/O/N/24 Q4(c)(i)"
+    },
+    {
+      "file": "0580_w24_qp_22.txt",
+      "question": "4(c)(ii)",
+      "status": "unresolved",
+      "reason": "Missing original scatter distribution prevents best fit and prediction. Printed subpart (c)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/O/N/24 Q4(c)(ii)"
+    },
+    {
+      "file": "0580_w24_qp_22.txt",
+      "question": "14(a)",
+      "status": "unresolved",
+      "reason": "Speed\u2013time line segments missing. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/O/N/24 Q14(a)"
+    },
+    {
+      "file": "0580_w24_qp_22.txt",
+      "question": "14(b)",
+      "status": "unresolved",
+      "reason": "Speed\u2013time line segments missing. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/O/N/24 Q14(b)"
+    },
+    {
+      "file": "0580_w24_qp_23.txt",
+      "question": "4(a)",
+      "status": "unresolved",
+      "reason": "Scale drawing geometry unavailable for distance and bearing measurement. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/24 Q4(a)"
+    },
+    {
+      "file": "0580_w24_qp_23.txt",
+      "question": "4(b)",
+      "status": "unresolved",
+      "reason": "Scale drawing geometry unavailable for distance and bearing measurement. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/24 Q4(b)"
+    },
+    {
+      "file": "0580_w24_qp_23.txt",
+      "question": "14(a)(i)",
+      "status": "unresolved",
+      "reason": "Target-angle positions and chord/ray associations missing. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/24 Q14(a)(i)"
+    },
+    {
+      "file": "0580_w24_qp_23.txt",
+      "question": "14(a)(ii)",
+      "status": "unresolved",
+      "reason": "Target-angle positions and chord/ray associations missing. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/24 Q14(a)(ii)"
+    },
+    {
+      "file": "0580_w24_qp_23.txt",
+      "question": "14(b)",
+      "status": "unresolved",
+      "reason": "Target-angle positions and chord/ray associations missing. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/24 Q14(b)"
+    },
+    {
+      "file": "0580_w24_qp_23.txt",
+      "question": "15(a)",
+      "status": "retired",
+      "reason": "Read median and IQR directly from box plot. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/24 Q15(a)"
+    },
+    {
+      "file": "0580_w24_qp_23.txt",
+      "question": "15(b)",
+      "status": "retired",
+      "reason": "Read median and IQR directly from box plot. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/24 Q15(b)"
+    },
+    {
+      "file": "0580_w24_qp_23.txt",
+      "question": "21(a)",
+      "status": "unresolved",
+      "reason": "Venn shading and count-to-region placement missing. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/24 Q21(a)"
+    },
+    {
+      "file": "0580_w24_qp_23.txt",
+      "question": "21(b)",
+      "status": "unresolved",
+      "reason": "Venn shading and count-to-region placement missing. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/24 Q21(b)"
+    },
+    {
+      "file": "0580_m22_qp_42.txt",
+      "question": "11(b)(i)",
+      "status": "unresolved",
+      "reason": "G,T,M count locations absent, affecting all four parts. Printed subpart (b)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/22 Q11(b)(i)"
+    },
+    {
+      "file": "0580_m22_qp_42.txt",
+      "question": "11(b)(ii)",
+      "status": "unresolved",
+      "reason": "G,T,M count locations absent, affecting all four parts. Printed subpart (b)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/22 Q11(b)(ii)"
+    },
+    {
+      "file": "0580_m22_qp_42.txt",
+      "question": "11(b)(iii)",
+      "status": "unresolved",
+      "reason": "G,T,M count locations absent, affecting all four parts. Printed subpart (b)(iii) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/22 Q11(b)(iii)"
+    },
+    {
+      "file": "0580_m22_qp_42.txt",
+      "question": "11(b)(iv)",
+      "status": "unresolved",
+      "reason": "G,T,M count locations absent, affecting all four parts. Printed subpart (b)(iv) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/22 Q11(b)(iv)"
+    },
+    {
+      "file": "0580_m23_qp_42.txt",
+      "question": "2(b)(i)",
+      "status": "retired",
+      "reason": "Read range and IQR directly from box plot. Printed subpart (b)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/23 Q2(b)(i)"
+    },
+    {
+      "file": "0580_m23_qp_42.txt",
+      "question": "2(b)(ii)",
+      "status": "retired",
+      "reason": "Read range and IQR directly from box plot. Printed subpart (b)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/23 Q2(b)(ii)"
+    },
+    {
+      "file": "0580_m23_qp_42.txt",
+      "question": "4(a)(i)",
+      "status": "unresolved",
+      "reason": "Triangle T vertices absent for all transformations. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/23 Q4(a)(i)"
+    },
+    {
+      "file": "0580_m23_qp_42.txt",
+      "question": "4(a)(ii)(a)",
+      "status": "unresolved",
+      "reason": "Triangle T vertices absent for all transformations. Printed subpart (a)(ii)(a) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/23 Q4(a)(ii)(a)"
+    },
+    {
+      "file": "0580_m23_qp_42.txt",
+      "question": "4(a)(ii)(b)",
+      "status": "unresolved",
+      "reason": "Triangle T vertices absent for all transformations. Printed subpart (a)(ii)(b) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/23 Q4(a)(ii)(b)"
+    },
+    {
+      "file": "0580_m23_qp_42.txt",
+      "question": "4(a)(ii)(c)",
+      "status": "unresolved",
+      "reason": "Triangle T vertices absent for all transformations. Printed subpart (a)(ii)(c) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/23 Q4(a)(ii)(c)"
+    },
+    {
+      "file": "0580_s22_qp_41.txt",
+      "question": "1(b)(i)",
+      "status": "retired",
+      "reason": "Read median, range and IQR from box plot. Printed subpart (b)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/22 Q1(b)(i)"
+    },
+    {
+      "file": "0580_s22_qp_41.txt",
+      "question": "1(b)(ii)",
+      "status": "retired",
+      "reason": "Read median, range and IQR from box plot. Printed subpart (b)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/22 Q1(b)(ii)"
+    },
+    {
+      "file": "0580_s22_qp_41.txt",
+      "question": "1(b)(iii)",
+      "status": "retired",
+      "reason": "Read median, range and IQR from box plot. Printed subpart (b)(iii) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/22 Q1(b)(iii)"
+    },
+    {
+      "file": "0580_s22_qp_41.txt",
+      "question": "6(a)(i)",
+      "status": "unresolved",
+      "reason": "Missing curve prevents all four graph readings/constructions. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/22 Q6(a)(i)"
+    },
+    {
+      "file": "0580_s22_qp_41.txt",
+      "question": "6(a)(ii)",
+      "status": "unresolved",
+      "reason": "Missing curve prevents all four graph readings/constructions. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/22 Q6(a)(ii)"
+    },
+    {
+      "file": "0580_s22_qp_41.txt",
+      "question": "6(a)(iii)",
+      "status": "unresolved",
+      "reason": "Missing curve prevents all four graph readings/constructions. Printed subpart (a)(iii) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/22 Q6(a)(iii)"
+    },
+    {
+      "file": "0580_s22_qp_41.txt",
+      "question": "6(a)(iv)",
+      "status": "unresolved",
+      "reason": "Missing curve prevents all four graph readings/constructions. Printed subpart (a)(iv) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/22 Q6(a)(iv)"
+    },
+    {
+      "file": "0580_s22_qp_42.txt",
+      "question": "5(b)(i)(a)",
+      "status": "unresolved",
+      "reason": "Triangles A,B,C outlines absent from grid. Printed subpart (b)(i)(a) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/M/J/22 Q5(b)(i)(a)"
+    },
+    {
+      "file": "0580_s22_qp_42.txt",
+      "question": "5(b)(i)(b)",
+      "status": "unresolved",
+      "reason": "Triangles A,B,C outlines absent from grid. Printed subpart (b)(i)(b) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/M/J/22 Q5(b)(i)(b)"
+    },
+    {
+      "file": "0580_s22_qp_42.txt",
+      "question": "5(b)(ii)(a)",
+      "status": "unresolved",
+      "reason": "Triangles A,B,C outlines absent from grid. Printed subpart (b)(ii)(a) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/M/J/22 Q5(b)(ii)(a)"
+    },
+    {
+      "file": "0580_s22_qp_42.txt",
+      "question": "5(b)(ii)(b)",
+      "status": "unresolved",
+      "reason": "Triangles A,B,C outlines absent from grid. Printed subpart (b)(ii)(b) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/M/J/22 Q5(b)(ii)(b)"
+    },
+    {
+      "file": "0580_s22_qp_43.txt",
+      "question": "2(a)(i)",
+      "status": "unresolved",
+      "reason": "Triangles T,A vertices absent. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/M/J/22 Q2(a)(i)"
+    },
+    {
+      "file": "0580_s22_qp_43.txt",
+      "question": "2(a)(ii)",
+      "status": "unresolved",
+      "reason": "Triangles T,A vertices absent. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/M/J/22 Q2(a)(ii)"
+    },
+    {
+      "file": "0580_s22_qp_43.txt",
+      "question": "2(a)(iii)",
+      "status": "unresolved",
+      "reason": "Triangles T,A vertices absent. Printed subpart (a)(iii) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/M/J/22 Q2(a)(iii)"
+    },
+    {
+      "file": "0580_s23_qp_41.txt",
+      "question": "4(a)(i)",
+      "status": "unresolved",
+      "reason": "Triangle right-angle/base-height associations absent. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/23 Q4(a)(i)"
+    },
+    {
+      "file": "0580_s23_qp_41.txt",
+      "question": "4(a)(ii)",
+      "status": "unresolved",
+      "reason": "Triangle right-angle/base-height associations absent. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/23 Q4(a)(ii)"
+    },
+    {
+      "file": "0580_s23_qp_41.txt",
+      "question": "5(a)(i)(a)",
+      "status": "unresolved",
+      "reason": "Cumulative-frequency curve absent for all estimates. Printed subpart (a)(i)(a) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/23 Q5(a)(i)(a)"
+    },
+    {
+      "file": "0580_s23_qp_41.txt",
+      "question": "5(a)(i)(b)",
+      "status": "unresolved",
+      "reason": "Cumulative-frequency curve absent for all estimates. Printed subpart (a)(i)(b) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/23 Q5(a)(i)(b)"
+    },
+    {
+      "file": "0580_s23_qp_41.txt",
+      "question": "5(a)(i)(c)",
+      "status": "unresolved",
+      "reason": "Cumulative-frequency curve absent for all estimates. Printed subpart (a)(i)(c) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/23 Q5(a)(i)(c)"
+    },
+    {
+      "file": "0580_s23_qp_41.txt",
+      "question": "5(a)(i)(d)",
+      "status": "unresolved",
+      "reason": "Cumulative-frequency curve absent for all estimates. Printed subpart (a)(i)(d) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/23 Q5(a)(i)(d)"
+    },
+    {
+      "file": "0580_s23_qp_41.txt",
+      "question": "9(a)(i)",
+      "status": "unresolved",
+      "reason": "Letters lack recoverable X/Y region positions. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/23 Q9(a)(i)"
+    },
+    {
+      "file": "0580_s23_qp_41.txt",
+      "question": "9(a)(ii)",
+      "status": "unresolved",
+      "reason": "Letters lack recoverable X/Y region positions. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/23 Q9(a)(ii)"
+    },
+    {
+      "file": "0580_s23_qp_43.txt",
+      "question": "9(a)(i)",
+      "status": "unresolved",
+      "reason": "Sector centres, angles and arc connections missing. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/M/J/23 Q9(a)(i)"
+    },
+    {
+      "file": "0580_s23_qp_43.txt",
+      "question": "9(a)(ii)",
+      "status": "unresolved",
+      "reason": "Sector centres, angles and arc connections missing. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/M/J/23 Q9(a)(ii)"
+    },
+    {
+      "file": "0580_s24_qp_41.txt",
+      "question": "2(a)(i)",
+      "status": "unresolved",
+      "reason": "Triangle T outline absent for all three transformations. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/24 Q2(a)(i)"
+    },
+    {
+      "file": "0580_s24_qp_41.txt",
+      "question": "2(a)(ii)",
+      "status": "unresolved",
+      "reason": "Triangle T outline absent for all three transformations. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/24 Q2(a)(ii)"
+    },
+    {
+      "file": "0580_s24_qp_41.txt",
+      "question": "2(a)(iii)",
+      "status": "unresolved",
+      "reason": "Triangle T outline absent for all three transformations. Printed subpart (a)(iii) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/24 Q2(a)(iii)"
+    },
+    {
+      "file": "0580_s24_qp_43.txt",
+      "question": "5(a)(i)",
+      "status": "unresolved",
+      "reason": "Curve absent for values, roots, solution count and asymptote reading. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/M/J/24 Q5(a)(i)"
+    },
+    {
+      "file": "0580_s24_qp_43.txt",
+      "question": "5(a)(ii)",
+      "status": "unresolved",
+      "reason": "Curve absent for values, roots, solution count and asymptote reading. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/M/J/24 Q5(a)(ii)"
+    },
+    {
+      "file": "0580_s24_qp_43.txt",
+      "question": "5(a)(iii)",
+      "status": "unresolved",
+      "reason": "Curve absent for values, roots, solution count and asymptote reading. Printed subpart (a)(iii) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/M/J/24 Q5(a)(iii)"
+    },
+    {
+      "file": "0580_s24_qp_43.txt",
+      "question": "5(a)(iv)",
+      "status": "unresolved",
+      "reason": "Curve absent for values, roots, solution count and asymptote reading. Printed subpart (a)(iv) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/M/J/24 Q5(a)(iv)"
+    },
+    {
+      "file": "0580_w22_qp_41.txt",
+      "question": "5(a)(i)",
+      "status": "unresolved",
+      "reason": "Missing cumulative curve prevents median, IQR and tail count. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/O/N/22 Q5(a)(i)"
+    },
+    {
+      "file": "0580_w22_qp_41.txt",
+      "question": "5(a)(ii)",
+      "status": "unresolved",
+      "reason": "Missing cumulative curve prevents median, IQR and tail count. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/O/N/22 Q5(a)(ii)"
+    },
+    {
+      "file": "0580_w22_qp_41.txt",
+      "question": "5(a)(iii)",
+      "status": "unresolved",
+      "reason": "Missing cumulative curve prevents median, IQR and tail count. Printed subpart (a)(iii) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/O/N/22 Q5(a)(iii)"
+    },
+    {
+      "file": "0580_w22_qp_42.txt",
+      "question": "4(a)(i)",
+      "status": "unresolved",
+      "reason": "Shapes A\u2013D outlines absent for all transformations. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/22 Q4(a)(i)"
+    },
+    {
+      "file": "0580_w22_qp_42.txt",
+      "question": "4(a)(ii)",
+      "status": "unresolved",
+      "reason": "Shapes A\u2013D outlines absent for all transformations. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/22 Q4(a)(ii)"
+    },
+    {
+      "file": "0580_w22_qp_42.txt",
+      "question": "4(a)(iii)",
+      "status": "unresolved",
+      "reason": "Shapes A\u2013D outlines absent for all transformations. Printed subpart (a)(iii) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/22 Q4(a)(iii)"
+    },
+    {
+      "file": "0580_w22_qp_42.txt",
+      "question": "4(b)",
+      "status": "unresolved",
+      "reason": "Shapes A\u2013D outlines absent for all transformations. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/22 Q4(b)"
+    },
+    {
+      "file": "0580_w22_qp_42.txt",
+      "question": "5(a)(i)",
+      "status": "unresolved",
+      "reason": "Car speed\u2013time segment locations missing. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/22 Q5(a)(i)"
+    },
+    {
+      "file": "0580_w22_qp_42.txt",
+      "question": "5(a)(ii)",
+      "status": "unresolved",
+      "reason": "Car speed\u2013time segment locations missing. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/22 Q5(a)(ii)"
+    },
+    {
+      "file": "0580_w22_qp_43.txt",
+      "question": "4(a)",
+      "status": "unresolved",
+      "reason": "Triangles T,A outlines absent for all transformations. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/O/N/22 Q4(a)"
+    },
+    {
+      "file": "0580_w22_qp_43.txt",
+      "question": "4(b)",
+      "status": "unresolved",
+      "reason": "Triangles T,A outlines absent for all transformations. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/O/N/22 Q4(b)"
+    },
+    {
+      "file": "0580_w22_qp_43.txt",
+      "question": "4(c)",
+      "status": "unresolved",
+      "reason": "Triangles T,A outlines absent for all transformations. Printed subpart (c) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/O/N/22 Q4(c)"
+    },
+    {
+      "file": "0580_w23_qp_41.txt",
+      "question": "1(a)(i)",
+      "status": "unresolved",
+      "reason": "Shapes A,B,C outlines absent for all transformations. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/O/N/23 Q1(a)(i)"
+    },
+    {
+      "file": "0580_w23_qp_41.txt",
+      "question": "1(a)(ii)",
+      "status": "unresolved",
+      "reason": "Shapes A,B,C outlines absent for all transformations. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/O/N/23 Q1(a)(ii)"
+    },
+    {
+      "file": "0580_w23_qp_41.txt",
+      "question": "1(b)(i)",
+      "status": "unresolved",
+      "reason": "Shapes A,B,C outlines absent for all transformations. Printed subpart (b)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/O/N/23 Q1(b)(i)"
+    },
+    {
+      "file": "0580_w23_qp_41.txt",
+      "question": "1(b)(ii)",
+      "status": "unresolved",
+      "reason": "Shapes A,B,C outlines absent for all transformations. Printed subpart (b)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/O/N/23 Q1(b)(ii)"
+    },
+    {
+      "file": "0580_w23_qp_43.txt",
+      "question": "3(a)",
+      "status": "unresolved",
+      "reason": "Triangles A,B vertices absent for all transformations. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/O/N/23 Q3(a)"
+    },
+    {
+      "file": "0580_w23_qp_43.txt",
+      "question": "3(b)(i)",
+      "status": "unresolved",
+      "reason": "Triangles A,B vertices absent for all transformations. Printed subpart (b)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/O/N/23 Q3(b)(i)"
+    },
+    {
+      "file": "0580_w23_qp_43.txt",
+      "question": "3(b)(ii)",
+      "status": "unresolved",
+      "reason": "Triangles A,B vertices absent for all transformations. Printed subpart (b)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/O/N/23 Q3(b)(ii)"
+    },
+    {
+      "file": "0580_w23_qp_43.txt",
+      "question": "3(b)(iii)",
+      "status": "unresolved",
+      "reason": "Triangles A,B vertices absent for all transformations. Printed subpart (b)(iii) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/O/N/23 Q3(b)(iii)"
+    },
+    {
+      "file": "0580_w24_qp_41.txt",
+      "question": "2(a)(i)",
+      "status": "unresolved",
+      "reason": "Triangle A missing for reflection/enlargement. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/O/N/24 Q2(a)(i)"
+    },
+    {
+      "file": "0580_w24_qp_41.txt",
+      "question": "2(a)(ii)",
+      "status": "unresolved",
+      "reason": "Triangle A missing for reflection/enlargement. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/O/N/24 Q2(a)(ii)"
+    },
+    {
+      "file": "0580_w24_qp_42.txt",
+      "question": "5(a)(i)(a)",
+      "status": "unresolved",
+      "reason": "Missing cumulative curve prevents median, IQR and tail probability. Printed subpart (a)(i)(a) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/24 Q5(a)(i)(a)"
+    },
+    {
+      "file": "0580_w24_qp_42.txt",
+      "question": "5(a)(i)(b)",
+      "status": "unresolved",
+      "reason": "Missing cumulative curve prevents median, IQR and tail probability. Printed subpart (a)(i)(b) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/24 Q5(a)(i)(b)"
+    },
+    {
+      "file": "0580_w24_qp_42.txt",
+      "question": "5(a)(ii)",
+      "status": "unresolved",
+      "reason": "Missing cumulative curve prevents median, IQR and tail probability. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/24 Q5(a)(ii)"
+    },
+    {
+      "file": "0580_w24_qp_42.txt",
+      "question": "5(c)(i)",
+      "status": "unresolved",
+      "reason": "Histogram blocks absent; cannot review frequency derivation or mean. Printed subpart (c)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/24 Q5(c)(i)"
+    },
+    {
+      "file": "0580_w24_qp_42.txt",
+      "question": "5(c)(ii)",
+      "status": "unresolved",
+      "reason": "Histogram blocks absent; cannot review frequency derivation or mean. Printed subpart (c)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/24 Q5(c)(ii)"
+    },
+    {
+      "file": "0580_w24_qp_43.txt",
+      "question": "2(b)(i)",
+      "status": "unresolved",
+      "reason": "Shapes P,Q outlines absent for rotation/reflection/description. Printed subpart (b)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/O/N/24 Q2(b)(i)"
+    },
+    {
+      "file": "0580_w24_qp_43.txt",
+      "question": "2(b)(ii)",
+      "status": "unresolved",
+      "reason": "Shapes P,Q outlines absent for rotation/reflection/description. Printed subpart (b)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/O/N/24 Q2(b)(ii)"
+    },
+    {
+      "file": "0580_w24_qp_43.txt",
+      "question": "2(b)(iii)",
+      "status": "unresolved",
+      "reason": "Shapes P,Q outlines absent for rotation/reflection/description. Printed subpart (b)(iii) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/O/N/24 Q2(b)(iii)"
+    },
+    {
+      "file": "0580_m26_qp_22.txt",
+      "question": "13(a)",
+      "status": "unresolved",
+      "reason": "Both set expressions have corrupted operation/complement glyphs; exact requested sets are ambiguous. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/F/M/26 Q13(a)"
+    },
+    {
+      "file": "0580_m26_qp_22.txt",
+      "question": "13(b)",
+      "status": "unresolved",
+      "reason": "Both set expressions have corrupted operation/complement glyphs; exact requested sets are ambiguous. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/F/M/26 Q13(b)"
+    },
+    {
+      "file": "0580_m26_qp_22.txt",
+      "question": "17(a)",
+      "status": "unresolved",
+      "reason": "Triangle diagram loses right-angle marker and assignment of the 12 cm side; both requested lengths depend on them. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/F/M/26 Q17(a)"
+    },
+    {
+      "file": "0580_m26_qp_22.txt",
+      "question": "17(b)",
+      "status": "unresolved",
+      "reason": "Triangle diagram loses right-angle marker and assignment of the 12 cm side; both requested lengths depend on them. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/F/M/26 Q17(b)"
+    },
+    {
+      "file": "0580_s25_qp_21.txt",
+      "question": "11(a)",
+      "status": "unresolved",
+      "reason": "Curve itself is absent; tangent contact coordinates and resulting tangent equation cannot be recovered. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/M/J/25 Q11(a)"
+    },
+    {
+      "file": "0580_s25_qp_21.txt",
+      "question": "11(b)",
+      "status": "unresolved",
+      "reason": "Curve itself is absent; tangent contact coordinates and resulting tangent equation cannot be recovered. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/M/J/25 Q11(b)"
+    },
+    {
+      "file": "0580_s25_qp_21.txt",
+      "question": "12(a)",
+      "status": "unresolved",
+      "reason": "Cumulative-frequency curve is absent; neither IQR nor 70th-percentile time can be read. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/M/J/25 Q12(a)"
+    },
+    {
+      "file": "0580_s25_qp_21.txt",
+      "question": "12(b)",
+      "status": "unresolved",
+      "reason": "Cumulative-frequency curve is absent; neither IQR nor 70th-percentile time can be read. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/M/J/25 Q12(b)"
+    },
+    {
+      "file": "0580_s25_qp_22.txt",
+      "question": "2(a)",
+      "status": "unresolved",
+      "reason": "Village positions lack measurable separation and orientation; distance and bearing cannot be read from TXT. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/25 Q2(a)"
+    },
+    {
+      "file": "0580_s25_qp_22.txt",
+      "question": "2(b)",
+      "status": "unresolved",
+      "reason": "Village positions lack measurable separation and orientation; distance and bearing cannot be read from TXT. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/25 Q2(b)"
+    },
+    {
+      "file": "0580_s25_qp_22.txt",
+      "question": "20(a)",
+      "status": "unresolved",
+      "reason": "Proportionality relation is garbled as y\\ 1/x; possible missing radical changes both parts. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/25 Q20(a)"
+    },
+    {
+      "file": "0580_s25_qp_22.txt",
+      "question": "20(b)",
+      "status": "unresolved",
+      "reason": "Proportionality relation is garbled as y\\ 1/x; possible missing radical changes both parts. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/25 Q20(b)"
+    },
+    {
+      "file": "0580_s25_qp_23.txt",
+      "question": "13(a)",
+      "status": "unresolved",
+      "reason": "35\u00b0 and 60\u00b0 labels lose angle associations; both circle-angle answers depend on them. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/M/J/25 Q13(a)"
+    },
+    {
+      "file": "0580_s25_qp_23.txt",
+      "question": "13(b)",
+      "status": "unresolved",
+      "reason": "35\u00b0 and 60\u00b0 labels lose angle associations; both circle-angle answers depend on them. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/M/J/25 Q13(b)"
+    },
+    {
+      "file": "0580_s26_qp_21.txt",
+      "question": "5(a)",
+      "status": "unresolved",
+      "reason": "Composite-bar heights and segment boundaries are absent; neither month comparison nor July hours can be read. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/M/J/26 Q5(a)"
+    },
+    {
+      "file": "0580_s26_qp_21.txt",
+      "question": "5(b)",
+      "status": "unresolved",
+      "reason": "Composite-bar heights and segment boundaries are absent; neither month comparison nor July hours can be read. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/M/J/26 Q5(b)"
+    },
+    {
+      "file": "0580_s26_qp_21.txt",
+      "question": "14(a)(i)",
+      "status": "unresolved",
+      "reason": "Cumulative-frequency curve is missing; median, IQR and missing class frequencies cannot be read. Printed subpart (a)(i) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/M/J/26 Q14(a)(i)"
+    },
+    {
+      "file": "0580_s26_qp_21.txt",
+      "question": "14(a)(ii)",
+      "status": "unresolved",
+      "reason": "Cumulative-frequency curve is missing; median, IQR and missing class frequencies cannot be read. Printed subpart (a)(ii) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/M/J/26 Q14(a)(ii)"
+    },
+    {
+      "file": "0580_s26_qp_21.txt",
+      "question": "14(b)",
+      "status": "unresolved",
+      "reason": "Cumulative-frequency curve is missing; median, IQR and missing class frequencies cannot be read. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/M/J/26 Q14(b)"
+    },
+    {
+      "file": "0580_s26_qp_21.txt",
+      "question": "26(a)",
+      "status": "unresolved",
+      "reason": "Both numerical expressions lose radical signs and, in (b), reliable fraction structure. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/M/J/26 Q26(a)"
+    },
+    {
+      "file": "0580_s26_qp_21.txt",
+      "question": "26(b)",
+      "status": "unresolved",
+      "reason": "Both numerical expressions lose radical signs and, in (b), reliable fraction structure. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/M/J/26 Q26(b)"
+    },
+    {
+      "file": "0580_s26_qp_22.txt",
+      "question": "2(a)",
+      "status": "unresolved",
+      "reason": "Open-box net geometry and measurable dimensions are absent; area and volume cannot be recovered. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/26 Q2(a)"
+    },
+    {
+      "file": "0580_s26_qp_22.txt",
+      "question": "2(b)",
+      "status": "unresolved",
+      "reason": "Open-box net geometry and measurable dimensions are absent; area and volume cannot be recovered. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/M/J/26 Q2(b)"
+    },
+    {
+      "file": "0580_s26_qp_23.txt",
+      "question": "7(a)",
+      "status": "unresolved",
+      "reason": "Town diagram loses measurable distance and orientation; neither scale distance nor bearing is recoverable. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/M/J/26 Q7(a)"
+    },
+    {
+      "file": "0580_s26_qp_23.txt",
+      "question": "7(b)",
+      "status": "unresolved",
+      "reason": "Town diagram loses measurable distance and orientation; neither scale distance nor bearing is recoverable. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/M/J/26 Q7(b)"
+    },
+    {
+      "file": "0580_s26_qp_23.txt",
+      "question": "15(a)",
+      "status": "unresolved",
+      "reason": "41\u00b0 and 86\u00b0 labels lose named-angle attachments; both requested angles depend on the diagram. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/M/J/26 Q15(a)"
+    },
+    {
+      "file": "0580_s26_qp_23.txt",
+      "question": "15(b)",
+      "status": "unresolved",
+      "reason": "41\u00b0 and 86\u00b0 labels lose named-angle attachments; both requested angles depend on the diagram. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/M/J/26 Q15(b)"
+    },
+    {
+      "file": "0580_w25_qp_21.txt",
+      "question": "10(a)",
+      "status": "unresolved",
+      "reason": "Both requested set operations are corrupted; exact intersection/union expressions cannot be established. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/O/N/25 Q10(a)"
+    },
+    {
+      "file": "0580_w25_qp_21.txt",
+      "question": "10(b)",
+      "status": "unresolved",
+      "reason": "Both requested set operations are corrupted; exact intersection/union expressions cannot be established. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/21/O/N/25 Q10(b)"
+    },
+    {
+      "file": "0580_w25_qp_22.txt",
+      "question": "5(a)",
+      "status": "unresolved",
+      "reason": "Pie-sector boundaries and angle assignment to Walk are not retained; both parts depend on them. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/O/N/25 Q5(a)"
+    },
+    {
+      "file": "0580_w25_qp_22.txt",
+      "question": "5(b)",
+      "status": "unresolved",
+      "reason": "Pie-sector boundaries and angle assignment to Walk are not retained; both parts depend on them. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/O/N/25 Q5(b)"
+    },
+    {
+      "file": "0580_w25_qp_22.txt",
+      "question": "6(a)",
+      "status": "unresolved",
+      "reason": "75\u00b0 and 80\u00b0 labels lack named-angle attachments; requested quadrilateral angles cannot be recovered reliably. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/O/N/25 Q6(a)"
+    },
+    {
+      "file": "0580_w25_qp_22.txt",
+      "question": "6(b)",
+      "status": "unresolved",
+      "reason": "75\u00b0 and 80\u00b0 labels lack named-angle attachments; requested quadrilateral angles cannot be recovered reliably. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/O/N/25 Q6(b)"
+    },
+    {
+      "file": "0580_w25_qp_22.txt",
+      "question": "6(c)",
+      "status": "unresolved",
+      "reason": "75\u00b0 and 80\u00b0 labels lack named-angle attachments; requested quadrilateral angles cannot be recovered reliably. Printed subpart (c) is included explicitly; see verbatim question context.",
+      "ref": "0580/22/O/N/25 Q6(c)"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "10(a)",
+      "status": "unresolved",
+      "reason": "Right-angle position and side/angle associations are not retained; AC and cosx cannot be determined reliably. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/25 Q10(a)"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "10(b)",
+      "status": "unresolved",
+      "reason": "Right-angle position and side/angle associations are not retained; AC and cosx cannot be determined reliably. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/25 Q10(b)"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "18(a)",
+      "status": "unresolved",
+      "reason": "Both Venn-shading expressions contain corrupted union/intersection/complement glyphs. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/25 Q18(a)"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "18(b)",
+      "status": "unresolved",
+      "reason": "Both Venn-shading expressions contain corrupted union/intersection/complement glyphs. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/25 Q18(b)"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "19(a)",
+      "status": "unresolved",
+      "reason": "60\u00b0 label is not reliably attached to a central or circumference angle; both arc/sector parts depend on it. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/25 Q19(a)"
+    },
+    {
+      "file": "0580_w25_qp_23.txt",
+      "question": "19(b)",
+      "status": "unresolved",
+      "reason": "60\u00b0 label is not reliably attached to a central or circumference angle; both arc/sector parts depend on it. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/23/O/N/25 Q19(b)"
+    },
+    {
+      "file": "0580_m25_qp_42.txt",
+      "question": "16(a)",
+      "status": "unresolved",
+      "reason": "Speed-time curve and segment heights are missing; acceleration and average-speed readings cannot be recovered. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/25 Q16(a)"
+    },
+    {
+      "file": "0580_m25_qp_42.txt",
+      "question": "16(b)",
+      "status": "unresolved",
+      "reason": "Speed-time curve and segment heights are missing; acceleration and average-speed readings cannot be recovered. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/25 Q16(b)"
+    },
+    {
+      "file": "0580_m25_qp_42.txt",
+      "question": "16(c)",
+      "status": "unresolved",
+      "reason": "Speed-time curve and segment heights are missing; acceleration and average-speed readings cannot be recovered. Printed subpart (c) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/25 Q16(c)"
+    },
+    {
+      "file": "0580_m26_qp_42.txt",
+      "question": "20(a)",
+      "status": "unresolved",
+      "reason": "Side lengths and angles are detached from named segments; triangle area, CAD and mast separation cannot be reconstructed. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/26 Q20(a)"
+    },
+    {
+      "file": "0580_m26_qp_42.txt",
+      "question": "20(b)",
+      "status": "unresolved",
+      "reason": "Side lengths and angles are detached from named segments; triangle area, CAD and mast separation cannot be reconstructed. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/26 Q20(b)"
+    },
+    {
+      "file": "0580_m26_qp_42.txt",
+      "question": "20(c)",
+      "status": "unresolved",
+      "reason": "Side lengths and angles are detached from named segments; triangle area, CAD and mast separation cannot be reconstructed. Printed subpart (c) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/F/M/26 Q20(c)"
+    },
+    {
+      "file": "0580_s25_qp_41.txt",
+      "question": "17(a)",
+      "status": "unresolved",
+      "reason": "Quadrilateral side and angle associations are missing; AD, obtuse BDC and area cannot be established. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/25 Q17(a)"
+    },
+    {
+      "file": "0580_s25_qp_41.txt",
+      "question": "17(b)",
+      "status": "unresolved",
+      "reason": "Quadrilateral side and angle associations are missing; AD, obtuse BDC and area cannot be established. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/25 Q17(b)"
+    },
+    {
+      "file": "0580_s25_qp_41.txt",
+      "question": "17(c)",
+      "status": "unresolved",
+      "reason": "Quadrilateral side and angle associations are missing; AD, obtuse BDC and area cannot be established. Printed subpart (c) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/M/J/25 Q17(c)"
+    },
+    {
+      "file": "0580_s25_qp_43.txt",
+      "question": "24(a)",
+      "status": "unresolved",
+      "reason": "Histogram bars are absent; class frequencies and estimated allowance count cannot be read. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/M/J/25 Q24(a)"
+    },
+    {
+      "file": "0580_s25_qp_43.txt",
+      "question": "24(b)",
+      "status": "unresolved",
+      "reason": "Histogram bars are absent; class frequencies and estimated allowance count cannot be read. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/M/J/25 Q24(b)"
+    },
+    {
+      "file": "0580_s26_qp_42.txt",
+      "question": "20(a)",
+      "status": "unresolved",
+      "reason": "Bearing and triangle-side/angle assignments are detached from the field diagram; all three parts require them. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/M/J/26 Q20(a)"
+    },
+    {
+      "file": "0580_s26_qp_42.txt",
+      "question": "20(b)",
+      "status": "unresolved",
+      "reason": "Bearing and triangle-side/angle assignments are detached from the field diagram; all three parts require them. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/M/J/26 Q20(b)"
+    },
+    {
+      "file": "0580_s26_qp_42.txt",
+      "question": "20(c)",
+      "status": "unresolved",
+      "reason": "Bearing and triangle-side/angle assignments are detached from the field diagram; all three parts require them. Printed subpart (c) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/M/J/26 Q20(c)"
+    },
+    {
+      "file": "0580_w25_qp_41.txt",
+      "question": "18(a)",
+      "status": "unresolved",
+      "reason": "Speed-time segments are absent; first-ten-second distance and consequent race time cannot be determined. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/O/N/25 Q18(a)"
+    },
+    {
+      "file": "0580_w25_qp_41.txt",
+      "question": "18(b)",
+      "status": "unresolved",
+      "reason": "Speed-time segments are absent; first-ten-second distance and consequent race time cannot be determined. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/O/N/25 Q18(b)"
+    },
+    {
+      "file": "0580_w25_qp_41.txt",
+      "question": "29(a)",
+      "status": "unresolved",
+      "reason": "Lengths and 38\u00b0/97\u00b0/y angle associations are detached from the quadrilateral drawing. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/O/N/25 Q29(a)"
+    },
+    {
+      "file": "0580_w25_qp_41.txt",
+      "question": "29(b)",
+      "status": "unresolved",
+      "reason": "Lengths and 38\u00b0/97\u00b0/y angle associations are detached from the quadrilateral drawing. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/41/O/N/25 Q29(b)"
+    },
+    {
+      "file": "0580_w25_qp_42.txt",
+      "question": "12(a)",
+      "status": "unresolved",
+      "reason": "Locations of x,y relative to centre/chords are missing, despite named given angles. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/25 Q12(a)"
+    },
+    {
+      "file": "0580_w25_qp_42.txt",
+      "question": "12(b)",
+      "status": "unresolved",
+      "reason": "Locations of x,y relative to centre/chords are missing, despite named given angles. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/25 Q12(b)"
+    },
+    {
+      "file": "0580_w25_qp_42.txt",
+      "question": "15(a)",
+      "status": "unresolved",
+      "reason": "Field side lengths and 140\u00b0 angle lack reliable named associations; all parts depend on the diagram. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/25 Q15(a)"
+    },
+    {
+      "file": "0580_w25_qp_42.txt",
+      "question": "15(b)",
+      "status": "unresolved",
+      "reason": "Field side lengths and 140\u00b0 angle lack reliable named associations; all parts depend on the diagram. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/25 Q15(b)"
+    },
+    {
+      "file": "0580_w25_qp_42.txt",
+      "question": "15(c)",
+      "status": "unresolved",
+      "reason": "Field side lengths and 140\u00b0 angle lack reliable named associations; all parts depend on the diagram. Printed subpart (c) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/25 Q15(c)"
+    },
+    {
+      "file": "0580_w25_qp_42.txt",
+      "question": "16(a)",
+      "status": "unresolved",
+      "reason": "Histogram boundaries and bar heights are missing; category counts, probability and mean are not recoverable. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/25 Q16(a)"
+    },
+    {
+      "file": "0580_w25_qp_42.txt",
+      "question": "16(b)",
+      "status": "unresolved",
+      "reason": "Histogram boundaries and bar heights are missing; category counts, probability and mean are not recoverable. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/25 Q16(b)"
+    },
+    {
+      "file": "0580_w25_qp_42.txt",
+      "question": "16(c)",
+      "status": "unresolved",
+      "reason": "Histogram boundaries and bar heights are missing; category counts, probability and mean are not recoverable. Printed subpart (c) is included explicitly; see verbatim question context.",
+      "ref": "0580/42/O/N/25 Q16(c)"
+    },
+    {
+      "file": "0580_w25_qp_43.txt",
+      "question": "7(a)",
+      "status": "unresolved",
+      "reason": "Triangle outlines and vertices are missing; neither D-to-E nor D-to-F transformation can be identified. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/O/N/25 Q7(a)"
+    },
+    {
+      "file": "0580_w25_qp_43.txt",
+      "question": "7(b)",
+      "status": "unresolved",
+      "reason": "Triangle outlines and vertices are missing; neither D-to-E nor D-to-F transformation can be identified. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/O/N/25 Q7(b)"
+    },
+    {
+      "file": "0580_w25_qp_43.txt",
+      "question": "18(a)",
+      "status": "unresolved",
+      "reason": "Triangle/diagonal structure and assignment of lengths and angles x,y,102\u00b0 are absent. Printed subpart (a) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/O/N/25 Q18(a)"
+    },
+    {
+      "file": "0580_w25_qp_43.txt",
+      "question": "18(b)",
+      "status": "unresolved",
+      "reason": "Triangle/diagonal structure and assignment of lengths and angles x,y,102\u00b0 are absent. Printed subpart (b) is included explicitly; see verbatim question context.",
+      "ref": "0580/43/O/N/25 Q18(b)"
+    }
+  ],
+  "calculator_policy": "Before 2025 both Extended papers permit calculators; from 2025 Paper 2 prohibits calculators and Paper 4 permits them. Explicit historical question instructions are separate.",
+  "published_pre2025_explicit_non_calculator_leaf_count": 78,
+  "published_2025_onward_paper2_non_calculator_leaf_count": 375,
+  "calculator_audit": {
+    "through2021_flagged_records_verified": 60,
+    "through2021_missed_instructions": 0,
+    "years2022_2024_flagged_records_verified": 19,
+    "years2022_2024_missed_instructions": 0,
+    "note": "One correctly flagged 2022\u201324 unresolved leaf is withheld from publication; printed instructions may cover multiple subparts."
+  },
+  "limitations": "Unresolved source demands remain in audits, retired objectives are excluded, and descriptive unlabelled blanks remain withheld. Parent summaries do not count as leaves."
+}

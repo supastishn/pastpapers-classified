@@ -1,7 +1,8 @@
 {
   "subject": "ISL",
   "review_files": [
-    "papers_ISL_text/audit/verified_reviews.json"
+    "papers_ISL_text/staging/textbook_paper1_publish.json",
+    "papers_ISL_text/staging/textbook_paper2.json"
   ],
   "source_texts": 108,
   "question_outcomes": 1631,
@@ -9,6 +10,6 @@
     "classified": 1630,
     "unresolved": 1
   },
-  "published_entries": 1653,
+  "published_entries": 1640,
   "coverage_note": "Merge validation checks supplied records; compare batch coverage against the complete source inventory separately."
 }

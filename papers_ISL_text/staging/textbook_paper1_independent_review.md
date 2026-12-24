@@ -1,0 +1,36 @@
+# Independent review: Paper 1 textbook chapter audit
+
+## Verdict: Ready
+
+The corrected Paper 1 staging agrees with the eight chapter sequence in `audit/textbook_chapters.md`. I independently checked the previously reported chapter-boundary cases, analogous boundary examples, record coverage and provenance, recorded page evidence, and the retained prescribed-identity exception. I found no remaining chapter assignment or record-integrity issue that blocks readiness.
+
+## Scope and integrity checks
+
+- Used textbook contents order 1–8 throughout; chapter numbers below refer to that order, not the IGCSE syllabus order.
+- Staging contains **759** unique references from **54** source TXT/PDF pairs: **758 classified**, **1 unresolved**. There are no duplicate references, missing source paths, or chapter values outside 1–4. Counts are 367 / 61 / 204 / 127 for chapters 1–4.
+- Matched all 759 staged rows to the Paper 1 subset of `audit/reviewed_records.json` by exact reference. Every field other than the intended `chapters` and `rationale` matches the baseline. All 54 source TXT SHA-256 values match their records; all 54 local Paper 1 PDFs match the SHA-256 values in `acquisition.json`.
+- The recorded `source_page` and evidence match the corresponding page in source TXT for **759/759** rows after whitespace normalization. PDF extraction directly contains normalized evidence for **735/759** rows across 307 recorded page pairs. The other 24 are layout/extraction-sensitive; the source TXT page evidence still matches, and the PDF page contains the question context where extraction fragments the stored passage excerpt.
+- The audit report's output totals, status totals, chapter counts, page-check totals, and one-unresolved-item count agree with the staging and these checks.
+
+## Prior findings rechecked
+
+All C1/I1/I2/I3/I4 chapter errors identified in the prior not-ready report are corrected. The source page references below use physical PDF page and printed page labels, in that order. The excerpts are the assessed wording visible in the local source page; assignments follow the printed textbook taxonomy.
+
+| Prior finding | Severity if unresolved | Recheck result and exact references/page evidence |
+|---|---|---|
+| C1: prescribed Qur’an passage themes about God, creation, or messengers assigned to chapter 3 | Critical | Corrected to chapter 1. At physical p. 5 (printed p. 4): `0493/12/M/J/15 Q2(a),(b)` asks about God’s responsibility to creatures and human responsibility for the environment; `0493/11/M/J/17 Q2(a),(b)` asks how passages describe God and why Muslims should understand His attributes; `0493/11/O/N/13 Q2(a),(b)`, `0493/13/O/N/13 Q2(a),(b)`, `0493/11/O/N/16 Q2(a),(b)`, `0493/11/O/N/20 Q2(a),(b)`, `0493/11/O/N/21 Q2(a),(b)`, and `0493/12/O/N/13 Q2(b)` likewise assess prescribed passages about other messengers, God, creation, or duties towards God. At physical p. 6 (printed p. 5): `0493/11/O/N/15 Q2(b)`, `0493/11/O/N/23 Q2(b)`, `0493/12/O/N/23 Q2(b)`, all four parts `0493/11/M/J/24 Q2(a)(i),(ii),(iii),(b)`, `0493/11/M/J/25 Q2(b)`, `0493/12/M/J/25 Q2(b)`, and `0493/12/O/N/25 Q2(b)` are also chapter 1 passage-theme / importance questions. The references enumerate 25 records across 14 papers, all now assigned to chapter 1. The prior report's narrative count of 24 is one too low.
+| I1: Qur’an preservation, written form, access, compilation, or legal-source assessment assigned to chapter 3 | Important | Corrected to chapter 2. Physical p. 5 (printed p. 4): `0493/11/M/J/19 Q2(b)` asks how the Qur’an in written form helps Muslims; `0493/12/O/N/17 Q2(b)` contrasts written Qur’an and oral tradition; `0493/12/O/N/14 Q2(a)` asks about compilation after the Prophet’s death. Physical p. 6 (printed p. 5): `0493/12/M/J/21 Q2(b)` asks the significance of the Qur’an in book form; `0493/11/M/J/22 Q2(b)` concerns the Qur’an as a primary legal source; `0493/12/O/N/22 Q2(b)` asks about ways to access the Qur’an; `0493/12/M/J/24 Q2(b)` asks benefits of a written Qur’an; `0493/11/O/N/24 Q2(b)` asks about its preservation; `0493/11/M/J/26 Q2(b)` evaluates the four sources of Islamic law. All nine are now chapter 2. |
+| I2: first revelation assigned to chapter 4 | Important | Corrected to chapter 3. `0493/11/O/N/25 Q2(a)` is on physical p. 6 (printed p. 5): it asks for the first revelation and the roles of Jibril, Khadija, and Waraqah. Its paired `Q2(b)` also assesses the first revelation and is chapter 3. |
+| I3: Prophet–Quraysh opposition assigned to chapter 4 | Important | Corrected to chapter 3. `0493/11/M/J/15 Q3(a)` is on physical p. 9 (printed p. 8): it asks about the relationship between the Prophet and Quraysh from his marriage to Khadija through Abu Talib’s death. Paired `Q3(b)` asks why Quraysh trusted him with their belongings after he began preaching. Both are chapter 3. |
+| I4: early Muslim community migration assigned to chapter 3 | Important | Corrected consistently to chapter 4. `0493/11/O/N/19 Q5(a),(b)` is on physical p. 15 (printed p. 14): the prompt asks about the groups that migrated to Abyssinia and compares that migration with Muslim migrations today. `0493/12/M/J/18 Q5(a),(b)` is on physical p. 14 (printed p. 13): it names companions ʿUthman and Jaʿfar in the migration and compares it with recent Muslim migration. Each pair now has chapter 4 for both parts. |
+
+## Boundary and exception checks
+
+- Rechecked the analogous assignments called out in `textbook_paper1_report.md`: prescribed passage-theme evaluations remain in chapter 1, Qur’an access / recitation / written-form / legal-source questions in chapter 2, first revelation and Quraysh opposition in chapter 3, and community migration to Abyssinia in chapter 4. The report's chapter boundary descriptions agree with the taxonomy in `audit/textbook_chapters.md`.
+- **Minor report-count discrepancy:** `textbook_paper1_report.md` says the prior C1 list contains 24 records, but the exact references in that list resolve to 25 distinct staged rows across 14 papers. All 25 have the intended chapter 1 assignment; this does not affect staging coverage or chapter classification.
+- `0493/11/O/N/22 Q2(a)(ii)` remains the sole unresolved prescribed identity: chapter `[1]`, status `unresolved`, and `prescribed_id: null`. Source TXT `0493_w22_qp_11.txt`, physical page 6 (printed page 5), prints `Sura 114 (Ikhlas)`; the corresponding local PDF page reproduces that wording. Sura number and name conflict, and neither source establishes which element is erroneous. Keeping the identity unresolved while retaining the chapter 1 passage-theme assignment is appropriate.
+- The previous minor wording concern about evidence matching “verbatim” is addressed by the corrected report's explicit whitespace-normalized claim. I found no outstanding reporting precision issue that changes the verdict.
+
+## Review result
+
+No blocking findings remain. The prior critical and important chapter findings are resolved, the 759-record / 54-paper set and provenance reconcile, and the unresolved source anomaly is explicitly preserved without inventing a prescribed identity. The corrected report has a minor C1 narrative-count discrepancy (24 stated versus 25 listed), which does not affect the staged records or their assignments. **Ready.**

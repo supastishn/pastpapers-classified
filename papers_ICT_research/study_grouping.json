@@ -1,0 +1,1369 @@
+{
+  "version": 1,
+  "scope": "ICT 0417 Paper 1; reviewed cross-classifications and explicit user study grouping.",
+  "syllabus_evidence": "papers_ICT_research/0417-2026-2028-syllabus.txt, printed pages 14\u201315: chapter 4.2 explicitly includes passwords, biometric/other authentication, anti-malware and data-transfer confidentiality. Chapter 4.1 also includes internet/intranet/extranet; relocation of that standalone content is a user preference.",
+  "adjustments": [
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/1/M/J/09 Q3",
+      "chapter": 4,
+      "question": "0417/1/M/J/09 Q3",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/M/J/10 Q13",
+      "chapter": 4,
+      "question": "0417/13/M/J/10 Q13",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/11 Q12",
+      "chapter": 4,
+      "question": "0417/12/M/J/11 Q12",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/12 Q14",
+      "chapter": 4,
+      "question": "0417/11/M/J/12 Q14",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/10 Q15(c)",
+      "chapter": 4,
+      "question": "0417/11/O/N/10 Q15(c)",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/11 Q14(a)",
+      "chapter": 4,
+      "question": "0417/12/O/N/11 Q14(a)",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/11 Q13",
+      "chapter": 4,
+      "question": "0417/13/O/N/11 Q13",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/12 Q11",
+      "chapter": 4,
+      "question": "0417/13/O/N/12 Q11",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/F/M/16 Q6",
+      "chapter": 4,
+      "question": "0417/12/F/M/16 Q6",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/13 Q9",
+      "chapter": 4,
+      "question": "0417/11/M/J/13 Q9",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/14 Q14(b)",
+      "chapter": 4,
+      "question": "0417/11/M/J/14 Q14(b)",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/14 Q11(c)",
+      "chapter": 4,
+      "question": "0417/12/M/J/14 Q11(c)",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/M/J/14 Q11(k)",
+      "chapter": 4,
+      "question": "0417/13/M/J/14 Q11(k)",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/15 Q12(d)",
+      "chapter": 4,
+      "question": "0417/11/M/J/15 Q12(d)",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/16 Q9(a)",
+      "chapter": 4,
+      "question": "0417/11/M/J/16 Q9(a)",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/16 Q19",
+      "chapter": 4,
+      "question": "0417/11/M/J/16 Q19",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/13 Q5",
+      "chapter": 4,
+      "question": "0417/12/O/N/13 Q5",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/14 Q16(b)",
+      "chapter": 4,
+      "question": "0417/11/O/N/14 Q16(b)",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/14 Q9(d)",
+      "chapter": 4,
+      "question": "0417/13/O/N/14 Q9(d)",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/15 Q8(b)",
+      "chapter": 4,
+      "question": "0417/12/O/N/15 Q8(b)",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/15 Q6",
+      "chapter": 4,
+      "question": "0417/13/O/N/15 Q6",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/F/M/19 Q14",
+      "chapter": 4,
+      "question": "0417/12/F/M/19 Q14",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/18 Q4(d)",
+      "chapter": 4,
+      "question": "0417/12/M/J/18 Q4(d)",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/18 Q3",
+      "chapter": 4,
+      "question": "0417/12/O/N/18 Q3",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/F/M/20 Q10(c)",
+      "chapter": 4,
+      "question": "0417/12/F/M/20 Q10(c)",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/20 Q9",
+      "chapter": 4,
+      "question": "0417/11/O/N/20 Q9",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/M/J/21 Q7(a)",
+      "chapter": 4,
+      "question": "0417/13/M/J/21 Q7(a)",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/21 Q5",
+      "chapter": 4,
+      "question": "0417/13/O/N/21 Q5",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/F/M/22 Q13(d)",
+      "chapter": 4,
+      "question": "0417/12/F/M/22 Q13(d)",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/M/J/22 Q8",
+      "chapter": 4,
+      "question": "0417/13/M/J/22 Q8",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/22 Q3",
+      "chapter": 4,
+      "question": "0417/11/O/N/22 Q3",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/22 Q4",
+      "chapter": 4,
+      "question": "0417/12/O/N/22 Q4",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/23 Q6",
+      "chapter": 4,
+      "question": "0417/11/M/J/23 Q6",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/23 Q6",
+      "chapter": 4,
+      "question": "0417/12/M/J/23 Q6",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/M/J/23 Q6",
+      "chapter": 4,
+      "question": "0417/13/M/J/23 Q6",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/24 Q3",
+      "chapter": 4,
+      "question": "0417/11/M/J/24 Q3",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/24 Q3",
+      "chapter": 4,
+      "question": "0417/12/M/J/24 Q3",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/24 Q12",
+      "chapter": 4,
+      "question": "0417/12/M/J/24 Q12",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/M/J/24 Q3",
+      "chapter": 4,
+      "question": "0417/13/M/J/24 Q3",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/M/J/24 Q12",
+      "chapter": 4,
+      "question": "0417/13/M/J/24 Q12",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/25 Q13",
+      "chapter": 4,
+      "question": "0417/11/M/J/25 Q13",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/23 Q7",
+      "chapter": 4,
+      "question": "0417/11/O/N/23 Q7",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/23 Q4",
+      "chapter": 4,
+      "question": "0417/13/O/N/23 Q4",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/24 Q8",
+      "chapter": 4,
+      "question": "0417/11/O/N/24 Q8",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/24 Q10",
+      "chapter": 4,
+      "question": "0417/12/O/N/24 Q10",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/24 Q4(c)",
+      "chapter": 4,
+      "question": "0417/13/O/N/24 Q4(c)",
+      "topic": "Authentication and passwords",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/M/J/15 Q14(a)",
+      "chapter": 4,
+      "question": "0417/13/M/J/15 Q14(a)",
+      "topic": "Biometric authentication",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/M/J/15 Q14(b)",
+      "chapter": 4,
+      "question": "0417/13/M/J/15 Q14(b)",
+      "topic": "Biometric authentication",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/16 Q8",
+      "chapter": 4,
+      "question": "0417/12/O/N/16 Q8",
+      "topic": "Biometric authentication",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/18 Q15(a)",
+      "chapter": 4,
+      "question": "0417/12/M/J/18 Q15(a)",
+      "topic": "Biometric authentication",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/19 Q15",
+      "chapter": 4,
+      "question": "0417/13/O/N/19 Q15",
+      "topic": "Biometric authentication",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/F/M/20 Q7",
+      "chapter": 4,
+      "question": "0417/12/F/M/20 Q7",
+      "topic": "Biometric authentication",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/20 Q10(c)",
+      "chapter": 4,
+      "question": "0417/11/M/J/20 Q10(c)",
+      "topic": "Biometric authentication",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/21 Q8(b)",
+      "chapter": 4,
+      "question": "0417/11/O/N/21 Q8(b)",
+      "topic": "Biometric authentication",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/22 Q6",
+      "chapter": 4,
+      "question": "0417/11/O/N/22 Q6",
+      "topic": "Biometric authentication",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/22 Q8",
+      "chapter": 4,
+      "question": "0417/13/O/N/22 Q8",
+      "topic": "Biometric authentication",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/22 Q9(c)",
+      "chapter": 4,
+      "question": "0417/12/O/N/22 Q9(c)",
+      "topic": "Biometric authentication",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/25 Q4",
+      "chapter": 4,
+      "question": "0417/13/O/N/25 Q4",
+      "topic": "Biometric authentication",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/12 Q16",
+      "chapter": 4,
+      "question": "0417/12/M/J/12 Q16",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/13 Q13(a)",
+      "chapter": 4,
+      "question": "0417/12/M/J/13 Q13(a)",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/13 Q13(b)",
+      "chapter": 4,
+      "question": "0417/12/M/J/13 Q13(b)",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/16 Q4(a)",
+      "chapter": 4,
+      "question": "0417/12/M/J/16 Q4(a)",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/14 Q9",
+      "chapter": 4,
+      "question": "0417/11/O/N/14 Q9",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/14 Q10(b)",
+      "chapter": 4,
+      "question": "0417/12/O/N/14 Q10(b)",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/14 Q10(c)",
+      "chapter": 4,
+      "question": "0417/12/O/N/14 Q10(c)",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/16 Q5(a)",
+      "chapter": 4,
+      "question": "0417/11/O/N/16 Q5(a)",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/16 Q5(b)",
+      "chapter": 4,
+      "question": "0417/11/O/N/16 Q5(b)",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/16 Q5(c)",
+      "chapter": 4,
+      "question": "0417/11/O/N/16 Q5(c)",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/F/M/17 Q9",
+      "chapter": 4,
+      "question": "0417/12/F/M/17 Q9",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/F/M/19 Q5",
+      "chapter": 4,
+      "question": "0417/12/F/M/19 Q5",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/18 Q11",
+      "chapter": 4,
+      "question": "0417/12/M/J/18 Q11",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/19 Q6(b)(ii)",
+      "chapter": 4,
+      "question": "0417/12/M/J/19 Q6(b)(ii)",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/17 Q9",
+      "chapter": 4,
+      "question": "0417/11/O/N/17 Q9",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/18 Q14",
+      "chapter": 4,
+      "question": "0417/13/O/N/18 Q14",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/20 Q9(b)",
+      "chapter": 4,
+      "question": "0417/13/O/N/20 Q9(b)",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/20 Q9(c)",
+      "chapter": 4,
+      "question": "0417/13/O/N/20 Q9(c)",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/F/M/23 Q11",
+      "chapter": 4,
+      "question": "0417/12/F/M/23 Q11",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/F/M/26 Q6",
+      "chapter": 4,
+      "question": "0417/12/F/M/26 Q6",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/26 Q4",
+      "chapter": 4,
+      "question": "0417/12/M/J/26 Q4",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/25 Q9(a)",
+      "chapter": 4,
+      "question": "0417/11/O/N/25 Q9(a)",
+      "topic": "Malware and virus protection",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/10 Q13",
+      "chapter": 4,
+      "question": "0417/11/M/J/10 Q13",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/10 Q13",
+      "chapter": 4,
+      "question": "0417/12/M/J/10 Q13",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/11 Q16",
+      "chapter": 4,
+      "question": "0417/11/M/J/11 Q16",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/1/O/N/09 Q16",
+      "chapter": 4,
+      "question": "0417/1/O/N/09 Q16",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/10 Q14(c)",
+      "chapter": 4,
+      "question": "0417/12/O/N/10 Q14(c)",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/10 Q14(d)",
+      "chapter": 4,
+      "question": "0417/13/O/N/10 Q14(d)",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/10 Q14(e)",
+      "chapter": 4,
+      "question": "0417/13/O/N/10 Q14(e)",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/12 Q5",
+      "chapter": 4,
+      "question": "0417/11/O/N/12 Q5",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/13 Q17",
+      "chapter": 4,
+      "question": "0417/11/M/J/13 Q17",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/13 Q9(b)",
+      "chapter": 4,
+      "question": "0417/13/O/N/13 Q9(b)",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/14 Q9(a)",
+      "chapter": 4,
+      "question": "0417/12/O/N/14 Q9(a)",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/14 Q9(d)",
+      "chapter": 4,
+      "question": "0417/12/O/N/14 Q9(d)",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/16 Q6(b)",
+      "chapter": 4,
+      "question": "0417/13/O/N/16 Q6(b)",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/16 Q10(b)",
+      "chapter": 4,
+      "question": "0417/13/O/N/16 Q10(b)",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/18 Q12(c)",
+      "chapter": 4,
+      "question": "0417/11/M/J/18 Q12(c)",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/M/J/18 Q18",
+      "chapter": 4,
+      "question": "0417/13/M/J/18 Q18",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/F/M/21 Q12",
+      "chapter": 4,
+      "question": "0417/12/F/M/21 Q12",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/21 Q7(d)",
+      "chapter": 4,
+      "question": "0417/11/M/J/21 Q7(d)",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/M/J/21 Q7(d)",
+      "chapter": 4,
+      "question": "0417/13/M/J/21 Q7(d)",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/21 Q5",
+      "chapter": 4,
+      "question": "0417/12/O/N/21 Q5",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/21 Q14(a)",
+      "chapter": 4,
+      "question": "0417/12/O/N/21 Q14(a)",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/M/J/22 Q15(b)",
+      "chapter": 4,
+      "question": "0417/12/M/J/22 Q15(b)",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/M/J/22 Q9(c)",
+      "chapter": 4,
+      "question": "0417/13/M/J/22 Q9(c)",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/22 Q15(b)",
+      "chapter": 4,
+      "question": "0417/13/O/N/22 Q15(b)",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/15 Q11",
+      "chapter": 4,
+      "question": "0417/12/O/N/15 Q11",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/25 Q11",
+      "chapter": 4,
+      "question": "0417/12/O/N/25 Q11",
+      "topic": "Network security and confidentiality",
+      "reason": "Restore chapter 4.2 coverage of authentication, passwords, malware protection or privacy/confidentiality during network communication; preserve the overlapping chapter 8 assignment."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/10 Q17",
+      "chapter": 4,
+      "question": "0417/11/O/N/10 Q17(a)",
+      "page": 9,
+      "evidence": "(a) Explain what is meant by a computer virus.",
+      "rationale": "Explain a computer virus; part (b), hacking, remains in chapter 8.",
+      "topic": "Computer viruses",
+      "reason": "Chapter 4.2 overlap, limited to the relevant security subpart; original mixed record retained for provenance."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/12 Q6",
+      "chapter": 4,
+      "question": "0417/11/O/N/12 Q6(b)",
+      "page": 4,
+      "evidence": "(b) Ali thinks that making backups will prevent his data from getting viruses.",
+      "rationale": "Explain viruses and why a backup does not prevent infection; omit the separate backup-strategy part.",
+      "topic": "Computer viruses and backups",
+      "reason": "Chapter 4.2 overlap, limited to the relevant security subpart; original mixed record retained for provenance."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/17 Q10",
+      "chapter": 4,
+      "question": "0417/11/O/N/17 Q10(a)",
+      "page": 7,
+      "evidence": "(a) Give three rules that the company would have in place, to help the employee choose a",
+      "rationale": "State rules for choosing strong passwords; omit double-entry verification.",
+      "topic": "Password strength",
+      "reason": "Chapter 4.2 overlap, limited to the relevant security subpart; original mixed record retained for provenance."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/17 Q10",
+      "chapter": 4,
+      "question": "0417/11/O/N/17 Q10(b)",
+      "page": 7,
+      "evidence": "(b) He changes his password to R4hB5&Fg1",
+      "rationale": "Explain why the chosen password is strong.",
+      "topic": "Password strength",
+      "reason": "Chapter 4.2 overlap, limited to the relevant security subpart; original mixed record retained for provenance."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/12/O/N/17 Q2",
+      "chapter": 4,
+      "question": "0417/12/O/N/17 Q2(d)",
+      "page": 2,
+      "evidence": "(d) Authentication techniques that use fingerprints or retina scans is called",
+      "rationale": "Identify biometric authentication from fingerprints and retina scans; omit unrelated printer, AI and robotics parts.",
+      "topic": "Biometric authentication",
+      "reason": "Chapter 4.2 overlap, limited to the relevant security subpart; original mixed record retained for provenance."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/13/O/N/18 Q11",
+      "chapter": 4,
+      "question": "0417/13/O/N/18 Q11(a)",
+      "page": 11,
+      "evidence": "(a) Name three other authentication techniques that could be used.",
+      "rationale": "Identify alternatives to passwords; data-protection legislation in part (b) stays in chapter 8.",
+      "topic": "Authentication methods",
+      "reason": "Chapter 4.2 overlap, limited to the relevant security subpart; original mixed record retained for provenance."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/O/N/21 Q11",
+      "chapter": 4,
+      "question": "0417/11/O/N/21 Q11(b)",
+      "page": 12,
+      "evidence": "(b) Write down three rules that should be applied when setting a strong password.",
+      "rationale": "State strong-password rules; omit personal-data and gaming eSafety parts.",
+      "topic": "Password strength",
+      "reason": "Chapter 4.2 overlap, limited to the relevant security subpart; original mixed record retained for provenance."
+    },
+    {
+      "action": "add",
+      "source_chapter": 8,
+      "source_question": "0417/11/M/J/22 Q12",
+      "chapter": 4,
+      "question": "0417/11/M/J/22 Q12(c)",
+      "page": 11,
+      "evidence": "(c) In order to log onto online gaming a user ID and password is needed.",
+      "rationale": "Explain user IDs and passwords; omit physical safety and gaming eSafety parts.",
+      "topic": "User IDs and passwords",
+      "reason": "Chapter 4.2 overlap, limited to the relevant security subpart; original mixed record retained for provenance."
+    },
+    {
+      "action": "add",
+      "source_chapter": 2,
+      "source_question": "0417/12/F/M/17 Q1(d)",
+      "chapter": 4,
+      "question": "0417/12/F/M/17 Q1(d)",
+      "topic": "Biometric input and authentication",
+      "reason": "Biometric identification overlaps input-device selection (chapter 2) and authentication (chapter 4.2); retain both assignments."
+    },
+    {
+      "action": "add",
+      "source_chapter": 2,
+      "source_question": "0417/13/M/J/17 Q6(b)",
+      "chapter": 4,
+      "question": "0417/13/M/J/17 Q6(b)",
+      "topic": "Biometric input and authentication",
+      "reason": "Biometric identification overlaps input-device selection (chapter 2) and authentication (chapter 4.2); retain both assignments."
+    },
+    {
+      "action": "add",
+      "source_chapter": 2,
+      "source_question": "0417/11/M/J/20 Q10(b)",
+      "chapter": 4,
+      "question": "0417/11/M/J/20 Q10(b)",
+      "topic": "Biometric input and authentication",
+      "reason": "Biometric identification overlaps input-device selection (chapter 2) and authentication (chapter 4.2); retain both assignments."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/11/M/J/10 Q5(b)",
+      "chapter": 10,
+      "question": "0417/11/M/J/10 Q5(b)",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/12/M/J/10 Q5(b)",
+      "chapter": 10,
+      "question": "0417/12/M/J/10 Q5(b)",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/12/O/N/12 Q9(c)",
+      "chapter": 10,
+      "question": "0417/12/O/N/12 Q9(c)",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/12/M/J/13 Q17",
+      "chapter": 10,
+      "question": "0417/12/M/J/13 Q17",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/11/O/N/13 Q7",
+      "chapter": 10,
+      "question": "0417/11/O/N/13 Q7",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/13/O/N/14 Q14",
+      "chapter": 10,
+      "question": "0417/13/O/N/14 Q14",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/12/M/J/16 Q3",
+      "chapter": 10,
+      "question": "0417/12/M/J/16 Q3",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/12/O/N/15 Q17",
+      "chapter": 10,
+      "question": "0417/12/O/N/15 Q17",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/13/O/N/15 Q15(c)",
+      "chapter": 10,
+      "question": "0417/13/O/N/15 Q15(c)",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/12/O/N/16 Q16(a)",
+      "chapter": 10,
+      "question": "0417/12/O/N/16 Q16(a)",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/12/F/M/17 Q7",
+      "chapter": 10,
+      "question": "0417/12/F/M/17 Q7",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/11/M/J/19 Q12",
+      "chapter": 10,
+      "question": "0417/11/M/J/19 Q12",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/12/M/J/19 Q6(a)",
+      "chapter": 10,
+      "question": "0417/12/M/J/19 Q6(a)",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/11/O/N/17 Q6",
+      "chapter": 10,
+      "question": "0417/11/O/N/17 Q6",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/12/O/N/17 Q5",
+      "chapter": 10,
+      "question": "0417/12/O/N/17 Q5",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/11/O/N/18 Q11",
+      "chapter": 10,
+      "question": "0417/11/O/N/18 Q11",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/11/O/N/19 Q12",
+      "chapter": 10,
+      "question": "0417/11/O/N/19 Q12",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/12/F/M/20 Q2",
+      "chapter": 10,
+      "question": "0417/12/F/M/20 Q2",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/12/O/N/20 Q5",
+      "chapter": 10,
+      "question": "0417/12/O/N/20 Q5",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/12/M/J/21 Q9(a)",
+      "chapter": 10,
+      "question": "0417/12/M/J/21 Q9(a)",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/11/O/N/21 Q8(a)",
+      "chapter": 10,
+      "question": "0417/11/O/N/21 Q8(a)",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/13/M/J/22 Q10(a)",
+      "chapter": 10,
+      "question": "0417/13/M/J/22 Q10(a)",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/11/M/J/23 Q4(b)",
+      "chapter": 10,
+      "question": "0417/11/M/J/23 Q4(b)",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/12/M/J/23 Q4",
+      "chapter": 10,
+      "question": "0417/12/M/J/23 Q4",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/13/M/J/23 Q4",
+      "chapter": 10,
+      "question": "0417/13/M/J/23 Q4",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "move",
+      "source_chapter": 4,
+      "source_question": "0417/12/M/J/26 Q8(a)",
+      "chapter": 10,
+      "question": "0417/12/M/J/26 Q8(a)",
+      "topic": "Internet, intranet and extranet",
+      "reason": "User-requested study grouping: standalone internet/intranet/extranet content is studied under Communication rather than chapter 4. The official syllabus also lists network environments in chapter 4.1."
+    },
+    {
+      "action": "replace",
+      "source_chapter": 4,
+      "source_question": "0417/11/O/N/25 Q8",
+      "chapter": 4,
+      "question": "0417/11/O/N/25 Q8(a)",
+      "page": 8,
+      "evidence": "(a) Explain what is meant by the term cloud.",
+      "rationale": "Explain cloud computing and network-based storage and software.",
+      "topic": "Cloud computing",
+      "reason": "Split the mixed parent so cloud computing stays in chapter 4 and standalone internet characteristics follow the requested Communication grouping."
+    },
+    {
+      "action": "replace",
+      "source_chapter": 4,
+      "source_question": "0417/11/O/N/25 Q8",
+      "chapter": 10,
+      "question": "0417/11/O/N/25 Q8(b)",
+      "page": 8,
+      "evidence": "(b) Access to the cloud is via the internet.",
+      "rationale": "Describe the characteristics of the internet.",
+      "topic": "Internet characteristics",
+      "reason": "Split the mixed parent so cloud computing stays in chapter 4 and standalone internet characteristics follow the requested Communication grouping."
+    },
+    {
+      "action": "add",
+      "source_chapter": 6,
+      "source_question": "0417/12/M/J/14 Q12(b)",
+      "chapter": 4,
+      "question": "0417/12/M/J/14 Q12(b)",
+      "topic": "Fingerprint identification",
+      "reason": "Assesses biometric identification benefits and limitations, overlapping chapter 4.2; retain original input/application classification."
+    },
+    {
+      "action": "add",
+      "source_chapter": 2,
+      "source_question": "0417/12/F/M/21 Q9(b)",
+      "chapter": 4,
+      "question": "0417/12/F/M/21 Q9(b)",
+      "topic": "Facial recognition",
+      "reason": "Assesses biometric identification benefits and limitations, overlapping chapter 4.2; retain original input/application classification."
+    },
+    {
+      "action": "add",
+      "source_chapter": 2,
+      "source_question": "0417/12/M/J/25 Q3",
+      "chapter": 4,
+      "question": "0417/12/M/J/25 Q3",
+      "topic": "Handprint identification",
+      "reason": "Evaluates handprint biometrics against magnetic cards for registration, overlapping biometric identification in chapter 4.2; retain chapter 2 input-device coverage."
+    }
+  ]
+}

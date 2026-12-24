@@ -1,0 +1,28 @@
+{
+  "files": [
+    {
+      "path": "papers_MATH_research/staging/review_2002_2011.json",
+      "sha256": "e6a4fa33f92e320223ac4d7b114219089a1d04171e106169232436c9042ef2a4"
+    },
+    {
+      "path": "papers_MATH_research/staging/review_2022_2026.json",
+      "sha256": "9dce645463921673011672158e49278b51ffd2bb3bf0fe1d980b314e371bce6c"
+    },
+    {
+      "path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+      "sha256": "edd132594c5a3fc9b30a649a2ac8bb346cef857eae981c31a07432607e050675"
+    },
+    {
+      "path": "papers_MATH_research/staging/finish_2015_2017/records.json",
+      "sha256": "a309deea08e4eafeb62213fba7b27e30008c4e0aa8a6d654ed62f0e71b8dd68e"
+    },
+    {
+      "path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+      "sha256": "f414ca01e2d193a7db16e7577c8c8e0877f6f1c1efbd1e5a1112d6679210b7ca"
+    },
+    {
+      "path": "papers_MATH_research/staging/finish_2020_2021/records.json",
+      "sha256": "0e6d88a16e8c606d59b4b3517a82ed37ad1c789d278c90fa82ee578ffafb8e01"
+    }
+  ]
+}

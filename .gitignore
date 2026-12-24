@@ -1,3 +1,14 @@
 0*.txt
 0*.pdf
+/omars_studies/*
+!/omars_studies/
+!/omars_studies/chemistry/
+/omars_studies/chemistry/*
+!/omars_studies/chemistry/index.html
+!/omars_studies/chemistry/manifest.json
+!/omars_studies/physics/
+/omars_studies/physics/*
+!/omars_studies/physics/index.html
+!/omars_studies/physics/manifest.json
+/omar-studies
 

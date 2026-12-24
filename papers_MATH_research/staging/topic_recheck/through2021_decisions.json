@@ -1,0 +1,1822 @@
+[
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 291,
+    "file": "papers_MATH_text/paper2/0580_s09_qp_2.txt",
+    "question": "17(a)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 326,
+    "file": "papers_MATH_text/paper2/0580_s09_qp_2.txt",
+    "question": "17(a)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 673,
+    "file": "papers_MATH_text/paper2/0580_w04_qp_2.txt",
+    "question": "21(c)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent question explicitly asks candidates to draw vectors and then works with parallelogram ABCD; the missing target glyph affects the expression, not its Topic 7 classification.",
+    "evidence": "Using a scale of 1cm to represent 1 unit, draw the vectors",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1264,
+    "file": "papers_MATH_text/paper4/0580_s04_qp_4.txt",
+    "question": "8(a)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1265,
+    "file": "papers_MATH_text/paper4/0580_s04_qp_4.txt",
+    "question": "8(a)(ii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1266,
+    "file": "papers_MATH_text/paper4/0580_s04_qp_4.txt",
+    "question": "8(a)(iii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1267,
+    "file": "papers_MATH_text/paper4/0580_s04_qp_4.txt",
+    "question": "8(a)(iv)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1268,
+    "file": "papers_MATH_text/paper4/0580_s04_qp_4.txt",
+    "question": "8(a)(v)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1269,
+    "file": "papers_MATH_text/paper4/0580_s04_qp_4.txt",
+    "question": "8(a)(vi)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1294,
+    "file": "papers_MATH_text/paper4/0580_s05_qp_4.txt",
+    "question": "3(a)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1295,
+    "file": "papers_MATH_text/paper4/0580_s05_qp_4.txt",
+    "question": "3(a)(ii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1296,
+    "file": "papers_MATH_text/paper4/0580_s05_qp_4.txt",
+    "question": "3(a)(iii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1297,
+    "file": "papers_MATH_text/paper4/0580_s05_qp_4.txt",
+    "question": "3(a)(iv)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1624,
+    "file": "papers_MATH_text/paper4/0580_s10_qp_41.txt",
+    "question": "3(c)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (triangle T onto triangle); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "triangle T onto triangle",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1625,
+    "file": "papers_MATH_text/paper4/0580_s10_qp_41.txt",
+    "question": "3(c)(ii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (triangle T onto triangle); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "triangle T onto triangle",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1692,
+    "file": "papers_MATH_text/paper4/0580_s10_qp_42.txt",
+    "question": "4(b)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (triangle T onto triangle); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "triangle T onto triangle",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1693,
+    "file": "papers_MATH_text/paper4/0580_s10_qp_42.txt",
+    "question": "4(b)(ii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (triangle T onto triangle); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "triangle T onto triangle",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1757,
+    "file": "papers_MATH_text/paper4/0580_s10_qp_43.txt",
+    "question": "4(d)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1758,
+    "file": "papers_MATH_text/paper4/0580_s10_qp_43.txt",
+    "question": "4(e)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1759,
+    "file": "papers_MATH_text/paper4/0580_s10_qp_43.txt",
+    "question": "4(d)(ii)",
+    "status": "classified",
+    "topics": [
+      5
+    ],
+    "reason": "The printed leaf asks for the area of one triangle as a multiple of another. Area ratio is retained Mensuration; the preceding transformation need not be identified to establish this chapter.",
+    "evidence": "Area of triangle P",
+    "remaining_source_limitation": "The omitted grid prevents identifying the map or its scale, so the area multiplier cannot be recovered.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1820,
+    "file": "papers_MATH_text/paper4/0580_s11_qp_41.txt",
+    "question": "5(b)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (shape A onto shape); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "shape A onto shape",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1821,
+    "file": "papers_MATH_text/paper4/0580_s11_qp_41.txt",
+    "question": "5(b)(ii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (shape A onto shape); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "shape A onto shape",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1897,
+    "file": "papers_MATH_text/paper4/0580_s11_qp_42.txt",
+    "question": "8(b)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 1898,
+    "file": "papers_MATH_text/paper4/0580_s11_qp_42.txt",
+    "question": "8(c)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 2392,
+    "file": "papers_MATH_text/paper4/0580_w08_qp_04.txt",
+    "question": "7(a)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 2393,
+    "file": "papers_MATH_text/paper4/0580_w08_qp_04.txt",
+    "question": "7(a)(ii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 2394,
+    "file": "papers_MATH_text/paper4/0580_w08_qp_04.txt",
+    "question": "7(a)(iii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 2395,
+    "file": "papers_MATH_text/paper4/0580_w08_qp_04.txt",
+    "question": "7(a)(iv)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 2396,
+    "file": "papers_MATH_text/paper4/0580_w08_qp_04.txt",
+    "question": "7(a)(v)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 2424,
+    "file": "papers_MATH_text/paper4/0580_w09_qp_4.txt",
+    "question": "2(a)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 2425,
+    "file": "papers_MATH_text/paper4/0580_w09_qp_4.txt",
+    "question": "2(a)(ii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 2426,
+    "file": "papers_MATH_text/paper4/0580_w09_qp_4.txt",
+    "question": "2(a)(iii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 2427,
+    "file": "papers_MATH_text/paper4/0580_w09_qp_4.txt",
+    "question": "2(a)(iv)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 2694,
+    "file": "papers_MATH_text/paper4/0580_w11_qp_41.txt",
+    "question": "7(a)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (triangle A onto triangle); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "triangle A onto triangle",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 2695,
+    "file": "papers_MATH_text/paper4/0580_w11_qp_41.txt",
+    "question": "7(a)(ii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (triangle A onto triangle); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "triangle A onto triangle",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 2696,
+    "file": "papers_MATH_text/paper4/0580_w11_qp_41.txt",
+    "question": "7(a)(iii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (triangle A onto triangle); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "triangle A onto triangle",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 2723,
+    "file": "papers_MATH_text/paper4/0580_w11_qp_42.txt",
+    "question": "3(a)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (maps triangle T onto triangle A.); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "maps triangle T onto triangle A.",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+    "record_index": 2783,
+    "file": "papers_MATH_text/paper4/0580_w11_qp_43.txt",
+    "question": "4(c)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (maps shape P onto shape W.); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "maps shape P onto shape W.",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 57,
+    "file": "papers_MATH_text/paper2/0580_s12_qp_21.txt",
+    "question": "19(a)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind, in terms of p and t, in their simplest forms,\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find, in terms of p and t, in their simplest forms,",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 58,
+    "file": "papers_MATH_text/paper2/0580_s12_qp_21.txt",
+    "question": "19(b)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind, in terms of p and t, in their simplest forms,\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find, in terms of p and t, in their simplest forms,",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 122,
+    "file": "papers_MATH_text/paper2/0580_s12_qp_23.txt",
+    "question": "18(a)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind, in terms of p and q, in their simplest forms\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find, in terms of p and q, in their simplest forms",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 227,
+    "file": "papers_MATH_text/paper4/0580_s12_qp_42.txt",
+    "question": "7(a)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cOABC is a parallelogram.\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "OABC is a parallelogram.",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 228,
+    "file": "papers_MATH_text/paper4/0580_s12_qp_42.txt",
+    "question": "7(b)(i)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cOABC is a parallelogram.\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "OABC is a parallelogram.",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 229,
+    "file": "papers_MATH_text/paper4/0580_s12_qp_42.txt",
+    "question": "7(b)(iii)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cOABC is a parallelogram.\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "OABC is a parallelogram.",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 230,
+    "file": "papers_MATH_text/paper4/0580_s12_qp_42.txt",
+    "question": "7(b)(iv)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cOABC is a parallelogram.\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "OABC is a parallelogram.",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 317,
+    "file": "papers_MATH_text/paper2/0580_s13_qp_21.txt",
+    "question": "20(a)(i)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind, in terms of p and r\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find, in terms of p and r",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 319,
+    "file": "papers_MATH_text/paper2/0580_s13_qp_21.txt",
+    "question": "20(b)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cposition of T\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "position of T",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 390,
+    "file": "papers_MATH_text/paper2/0580_s13_qp_23.txt",
+    "question": "19(b)(i)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind, in terms of b and c\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find, in terms of b and c",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 391,
+    "file": "papers_MATH_text/paper2/0580_s13_qp_23.txt",
+    "question": "19(b)(ii)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind, in terms of b and c\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find, in terms of b and c",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 602,
+    "file": "papers_MATH_text/paper2/0580_s14_qp_22.txt",
+    "question": "14(a)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind, in terms of p and r\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find, in terms of p and r",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 623,
+    "file": "papers_MATH_text/paper2/0580_s14_qp_22.txt",
+    "question": "22(d)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "This is explicitly a set-notation completion, but the missing glyph could be retained subset notation or removed proper-subset notation; preserve unresolved eligibility.",
+    "evidence": "Use a set notation symbol",
+    "remaining_source_limitation": "The exact set-relation glyph is missing, so TXT cannot distinguish retained subset notation from the removed proper-subset demand.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 654,
+    "file": "papers_MATH_text/paper2/0580_s14_qp_23.txt",
+    "question": "21",
+    "status": "classified",
+    "topics": [
+      5
+    ],
+    "reason": "The prompt describes concentric circles/radii and asks for the shaded region\u2019s total perimeter; this is a clear mensuration (Topic 5) demand despite the lost shading.",
+    "evidence": "total perimeter of the shaded area",
+    "remaining_source_limitation": "The missing shading prevents identifying the exact arcs and radial edges contributing to the perimeter.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 714,
+    "file": "papers_MATH_text/paper4/0580_s14_qp_41.txt",
+    "question": "11(a)(i)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cP is the point (\u20132, 3)\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "P is the point (\u20132, 3)",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 715,
+    "file": "papers_MATH_text/paper4/0580_s14_qp_41.txt",
+    "question": "11(a)(ii)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cP is the point (\u20132, 3)\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "the magnitude of",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 716,
+    "file": "papers_MATH_text/paper4/0580_s14_qp_41.txt",
+    "question": "11(b)(i)(a)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cWrite each of the following in terms\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Write each of the following in terms",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 717,
+    "file": "papers_MATH_text/paper4/0580_s14_qp_41.txt",
+    "question": "11(b)(i)(b)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cWrite each of the following in terms\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Write each of the following in terms",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 768,
+    "file": "papers_MATH_text/paper4/0580_s14_qp_42.txt",
+    "question": "11",
+    "status": "classified",
+    "topics": [
+      5
+    ],
+    "reason": "The prompt defines each shaded area as kX and asks for k across several shapes; area-ratio work is Mensuration (Topic 5), even though the diagrams are missing.",
+    "evidence": "area of the shaded part of each shape",
+    "remaining_source_limitation": "The shape diagrams and shading are not preserved, so the individual shaded-area ratios cannot be worked out.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 788,
+    "file": "papers_MATH_text/paper4/0580_s14_qp_43.txt",
+    "question": "5(a)(ii)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cmagnitude of\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "magnitude of",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 789,
+    "file": "papers_MATH_text/paper4/0580_s14_qp_43.txt",
+    "question": "5(b)(i)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cmagnitude of\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "magnitude of",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 881,
+    "file": "papers_MATH_text/paper2/0580_s15_qp_22.txt",
+    "question": "20(a)(ii)",
+    "status": "classified",
+    "topics": [
+      1
+    ],
+    "reason": "The question explicitly concerns sets/Venn regions (\u201cShade (A\u201d); the lost operator affects the exact relation/result, not the Number/sets chapter (Topic 1).",
+    "evidence": "Shade (A",
+    "remaining_source_limitation": "The set-operator glyph(s) and/or Venn shading are missing, so the exact relation or region/result cannot be recovered.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 882,
+    "file": "papers_MATH_text/paper2/0580_s15_qp_22.txt",
+    "question": "20(b)",
+    "status": "classified",
+    "topics": [
+      1
+    ],
+    "reason": "The question explicitly concerns sets/Venn regions (\u201cShade (A\u201d); the lost operator affects the exact relation/result, not the Number/sets chapter (Topic 1).",
+    "evidence": "Shade (A",
+    "remaining_source_limitation": "The set-operator glyph(s) and/or Venn shading are missing, so the exact relation or region/result cannot be recovered.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 917,
+    "file": "papers_MATH_text/paper2/0580_s15_qp_23.txt",
+    "question": "16(b)",
+    "status": "classified",
+    "topics": [
+      1
+    ],
+    "reason": "The question explicitly concerns sets/Venn regions (\u201cOn this Venn diagram, shade\u201d); the lost operator affects the exact relation/result, not the Number/sets chapter (Topic 1).",
+    "evidence": "On this Venn diagram, shade",
+    "remaining_source_limitation": "The set-operator glyph(s) and/or Venn shading are missing, so the exact relation or region/result cannot be recovered.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 944,
+    "file": "papers_MATH_text/paper4/0580_s15_qp_41.txt",
+    "question": "4(b)",
+    "status": "classified",
+    "topics": [
+      1
+    ],
+    "reason": "The question explicitly concerns sets/Venn regions (\u201cdescribe the shaded region\u201d); the lost operator affects the exact relation/result, not the Number/sets chapter (Topic 1).",
+    "evidence": "describe the shaded region",
+    "remaining_source_limitation": "The set-operator glyph(s) and/or Venn shading are missing, so the exact relation or region/result cannot be recovered.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 945,
+    "file": "papers_MATH_text/paper4/0580_s15_qp_41.txt",
+    "question": "4(c)",
+    "status": "classified",
+    "topics": [
+      1
+    ],
+    "reason": "The question explicitly concerns sets/Venn regions (\u201cdescribe the shaded region\u201d); the lost operator affects the exact relation/result, not the Number/sets chapter (Topic 1).",
+    "evidence": "describe the shaded region",
+    "remaining_source_limitation": "The set-operator glyph(s) and/or Venn shading are missing, so the exact relation or region/result cannot be recovered.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1027,
+    "file": "papers_MATH_text/paper4/0580_s15_qp_42.txt",
+    "question": "10(a)(i)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind the co-ordinates of the point P\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find the co-ordinates of the point P",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1028,
+    "file": "papers_MATH_text/paper4/0580_s15_qp_42.txt",
+    "question": "10(a)(ii)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind the co-ordinates of the point P\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find the co-ordinates of the point P",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1029,
+    "file": "papers_MATH_text/paper4/0580_s15_qp_42.txt",
+    "question": "10(b)(i)(a)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind the co-ordinates of the point P\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find the co-ordinates of the point P",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1030,
+    "file": "papers_MATH_text/paper4/0580_s15_qp_42.txt",
+    "question": "10(b)(i)(b)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind the co-ordinates of the point P\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find the co-ordinates of the point P",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1031,
+    "file": "papers_MATH_text/paper4/0580_s15_qp_42.txt",
+    "question": "10(b)(i)(c)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind the co-ordinates of the point P\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find the co-ordinates of the point P",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1114,
+    "file": "papers_MATH_text/paper2/0580_s16_qp_21.txt",
+    "question": "22(a)",
+    "status": "classified",
+    "topics": [
+      1
+    ],
+    "reason": "The question explicitly concerns sets/Venn regions (\u201cVenn diagram shows the numbers\u201d); the lost operator affects the exact relation/result, not the Number/sets chapter (Topic 1).",
+    "evidence": "Venn diagram shows the numbers",
+    "remaining_source_limitation": "The set-operator glyph(s) and/or Venn shading are missing, so the exact relation or region/result cannot be recovered.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1115,
+    "file": "papers_MATH_text/paper2/0580_s16_qp_21.txt",
+    "question": "22(d)",
+    "status": "classified",
+    "topics": [
+      1
+    ],
+    "reason": "The question explicitly concerns sets/Venn regions (\u201cVenn diagram shows the numbers\u201d); the lost operator affects the exact relation/result, not the Number/sets chapter (Topic 1).",
+    "evidence": "Venn diagram shows the numbers",
+    "remaining_source_limitation": "The set-operator glyph(s) and/or Venn shading are missing, so the exact relation or region/result cannot be recovered.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1293,
+    "file": "papers_MATH_text/paper2/0580_w12_qp_23.txt",
+    "question": "20(a)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind, in terms of c and d, in their simplest forms,\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find, in terms of c and d, in their simplest forms,",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1348,
+    "file": "papers_MATH_text/paper4/0580_w12_qp_41.txt",
+    "question": "6(b)(i)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cin terms of p and q.\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "in terms of p and q.",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1349,
+    "file": "papers_MATH_text/paper4/0580_w12_qp_41.txt",
+    "question": "6(b)(ii)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cin terms of p and q.\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "in terms of p and q.",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1404,
+    "file": "papers_MATH_text/paper4/0580_w12_qp_42.txt",
+    "question": "6(b)(i)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cX divides CB in the ratio 1 : 3 .\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "X divides CB in the ratio 1 : 3 .",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1405,
+    "file": "papers_MATH_text/paper4/0580_w12_qp_42.txt",
+    "question": "6(b)(ii)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cX divides CB in the ratio 1 : 3 .\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "X divides CB in the ratio 1 : 3 .",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1406,
+    "file": "papers_MATH_text/paper4/0580_w12_qp_42.txt",
+    "question": "6(c)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cX divides CB in the ratio 1 : 3 .\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "X divides CB in the ratio 1 : 3 .",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1407,
+    "file": "papers_MATH_text/paper4/0580_w12_qp_42.txt",
+    "question": "6(d)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cX divides CB in the ratio 1 : 3 .\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "X divides CB in the ratio 1 : 3 .",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1408,
+    "file": "papers_MATH_text/paper4/0580_w12_qp_42.txt",
+    "question": "6(e)(i)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cX divides CB in the ratio 1 : 3 .\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "X divides CB in the ratio 1 : 3 .",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1409,
+    "file": "papers_MATH_text/paper4/0580_w12_qp_42.txt",
+    "question": "6(e)(ii)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cX divides CB in the ratio 1 : 3 .\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "X divides CB in the ratio 1 : 3 .",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1488,
+    "file": "papers_MATH_text/paper2/0580_w13_qp_21.txt",
+    "question": "16(a)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cA is the point (\u20131, 1) and B is the point (8, 7)\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "A is the point (\u20131, 1) and B is the point (8, 7)",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1489,
+    "file": "papers_MATH_text/paper2/0580_w13_qp_21.txt",
+    "question": "16(b)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cA is the point (\u20131, 1) and B is the point (8, 7)\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "A is the point (\u20131, 1) and B is the point (8, 7)",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1490,
+    "file": "papers_MATH_text/paper2/0580_w13_qp_21.txt",
+    "question": "16(c)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cA is the point (\u20131, 1) and B is the point (8, 7)\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "A is the point (\u20131, 1) and B is the point (8, 7)",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1530,
+    "file": "papers_MATH_text/paper2/0580_w13_qp_22.txt",
+    "question": "19(a)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind, in terms of a and c\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find, in terms of a and c",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1531,
+    "file": "papers_MATH_text/paper2/0580_w13_qp_22.txt",
+    "question": "19(b)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind, in terms of a and c\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find, in terms of a and c",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1598,
+    "file": "papers_MATH_text/paper4/0580_w13_qp_41.txt",
+    "question": "5(b)(ii)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind, in terms of p and s\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find, in terms of p and s",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1713,
+    "file": "papers_MATH_text/paper4/0580_w13_qp_43.txt",
+    "question": "7(a)(iii)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cas a column vector\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "as a column vector",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1714,
+    "file": "papers_MATH_text/paper4/0580_w13_qp_43.txt",
+    "question": "7(a)(iv)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cas a column vector\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "as a column vector",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1715,
+    "file": "papers_MATH_text/paper4/0580_w13_qp_43.txt",
+    "question": "7(b)(i)(a)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind the following in terms of a and b\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find the following in terms of a and b",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1716,
+    "file": "papers_MATH_text/paper4/0580_w13_qp_43.txt",
+    "question": "7(b)(i)(b)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind the following in terms of a and b\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find the following in terms of a and b",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1717,
+    "file": "papers_MATH_text/paper4/0580_w13_qp_43.txt",
+    "question": "7(b)(i)(c)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind the following in terms of a and b\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find the following in terms of a and b",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1791,
+    "file": "papers_MATH_text/paper2/0580_w14_qp_22.txt",
+    "question": "19(a)(i)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind, in terms of a and c\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find, in terms of a and c",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1792,
+    "file": "papers_MATH_text/paper2/0580_w14_qp_22.txt",
+    "question": "19(a)(ii)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind, in terms of a and c\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find, in terms of a and c",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1815,
+    "file": "papers_MATH_text/paper2/0580_w14_qp_23.txt",
+    "question": "14(a)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cWrite down, in terms of a and b\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Write down, in terms of a and b",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1874,
+    "file": "papers_MATH_text/paper4/0580_w14_qp_41.txt",
+    "question": "8(b)(i)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind, in terms of a and c\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find, in terms of a and c",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1875,
+    "file": "papers_MATH_text/paper4/0580_w14_qp_41.txt",
+    "question": "8(b)(ii)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The parent text frames this as vector work and includes \u201cFind, in terms of a and c\u201d; missing vector symbols obscure the target/result, not the chapter (Topic 7).",
+    "evidence": "Find, in terms of a and c",
+    "remaining_source_limitation": "Vector symbols/targets are missing, so the requested vector expression, coordinates or magnitude cannot be reconstructed; no result is inferred.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 1988,
+    "file": "papers_MATH_text/paper2/0580_w15_qp_21.txt",
+    "question": "2",
+    "status": "classified",
+    "topics": [
+      1
+    ],
+    "reason": "The question explicitly concerns sets/Venn regions (\u201cshade the region A B\u201d); the lost operator affects the exact relation/result, not the Number/sets chapter (Topic 1).",
+    "evidence": "shade the region A B",
+    "remaining_source_limitation": "The set-operator glyph(s) and/or Venn shading are missing, so the exact relation or region/result cannot be recovered.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 2022,
+    "file": "papers_MATH_text/paper2/0580_w15_qp_22.txt",
+    "question": "6(a)",
+    "status": "classified",
+    "topics": [
+      1
+    ],
+    "reason": "The question explicitly concerns sets/Venn regions (\u201cVenn diagram\u201d); the lost operator affects the exact relation/result, not the Number/sets chapter (Topic 1).",
+    "evidence": "Venn diagram",
+    "remaining_source_limitation": "The set-operator glyph(s) and/or Venn shading are missing, so the exact relation or region/result cannot be recovered.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 2023,
+    "file": "papers_MATH_text/paper2/0580_w15_qp_22.txt",
+    "question": "6(b)",
+    "status": "classified",
+    "topics": [
+      1
+    ],
+    "reason": "The question explicitly concerns sets/Venn regions (\u201cVenn diagram\u201d); the lost operator affects the exact relation/result, not the Number/sets chapter (Topic 1).",
+    "evidence": "Venn diagram",
+    "remaining_source_limitation": "The set-operator glyph(s) and/or Venn shading are missing, so the exact relation or region/result cannot be recovered.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 2062,
+    "file": "papers_MATH_text/paper2/0580_w15_qp_23.txt",
+    "question": "12(a)",
+    "status": "classified",
+    "topics": [
+      1
+    ],
+    "reason": "The question explicitly concerns sets/Venn regions (\u201cnumber of elements in each set\u201d); the lost operator affects the exact relation/result, not the Number/sets chapter (Topic 1).",
+    "evidence": "number of elements in each set",
+    "remaining_source_limitation": "The set-operator glyph(s) and/or Venn shading are missing, so the exact relation or region/result cannot be recovered.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_checkpoint_revalidate/records.json",
+    "record_index": 2063,
+    "file": "papers_MATH_text/paper2/0580_w15_qp_23.txt",
+    "question": "12(b)",
+    "status": "classified",
+    "topics": [
+      1
+    ],
+    "reason": "The question explicitly concerns sets/Venn regions (\u201cnumber of elements in each set\u201d); the lost operator affects the exact relation/result, not the Number/sets chapter (Topic 1).",
+    "evidence": "number of elements in each set",
+    "remaining_source_limitation": "The set-operator glyph(s) and/or Venn shading are missing, so the exact relation or region/result cannot be recovered.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2015_2017/records.json",
+    "record_index": 685,
+    "file": "papers_MATH_text/paper4/0580_w16_qp_42.txt",
+    "question": "10(b)",
+    "status": "classified",
+    "topics": [
+      5
+    ],
+    "reason": "Part (b) asks for x under a stated 60 cm perimeter for a triangle; the assessed demand is perimeter (Topic 5), despite the missing diagram details.",
+    "evidence": "Triangle",
+    "remaining_source_limitation": "The triangle-side labels/angle placement are not preserved, so the perimeter equation cannot be completed for x.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2015_2017/records.json",
+    "record_index": 686,
+    "file": "papers_MATH_text/paper4/0580_w16_qp_42.txt",
+    "question": "10(c)",
+    "status": "classified",
+    "topics": [
+      5
+    ],
+    "reason": "Part (c) asks for x under a stated 60 cm perimeter for a sector; this is Mensuration (Topic 5), despite missing sector geometry.",
+    "evidence": "Sector",
+    "remaining_source_limitation": "The sector angle and perimeter-boundary details are not preserved, so x cannot be calculated.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 16,
+    "file": "papers_MATH_text/paper2/0580_m18_qp_22.txt",
+    "question": "15",
+    "status": "classified",
+    "topics": [
+      4
+    ],
+    "reason": "The task completes angle statements from given angle measures and a diagram; this is Geometry (Topic 4), while the lost lines only prevent solving the values/reasons.",
+    "evidence": "Complete the statements.",
+    "remaining_source_limitation": "The diagram\u2019s line relationships are missing, so the angle reasons/values cannot be completed.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 17,
+    "file": "papers_MATH_text/paper2/0580_m18_qp_22.txt",
+    "question": "16(a)",
+    "status": "classified",
+    "topics": [
+      5
+    ],
+    "reason": "The prompt directly asks for the area of triangle ABC; the chapter demand is Mensuration (Topic 5), regardless of which triangle-area method the lost marks indicate.",
+    "evidence": "Find the area of triangle ABC.",
+    "remaining_source_limitation": "The triangle\u2019s right-angle/angle markings are missing, so the required area calculation cannot be completed.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 18,
+    "file": "papers_MATH_text/paper2/0580_m18_qp_22.txt",
+    "question": "16(b)",
+    "status": "classified",
+    "topics": [
+      6
+    ],
+    "reason": "The prompt asks for AC in a triangle supplied with side measures; triangle side-length work is established as Pythagoras/trigonometry (Topic 6), without claiming which method the missing marking requires.",
+    "evidence": "Calculate AC.",
+    "remaining_source_limitation": "The triangle relation/angle markings for AC are missing, so its length cannot be computed or a method selected.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 27,
+    "file": "papers_MATH_text/paper2/0580_m18_qp_22.txt",
+    "question": "20(a)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (shape A onto shape B); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "shape A onto shape B",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 28,
+    "file": "papers_MATH_text/paper2/0580_m18_qp_22.txt",
+    "question": "20(b)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (shape A onto shape C.); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "shape A onto shape C.",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 116,
+    "file": "papers_MATH_text/paper2/0580_m19_qp_22.txt",
+    "question": "24(a)",
+    "status": "classified",
+    "topics": [
+      6
+    ],
+    "reason": "This linked diagram question asks for a triangle/quadrilateral side SR from retained angle and length data; the established triangle side/angle calculation is Trigonometry (Topic 6), without inferring a specific rule.",
+    "evidence": "SR,",
+    "remaining_source_limitation": "The missing diagram connectivity prevents identifying which side/angle relations determine SR.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 117,
+    "file": "papers_MATH_text/paper2/0580_m19_qp_22.txt",
+    "question": "24(b)",
+    "status": "classified",
+    "topics": [
+      6
+    ],
+    "reason": "The same linked angle-and-length figure asks for RQ; the established triangle side/angle calculation is Trigonometry (Topic 6), without inferring a specific rule.",
+    "evidence": "RQ.",
+    "remaining_source_limitation": "The missing diagram connectivity prevents identifying which side/angle relations determine RQ.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 126,
+    "file": "papers_MATH_text/paper4/0580_m19_qp_42.txt",
+    "question": "2(a)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (triangle A onto triangle B); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "triangle A onto triangle B",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 127,
+    "file": "papers_MATH_text/paper4/0580_m19_qp_42.txt",
+    "question": "2(a)(ii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (triangle A onto triangle C.); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "triangle A onto triangle C.",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 183,
+    "file": "papers_MATH_text/paper2/0580_s18_qp_21.txt",
+    "question": "7",
+    "status": "classified",
+    "topics": [
+      6
+    ],
+    "reason": "The prompt asks for AC from two triangle lengths; the chapter-level Pythagoras/trigonometry demand is Topic 6 even though the missing marking does not establish which method.",
+    "evidence": "Calculate the length of AC.",
+    "remaining_source_limitation": "The right-angle/angle markings are missing, so AC cannot be calculated from the two retained lengths.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 276,
+    "file": "papers_MATH_text/paper2/0580_s18_qp_23.txt",
+    "question": "23",
+    "status": "classified",
+    "topics": [
+      6
+    ],
+    "reason": "The prompt asks for an angle x in a figure with three retained side lengths; this establishes a triangle angle-calculation demand in Trigonometry (Topic 6), without inventing the missing configuration.",
+    "evidence": "Calculate the value of x.",
+    "remaining_source_limitation": "The diagram connectivity is missing, so the position of x and its angle relations cannot be recovered.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 282,
+    "file": "papers_MATH_text/paper2/0580_s18_qp_23.txt",
+    "question": "26(a)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (single transformation that maps triangle T onto triangle U.); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "single transformation that maps triangle T onto triangle U.",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 295,
+    "file": "papers_MATH_text/paper4/0580_s18_qp_41.txt",
+    "question": "4(a)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (triangle A onto triangle B,); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "triangle A onto triangle B,",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 296,
+    "file": "papers_MATH_text/paper4/0580_s18_qp_41.txt",
+    "question": "4(a)(ii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (triangle A onto triangle C,); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "triangle A onto triangle C,",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 297,
+    "file": "papers_MATH_text/paper4/0580_s18_qp_41.txt",
+    "question": "4(a)(iii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (triangle A onto triangle D.); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "triangle A onto triangle D.",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 358,
+    "file": "papers_MATH_text/paper4/0580_s18_qp_42.txt",
+    "question": "3(b)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (maps triangle A onto triangle B.); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "maps triangle A onto triangle B.",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 486,
+    "file": "papers_MATH_text/paper2/0580_s19_qp_22.txt",
+    "question": "7",
+    "status": "classified",
+    "topics": [
+      5
+    ],
+    "reason": "The prompt directly asks for a triangle\u2019s area; this is Mensuration (Topic 5) even though the omitted height marking prevents calculation.",
+    "evidence": "Calculate the area of this triangle.",
+    "remaining_source_limitation": "The perpendicular-height marking is missing, so the triangle area cannot be calculated from the retained lengths.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 511,
+    "file": "papers_MATH_text/paper2/0580_s19_qp_22.txt",
+    "question": "25(a)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (triangle A onto triangle B,); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "triangle A onto triangle B,",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 512,
+    "file": "papers_MATH_text/paper2/0580_s19_qp_22.txt",
+    "question": "25(b)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (triangle A onto triangle C.); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "triangle A onto triangle C.",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 564,
+    "file": "papers_MATH_text/paper4/0580_s19_qp_41.txt",
+    "question": "3(a)",
+    "status": "classified",
+    "topics": [
+      5
+    ],
+    "reason": "The prompt asks for the perimeter of field ABCDE; perimeter is Mensuration (Topic 5), while the lost outline only blocks the calculation.",
+    "evidence": "perimeter of the field ABCDE.",
+    "remaining_source_limitation": "The field outline and assignment of lengths to edges/right angles are missing, so its perimeter cannot be calculated.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 565,
+    "file": "papers_MATH_text/paper4/0580_s19_qp_41.txt",
+    "question": "3(b)",
+    "status": "classified",
+    "topics": [
+      6
+    ],
+    "reason": "Calculate angle ABD in the field diagram whose supplied measurements are lengths in metres. Calculating a triangle angle from lengths is Trigonometry; missing diagram connections prevent solving but do not change the chapter.",
+    "evidence": "Calculate angle ABD.",
+    "remaining_source_limitation": "The field\u2019s vertex/edge relationships are missing, so the angle ABD calculation cannot be reconstructed.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 566,
+    "file": "papers_MATH_text/paper4/0580_s19_qp_41.txt",
+    "question": "3(c)(i)",
+    "status": "classified",
+    "topics": [
+      6
+    ],
+    "reason": "Calculate angle CBD in the same field diagram with supplied side lengths. The angle calculation belongs to Trigonometry; the missing diagram connections remain a source limitation.",
+    "evidence": "Calculate angle CBD.",
+    "remaining_source_limitation": "The field\u2019s vertex/edge relationships are missing, so the angle CBD calculation cannot be reconstructed.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 568,
+    "file": "papers_MATH_text/paper4/0580_s19_qp_41.txt",
+    "question": "3(d)",
+    "status": "classified",
+    "topics": [
+      5
+    ],
+    "reason": "The prompt asks for the field\u2019s area in hectares; this is Mensuration (Topic 5), although the missing edge relationships prevent its calculation.",
+    "evidence": "area of the field ABCDE.",
+    "remaining_source_limitation": "The field\u2019s edge and right-angle relationships are missing, so its area cannot be calculated.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 650,
+    "file": "papers_MATH_text/paper4/0580_s19_qp_42.txt",
+    "question": "4(b)(i)",
+    "status": "classified",
+    "topics": [
+      3
+    ],
+    "reason": "The question asks for the equation of a line read from a coordinate grid; this is Coordinate geometry (Topic 3), despite the omitted plotted coordinates.",
+    "evidence": "Find the equation of line L.",
+    "remaining_source_limitation": "The line coordinates/points are absent, so the equation of line L cannot be recovered.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 702,
+    "file": "papers_MATH_text/paper4/0580_s19_qp_43.txt",
+    "question": "3(b)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (maps triangle A onto triangle B.); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "maps triangle A onto triangle B.",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 813,
+    "file": "papers_MATH_text/paper4/0580_w18_qp_41.txt",
+    "question": "2(a)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (flag A onto flag B,); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "flag A onto flag B,",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 814,
+    "file": "papers_MATH_text/paper4/0580_w18_qp_41.txt",
+    "question": "2(a)(ii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (flag A onto flag C,); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "flag A onto flag C,",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 815,
+    "file": "papers_MATH_text/paper4/0580_w18_qp_41.txt",
+    "question": "2(a)(iii)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (flag A onto flag D.); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "flag A onto flag D.",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 870,
+    "file": "papers_MATH_text/paper4/0580_w18_qp_42.txt",
+    "question": "3(a)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (maps triangle A onto triangle B.); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "maps triangle A onto triangle B.",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 913,
+    "file": "papers_MATH_text/paper4/0580_w18_qp_43.txt",
+    "question": "1(a)(i)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (transformation that maps triangle T onto triangle P.); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "transformation that maps triangle T onto triangle P.",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 993,
+    "file": "papers_MATH_text/paper2/0580_w19_qp_21.txt",
+    "question": "21(a)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (single transformation that maps shape T onto shape A.); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "single transformation that maps shape T onto shape A.",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+    "record_index": 1223,
+    "file": "papers_MATH_text/paper4/0580_w19_qp_43.txt",
+    "question": "7(a)",
+    "status": "unresolved",
+    "topics": [],
+    "reason": "The source asks for a single map between the named shapes (Describe fully the single transformation that maps shape A onto shape B.); without the grid, the operation cannot be identified or checked against retained transformations versus retired shear/stretch.",
+    "evidence": "Describe fully the single transformation that maps shape A onto shape B.",
+    "remaining_source_limitation": "The omitted grid/shape geometry hides the operation and its defining parameters, so retained transformation eligibility and a solution cannot be established.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2020_2021/records.json",
+    "record_index": 415,
+    "file": "papers_MATH_text/paper4/0580_s20_qp_43.txt",
+    "question": "10(a)(i)",
+    "status": "classified",
+    "topics": [
+      2
+    ],
+    "reason": "The prompt asks to identify a function from its graph; this is the algebra-and-graphs chapter (Topic 2), although the first graph is absent.",
+    "evidence": "The diagrams show the graphs of two functions.",
+    "remaining_source_limitation": "The first function\u2019s graph is omitted, so the function itself cannot be identified.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2020_2021/records.json",
+    "record_index": 416,
+    "file": "papers_MATH_text/paper4/0580_s20_qp_43.txt",
+    "question": "10(a)(ii)",
+    "status": "classified",
+    "topics": [
+      6
+    ],
+    "reason": "The second graph is plotted over 0\u00b0\u2013360\u00b0 and the question asks for its function; this is trigonometric graph work (Topic 6), although the curve is absent.",
+    "evidence": "180\u00b0",
+    "remaining_source_limitation": "The trigonometric graph is omitted, so the specific function cannot be identified.",
+    "original_status": "unresolved"
+  },
+  {
+    "review_path": "papers_MATH_research/staging/finish_2020_2021/records.json",
+    "record_index": 984,
+    "file": "papers_MATH_text/paper4/0580_w21_qp_43.txt",
+    "question": "1(b)(ii)",
+    "status": "classified",
+    "topics": [
+      7
+    ],
+    "reason": "The printed leaf asks for the distance moved when triangle T maps to B, within a transformation question. Transformations and vectors establish Topic 7; this 2021 paper follows removal of shear and stretch.",
+    "evidence": "Calculate the distance that each point of triangle T moves",
+    "remaining_source_limitation": "The plotted triangle positions are omitted, so the motion and distance cannot be identified or checked against retained transformation content.",
+    "original_status": "unresolved"
+  }
+]

@@ -115,6 +115,7 @@
       <div class="classified-header">
         <div>
           <h2>Classified Chapters</h2>
+          <p class="classified-subtitle"><a href="omars_studies/index.html">Open Omar’s studies · ICT, Chemistry and Physics</a></p>
           <p class="classified-subtitle">Scans web server <code>.txt</code> files in <code>papers_&lt;SUBJECT&gt;_text/paper&lt;X&gt;/[CLASSIFIED/]</code> (ignores <code>*ms*</code> &amp; <code>*qp*</code>)</p>
         </div>
         <div class="classified-actions">
@@ -149,7 +150,8 @@
             <option value="CHEM"></option>
             <option value="BUS"></option>
             <option value="ISL"></option>
-            <option value="MATH"></option>
+          <option value="MATH"></option>
+          <option value="ICT"></option>
           </datalist>
         </div>
         <div class="direct-field">
@@ -216,5 +218,17 @@
       <ul id="historyList" class="history-list"></ul>
     </section>
   </main>
+  <dialog id="pdfReader" class="pdf-reader" aria-labelledby="pdfReaderTitle">
+    <div class="pdf-reader-panel">
+      <header class="pdf-reader-header">
+        <h2 id="pdfReaderTitle">Past Paper</h2>
+        <div class="pdf-reader-actions">
+          <a id="pdfReaderOpenLink" class="secondary-btn" href="#" target="_blank" rel="noopener noreferrer">Open in new tab</a>
+          <button id="closePdfReaderBtn" class="secondary-btn" type="button" aria-label="Close PDF reader">Close</button>
+        </div>
+      </header>
+      <iframe id="pdfReaderFrame" title="Past paper PDF" loading="lazy" referrerpolicy="no-referrer"></iframe>
+    </div>
+  </dialog>
 </body>
 </html>

@@ -1,0 +1,4732 @@
+{
+  "records": [
+    {
+      "question": "0417/12/F/M/20 Q1(a)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 2,
+      "evidence": "1 A list of hardware items is given.",
+      "limitation": "",
+      "rationale": "Identifies input devices from a hardware list."
+    },
+    {
+      "question": "0417/12/F/M/20 Q1(b)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 2,
+      "evidence": "1 A list of hardware items is given.",
+      "limitation": "",
+      "rationale": "Identifies internal hardware components from a hardware list."
+    },
+    {
+      "question": "0417/12/F/M/20 Q2",
+      "chapter": 4,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 2,
+      "evidence": "2 Tick (✓) whether the following statements refer to the internet or an intranet.",
+      "limitation": "",
+      "rationale": "Distinguishes the public internet from a private intranet and their security and monitoring properties."
+    },
+    {
+      "question": "0417/12/F/M/20 Q3",
+      "chapter": 6,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 2,
+      "evidence": "3 Chess players can use expert systems to help them practise chess moves.",
+      "limitation": "",
+      "rationale": "Identifies other application areas for expert systems."
+    },
+    {
+      "question": "0417/12/F/M/20 Q4",
+      "chapter": 1,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 3,
+      "evidence": "4 Smart technology is increasingly being used in everyday life. Many people are now using smart",
+      "limitation": "",
+      "rationale": "Compares desktop computers, tablets, smartwatches and smartphones as types of computer."
+    },
+    {
+      "question": "0417/12/F/M/20 Q5",
+      "chapter": 20,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 4,
+      "evidence": "5 A school examinations officer has set up a spreadsheet of candidates for the IGCSE examinations.",
+      "limitation": "",
+      "rationale": "Interprets IF/VLOOKUP and COUNTIF formulae and explains named ranges in an examinations spreadsheet."
+    },
+    {
+      "question": "0417/12/F/M/20 Q6(a)",
+      "chapter": 11,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 6,
+      "evidence": "6 A teacher has created a hierarchical file structure to save the registers and marks of each of her",
+      "limitation": "",
+      "rationale": "Constructs a hierarchical folder path."
+    },
+    {
+      "question": "0417/12/F/M/20 Q6(b)",
+      "chapter": 11,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 6,
+      "evidence": "6 A teacher has created a hierarchical file structure to save the registers and marks of each of her",
+      "limitation": "",
+      "rationale": "Defines text and rich text file formats."
+    },
+    {
+      "question": "0417/12/F/M/20 Q6(c)",
+      "chapter": 11,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 7,
+      "evidence": "Explain the differences between the two file formats.",
+      "limitation": "",
+      "rationale": "Compares file formats."
+    },
+    {
+      "question": "0417/12/F/M/20 Q6(d)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 7,
+      "evidence": "A master document has been created. The teacher will mail merge the personal details of",
+      "limitation": "",
+      "rationale": "Explains mail merge for personalized documents."
+    },
+    {
+      "question": "0417/12/F/M/20 Q7",
+      "chapter": 8,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 8,
+      "evidence": "7 A company is considering developing a laptop computer that only uses biometric methods to",
+      "limitation": "",
+      "rationale": "Evaluates biometric authentication and facial-recognition security limitations."
+    },
+    {
+      "question": "0417/12/F/M/20 Q8",
+      "chapter": 18,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 9,
+      "evidence": "8 A headteacher plans to use a computer database to keep records of the members of staff that",
+      "limitation": "",
+      "rationale": "Compares flat-file and relational database structure and describes converting related data into a relational database."
+    },
+    {
+      "question": "0417/12/F/M/20 Q9",
+      "chapter": 13,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 9,
+      "evidence": "9 Documents use headers, footers and margins.",
+      "limitation": "",
+      "rationale": "Identifies page headers, footers and margins as layout features."
+    },
+    {
+      "question": "0417/12/F/M/20 Q10(a)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 10,
+      "evidence": "10 Arjun is taking a gap year between his studies and will be travelling through Kenya. He needs to",
+      "limitation": "",
+      "rationale": "Compares cellular and VoIP communication methods."
+    },
+    {
+      "question": "0417/12/F/M/20 Q10(b)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 10,
+      "evidence": "10 Arjun is taking a gap year between his studies and will be travelling through Kenya. He needs to",
+      "limitation": "",
+      "rationale": "Identifies limits of online banking transactions."
+    },
+    {
+      "question": "0417/12/F/M/20 Q10(c)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 10,
+      "evidence": "10 Arjun is taking a gap year between his studies and will be travelling through Kenya. He needs to",
+      "limitation": "",
+      "rationale": "Assesses security-question suitability for banking authentication."
+    },
+    {
+      "question": "0417/12/F/M/20 Q10(d)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 11,
+      "evidence": "Give three benefits of Arjun using online banking in this scenario.",
+      "limitation": "",
+      "rationale": "Describes benefits of online banking."
+    },
+    {
+      "question": "0417/12/F/M/20 Q10(e)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 11,
+      "evidence": "Give two drawbacks of Arjun using online banking in this scenario.",
+      "limitation": "",
+      "rationale": "Describes drawbacks of online banking."
+    },
+    {
+      "question": "0417/12/F/M/20 Q11",
+      "chapter": 5,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 12,
+      "evidence": "11 Robots are used in many car production lines.",
+      "limitation": "",
+      "rationale": "Discusses how industrial robots change employment in car manufacturing."
+    },
+    {
+      "question": "0417/12/F/M/20 Q12(a)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 12,
+      "evidence": "12 When people use the internet for shopping and banking it is essential that they use a website that",
+      "limitation": "",
+      "rationale": "Identifies secure-server indicators on a website."
+    },
+    {
+      "question": "0417/12/F/M/20 Q12(b)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 13,
+      "evidence": "Smishing and pharming are ways in which data can be compromised on a smartphone.",
+      "limitation": "",
+      "rationale": "Compares smishing and pharming as data-compromise threats."
+    },
+    {
+      "question": "0417/12/F/M/20 Q13(a)",
+      "chapter": 19,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 14,
+      "evidence": "13 A sales representative is planning a presentation about a new product. He is considering whether",
+      "limitation": "",
+      "rationale": "Evaluates multimedia presentations against printed leaflets."
+    },
+    {
+      "question": "0417/12/F/M/20 Q13(b)",
+      "chapter": 19,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 15,
+      "evidence": "The sales representative decides to create a multimedia presentation and wishes to place an",
+      "limitation": "",
+      "rationale": "Explains placing an image into a presentation."
+    },
+    {
+      "question": "0417/12/F/M/20 Q13(c)",
+      "chapter": 21,
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "page": 15,
+      "evidence": "He searches his company website to find a suitable image for his multimedia presentation.",
+      "limitation": "",
+      "rationale": "Diagnoses why image markup displays alternative text instead of an image."
+    },
+    {
+      "question": "0417/11/M/J/20 Q1",
+      "chapter": 1,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 2,
+      "evidence": "A computer consists of both hardware and software.",
+      "limitation": "",
+      "rationale": "Defines software and identifies application and system software."
+    },
+    {
+      "question": "0417/11/M/J/20 Q2",
+      "chapter": 1,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 2,
+      "evidence": "Tick (✓) whether the following statements refer to a Command Line Interface (CLI) or a Graphical",
+      "limitation": "",
+      "rationale": "Distinguishes command-line and graphical interfaces."
+    },
+    {
+      "question": "0417/11/M/J/20 Q3(a)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 3,
+      "evidence": "Describe the CPU including its role.",
+      "limitation": "",
+      "rationale": "Explains the central processing unit and its processing role."
+    },
+    {
+      "question": "0417/11/M/J/20 Q3(b)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 3,
+      "evidence": "Data can be read directly by using a number of different devices.",
+      "limitation": "",
+      "rationale": "Identifies automatic data capture devices from the supplied examples."
+    },
+    {
+      "question": "0417/11/M/J/20 Q4(a)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 4,
+      "evidence": "Name a suitable data type for the answers given to each of the questions in the form.",
+      "limitation": "",
+      "rationale": "Selects field data types for a blood-donor database."
+    },
+    {
+      "question": "0417/11/M/J/20 Q4(b)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 5,
+      "evidence": "Tick (✓) whether each of the following blood groups is an example of abnormal or normal",
+      "limitation": "",
+      "rationale": "Classifies test data as normal or abnormal."
+    },
+    {
+      "question": "0417/11/M/J/20 Q4(c)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 5,
+      "evidence": "Write a query to find all the female blood group donors with the blood group A as well as",
+      "limitation": "",
+      "rationale": "Constructs combined database query conditions."
+    },
+    {
+      "question": "0417/11/M/J/20 Q4(d)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 6,
+      "evidence": "Explain why the administrator would prefer their date of birth to be stored rather than their",
+      "limitation": "",
+      "rationale": "Explains stable date-of-birth field storage rather than storing changing ages."
+    },
+    {
+      "question": "0417/11/M/J/20 Q4(e)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 6,
+      "evidence": "Name the most appropriate validation check for the Health_number.",
+      "limitation": "",
+      "rationale": "Selects a validation routine for a fixed-length identifier."
+    },
+    {
+      "question": "0417/11/M/J/20 Q5",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 7,
+      "evidence": "Phishing and pharming can affect the security of a user’s data.",
+      "limitation": "",
+      "rationale": "Compares phishing and pharming and describes prevention of smishing."
+    },
+    {
+      "question": "0417/11/M/J/20 Q6",
+      "chapter": 4,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 8,
+      "evidence": "Tick (✓) which of the following statements apply to LANs, which apply to WANs and which",
+      "limitation": "",
+      "rationale": "Distinguishes LAN, WAN and WLAN coverage and connection methods."
+    },
+    {
+      "question": "0417/11/M/J/20 Q7",
+      "chapter": 1,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 9,
+      "evidence": "The headteacher of a school has decided to replace desktop computers with laptop computers.",
+      "limitation": "",
+      "rationale": "Evaluates laptop versus desktop computer characteristics."
+    },
+    {
+      "question": "0417/11/M/J/20 Q8(a)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 9,
+      "evidence": "Discuss the benefits and drawbacks of trying to keep personal data confidential and secure.",
+      "limitation": "",
+      "rationale": "Evaluates personal-data confidentiality and security."
+    },
+    {
+      "question": "0417/11/M/J/20 Q8(b)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 10,
+      "evidence": "Explain what is meant by the term spam email.",
+      "limitation": "",
+      "rationale": "Defines unsolicited email."
+    },
+    {
+      "question": "0417/11/M/J/20 Q8(c)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 10,
+      "evidence": "Explain why spam email should be prevented.",
+      "limitation": "",
+      "rationale": "Explains harms of spam and reasons to prevent it."
+    },
+    {
+      "question": "0417/11/M/J/20 Q9(a)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 11,
+      "evidence": "which are only output devices and which are both.",
+      "limitation": "",
+      "rationale": "Classifies POS peripherals as input, output or both."
+    },
+    {
+      "question": "0417/11/M/J/20 Q9(b)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 12,
+      "evidence": "A stock file contains data about the goods being sold.",
+      "limitation": "",
+      "rationale": "Describes computerized stock updating and automatic reordering at point of sale."
+    },
+    {
+      "question": "0417/11/M/J/20 Q10(a)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 13,
+      "evidence": "Describe the steps required in the analysis of such a system.",
+      "limitation": "",
+      "rationale": "Explains analysis of a proposed student registration system."
+    },
+    {
+      "question": "0417/11/M/J/20 Q10(b)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 13,
+      "evidence": "Describe the advantages and disadvantages of using fingerprint data entry for student",
+      "limitation": "",
+      "rationale": "Compares biometric input and magnetic card data capture for registration."
+    },
+    {
+      "question": "0417/11/M/J/20 Q10(c)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 14,
+      "evidence": "Identify three other examples of biometrics.",
+      "limitation": "",
+      "rationale": "Identifies biometric methods distinct from fingerprints."
+    },
+    {
+      "question": "0417/11/M/J/20 Q11",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 14,
+      "evidence": "List four other principles of a typical data protection act.",
+      "limitation": "",
+      "rationale": "Recalls data protection principles."
+    },
+    {
+      "question": "0417/11/M/J/20 Q12",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "page": 15,
+      "evidence": "Discuss the effectiveness of using these different methods to improve security when paying",
+      "limitation": "",
+      "rationale": "Evaluates magnetic stripe, chip-and-PIN and contactless payment methods."
+    },
+    {
+      "question": "0417/11/O/N/20 Q1(a)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 2,
+      "evidence": "Identify two output devices from the list.",
+      "limitation": "",
+      "rationale": "Identifies output hardware."
+    },
+    {
+      "question": "0417/11/O/N/20 Q1(b)",
+      "chapter": 3,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 2,
+      "evidence": "Identify two optical storage devices from the list.",
+      "limitation": "",
+      "rationale": "Identifies optical storage drives."
+    },
+    {
+      "question": "0417/11/O/N/20 Q2",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 2,
+      "evidence": "The Central Processing Unit consists of three components.",
+      "limitation": "",
+      "rationale": "Distinguishes ALU, control unit and immediate-access memory functions."
+    },
+    {
+      "question": "0417/11/O/N/20 Q3",
+      "chapter": 4,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 3,
+      "evidence": "A variety of network devices can be used to connect computers together.",
+      "limitation": "",
+      "rationale": "Identifies network hardware and explains router addressing and routing."
+    },
+    {
+      "question": "0417/11/O/N/20 Q4",
+      "chapter": 21,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 4,
+      "evidence": "The HTML of a web page consists of a head section and a body section.",
+      "limitation": "",
+      "rationale": "Explains HTML head/body content and stylesheet styles versus classes."
+    },
+    {
+      "question": "0417/11/O/N/20 Q5",
+      "chapter": 7,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 6,
+      "evidence": "The Fish Bowl is a large outdoor music arena. It uses an online booking system.",
+      "limitation": "",
+      "rationale": "Evaluates an input form and designs a ticket output with visual and electronic checks."
+    },
+    {
+      "question": "0417/11/O/N/20 Q6(a)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 7,
+      "evidence": "Describe what is meant by encryption.",
+      "limitation": "",
+      "rationale": "Defines encryption for stored-data protection; removed Q6(b) is audited separately."
+    },
+    {
+      "question": "0417/11/O/N/20 Q7",
+      "chapter": 7,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 9,
+      "evidence": "Each field has a validation check which needs to be tested.",
+      "limitation": "",
+      "rationale": "Selects field validation routines and justified normal, abnormal or boundary test values."
+    },
+    {
+      "question": "0417/11/O/N/20 Q8",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 10,
+      "evidence": "Describe how the microprocessor would maintain the set distance between the vehicles.",
+      "limitation": "",
+      "rationale": "Explains sensor feedback and processor control in autonomous vehicles."
+    },
+    {
+      "question": "0417/11/O/N/20 Q9",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 11,
+      "evidence": "Discuss the effectiveness of different methods which could be used to protect the data.",
+      "limitation": "",
+      "rationale": "Evaluates methods to protect sensitive data on a lost laptop."
+    },
+    {
+      "question": "0417/11/O/N/20 Q10(a)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 12,
+      "evidence": "Write the search criteria to find all the earthquakes of a magnitude greater than or equal to",
+      "limitation": "",
+      "rationale": "Constructs a compound database query."
+    },
+    {
+      "question": "0417/11/O/N/20 Q10(b)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 12,
+      "evidence": "Give the name of the country that satisfies the search criteria in part (a).",
+      "limitation": "",
+      "rationale": "Interprets database records against query criteria."
+    },
+    {
+      "question": "0417/11/O/N/20 Q10(c)(i)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 13,
+      "evidence": "COUNTIF(A$3:A$19,F3)",
+      "limitation": "",
+      "rationale": "Explains COUNTIF and absolute/mixed cell references."
+    },
+    {
+      "question": "0417/11/O/N/20 Q10(c)(ii)",
+      "chapter": 16,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 14,
+      "evidence": "Write down the steps she needs to take to produce a chart/graph of the data on the",
+      "limitation": "",
+      "rationale": "Creates a chart with appropriate title and labels."
+    },
+    {
+      "question": "0417/11/O/N/20 Q11",
+      "chapter": 7,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 14,
+      "evidence": "Two types of documentation are written when a new computer system is created.",
+      "limitation": "",
+      "rationale": "Distinguishes technical and user documentation."
+    },
+    {
+      "question": "0417/11/O/N/20 Q12(a)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 15,
+      "evidence": "Identify three devices that could be used with a VR system.",
+      "limitation": "",
+      "rationale": "Identifies virtual reality input/output equipment."
+    },
+    {
+      "question": "0417/11/O/N/20 Q12(b)",
+      "chapter": 5,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 15,
+      "evidence": "Identify three health problems associated with the prolonged use of VR systems.",
+      "limitation": "",
+      "rationale": "Identifies health effects of prolonged VR use."
+    },
+    {
+      "question": "0417/11/O/N/20 Q12(c)",
+      "chapter": 9,
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "page": 16,
+      "evidence": "Describe the features that the students must include to make the presentation appeal to the",
+      "limitation": "",
+      "rationale": "Adapts presentation content and style to an adult audience."
+    },
+    {
+      "question": "0417/12/O/N/20 Q1(a)",
+      "chapter": 3,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 2,
+      "evidence": "Identify two solid state storage devices from the list.",
+      "limitation": "",
+      "rationale": "Identifies solid-state storage media."
+    },
+    {
+      "question": "0417/12/O/N/20 Q1(b)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 2,
+      "evidence": "Identify two direct data entry devices from the list.",
+      "limitation": "",
+      "rationale": "Identifies automatic/direct data-capture hardware."
+    },
+    {
+      "question": "0417/12/O/N/20 Q2",
+      "chapter": 21,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 2,
+      "evidence": "A website can have three web development layers.",
+      "limitation": "",
+      "rationale": "Distinguishes content, presentation and behaviour layers in website authoring."
+    },
+    {
+      "question": "0417/12/O/N/20 Q3",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 3,
+      "evidence": "A computer system consists of a number of different items of hardware.",
+      "limitation": "",
+      "rationale": "Identifies firmware storage, 3D output printing and analogue-sensing hardware."
+    },
+    {
+      "question": "0417/12/O/N/20 Q4(a)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 3,
+      "evidence": "Complete the instructions by writing the most appropriate technical terms to explain how the windows are operated.",
+      "limitation": "",
+      "rationale": "Completes the input-process-output control sequence for an automated greenhouse."
+    },
+    {
+      "question": "0417/12/O/N/20 Q4(b)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 3,
+      "evidence": "Circle the two most appropriate input devices associated with the computerised glasshouse.",
+      "limitation": "",
+      "rationale": "Selects sensors as control-system input devices."
+    },
+    {
+      "question": "0417/12/O/N/20 Q4(c)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 4,
+      "evidence": "Discuss the benefits and drawbacks of using computer-controlled systems rather than humans to build a car.",
+      "limitation": "",
+      "rationale": "Evaluates computer-controlled manufacturing as an ICT application."
+    },
+    {
+      "question": "0417/12/O/N/20 Q5",
+      "chapter": 4,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 5,
+      "evidence": "Compare and contrast an intranet with the internet.",
+      "limitation": "",
+      "rationale": "Compares intranet and internet properties and identifies communication protocols."
+    },
+    {
+      "question": "0417/12/O/N/20 Q6(a)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 7,
+      "evidence": "Khalid has entered a formula in cell C4 of the Model sheet.",
+      "limitation": "",
+      "rationale": "Explains spreadsheet formula calculation, cross-sheet reference and absolute reference."
+    },
+    {
+      "question": "0417/12/O/N/20 Q6(b)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 7,
+      "evidence": "He is saving up to buy a new car; this will cost at least $35,000.",
+      "limitation": "",
+      "rationale": "Explains a spreadsheet IF decision formula."
+    },
+    {
+      "question": "0417/12/O/N/20 Q6(c)",
+      "chapter": 16,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 8,
+      "evidence": "Identify the most appropriate graph/chart he could use and describe the steps he needs to",
+      "limitation": "",
+      "rationale": "Selects and creates a chart for expenditure categories and proportions."
+    },
+    {
+      "question": "0417/12/O/N/20 Q7(a)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 10,
+      "evidence": "Discuss the benefits and drawbacks of individually interviewing the members.",
+      "limitation": "",
+      "rationale": "Evaluates interviews as a systems-analysis fact-finding method."
+    },
+    {
+      "question": "0417/12/O/N/20 Q7(b)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 10,
+      "evidence": "Write down the most appropriate data type for each field.",
+      "limitation": "",
+      "rationale": "Selects data types for a membership database."
+    },
+    {
+      "question": "0417/12/O/N/20 Q7(c)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 11,
+      "evidence": "Explain why this field has been set for a text data type rather than a numeric data type.",
+      "limitation": "",
+      "rationale": "Explains text field choice for identifiers including leading zeroes."
+    },
+    {
+      "question": "0417/12/O/N/20 Q7(d)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 11,
+      "evidence": "Describe the steps required to perform the mail merge.",
+      "limitation": "",
+      "rationale": "Describes mail merge to produce personalized membership cards."
+    },
+    {
+      "question": "0417/12/O/N/20 Q8(a)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 12,
+      "evidence": "Explain, in detail, the effects that online shopping has had on supermarkets.",
+      "limitation": "",
+      "rationale": "Evaluates effects of online shopping on supermarket operations."
+    },
+    {
+      "question": "0417/12/O/N/20 Q8(b)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 12,
+      "evidence": "Describe measures that customers could use to reduce fraud when using a debit card online.",
+      "limitation": "",
+      "rationale": "Explains online payment fraud prevention."
+    },
+    {
+      "question": "0417/12/O/N/20 Q8(c)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 13,
+      "evidence": "Smishing, pharming and phishing are three security threats that can occur when using the",
+      "limitation": "",
+      "rationale": "Distinguishes phishing, pharming and smishing threats."
+    },
+    {
+      "question": "0417/12/O/N/20 Q9",
+      "chapter": 9,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 13,
+      "evidence": "Give four actions that would breach copyright legislation.",
+      "limitation": "",
+      "rationale": "Identifies copyright-infringing software use."
+    },
+    {
+      "question": "0417/12/O/N/20 Q10",
+      "chapter": 10,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 13,
+      "evidence": "Define the following internet terms.",
+      "limitation": "",
+      "rationale": "Defines internet terminology."
+    },
+    {
+      "question": "0417/12/O/N/20 Q11",
+      "chapter": 5,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 14,
+      "evidence": "For each of the following pieces of hardware, explain the strategies you would use to help minimise",
+      "limitation": "",
+      "rationale": "Assesses prevention of health problems caused by prolonged use of computer hardware, which is covered by effects of IT and health."
+    },
+    {
+      "question": "0417/12/O/N/20 Q12",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "page": 14,
+      "evidence": "Describe the differences between using a Graphical User Interface (GUI) and a Command Line",
+      "limitation": "",
+      "rationale": "Compares graphical and command-line interfaces."
+    },
+    {
+      "question": "0417/13/O/N/20 Q1(a)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 2,
+      "evidence": "Tick (3) whether the following are examples of applications software or system software.",
+      "limitation": "",
+      "rationale": "Classifies application and system software types."
+    },
+    {
+      "question": "0417/13/O/N/20 Q1(b)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 2,
+      "evidence": "Identify two internal items of hardware that could be found in a desktop computer.",
+      "limitation": "",
+      "rationale": "Identifies internal computer components."
+    },
+    {
+      "question": "0417/13/O/N/20 Q2",
+      "chapter": 7,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 2,
+      "evidence": "Tick (3) whether the following items appear only in Technical documentation, only in User",
+      "limitation": "",
+      "rationale": "Distinguishes user and technical documentation."
+    },
+    {
+      "question": "0417/13/O/N/20 Q3(a)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 3,
+      "evidence": "Give the name of the extra margin between the two pages of the document.",
+      "limitation": "",
+      "rationale": "Identifies document gutter and related page-production formatting features."
+    },
+    {
+      "question": "0417/13/O/N/20 Q3(b)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 3,
+      "evidence": "Give the name of the space above the document, containing ‘Biology Project’ and the date.",
+      "limitation": "",
+      "rationale": "Identifies repeating document header."
+    },
+    {
+      "question": "0417/13/O/N/20 Q3(c)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 3,
+      "evidence": "Name the term given to the single line of text that has overflowed on to the next page.",
+      "limitation": "",
+      "rationale": "Identifies a widow line in document production."
+    },
+    {
+      "question": "0417/13/O/N/20 Q3(d)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 3,
+      "evidence": "Name the type of alignment used for the body text.",
+      "limitation": "",
+      "rationale": "Identifies paragraph alignment."
+    },
+    {
+      "question": "0417/13/O/N/20 Q3(e)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 3,
+      "evidence": "Name the type of formatting used to allow the text to flow around the image.",
+      "limitation": "",
+      "rationale": "Identifies text wrapping around an image in a document."
+    },
+    {
+      "question": "0417/13/O/N/20 Q4",
+      "chapter": 11,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 4,
+      "evidence": "Identify two generic text formats.",
+      "limitation": "",
+      "rationale": "Identifies generic file formats."
+    },
+    {
+      "question": "0417/13/O/N/20 Q5(a)",
+      "chapter": 21,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 4,
+      "evidence": "Describe what is meant by the content layer.",
+      "limitation": "",
+      "rationale": "Explains the content layer in website authoring."
+    },
+    {
+      "question": "0417/13/O/N/20 Q5(b)",
+      "chapter": 21,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 4,
+      "evidence": "Describe what is meant by the presentation layer.",
+      "limitation": "",
+      "rationale": "Explains the presentation layer in website authoring."
+    },
+    {
+      "question": "0417/13/O/N/20 Q6(a)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 5,
+      "evidence": "Discuss the benefits and drawbacks of sending out questionnaires to members of the",
+      "limitation": "",
+      "rationale": "Evaluates questionnaires as systems-analysis fact finding."
+    },
+    {
+      "question": "0417/13/O/N/20 Q6(b)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 5,
+      "evidence": "Give two methods of verification.",
+      "limitation": "",
+      "rationale": "Identifies double-entry and visual verification."
+    },
+    {
+      "question": "0417/13/O/N/20 Q6(c)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 6,
+      "evidence": "Explain why data still needs to be validated even though it has been verified.",
+      "limitation": "",
+      "rationale": "Distinguishes validation from verification of database input."
+    },
+    {
+      "question": "0417/13/O/N/20 Q7(a)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 7,
+      "evidence": "Identify two input devices that would be used in this system.",
+      "limitation": "",
+      "rationale": "Identifies sensors as input devices in a control system."
+    },
+    {
+      "question": "0417/13/O/N/20 Q7(b)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 7,
+      "evidence": "Describe how a microprocessor would use the data from these devices to control the central",
+      "limitation": "",
+      "rationale": "Explains feedback control in a central-heating application."
+    },
+    {
+      "question": "0417/13/O/N/20 Q8(a)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 8,
+      "evidence": "Explain what the formula in cell H3 does.",
+      "limitation": "",
+      "rationale": "Explains the spreadsheet INT formula for converting seconds to minutes."
+    },
+    {
+      "question": "0417/13/O/N/20 Q8(b)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 8,
+      "evidence": "Explain what the formula in cell J3 does.",
+      "limitation": "",
+      "rationale": "Explains spreadsheet ROUND to one decimal place."
+    },
+    {
+      "question": "0417/13/O/N/20 Q8(c)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 9,
+      "evidence": "Explain the steps that must be taken to amend the spreadsheet and to display the data in this",
+      "limitation": "",
+      "rationale": "Explains adding/sorting spreadsheet fields and calculating medal/rank presentation."
+    },
+    {
+      "question": "0417/13/O/N/20 Q8(d)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 10,
+      "evidence": "Discuss the advantages and disadvantages of using computers in measurement rather than humans.",
+      "limitation": "",
+      "rationale": "Evaluates computerised time measurement against manual measurement."
+    },
+    {
+      "question": "0417/13/O/N/20 Q9(a)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 11,
+      "evidence": "Describe the advantages of using emails compared with physical faxing.",
+      "limitation": "",
+      "rationale": "Compares email communication with fax."
+    },
+    {
+      "question": "0417/13/O/N/20 Q9(b)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 11,
+      "evidence": "Explain the steps that need to be taken to ensure that if a virus is attached to the file, it cannot",
+      "limitation": "",
+      "rationale": "Explains safe handling and malware scanning of email attachments."
+    },
+    {
+      "question": "0417/13/O/N/20 Q9(c)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 12,
+      "evidence": "Describe three effects this could have on a computer.",
+      "limitation": "",
+      "rationale": "Describes effects of computer viruses."
+    },
+    {
+      "question": "0417/13/O/N/20 Q10(a)",
+      "chapter": 5,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 12,
+      "evidence": "Describe, giving an example, what is meant by compressed hours.",
+      "limitation": "",
+      "rationale": "Explains a changed work pattern resulting from ICT."
+    },
+    {
+      "question": "0417/13/O/N/20 Q10(b)",
+      "chapter": 5,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 12,
+      "evidence": "Describe, giving an example, what is meant by flexible working.",
+      "limitation": "",
+      "rationale": "Explains flexible working patterns enabled by ICT."
+    },
+    {
+      "question": "0417/13/O/N/20 Q11(a)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 13,
+      "evidence": "Describe how a computer could be used to create a 3D copy of the skeleton which will then be",
+      "limitation": "",
+      "rationale": "Explains 3D scanning, digital transfer and printing in a museum application."
+    },
+    {
+      "question": "0417/13/O/N/20 Q11(b)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 13,
+      "evidence": "Describe four benefits of using 3D printers.",
+      "limitation": "",
+      "rationale": "Describes 3D printers as output devices and their benefits."
+    },
+    {
+      "question": "0417/13/O/N/20 Q12",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 14,
+      "evidence": "Evaluate the use of these technologies when navigating and controlling vehicles in this way.",
+      "limitation": "",
+      "rationale": "Evaluates satellite navigation, wireless communication and sensors in autonomous vehicles."
+    },
+    {
+      "question": "0417/13/O/N/20 Q13",
+      "chapter": 10,
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "page": 15,
+      "evidence": "Describe, giving reasons, three rules that he could produce.",
+      "limitation": "",
+      "rationale": "Applies email netiquette to school communication."
+    },
+    {
+      "question": "0417/12/F/M/21 Q1",
+      "chapter": 1,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 2,
+      "evidence": "internal or external hardware devices.",
+      "limitation": "",
+      "rationale": "Classifies internal hardware and external peripherals."
+    },
+    {
+      "question": "0417/12/F/M/21 Q2",
+      "chapter": 8,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 2,
+      "evidence": "help avoid RSI",
+      "limitation": "",
+      "rationale": "Selects ergonomic hardware to prevent repetitive strain injury."
+    },
+    {
+      "question": "0417/12/F/M/21 Q3(a)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 4,
+      "evidence": "four formatting features",
+      "limitation": "",
+      "rationale": "Identifies word-processing formatting used in a diary entry."
+    },
+    {
+      "question": "0417/12/F/M/21 Q3(b)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 5,
+      "evidence": "include in his diary entry an image",
+      "limitation": "",
+      "rationale": "Describes importing a digital-camera image into a word-processed document."
+    },
+    {
+      "question": "0417/12/F/M/21 Q3(c)",
+      "chapter": 12,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 5,
+      "evidence": "two other sources of digital images",
+      "limitation": "",
+      "rationale": "Identifies sources of images."
+    },
+    {
+      "question": "0417/12/F/M/21 Q3(d)",
+      "chapter": 11,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 6,
+      "evidence": "generic image files",
+      "limitation": "",
+      "rationale": "Distinguishes JPG PNG and GIF generic file-format properties."
+    },
+    {
+      "question": "0417/12/F/M/21 Q3(e)",
+      "chapter": 13,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 6,
+      "evidence": "what is meant by a header",
+      "limitation": "",
+      "rationale": "Explains repeating page-header content and its purpose."
+    },
+    {
+      "question": "0417/12/F/M/21 Q4(a)",
+      "chapter": 9,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 7,
+      "evidence": "suitable for an audience of adult customers",
+      "limitation": "",
+      "rationale": "Chooses poster design features appropriate for an adult audience."
+    },
+    {
+      "question": "0417/12/F/M/21 Q4(b)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 8,
+      "evidence": "microprocessor-controlled fitness",
+      "limitation": "",
+      "rationale": "Explains sensor input and processing in a fitness-monitoring application."
+    },
+    {
+      "question": "0417/12/F/M/21 Q5",
+      "chapter": 10,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 8,
+      "evidence": "netiquette",
+      "limitation": "",
+      "rationale": "Defines and applies netiquette rules to text messaging."
+    },
+    {
+      "question": "0417/12/F/M/21 Q6",
+      "chapter": 2,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 9,
+      "evidence": "direct data entry device",
+      "limitation": "",
+      "rationale": "Identifies RFID OCR and barcode data-capture devices."
+    },
+    {
+      "question": "0417/12/F/M/21 Q7",
+      "chapter": 6,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 10,
+      "evidence": "contactless card system",
+      "limitation": "",
+      "rationale": "Evaluates cashless school meals and explains EFTPOS processing."
+    },
+    {
+      "question": "0417/12/F/M/21 Q8(a)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 12,
+      "evidence": "sort the data into ascending order",
+      "limitation": "",
+      "rationale": "Sorts spreadsheet scores numerically."
+    },
+    {
+      "question": "0417/12/F/M/21 Q8(b)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 13,
+      "evidence": "ROUND((SUM(B5:B9)*D1),1)",
+      "limitation": "",
+      "rationale": "Explains combined SUM multiplication and ROUND spreadsheet functions."
+    },
+    {
+      "question": "0417/12/F/M/21 Q8(c)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 13,
+      "evidence": "normal, abnormal and extreme data",
+      "limitation": "",
+      "rationale": "Explains test-data categories using diving-score limits."
+    },
+    {
+      "question": "0417/12/F/M/21 Q9(a)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 14,
+      "evidence": "inputs and computer processing of the registers",
+      "limitation": "",
+      "rationale": "Explains OMR input processing of shaded attendance lozenges."
+    },
+    {
+      "question": "0417/12/F/M/21 Q9(b)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 15,
+      "evidence": "facial recognition registration system",
+      "limitation": "",
+      "rationale": "Compares facial-recognition input against OMR registration."
+    },
+    {
+      "question": "0417/12/F/M/21 Q9(c)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 16,
+      "evidence": "two other examples of personal data",
+      "limitation": "",
+      "rationale": "Identifies personal data held in registration records."
+    },
+    {
+      "question": "0417/12/F/M/21 Q10(a)",
+      "chapter": 4,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 17,
+      "evidence": "what is meant by the cloud",
+      "limitation": "",
+      "rationale": "Explains cloud storage and its advantages over local storage."
+    },
+    {
+      "question": "0417/12/F/M/21 Q10(b)",
+      "chapter": 3,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 17,
+      "evidence": "optical, magnetic or solid",
+      "limitation": "",
+      "rationale": "Classifies physical storage technologies."
+    },
+    {
+      "question": "0417/12/F/M/21 Q11",
+      "chapter": 7,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 18,
+      "evidence": "validation checks",
+      "limitation": "",
+      "rationale": "Explains appropriate validation checks with specific database field examples."
+    },
+    {
+      "question": "0417/12/F/M/21 Q12",
+      "chapter": 8,
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "page": 19,
+      "evidence": "effectiveness of using this firewall",
+      "limitation": "",
+      "rationale": "Evaluates firewall protection between LAN and internet."
+    },
+    {
+      "question": "0417/11/M/J/21 Q1",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 2,
+      "evidence": "examples of personal data",
+      "limitation": "",
+      "rationale": "Distinguishes personal information from impersonal facts."
+    },
+    {
+      "question": "0417/11/M/J/21 Q2",
+      "chapter": 2,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 2,
+      "evidence": "input devices",
+      "limitation": "",
+      "rationale": "Identifies smartphone input hardware."
+    },
+    {
+      "question": "0417/11/M/J/21 Q3",
+      "chapter": 1,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 2,
+      "evidence": "characteristics of a tablet computer",
+      "limitation": "",
+      "rationale": "Describes tablet computer characteristics."
+    },
+    {
+      "question": "0417/11/M/J/21 Q4",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 3,
+      "evidence": "automatic",
+      "limitation": "",
+      "rationale": "Explains ATM cheque-deposit processing and evaluates branch versus internet banking."
+    },
+    {
+      "question": "0417/11/M/J/21 Q5",
+      "chapter": 20,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 4,
+      "evidence": "spreadsheet",
+      "limitation": "",
+      "rationale": "Interprets spreadsheet rows and columns IF logic absolute references and currency formatting."
+    },
+    {
+      "question": "0417/11/M/J/21 Q6",
+      "chapter": 21,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 6,
+      "evidence": "create a website",
+      "limitation": "",
+      "rationale": "Explains FTP publication and testing website features."
+    },
+    {
+      "question": "0417/11/M/J/21 Q7(a)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 8,
+      "evidence": "what is meant by a relational database",
+      "limitation": "",
+      "rationale": "Defines linked relational database tables."
+    },
+    {
+      "question": "0417/11/M/J/21 Q7(b)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 8,
+      "evidence": "primary key and a foreign key",
+      "limitation": "",
+      "rationale": "Explains database keys and relational linkage."
+    },
+    {
+      "question": "0417/11/M/J/21 Q7(c)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 9,
+      "evidence": "four other uses",
+      "limitation": "",
+      "rationale": "Applies database software to dental practice beyond storing records."
+    },
+    {
+      "question": "0417/11/M/J/21 Q7(d)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 10,
+      "evidence": "protected from unauthorised access",
+      "limitation": "",
+      "rationale": "Evaluates methods securing medical records."
+    },
+    {
+      "question": "0417/11/M/J/21 Q8",
+      "chapter": 4,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 11,
+      "evidence": "features of a switch and a hub",
+      "limitation": "",
+      "rationale": "Compares network switch and hub forwarding behaviour."
+    },
+    {
+      "question": "0417/11/M/J/21 Q9",
+      "chapter": 5,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 11,
+      "evidence": "most appropriate working pattern",
+      "limitation": "",
+      "rationale": "Identifies part-time compressed job-sharing and flexible patterns."
+    },
+    {
+      "question": "0417/11/M/J/21 Q10",
+      "chapter": 7,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 12,
+      "evidence": "method of implementation",
+      "limitation": "",
+      "rationale": "Identifies direct parallel and pilot systems implementation."
+    },
+    {
+      "question": "0417/11/M/J/21 Q11",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 12,
+      "evidence": "risk of being hacked",
+      "limitation": "",
+      "rationale": "Explains hacking effects and protective measures."
+    },
+    {
+      "question": "0417/11/M/J/21 Q12",
+      "chapter": 12,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 13,
+      "evidence": "software editing technique",
+      "limitation": "",
+      "rationale": "Identifies image editing operations from altered images."
+    },
+    {
+      "question": "0417/11/M/J/21 Q13(a)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 14,
+      "evidence": "using a code rather than typing out the full name",
+      "limitation": "",
+      "rationale": "Explains database coding benefits in airline records."
+    },
+    {
+      "question": "0417/11/M/J/21 Q13(b)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 14,
+      "evidence": "importance of data accuracy when making a booking",
+      "limitation": "",
+      "rationale": "Explains consequences of accurate data in flight reservations."
+    },
+    {
+      "question": "0417/11/M/J/21 Q13(c)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 15,
+      "evidence": "processing and outputs involved in making the booking",
+      "limitation": "",
+      "rationale": "Explains booking transaction processing and outputs."
+    },
+    {
+      "question": "0417/11/M/J/21 Q14",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "page": 16,
+      "evidence": "measurement and control",
+      "limitation": "",
+      "rationale": "Distinguishes measurement and control and explains processor-based speed measurement."
+    },
+    {
+      "question": "0417/12/M/J/21 Q1",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 2,
+      "evidence": "control, measurement or modelling applications",
+      "limitation": "",
+      "rationale": "Classifies ICT applications as control measurement or modelling."
+    },
+    {
+      "question": "0417/12/M/J/21 Q2(a)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 2,
+      "evidence": "output data directly from a smartphone",
+      "limitation": "",
+      "rationale": "Identifies smartphone output devices."
+    },
+    {
+      "question": "0417/12/M/J/21 Q2(b)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 2,
+      "evidence": "four other uses of a smartphone",
+      "limitation": "",
+      "rationale": "Describes capabilities and uses of smartphones."
+    },
+    {
+      "question": "0417/12/M/J/21 Q3",
+      "chapter": 1,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 3,
+      "evidence": "Magnetic tape",
+      "limitation": "",
+      "rationale": "Distinguishes RAM ROM and backing-storage roles in system architecture."
+    },
+    {
+      "question": "0417/12/M/J/21 Q3",
+      "chapter": 3,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 3,
+      "evidence": "back up data from a school network server",
+      "limitation": "",
+      "rationale": "Assesses magnetic tape as a network backup medium in the reviewed mixed memory/storage table."
+    },
+    {
+      "question": "0417/12/M/J/21 Q4",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 3,
+      "evidence": "unauthorised access",
+      "limitation": "",
+      "rationale": "Identifies hacking spyware and smishing threats."
+    },
+    {
+      "question": "0417/12/M/J/21 Q5(a)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 4,
+      "evidence": "data types for each named field",
+      "limitation": "",
+      "rationale": "Selects field types for a planets database."
+    },
+    {
+      "question": "0417/12/M/J/21 Q5(b)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 5,
+      "evidence": "search criteria",
+      "limitation": "",
+      "rationale": "Constructs a compound database query using logical and comparison operators."
+    },
+    {
+      "question": "0417/12/M/J/21 Q5(c)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 5,
+      "evidence": "names of the planets",
+      "limitation": "",
+      "rationale": "Interprets records against specified query conditions."
+    },
+    {
+      "question": "0417/12/M/J/21 Q5(d)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 5,
+      "evidence": "ROUND(A2,0)",
+      "limitation": "",
+      "rationale": "Explains spreadsheet rounding to integer precision."
+    },
+    {
+      "question": "0417/12/M/J/21 Q6",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 6,
+      "evidence": "unmanned aircraft",
+      "limitation": "",
+      "rationale": "Evaluates automated remote weather-data collection against manned collection."
+    },
+    {
+      "question": "0417/12/M/J/21 Q7",
+      "chapter": 7,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 7,
+      "evidence": "new computerised booking system",
+      "limitation": "",
+      "rationale": "Reviews user requirements systems-life-cycle stages and implementation methods."
+    },
+    {
+      "question": "0417/12/M/J/21 Q8",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 9,
+      "evidence": "physical safety strategy",
+      "limitation": "",
+      "rationale": "Evaluates physical computer-use hazards and strategies to reduce them."
+    },
+    {
+      "question": "0417/12/M/J/21 Q9(a)",
+      "chapter": 4,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 9,
+      "evidence": "company intranet",
+      "limitation": "",
+      "rationale": "Describes uses of an organizational intranet."
+    },
+    {
+      "question": "0417/12/M/J/21 Q9(b)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 10,
+      "evidence": "four other uses of the internet",
+      "limitation": "",
+      "rationale": "Describes internet applications besides social networking."
+    },
+    {
+      "question": "0417/12/M/J/21 Q9(c)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 11,
+      "evidence": "policing social networking sites",
+      "limitation": "",
+      "rationale": "Evaluates moderation and policing of social-network content."
+    },
+    {
+      "question": "0417/12/M/J/21 Q10",
+      "chapter": 5,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 12,
+      "evidence": "changing work patterns",
+      "limitation": "",
+      "rationale": "Explains ICT-enabled work-pattern benefits for employees and employers."
+    },
+    {
+      "question": "0417/12/M/J/21 Q11",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 12,
+      "evidence": "digital certificate",
+      "limitation": "",
+      "rationale": "Explains certificate authentication and certificate contents."
+    },
+    {
+      "question": "0417/12/M/J/21 Q12(a)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 13,
+      "evidence": "disadvantages of using a search engine",
+      "limitation": "",
+      "rationale": "Evaluates search engines against direct URL access."
+    },
+    {
+      "question": "0417/12/M/J/21 Q12(b)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 13,
+      "evidence": "evaluate the reliability",
+      "limitation": "",
+      "rationale": "Evaluates reliability of information found online."
+    },
+    {
+      "question": "0417/12/M/J/21 Q12(c)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 14,
+      "evidence": "create a table",
+      "limitation": "",
+      "rationale": "Describes creating and populating a word-processing table."
+    },
+    {
+      "question": "0417/12/M/J/21 Q12(d)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "page": 14,
+      "evidence": "new row above the Pouched row",
+      "limitation": "",
+      "rationale": "Edits table rows and inserts an image into a table cell."
+    },
+    {
+      "question": "0417/13/M/J/21 Q1",
+      "chapter": 1,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 2,
+      "evidence": "Backing storage, RAM or ROM",
+      "limitation": "",
+      "rationale": "Distinguishes volatile RAM startup ROM and backing storage roles."
+    },
+    {
+      "question": "0417/13/M/J/21 Q1",
+      "chapter": 3,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 2,
+      "evidence": "An example of this storage is an SSD.",
+      "limitation": "",
+      "rationale": "Reviewed memory/storage question includes SSD as backing storage."
+    },
+    {
+      "question": "0417/13/M/J/21 Q2",
+      "chapter": 5,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 2,
+      "evidence": "increase in employment",
+      "limitation": "",
+      "rationale": "Identifies jobs expanded by computerization."
+    },
+    {
+      "question": "0417/13/M/J/21 Q3",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 2,
+      "evidence": "advantages of using text messaging",
+      "limitation": "",
+      "rationale": "Explains SMS benefits where cellular signal is limited."
+    },
+    {
+      "question": "0417/13/M/J/21 Q4",
+      "chapter": 7,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 3,
+      "evidence": "Interviews, Observation",
+      "limitation": "",
+      "rationale": "Distinguishes systems-analysis fact-finding methods."
+    },
+    {
+      "question": "0417/13/M/J/21 Q5",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 3,
+      "evidence": "web browser",
+      "limitation": "",
+      "rationale": "Identifies browsers blogs and wikis as internet communication tools."
+    },
+    {
+      "question": "0417/13/M/J/21 Q6",
+      "chapter": 11,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 4,
+      "evidence": "file name",
+      "limitation": "",
+      "rationale": "Chooses a meaningful filename path and explains file-size reduction for transfer."
+    },
+    {
+      "question": "0417/13/M/J/21 Q7(a)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 5,
+      "evidence": "change the default password",
+      "limitation": "",
+      "rationale": "Explains security risk of default router passwords."
+    },
+    {
+      "question": "0417/13/M/J/21 Q7(b)",
+      "chapter": 4,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 5,
+      "evidence": "process of using WiFi to connect to a WLAN",
+      "limitation": "",
+      "rationale": "Describes joining a wireless network."
+    },
+    {
+      "question": "0417/13/M/J/21 Q7(c)",
+      "chapter": 4,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 6,
+      "evidence": "without using additional hardware",
+      "limitation": "",
+      "rationale": "Explains network/cloud file transfer when email size limits prevent attachments."
+    },
+    {
+      "question": "0417/13/M/J/21 Q7(d)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 6,
+      "evidence": "avoid network security",
+      "limitation": "",
+      "rationale": "Describes preventative measures protecting network data."
+    },
+    {
+      "question": "0417/13/M/J/21 Q8",
+      "chapter": 20,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 7,
+      "evidence": "features of a spreadsheet",
+      "limitation": "",
+      "rationale": "Applies spreadsheet calculations sorting and visual reporting to student-progress monitoring."
+    },
+    {
+      "question": "0417/13/M/J/21 Q9",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 8,
+      "evidence": "terms of esafety",
+      "limitation": "",
+      "rationale": "Evaluates email safety risks and measures to reduce them."
+    },
+    {
+      "question": "0417/13/M/J/21 Q10",
+      "chapter": 18,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 9,
+      "evidence": "relational database",
+      "limitation": "",
+      "rationale": "Designs field names changes numeric field precision and compares relational with flat-file databases."
+    },
+    {
+      "question": "0417/13/M/J/21 Q11",
+      "chapter": 9,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 11,
+      "evidence": "needs of this audience",
+      "limitation": "",
+      "rationale": "Analyses older students as the target audience for a college website."
+    },
+    {
+      "question": "0417/13/M/J/21 Q12(a)",
+      "chapter": 12,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 12,
+      "evidence": "editing technique",
+      "limitation": "",
+      "rationale": "Identifies image cropping from original and edited wallaby images."
+    },
+    {
+      "question": "0417/13/M/J/21 Q12(b)(i)",
+      "chapter": 13,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 13,
+      "evidence": "create the columns",
+      "limitation": "",
+      "rationale": "Sets a two-column document layout with a dividing rule."
+    },
+    {
+      "question": "0417/13/M/J/21 Q12(b)(ii)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 14,
+      "evidence": "add the image as shown",
+      "limitation": "",
+      "rationale": "Inserts and arranges an image in a word-processed document."
+    },
+    {
+      "question": "0417/13/M/J/21 Q12(c)",
+      "chapter": 14,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 15,
+      "evidence": "corporate house style",
+      "limitation": "",
+      "rationale": "Explains consistent corporate formatting and presentation conventions."
+    },
+    {
+      "question": "0417/13/M/J/21 Q13(a)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 16,
+      "evidence": "Bookmark",
+      "limitation": "",
+      "rationale": "Defines browser bookmarks anchors and hyperlinks as web navigation features."
+    },
+    {
+      "question": "0417/13/M/J/21 Q13(b)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 16,
+      "evidence": "set up a bookmark",
+      "limitation": "",
+      "rationale": "Describes saving a browser bookmark for later access."
+    },
+    {
+      "question": "0417/13/M/J/21 Q14",
+      "chapter": 3,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 17,
+      "evidence": "Magnetic tapes",
+      "limitation": "",
+      "rationale": "Compares tape and flash memory for backups."
+    },
+    {
+      "question": "0417/13/M/J/21 Q15",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "page": 17,
+      "evidence": "Streaming movies and music",
+      "limitation": "",
+      "rationale": "Evaluates streaming against downloads and physical media."
+    },
+    {
+      "question": "0417/11/O/N/21 Q1",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 2,
+      "evidence": "1   A computer consists of both hardware and software.",
+      "limitation": "",
+      "rationale": "Defines hardware and software identifies internal components and supplies application-software examples."
+    },
+    {
+      "question": "0417/11/O/N/21 Q2",
+      "chapter": 5,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 2,
+      "evidence": "2   Circle two jobs where there has been a decrease in employment as a direct result of the",
+      "limitation": "",
+      "rationale": "Identifies occupational employment reductions following computerization."
+    },
+    {
+      "question": "0417/11/O/N/21 Q3",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 3,
+      "evidence": "3   Describe two advantages of using a tablet computer rather than a laptop computer.",
+      "limitation": "",
+      "rationale": "Compares tablet and laptop characteristics."
+    },
+    {
+      "question": "0417/11/O/N/21 Q4",
+      "chapter": 7,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 3,
+      "evidence": "4   Tick (3) whether the following advantages of analysing a system refer to looking at existing",
+      "limitation": "",
+      "rationale": "Distinguishes existing-document observation and questionnaire methods of systems analysis."
+    },
+    {
+      "question": "0417/11/O/N/21 Q5(a)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 4,
+      "evidence": "(a) Describe how the new system could be tested prior to it becoming operational.",
+      "limitation": "",
+      "rationale": "Describes module integration and whole-system testing before a new booking system becomes operational."
+    },
+    {
+      "question": "0417/11/O/N/21 Q5(b)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 5,
+      "evidence": "(b) Tawara Tours used to book holidays using a manual booking system. This used a pen and",
+      "limitation": "",
+      "rationale": "Evaluates online holiday booking against a manual pen-and-paper booking system."
+    },
+    {
+      "question": "0417/11/O/N/21 Q6",
+      "chapter": 5,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 6,
+      "evidence": "Evaluate your use of computer screens, in terms of health risks, and explain any strategies you",
+      "limitation": "",
+      "rationale": "Evaluates health risks of screen use and strategies to reduce them."
+    },
+    {
+      "question": "0417/11/O/N/21 Q7",
+      "chapter": 4,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 6,
+      "evidence": "7   Bluetooth is a method of communication to connect devices together.",
+      "limitation": "",
+      "rationale": "Explains pairing and connecting a smartphone to another device using Bluetooth."
+    },
+    {
+      "question": "0417/11/O/N/21 Q8(a)",
+      "chapter": 4,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 7,
+      "evidence": "(a) Explain how the purpose of the internet differs from the purpose of an intranet.",
+      "limitation": "",
+      "rationale": "Distinguishes public internet and organizational intranet purposes."
+    },
+    {
+      "question": "0417/11/O/N/21 Q8(b)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 7,
+      "evidence": "(b) Tick (3) whether the following statements refer to facial recognition, password or",
+      "limitation": "",
+      "rationale": "Matches facial voice and password authentication methods to their security characteristics."
+    },
+    {
+      "question": "0417/11/O/N/21 Q9",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 8,
+      "evidence": "9   Robots are used to spray paint cars in a car production company.",
+      "limitation": "",
+      "rationale": "Describes robot manufacturing tasks sensor-based paint control and benefits and drawbacks against human operators."
+    },
+    {
+      "question": "0417/11/O/N/21 Q10",
+      "chapter": 20,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 9,
+      "evidence": "10 (a) Explain the differences between a VLOOKUP function and a LOOKUP function.",
+      "limitation": "",
+      "rationale": "Compares LOOKUP and VLOOKUP interprets lookup and nested IF formulas and improves spreadsheet references and lookup correctness."
+    },
+    {
+      "question": "0417/11/O/N/21 Q11",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 12,
+      "evidence": "11   Many young people play online games. One problem with online gaming is that it is easy to give",
+      "limitation": "",
+      "rationale": "Identifies exposed personal data secure password rules and gaming safety measures protecting personal information."
+    },
+    {
+      "question": "0417/11/O/N/21 Q12",
+      "chapter": 10,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 13,
+      "evidence": "12 The use of social networking is a part of modern living.",
+      "limitation": "",
+      "rationale": "Defines social networking and explains benefits of using it."
+    },
+    {
+      "question": "0417/11/O/N/21 Q13(a)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 14,
+      "evidence": "(a) Explain, step by step, how the table was created, without the text being entered by hand.",
+      "limitation": "",
+      "rationale": "Explains converting existing text to a document table without retyping."
+    },
+    {
+      "question": "0417/11/O/N/21 Q13(b)",
+      "chapter": 15,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 15,
+      "evidence": "(b) The student checks the text he has written using a spell checker.",
+      "limitation": "",
+      "rationale": "Explains how spell-checking compares text with dictionary entries."
+    },
+    {
+      "question": "0417/11/O/N/21 Q13(c)",
+      "chapter": 15,
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "page": 15,
+      "evidence": "(c) Explain why the suggestions made by the spell checker do not always give the correct",
+      "limitation": "",
+      "rationale": "Explains limitations of spelling suggestions including valid words in the wrong context."
+    },
+    {
+      "question": "0417/12/O/N/21 Q1(a)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 2,
+      "evidence": "(a) Give two examples of input devices which are part of a laptop computer.",
+      "limitation": "",
+      "rationale": "Identifies laptop input peripherals."
+    },
+    {
+      "question": "0417/12/O/N/21 Q1(b)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 2,
+      "evidence": "Give two examples of system software.",
+      "limitation": "",
+      "rationale": "Identifies system software rather than applications."
+    },
+    {
+      "question": "0417/12/O/N/21 Q2",
+      "chapter": 2,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 2,
+      "evidence": "2   Tick (3) the most appropriate printer which relates to the following statements.",
+      "limitation": "",
+      "rationale": "Distinguishes laser dot matrix and 3D printer characteristics."
+    },
+    {
+      "question": "0417/12/O/N/21 Q3(a)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 2,
+      "evidence": "3   (a) Describe two disadvantages of using a tablet computer rather than a laptop computer.",
+      "limitation": "",
+      "rationale": "Compares limitations of a tablet against a laptop computer."
+    },
+    {
+      "question": "0417/12/O/N/21 Q3(b)",
+      "chapter": 11,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 3,
+      "evidence": "State two ways music can be transferred onto a computer that does not contain an optical",
+      "limitation": "",
+      "rationale": "Identifies file-transfer routes for a computer with no optical drive."
+    },
+    {
+      "question": "0417/12/O/N/21 Q4",
+      "chapter": 4,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 3,
+      "evidence": "4   Write down the most appropriate network device to match the following statements. Your answers",
+      "limitation": "",
+      "rationale": "Identifies switch hub router and bridge from their packet-forwarding or network-connection roles."
+    },
+    {
+      "question": "0417/12/O/N/21 Q5",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 4,
+      "evidence": "Describe the methods that could be taken to protect the user’s data.",
+      "limitation": "",
+      "rationale": "Describes security measures for wireless IoT data and home-device control."
+    },
+    {
+      "question": "0417/12/O/N/21 Q6",
+      "chapter": 5,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 5,
+      "evidence": "Evaluate your use of computer keyboards in terms of health risks, and explain any strategies you",
+      "limitation": "",
+      "rationale": "Evaluates keyboard-use health risks and preventative strategies."
+    },
+    {
+      "question": "0417/12/O/N/21 Q7(a)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 6,
+      "evidence": "(a) Describe two other features of internet shopping.",
+      "limitation": "",
+      "rationale": "Identifies functions of an online shopping system beyond virtual sales assistance and purchase."
+    },
+    {
+      "question": "0417/12/O/N/21 Q7(b)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 6,
+      "evidence": "(b) Discuss the benefits and drawbacks of using internet shopping for Rockit Motors.",
+      "limitation": "",
+      "rationale": "Evaluates online retailing for a car company."
+    },
+    {
+      "question": "0417/12/O/N/21 Q7(c)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 7,
+      "evidence": "Explain the difference between module and whole system testing.",
+      "limitation": "",
+      "rationale": "Distinguishes component testing from testing the integrated website."
+    },
+    {
+      "question": "0417/12/O/N/21 Q8(a)",
+      "chapter": 16,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 8,
+      "evidence": "(a) Explain how you would create a vertical bar chart, showing the name of the country, the",
+      "limitation": "",
+      "rationale": "Explains selecting countries gold medals and totals and creating a chart for a presentation slide."
+    },
+    {
+      "question": "0417/12/O/N/21 Q8(b)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 9,
+      "evidence": "Explain how you could create a formula to calculate the total number of medals awarded for",
+      "limitation": "",
+      "rationale": "Creates a spreadsheet total using mouse-selected cells or AutoSum."
+    },
+    {
+      "question": "0417/12/O/N/21 Q8(c)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 9,
+      "evidence": "(c) Explain how the data could be sorted by the total number of medals won by each country.",
+      "limitation": "",
+      "rationale": "Sorts related spreadsheet records in descending order by totals."
+    },
+    {
+      "question": "0417/12/O/N/21 Q9",
+      "chapter": 21,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 10,
+      "evidence": "9   Identify and describe the three web development layers.",
+      "limitation": "",
+      "rationale": "Identifies and describes website content presentation and behaviour layers."
+    },
+    {
+      "question": "0417/12/O/N/21 Q10(a)",
+      "chapter": 13,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 11,
+      "evidence": "(a) Design a suitable document layout to display the information of one pupil. The name of the",
+      "limitation": "",
+      "rationale": "Designs a spaced student report layout with the name separate from attainment data."
+    },
+    {
+      "question": "0417/12/O/N/21 Q10(b)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 11,
+      "evidence": "Write down one example of extreme data to test the attainment field and one example of",
+      "limitation": "",
+      "rationale": "Selects extreme and abnormal test values for the specified attainment and effort ranges."
+    },
+    {
+      "question": "0417/12/O/N/21 Q10(c)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 12,
+      "evidence": "(c) Describe four advantages of using a mail merge for this document.",
+      "limitation": "",
+      "rationale": "Explains personalized report generation with mail merge."
+    },
+    {
+      "question": "0417/12/O/N/21 Q10(d)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 12,
+      "evidence": "Explain how the date field can be added.",
+      "limitation": "",
+      "rationale": "Inserts a date field that updates when merged reports are sent or printed."
+    },
+    {
+      "question": "0417/12/O/N/21 Q11",
+      "chapter": 2,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 13,
+      "evidence": "11   An air-conditioning system has been fitted in a hotel bedroom. The air-conditioning system will",
+      "limitation": "",
+      "rationale": "Identifies temperature sensor digital-to-analogue interface and fan motor from their input/output roles."
+    },
+    {
+      "question": "0417/12/O/N/21 Q12",
+      "chapter": 10,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 13,
+      "evidence": "12 Discuss the disadvantages of policing the internet.",
+      "limitation": "",
+      "rationale": "Evaluates constraints and disadvantages of internet policing."
+    },
+    {
+      "question": "0417/12/O/N/21 Q13",
+      "chapter": 10,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 14,
+      "evidence": "Explain what is meant by a moderated forum.",
+      "limitation": "",
+      "rationale": "Defines moderator oversight of posts in online forums."
+    },
+    {
+      "question": "0417/12/O/N/21 Q14(a)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 14,
+      "evidence": "(a) Explain what is meant by a firewall and why it is used.",
+      "limitation": "",
+      "rationale": "Explains firewall protection and traffic filtering for a college network."
+    },
+    {
+      "question": "0417/12/O/N/21 Q14(b)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "page": 15,
+      "evidence": "(b) Explain why it is not always easy for the students to find reliable information on the internet.",
+      "limitation": "",
+      "rationale": "Explains limitations of online information reliability."
+    },
+    {
+      "question": "0417/13/O/N/21 Q1",
+      "chapter": 2,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 2,
+      "evidence": "1   A tablet computer has input and output devices.",
+      "limitation": "",
+      "rationale": "Identifies built-in tablet input and output devices."
+    },
+    {
+      "question": "0417/13/O/N/21 Q2",
+      "chapter": 2,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 2,
+      "evidence": "2   MICR, OCR and OMR are examples of recognition systems.",
+      "limitation": "",
+      "rationale": "Matches recognition methods to cheque text number plate and marked-media examples."
+    },
+    {
+      "question": "0417/13/O/N/21 Q3",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 3,
+      "evidence": "3   (a) Identify two applications that use expert systems.",
+      "limitation": "",
+      "rationale": "Identifies applications of expert systems and their components."
+    },
+    {
+      "question": "0417/13/O/N/21 Q4(a)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 4,
+      "evidence": "(a) Name the most appropriate validation check for each of these fields. Your answer must be",
+      "limitation": "",
+      "rationale": "Selects suitable validation checks for library fields."
+    },
+    {
+      "question": "0417/13/O/N/21 Q4(b)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 4,
+      "evidence": "(b) (i)       For the books table, name the most appropriate field that could be used as a primary",
+      "limitation": "",
+      "rationale": "Selects primary and foreign keys for linked book and borrower tables."
+    },
+    {
+      "question": "0417/13/O/N/21 Q4(c)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 5,
+      "evidence": "(c) The data type for Contact_telephone has been set as text.",
+      "limitation": "",
+      "rationale": "Explains text storage of telephone identifiers instead of integer values."
+    },
+    {
+      "question": "0417/13/O/N/21 Q4(d)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 5,
+      "evidence": "(d) At the end of each day the tables are searched to issue reminders to borrowers about books",
+      "limitation": "",
+      "rationale": "Explains automatic query selection joining borrower details and issuing overdue reminders."
+    },
+    {
+      "question": "0417/13/O/N/21 Q5",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 6,
+      "evidence": "5   Keeping data secure is very important in any computer system. Many organisations use encryption",
+      "limitation": "",
+      "rationale": "Defines encryption and describes ways to prevent disclosure or capture of passwords."
+    },
+    {
+      "question": "0417/13/O/N/21 Q6",
+      "chapter": 10,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 7,
+      "evidence": "Explain what is meant by an unmoderated forum.",
+      "limitation": "",
+      "rationale": "Defines online forums without prepublication or moderator control."
+    },
+    {
+      "question": "0417/13/O/N/21 Q7(a)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 8,
+      "evidence": "(a) Describe the computer processing involved in using contactless bank cards to pay for",
+      "limitation": "",
+      "rationale": "Explains bank-card contactless payment processing."
+    },
+    {
+      "question": "0417/13/O/N/21 Q7(b)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 8,
+      "evidence": "(b) Discuss the advantages and disadvantages of internet banking for the customer.",
+      "limitation": "",
+      "rationale": "Evaluates internet banking for the customer."
+    },
+    {
+      "question": "0417/13/O/N/21 Q7(c)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 9,
+      "evidence": "(c) Explain what is meant by SSL. Include in your answer why SSL is used.",
+      "limitation": "",
+      "rationale": "Explains encrypted secure communication and the purpose of SSL."
+    },
+    {
+      "question": "0417/13/O/N/21 Q7(d)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 9,
+      "evidence": "https://www.tawarabank.com",
+      "limitation": "",
+      "rationale": "Interprets protocol and domain components of a bank web address."
+    },
+    {
+      "question": "0417/13/O/N/21 Q8",
+      "chapter": 7,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 10,
+      "evidence": "8   When a system is being planned, analysis needs to take place.",
+      "limitation": "",
+      "rationale": "Evaluates interviews and questionnaires for researching an existing system."
+    },
+    {
+      "question": "0417/13/O/N/21 Q9(a)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 10,
+      "evidence": "(a) Name two devices which would be used in this virtual reality system.",
+      "limitation": "",
+      "rationale": "Identifies VR input/output equipment for a virtual car test drive."
+    },
+    {
+      "question": "0417/13/O/N/21 Q9(b)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 11,
+      "evidence": "(b) Explain the term virtual reality.",
+      "limitation": "",
+      "rationale": "Defines virtual reality technology and simulated environments."
+    },
+    {
+      "question": "0417/13/O/N/21 Q9(c)",
+      "chapter": 14,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 11,
+      "evidence": "(c) Explain why corporate house styles are required.",
+      "limitation": "",
+      "rationale": "Explains consistency and recognition from a corporate house style."
+    },
+    {
+      "question": "0417/13/O/N/21 Q10",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 12,
+      "evidence": "Evaluate your own use of social media and explain any eSafety strategies you could use to help",
+      "limitation": "",
+      "rationale": "Evaluates social-media dangers and eSafety strategies."
+    },
+    {
+      "question": "0417/13/O/N/21 Q11",
+      "chapter": 12,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 12,
+      "evidence": "11   A student has taken a photograph of him and his friend, using a digital camera. He needs to",
+      "limitation": "",
+      "rationale": "Explains enlargement quality limitations and steps to crop an image."
+    },
+    {
+      "question": "0417/13/O/N/21 Q12(a)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 14,
+      "evidence": "(a) When a reading produces a Severe or Low warning then the text automatically changes to a",
+      "limitation": "",
+      "rationale": "Applies conditional formatting rules to blood-pressure warning cells."
+    },
+    {
+      "question": "0417/13/O/N/21 Q12(b)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 15,
+      "evidence": "(b) Explain why the doctor has used a named range.",
+      "limitation": "",
+      "rationale": "Explains readable reusable named spreadsheet ranges."
+    },
+    {
+      "question": "0417/13/O/N/21 Q12(c)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 15,
+      "evidence": "(c) Explain what the formula does.",
+      "limitation": "",
+      "rationale": "Interprets VLOOKUP using the Bloodpressure named range."
+    },
+    {
+      "question": "0417/13/O/N/21 Q12(d)",
+      "chapter": 16,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 16,
+      "evidence": "(d) Explain how the doctor created the graph. Write in your answer one improvement that could",
+      "limitation": "",
+      "rationale": "Explains chart creation from patient readings and suggests a missing chart element."
+    },
+    {
+      "question": "0417/13/O/N/21 Q12(e)",
+      "chapter": 13,
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "page": 17,
+      "evidence": "Design a suitable document layout. The document must have appropriate spacing.",
+      "limitation": "",
+      "rationale": "Designs a printed patient report layout integrating patient identifiers readings and a graph."
+    },
+    {
+      "question": "0417/12/F/M/22 Q1(a)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 2,
+      "evidence": "(a) Define the term hardware.",
+      "limitation": "",
+      "rationale": "Defines the physical components of a tablet computer."
+    },
+    {
+      "question": "0417/12/F/M/22 Q1(b)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 2,
+      "evidence": "Name two other input devices built into a tablet computer.",
+      "limitation": "",
+      "rationale": "Identifies tablet input hardware besides its touch screen."
+    },
+    {
+      "question": "0417/12/F/M/22 Q1(c)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 2,
+      "evidence": "(c) Write down two examples of system software.",
+      "limitation": "",
+      "rationale": "Identifies software that supports computer operation."
+    },
+    {
+      "question": "0417/12/F/M/22 Q2",
+      "chapter": 8,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 2,
+      "evidence": "2   Circle two items that contain personal data.",
+      "limitation": "",
+      "rationale": "Distinguishes bank cards and medical records containing personal information."
+    },
+    {
+      "question": "0417/12/F/M/22 Q3(a)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 3,
+      "evidence": "(a) Describe the terms ROM and RAM.",
+      "limitation": "",
+      "rationale": "Describes internal memory and distinguishes RAM from ROM."
+    },
+    {
+      "question": "0417/12/F/M/22 Q3(b)",
+      "chapter": 3,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 3,
+      "evidence": "State three advantages of using SSDs rather than HDDs in a laptop computer.",
+      "limitation": "",
+      "rationale": "Compares solid-state and magnetic storage for laptop use."
+    },
+    {
+      "question": "0417/12/F/M/22 Q4",
+      "chapter": 6,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 4,
+      "evidence": "4   Tick (✓) whether the following statements refer to control, measurement or modelling systems.",
+      "limitation": "",
+      "rationale": "Classifies greenhouse regulation flight simulation pollution monitoring and what-if modelling applications."
+    },
+    {
+      "question": "0417/12/F/M/22 Q5",
+      "chapter": 10,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 4,
+      "evidence": "5   The World Wide Web (WWW) is often mistaken for the internet.",
+      "limitation": "",
+      "rationale": "Distinguishes the WWW from the internet and interprets protocol and address components of a URL."
+    },
+    {
+      "question": "0417/12/F/M/22 Q6",
+      "chapter": 6,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 5,
+      "evidence": "6   Global Positioning Systems (GPS) are used for many different applications.",
+      "limitation": "",
+      "rationale": "Explains GPS location determination and identifies other satellite-positioning applications."
+    },
+    {
+      "question": "0417/12/F/M/22 Q7(a)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 7,
+      "evidence": "(a) Discuss the advantages and disadvantages of Tawara School using an online booking system",
+      "limitation": "",
+      "rationale": "Evaluates online concert-ticket booking against manual booking."
+    },
+    {
+      "question": "0417/12/F/M/22 Q7(b)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 7,
+      "evidence": "(b) Identify the most appropriate method of implementation of the new online booking system in",
+      "limitation": "",
+      "rationale": "Selects a method to introduce a new concert booking system."
+    },
+    {
+      "question": "0417/12/F/M/22 Q7(c)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 8,
+      "evidence": "(c) Explain, giving reasons, why your answer to part (b) is the most appropriate method of",
+      "limitation": "",
+      "rationale": "Justifies the implementation method in the concert-booking scenario."
+    },
+    {
+      "question": "0417/12/F/M/22 Q8",
+      "chapter": 1,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 8,
+      "evidence": "8   Describe the advantages and disadvantages of using a smartphone rather than a laptop computer",
+      "limitation": "",
+      "rationale": "Compares smartphone and laptop characteristics for accessing the internet."
+    },
+    {
+      "question": "0417/12/F/M/22 Q9(a)",
+      "chapter": 5,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 9,
+      "evidence": "(a) Explain what is meant by part-time working.",
+      "limitation": "",
+      "rationale": "Explains part-time employment as a changing work pattern associated with computerization."
+    },
+    {
+      "question": "0417/12/F/M/22 Q9(b)",
+      "chapter": 5,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 9,
+      "evidence": "(b) Explain what is meant by compressed hours working.",
+      "limitation": "",
+      "rationale": "Explains compressed working hours as a change in work patterns."
+    },
+    {
+      "question": "0417/12/F/M/22 Q9(c)",
+      "chapter": 5,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 9,
+      "evidence": "Describe three items that an employee should be provided with to help reduce the health",
+      "limitation": "",
+      "rationale": "Identifies ergonomic equipment to reduce health effects of prolonged computer use."
+    },
+    {
+      "question": "0417/12/F/M/22 Q9(d)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 10,
+      "evidence": "State two physical safety issues that might exist from the introduction of computers.",
+      "limitation": "",
+      "rationale": "Identifies physical workplace hazards introduced by computer equipment."
+    },
+    {
+      "question": "0417/12/F/M/22 Q10",
+      "chapter": 2,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 10,
+      "evidence": "10 A touch screen is both an input device and an output device. Touch screens are used on many",
+      "limitation": "",
+      "rationale": "Evaluates combined touch-screen input/output against a separate monitor and keyboard."
+    },
+    {
+      "question": "0417/12/F/M/22 Q11(a)",
+      "chapter": 9,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 11,
+      "evidence": "(a) Ensuring that copyright laws have been followed.",
+      "limitation": "",
+      "rationale": "Identifies legal copyright implications when creating an ICT solution."
+    },
+    {
+      "question": "0417/12/F/M/22 Q11(b)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 11,
+      "evidence": "(b) Not giving information about the ICT solution to another company.",
+      "limitation": "",
+      "rationale": "Recognizes the confidentiality obligation to protect a company's information."
+    },
+    {
+      "question": "0417/12/F/M/22 Q12(a)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 11,
+      "evidence": "(a) Complete this table, filling in the field names and the most appropriate data types to create",
+      "limitation": "",
+      "rationale": "Designs field names and appropriate text numeric Boolean and date data types for car service records."
+    },
+    {
+      "question": "0417/12/F/M/22 Q12(b)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 12,
+      "evidence": "Discuss the advantages and disadvantages of creating a relational database rather than a flat",
+      "limitation": "",
+      "rationale": "Compares relational and flat-file databases for garage service records."
+    },
+    {
+      "question": "0417/12/F/M/22 Q12(c)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 13,
+      "evidence": "(c) For each of the fields shown, name and describe one validation check that could be used on",
+      "limitation": "",
+      "rationale": "Designs different validation checks for vehicle identifiers service cost and dates."
+    },
+    {
+      "question": "0417/12/F/M/22 Q13(a)",
+      "chapter": 4,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 13,
+      "evidence": "(a) Identify three items of computer hardware that may need to be purchased in order to set up",
+      "limitation": "",
+      "rationale": "Identifies network hardware needed to connect household devices to the internet."
+    },
+    {
+      "question": "0417/12/F/M/22 Q13(b)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 14,
+      "evidence": "Describe three other ways he could make appropriate use of the internet.",
+      "limitation": "",
+      "rationale": "Describes uses of the internet beyond research and sending work."
+    },
+    {
+      "question": "0417/12/F/M/22 Q13(c)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 14,
+      "evidence": "Describe two drawbacks of Arjun using the internet for research.",
+      "limitation": "",
+      "rationale": "Evaluates limitations of internet research."
+    },
+    {
+      "question": "0417/12/F/M/22 Q13(d)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "page": 15,
+      "evidence": "(d) Arjun can log directly into his office system from his home computer. The office system only",
+      "limitation": "",
+      "rationale": "Explains limitations of user-ID/password authentication and proposes more secure user identification."
+    },
+    {
+      "question": "0417/11/M/J/22 Q1",
+      "chapter": 4,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 2,
+      "evidence": "1   Circle two network devices.",
+      "limitation": "",
+      "rationale": "Identifies network bridge and hub hardware."
+    },
+    {
+      "question": "0417/11/M/J/22 Q2(a)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 2,
+      "evidence": "(a) The physical components of a computer are called",
+      "limitation": "",
+      "rationale": "Defines computer hardware."
+    },
+    {
+      "question": "0417/11/M/J/22 Q2(b)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 2,
+      "evidence": "(b) Programs and data are examples of",
+      "limitation": "",
+      "rationale": "Identifies software."
+    },
+    {
+      "question": "0417/11/M/J/22 Q2(c)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 2,
+      "evidence": "(c) A small application performing one or two simple functions is called",
+      "limitation": "",
+      "rationale": "Identifies an applet as a small software application."
+    },
+    {
+      "question": "0417/11/M/J/22 Q2(d)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 2,
+      "evidence": "(d) An input device used in measurement applications is called",
+      "limitation": "",
+      "rationale": "Identifies a sensor for measurement input."
+    },
+    {
+      "question": "0417/11/M/J/22 Q3",
+      "chapter": 2,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 2,
+      "evidence": "3   Identify two devices which are used in control systems.",
+      "limitation": "",
+      "rationale": "Identifies input/output devices used in computer control."
+    },
+    {
+      "question": "0417/11/M/J/22 Q4",
+      "chapter": 4,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 3,
+      "evidence": "Describe two advantages of using a memory stick rather than the cloud to store data.",
+      "limitation": "",
+      "rationale": "Compares local memory-stick use with cloud storage access and control."
+    },
+    {
+      "question": "0417/11/M/J/22 Q5",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 3,
+      "evidence": "5   Many bank cards now use contactless technology.",
+      "limitation": "",
+      "rationale": "Evaluates contactless payment cards against chip-and-PIN payments."
+    },
+    {
+      "question": "0417/11/M/J/22 Q6",
+      "chapter": 21,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 4,
+      "evidence": "6   Stylesheets are used in web pages.",
+      "limitation": "",
+      "rationale": "Explains CSS stylesheets and distinguishes attached external stylesheets from inline style attributes."
+    },
+    {
+      "question": "0417/11/M/J/22 Q7",
+      "chapter": 18,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 5,
+      "evidence": "7   Two types of database are relational and flat file.",
+      "limitation": "",
+      "rationale": "Compares database structures and explains a suitable flat-file application."
+    },
+    {
+      "question": "0417/11/M/J/22 Q8",
+      "chapter": 5,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 6,
+      "evidence": "8   When using computers people can suffer from Repetitive Strain Injury (RSI).",
+      "limitation": "",
+      "rationale": "Explains RSI causes and strategies to reduce computer-use health effects."
+    },
+    {
+      "question": "0417/11/M/J/22 Q9(a)",
+      "chapter": 19,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 6,
+      "evidence": "(a) He produces a master slide.",
+      "limitation": "",
+      "rationale": "Identifies objects placed consistently on a presentation master slide."
+    },
+    {
+      "question": "0417/11/M/J/22 Q9(b)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 7,
+      "evidence": "(b) Martin wants to record a message for his students. His voice will be added to the presentation.",
+      "limitation": "",
+      "rationale": "Identifies microphone input and speaker/headphone output for audio recording and checking."
+    },
+    {
+      "question": "0417/11/M/J/22 Q9(c)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 7,
+      "evidence": "(c) Martin will need to use software to create different types of content before including them in",
+      "limitation": "",
+      "rationale": "Selects application software for producing content to insert in a presentation."
+    },
+    {
+      "question": "0417/11/M/J/22 Q10(a)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 8,
+      "evidence": "(a) Name three sensors that could be used to measure the pollution in the river.",
+      "limitation": "",
+      "rationale": "Selects environmental sensors for water-quality measurement."
+    },
+    {
+      "question": "0417/11/M/J/22 Q10(b)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 8,
+      "evidence": "(b) Discuss the advantages and disadvantages of using computers to measure the pollution in",
+      "limitation": "",
+      "rationale": "Evaluates automated river-pollution measurement against human collection."
+    },
+    {
+      "question": "0417/11/M/J/22 Q11",
+      "chapter": 7,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 9,
+      "evidence": "Discuss the advantages and disadvantages of analysing a system by interviewing staff rather than",
+      "limitation": "",
+      "rationale": "Evaluates interviews versus questionnaires in systems analysis."
+    },
+    {
+      "question": "0417/11/M/J/22 Q12",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 10,
+      "evidence": "(a) For each of the following physical safety issues describe two ways of helping to prevent them.",
+      "limitation": "",
+      "rationale": "Describes fire and electrocution precautions online-gaming eSafety and user-ID/password protection."
+    },
+    {
+      "question": "0417/11/M/J/22 Q13(a)",
+      "chapter": 9,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 12,
+      "evidence": "13 (a) Explain the need for copyright legislation when data is published on the internet.",
+      "limitation": "",
+      "rationale": "Explains why copyright protection is needed for internet publication."
+    },
+    {
+      "question": "0417/11/M/J/22 Q13(b)",
+      "chapter": 9,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 12,
+      "evidence": "(b) Describe methods that software producers use to prevent software copyright being broken.",
+      "limitation": "",
+      "rationale": "Describes anti-piracy measures to protect software copyright."
+    },
+    {
+      "question": "0417/11/M/J/22 Q13(c)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 13,
+      "evidence": "language in the email are two of the constraints that affect the use of email.",
+      "limitation": "",
+      "rationale": "Explains email constraints and acceptable-language rules."
+    },
+    {
+      "question": "0417/11/M/J/22 Q14(a)",
+      "chapter": 15,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 14,
+      "evidence": "(a) Explain why verification is carried out.",
+      "limitation": "",
+      "rationale": "Explains verification to check that entered stock data matches its source."
+    },
+    {
+      "question": "0417/11/M/J/22 Q14(b)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 14,
+      "evidence": "(b) Write down the field name from the table that would be the most appropriate for each of these",
+      "limitation": "",
+      "rationale": "Selects database fields suitable for specified validation routines."
+    },
+    {
+      "question": "0417/11/M/J/22 Q14(c)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 14,
+      "evidence": "(c) Name the most appropriate field from the table that could be used as a primary key in the",
+      "limitation": "",
+      "rationale": "Identifies a unique field to serve as database primary key."
+    },
+    {
+      "question": "0417/11/M/J/22 Q15",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "page": 15,
+      "evidence": "15 A customer is booking a seat on a theatre’s online booking system. The customer reserves seats",
+      "limitation": "",
+      "rationale": "Explains bank authorization checks and theatre online-booking transaction processing."
+    },
+    {
+      "question": "0417/12/M/J/22 Q1",
+      "chapter": 2,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 2,
+      "evidence": "1   Circle two input devices.",
+      "limitation": "",
+      "rationale": "Identifies camera and keyboard as input devices."
+    },
+    {
+      "question": "0417/12/M/J/22 Q2",
+      "chapter": 2,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 2,
+      "evidence": "Identify two output devices used in this glasshouse.",
+      "limitation": "",
+      "rationale": "Identifies control-system outputs used to grow plants."
+    },
+    {
+      "question": "0417/12/M/J/22 Q3",
+      "chapter": 4,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 2,
+      "evidence": "3   Network devices are used in computer systems.",
+      "limitation": "",
+      "rationale": "Identifies modem router switch and NIC by their transmission and connection functions."
+    },
+    {
+      "question": "0417/12/M/J/22 Q4(a)",
+      "chapter": 17,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 3,
+      "evidence": "(a) Write down four of the formatting features that have been used in the paragraph shown.",
+      "limitation": "",
+      "rationale": "Identifies word-processing formatting features in the supplied paragraph."
+    },
+    {
+      "question": "0417/12/M/J/22 Q4(b)",
+      "chapter": 12,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 4,
+      "evidence": "Describe the steps that have been used to transform logo A into logo B.",
+      "limitation": "",
+      "rationale": "Explains image edits transforming the original festival logo into a second logo."
+    },
+    {
+      "question": "0417/12/M/J/22 Q5",
+      "chapter": 2,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 5,
+      "evidence": "5   A library is considering the way it issues books. The librarians are planning to use RFID rather than",
+      "limitation": "",
+      "rationale": "Compares direct data capture using RFID tags versus barcodes in a library."
+    },
+    {
+      "question": "0417/12/M/J/22 Q6",
+      "chapter": 3,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 5,
+      "evidence": "Describe two disadvantages of using an SSD rather than an HDD in a laptop computer.",
+      "limitation": "",
+      "rationale": "Compares disadvantages of solid-state versus magnetic laptop storage."
+    },
+    {
+      "question": "0417/12/M/J/22 Q7",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 6,
+      "evidence": "7   A patient has an injury and the doctor treating him needs to find out information about the patient.",
+      "limitation": "",
+      "rationale": "Defines personal data applies data protection principles and explains why patient information must remain confidential."
+    },
+    {
+      "question": "0417/12/M/J/22 Q8",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 7,
+      "evidence": "8   Uniform Resource Locators (URL) are used to locate websites and resources. A teacher needs to",
+      "limitation": "",
+      "rationale": "Interprets URL filename folder and domain components and explains HTTPS."
+    },
+    {
+      "question": "0417/12/M/J/22 Q9(a)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 8,
+      "evidence": "(a) Explain, in detail, what the formula in G2 does.",
+      "limitation": "",
+      "rationale": "Interprets an exact-match VLOOKUP spreadsheet formula."
+    },
+    {
+      "question": "0417/12/M/J/22 Q9(b)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 8,
+      "evidence": "There are three types of test data: normal, abnormal and extreme.",
+      "limitation": "",
+      "rationale": "Defines normal abnormal and extreme test data before using a spreadsheet."
+    },
+    {
+      "question": "0417/12/M/J/22 Q9(c)",
+      "chapter": 20,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 9,
+      "evidence": "(c) Explain, using examples, the differences between a function and a formula.",
+      "limitation": "",
+      "rationale": "Distinguishes spreadsheet functions from formulae using examples."
+    },
+    {
+      "question": "0417/12/M/J/22 Q9(d)",
+      "chapter": 18,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 9,
+      "evidence": "Describe two reasons why databases are used in certain applications rather than spreadsheets.",
+      "limitation": "",
+      "rationale": "Explains reasons to select databases rather than spreadsheets."
+    },
+    {
+      "question": "0417/12/M/J/22 Q10",
+      "chapter": 5,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 10,
+      "evidence": "10 The prolonged use of computers can cause several health problems particularly when sitting down",
+      "limitation": "",
+      "rationale": "Evaluates strategies reducing health risks from sitting and using a monitor."
+    },
+    {
+      "question": "0417/12/M/J/22 Q11",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 11,
+      "evidence": "11   A car manufacturing company uses computer-controlled robots to manufacture its cars.",
+      "limitation": "",
+      "rationale": "Evaluates robotic manufacture against human labour for a car company."
+    },
+    {
+      "question": "0417/12/M/J/22 Q12",
+      "chapter": 7,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 12,
+      "evidence": "12 Different methods can be used to analyse a system.",
+      "limitation": "",
+      "rationale": "Evaluates observation versus existing-document review for systems analysis."
+    },
+    {
+      "question": "0417/12/M/J/22 Q13",
+      "chapter": 15,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 12,
+      "evidence": "13 A librarian in a college department library is entering data into a student borrowers’ file. As the data",
+      "limitation": "",
+      "rationale": "Describes visual and double-entry verification and why validation is also needed to reduce input errors."
+    },
+    {
+      "question": "0417/12/M/J/22 Q14",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 14,
+      "evidence": "14 Spam is associated with ICT systems.",
+      "limitation": "",
+      "rationale": "Defines spam explains recognition and describes prevention methods."
+    },
+    {
+      "question": "0417/12/M/J/22 Q15(a)",
+      "chapter": 4,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 15,
+      "evidence": "15 (a) Explain what is meant by cloud storage and how it is used.",
+      "limitation": "",
+      "rationale": "Explains network-based cloud storage and uses."
+    },
+    {
+      "question": "0417/12/M/J/22 Q15(b)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 15,
+      "evidence": "(b) Describe two issues related to the security of data in the cloud.",
+      "limitation": "",
+      "rationale": "Describes security issues affecting remotely stored data."
+    },
+    {
+      "question": "0417/12/M/J/22 Q16(a)",
+      "chapter": 14,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 16,
+      "evidence": "(a) Explain what is meant by corporate house style.",
+      "limitation": "",
+      "rationale": "Defines consistent corporate formatting."
+    },
+    {
+      "question": "0417/12/M/J/22 Q16(b)",
+      "chapter": 13,
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "page": 16,
+      "evidence": "(b) Explain why headers and footers are needed.",
+      "limitation": "",
+      "rationale": "Explains the purpose of consistent repeated page header/footer content."
+    },
+    {
+      "question": "0417/13/M/J/22 Q1",
+      "chapter": 3,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 2,
+      "evidence": "1   Circle two storage devices.",
+      "limitation": "",
+      "rationale": "Identifies DVD-RAM drive and memory stick as storage devices."
+    },
+    {
+      "question": "0417/13/M/J/22 Q2",
+      "chapter": 7,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 2,
+      "evidence": "2   Name an appropriate validation routine for each statement. Each answer must be different.",
+      "limitation": "",
+      "rationale": "Selects check-digit length presence and date-format validation checks."
+    },
+    {
+      "question": "0417/13/M/J/22 Q3",
+      "chapter": 2,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 2,
+      "evidence": "3   Identify two input devices which are used in computer control systems.",
+      "limitation": "",
+      "rationale": "Identifies inputs used in automated control."
+    },
+    {
+      "question": "0417/13/M/J/22 Q4",
+      "chapter": 4,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 3,
+      "evidence": "4   Computers can store data in the cloud rather than using storage devices in the computer.",
+      "limitation": "",
+      "rationale": "Evaluates benefits and drawbacks of cloud rather than local storage."
+    },
+    {
+      "question": "0417/13/M/J/22 Q5(a)",
+      "chapter": 7,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 3,
+      "evidence": "(a) Write down one example of each of the following types of test data. The answers must be",
+      "limitation": "",
+      "rationale": "Supplies distinct test-data examples for the defined cinema-seat identifier range."
+    },
+    {
+      "question": "0417/13/M/J/22 Q5(b)",
+      "chapter": 2,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 4,
+      "evidence": "Describe the benefits of using a QR code.",
+      "limitation": "",
+      "rationale": "Explains benefits of QR-coded automatic data entry on tickets."
+    },
+    {
+      "question": "0417/13/M/J/22 Q5(c)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 5,
+      "evidence": "(c) Discuss the advantages and disadvantages of using manual booking systems rather than",
+      "limitation": "",
+      "rationale": "Evaluates manual versus online ticket booking."
+    },
+    {
+      "question": "0417/13/M/J/22 Q6",
+      "chapter": 5,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 6,
+      "evidence": "6   Eye strain is one of the health issues associated with using computers.",
+      "limitation": "",
+      "rationale": "Explains causes and prevention of eye strain during computer use."
+    },
+    {
+      "question": "0417/13/M/J/22 Q7(a)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 7,
+      "evidence": "(a) Discuss the advantages and disadvantages to the customer of shopping for food online.",
+      "limitation": "",
+      "rationale": "Evaluates online grocery shopping for customers."
+    },
+    {
+      "question": "0417/13/M/J/22 Q7(b)",
+      "chapter": 9,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 8,
+      "evidence": "Describe the features of this website to meet the needs of an older audience, giving reasons",
+      "limitation": "",
+      "rationale": "Selects website features appropriate for older users and justifies the choices."
+    },
+    {
+      "question": "0417/13/M/J/22 Q8",
+      "chapter": 2,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 8,
+      "evidence": "Compare the use of magnetic stripe cards and RFID cards for key entry. Your answer must include",
+      "limitation": "",
+      "rationale": "Compares reader operation contact requirements and data-capture features of magnetic stripe and RFID access cards."
+    },
+    {
+      "question": "0417/13/M/J/22 Q8",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 8,
+      "evidence": "Compare the use of magnetic stripe cards and RFID cards for key entry. Your answer must include",
+      "limitation": "",
+      "rationale": "Compares authentication and security implications of replacing magnetic stripe hotel keys with RFID cards."
+    },
+    {
+      "question": "0417/13/M/J/22 Q9(a)",
+      "chapter": 4,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 9,
+      "evidence": "(a) Explain what is meant by an IP address.",
+      "limitation": "",
+      "rationale": "Explains addressing devices on a network."
+    },
+    {
+      "question": "0417/13/M/J/22 Q9(b)",
+      "chapter": 4,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 9,
+      "evidence": "(b) Explain how a router sends data packets to another network.",
+      "limitation": "",
+      "rationale": "Explains inter-network packet routing."
+    },
+    {
+      "question": "0417/13/M/J/22 Q9(c)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 9,
+      "evidence": "Explain why a firewall is needed.",
+      "limitation": "",
+      "rationale": "Explains firewall filtering to protect the IoT network."
+    },
+    {
+      "question": "0417/13/M/J/22 Q10(a)",
+      "chapter": 4,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 10,
+      "evidence": "(a) Define the terms internet and intranet.",
+      "limitation": "",
+      "rationale": "Defines the public internet and a private intranet."
+    },
+    {
+      "question": "0417/13/M/J/22 Q10(b)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 10,
+      "evidence": "Explain why the World Wide Web has become so popular.",
+      "limitation": "",
+      "rationale": "Explains popularity and utility of the WWW."
+    },
+    {
+      "question": "0417/13/M/J/22 Q11(a)",
+      "chapter": 12,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 11,
+      "evidence": "(a) Explain the steps needed to change the original image to the new image.",
+      "limitation": "",
+      "rationale": "Explains cropping the photograph to isolate a bird and producing the new image."
+    },
+    {
+      "question": "0417/13/M/J/22 Q11(b)",
+      "chapter": 11,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 12,
+      "evidence": "(b) Explain the differences between a jpg and a png file type.",
+      "limitation": "",
+      "rationale": "Compares image-file formats including compression transparency and quality characteristics."
+    },
+    {
+      "question": "0417/13/M/J/22 Q12(a)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 12,
+      "evidence": "(a) Explain how to avoid inappropriate disclosure of personal data.",
+      "limitation": "",
+      "rationale": "Describes protecting personal information during online transactions."
+    },
+    {
+      "question": "0417/13/M/J/22 Q12(b)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 13,
+      "evidence": "Discuss whether the internet should be policed or not.",
+      "limitation": "",
+      "rationale": "Evaluates freedom of speech and regulation of internet content."
+    },
+    {
+      "question": "0417/13/M/J/22 Q13",
+      "chapter": 17,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 13,
+      "evidence": "Give four advantages of using mail merge instead of typing out the letter each time.",
+      "limitation": "",
+      "rationale": "Explains personalized library notifications produced from a database rather than repeatedly typed letters."
+    },
+    {
+      "question": "0417/13/M/J/22 Q14",
+      "chapter": 6,
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "page": 14,
+      "evidence": "A person wishes to use telephone banking without speaking to an operator to transfer money from",
+      "limitation": "",
+      "rationale": "Describes automated telephone-banking authentication and transfer steps."
+    },
+    {
+      "question": "0417/11/O/N/22 Q1",
+      "chapter": 13,
+      "source_pdf": "papers/0417_w22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_11.txt",
+      "page": 2,
+      "evidence": "1   Complete the following sentences using the most appropriate words from the list.",
+      "limitation": "",
+      "rationale": "Page-layout vocabulary: gutter, header, wrapping, full justification."
+    },
+    {
+      "question": "0417/11/O/N/22 Q2",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_11.txt",
+      "page": 2,
+      "evidence": "2   Smartphones and smartwatches can be used in everyday life. A smartwatch is a wearable computer",
+      "limitation": "",
+      "rationale": "Compares smartphone and smartwatch applications and form factors."
+    },
+    {
+      "question": "0417/11/O/N/22 Q3",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_11.txt",
+      "page": 3,
+      "evidence": "3   According to research carried out on passwords the top three most used passwords are 12345,",
+      "limitation": "",
+      "rationale": "Contrasts strong and weak passwords using security properties."
+    },
+    {
+      "question": "0417/11/O/N/22 Q4",
+      "chapter": 7,
+      "source_pdf": "papers/0417_w22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_11.txt",
+      "page": 4,
+      "evidence": "4   A teacher is setting up a database which she will use to record her student’s exam marks.",
+      "limitation": "",
+      "rationale": "Applies extreme, normal and abnormal test data and field selection to an exam-mark database."
+    },
+    {
+      "question": "0417/11/O/N/22 Q5",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_11.txt",
+      "page": 5,
+      "evidence": "5   A student is carrying out a scientific experiment to measure the temperature of a liquid as it cools",
+      "limitation": "",
+      "rationale": "Evaluates sensor-based temperature measurement and graphing; distinguishes measurement from control."
+    },
+    {
+      "question": "0417/11/O/N/22 Q6",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_11.txt",
+      "page": 7,
+      "evidence": "6   There have been major issues regarding the accuracy of facial recognition systems for identifying",
+      "limitation": "",
+      "rationale": "Evaluates facial recognition versus manual screening and identifies biometric data."
+    },
+    {
+      "question": "0417/11/O/N/22 Q7",
+      "chapter": 10,
+      "source_pdf": "papers/0417_w22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_11.txt",
+      "page": 8,
+      "evidence": "7   Instant messaging involves users sending text messages to each other.",
+      "limitation": "",
+      "rationale": "Evaluates safe practice in instant messaging."
+    },
+    {
+      "question": "0417/11/O/N/22 Q8",
+      "chapter": 9,
+      "source_pdf": "papers/0417_w22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_11.txt",
+      "page": 8,
+      "evidence": "8   Discuss the moral implications which need to be considered when creating an ICT solution.",
+      "limitation": "",
+      "rationale": "Assesses ethical and moral implications in designing an ICT solution."
+    },
+    {
+      "question": "0417/11/O/N/22 Q9",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_11.txt",
+      "page": 9,
+      "evidence": "9   Use of smartphones to access the internet has increased by over 200% in the past five years.",
+      "limitation": "",
+      "rationale": "Compares mobile smartphone and desktop computing for internet access."
+    },
+    {
+      "question": "0417/11/O/N/22 Q10",
+      "chapter": 19,
+      "source_pdf": "papers/0417_w22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_11.txt",
+      "page": 10,
+      "evidence": "10 A group of students in a school are planning to publicise a school concert. They can either produce",
+      "limitation": "",
+      "rationale": "Evaluates multimedia presentation content, communication format and output devices for a school concert."
+    },
+    {
+      "question": "0417/11/O/N/22 Q11",
+      "chapter": 17,
+      "source_pdf": "papers/0417_w22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_11.txt",
+      "page": 11,
+      "evidence": "11   A receptionist in a medical centre is going to send out emails to patients about medical results. The",
+      "limitation": "",
+      "rationale": "Evaluates mail merge for sensitive medical email, then considers confidentiality of patient data."
+    },
+    {
+      "question": "0417/11/O/N/22 Q12",
+      "chapter": 3,
+      "source_pdf": "papers/0417_w22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_11.txt",
+      "page": 12,
+      "evidence": "12 Many students prefer to store data on external storage devices like pen drives or portable hard disk",
+      "limitation": "",
+      "rationale": "Compares pen drives with portable magnetic hard drives."
+    },
+    {
+      "question": "0417/11/O/N/22 Q13",
+      "chapter": 21,
+      "source_pdf": "papers/0417_w22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_11.txt",
+      "page": 13,
+      "evidence": "13 Hyperlinks, bookmarks and anchors are software tools used in web pages and web browsers.",
+      "limitation": "",
+      "rationale": "Explains hyperlinks, bookmarks and anchors in web pages/browser navigation."
+    },
+    {
+      "question": "0417/11/O/N/22 Q14",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_11.txt",
+      "page": 14,
+      "evidence": "14 A research student is undertaking a study of endangered animals in the Amazon rainforest. She",
+      "limitation": "",
+      "rationale": "Evaluates drones as an ICT application for wildlife monitoring."
+    },
+    {
+      "question": "0417/12/O/N/22 Q1",
+      "chapter": 13,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 2,
+      "evidence": "1   Complete the following sentences using the most appropriate words from this list of word processing",
+      "limitation": "",
+      "rationale": "Defines orientation, bullets, hanging indentation and widow layout terms."
+    },
+    {
+      "question": "0417/12/O/N/22 Q2",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 2,
+      "evidence": "2   Database, presentation, spreadsheet and word processing software are used by a medical centre.",
+      "limitation": "",
+      "rationale": "Selects application software for medical-centre tasks."
+    },
+    {
+      "question": "0417/12/O/N/22 Q3",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 3,
+      "evidence": "3   Smartphones use a Graphical User Interface (GUI).",
+      "limitation": "",
+      "rationale": "Explains GUI benefits and smartphone characteristics."
+    },
+    {
+      "question": "0417/12/O/N/22 Q4",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 4,
+      "evidence": "4   Workers in an office log onto the office computer network using a password.",
+      "limitation": "",
+      "rationale": "Evaluates weak personal passwords and protection from keylogging spyware."
+    },
+    {
+      "question": "0417/12/O/N/22 Q5",
+      "chapter": 7,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 5,
+      "evidence": "5   The secretary of a sports club is setting up a database of members to replace the current manual",
+      "limitation": "",
+      "rationale": "Describes database design/testing and parallel implementation."
+    },
+    {
+      "question": "0417/12/O/N/22 Q6",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 6,
+      "evidence": "6   In June 2000 the London Millennium Bridge opened to the public but closed shortly afterwards for",
+      "limitation": "",
+      "rationale": "Explains why bridge simulation models are built before construction."
+    },
+    {
+      "question": "0417/12/O/N/22 Q7",
+      "chapter": 18,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 6,
+      "evidence": "7   A club has many members. The secretary of the club wants to keep details of the club members",
+      "limitation": "",
+      "rationale": "Evaluates computerized database storage and paper data-capture form design."
+    },
+    {
+      "question": "0417/12/O/N/22 Q8",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 8,
+      "evidence": "8   In 2019 Cambridge recorded the highest temperature for July in the UK. The data was collected",
+      "limitation": "",
+      "rationale": "Evaluates sensor-based weather measurement against human observations."
+    },
+    {
+      "question": "0417/12/O/N/22 Q9(a)",
+      "chapter": 4,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 9,
+      "evidence": "(a) Explain what is meant by the ICT term cloud.",
+      "limitation": "",
+      "rationale": "Explains the meaning of cloud computing."
+    },
+    {
+      "question": "0417/12/O/N/22 Q15",
+      "chapter": 15,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 14,
+      "evidence": "15 Proofreading is often confused with visual verification.",
+      "limitation": "",
+      "rationale": "Distinguishes proofreading from visual verification."
+    },
+    {
+      "question": "0417/13/O/N/22 Q1",
+      "chapter": 13,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 2,
+      "evidence": "1   Complete the following sentences using the most appropriate words from the list.",
+      "limitation": "",
+      "rationale": "Defines portrait, footer, orphan and centred alignment."
+    },
+    {
+      "question": "0417/13/O/N/22 Q2",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 2,
+      "evidence": "2   A computer controlled glasshouse is used to grow plants.",
+      "limitation": "",
+      "rationale": "Selects sensors for a computer-controlled glasshouse."
+    },
+    {
+      "question": "0417/13/O/N/22 Q3",
+      "chapter": 19,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 2,
+      "evidence": "3   Circle two features of multimedia presentations which would not be found in a word processed",
+      "limitation": "",
+      "rationale": "Distinguishes presentation features from word-processing features."
+    },
+    {
+      "question": "0417/13/O/N/22 Q4",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 3,
+      "evidence": "4   A person contacts an online medical website that uses an expert system to allow users to",
+      "limitation": "",
+      "rationale": "Identifies expert-system components and explains medical diagnosis."
+    },
+    {
+      "question": "0417/13/O/N/22 Q5",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 4,
+      "evidence": "5   A restaurant uses a number of different types of software. These include control, measurement,",
+      "limitation": "",
+      "rationale": "Selects application software for restaurant tasks and evaluates systems-analysis methods."
+    },
+    {
+      "question": "0417/13/O/N/22 Q6",
+      "chapter": 11,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 6,
+      "evidence": "6   A web page can contain images saved as png or gif file types.",
+      "limitation": "",
+      "rationale": "Defines and compares PNG and GIF image file formats."
+    },
+    {
+      "question": "0417/13/O/N/22 Q7",
+      "chapter": 18,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 7,
+      "evidence": "7   A school librarian is setting up a database of all the revision books he has in stock. The school",
+      "limitation": "",
+      "rationale": "Selects validation fields and a database primary key; evaluates digital books."
+    },
+    {
+      "question": "0417/13/O/N/22 Q8",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 9,
+      "evidence": "8   An organisation has changed the way in which members of staff can enter the building. Previously",
+      "limitation": "",
+      "rationale": "Evaluates handprint biometrics against keypad access and identifies other biometrics."
+    },
+    {
+      "question": "0417/13/O/N/22 Q9",
+      "chapter": 10,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 10,
+      "evidence": "9   The use of email has replaced many forms of communication.",
+      "limitation": "",
+      "rationale": "Explains constraints when composing and sending email."
+    },
+    {
+      "question": "0417/13/O/N/22 Q10",
+      "chapter": 3,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 10,
+      "evidence": "10 (a) For each of the following types of backing storage give one example of its associated media.",
+      "limitation": "",
+      "rationale": "Identifies magnetic and optical storage media and compares technologies."
+    },
+    {
+      "question": "0417/13/O/N/22 Q11",
+      "chapter": 10,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 11,
+      "evidence": "11   A student is carrying out some research for school.",
+      "limitation": "",
+      "rationale": "Explains web searching and distinguishes the internet from the WWW."
+    },
+    {
+      "question": "0417/13/O/N/22 Q12",
+      "chapter": 21,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 12,
+      "evidence": "12 The internet contains three web development layers. One layer is the content layer. This layer is",
+      "limitation": "",
+      "rationale": "Explains website presentation and behaviour layers and table-based page structure."
+    },
+    {
+      "question": "0417/13/O/N/22 Q13",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 13,
+      "evidence": "13 A teacher is concerned that students are playing online computer games at home without considering",
+      "limitation": "",
+      "rationale": "Develops eSafety rules for online gaming."
+    },
+    {
+      "question": "0417/13/O/N/22 Q14",
+      "chapter": 17,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 13,
+      "evidence": "14 Explain why page, section and column breaks are used in documents.",
+      "limitation": "",
+      "rationale": "Explains page, section and column breaks in document production."
+    },
+    {
+      "question": "0417/12/O/N/22 Q9(c)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 10,
+      "evidence": "(c) The use of typed passwords is being replaced by biometric methods.",
+      "limitation": "",
+      "rationale": "Evaluates biometric authentication as an alternative to typed passwords."
+    },
+    {
+      "question": "0417/12/O/N/22 Q10",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 11,
+      "evidence": "10 High street banks now offer customers access to internet banking when they are in the physical",
+      "limitation": "",
+      "rationale": "Evaluates advantages and disadvantages of internet banking for a bank."
+    },
+    {
+      "question": "0417/12/O/N/22 Q11(a)",
+      "chapter": 10,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 11,
+      "evidence": "(a) Explain why an email group is used when contacting the villagers.",
+      "limitation": "",
+      "rationale": "Explains email groups as a communication method for distributing flood warnings to villagers."
+    },
+    {
+      "question": "0417/12/O/N/22 Q11(b)",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 12,
+      "evidence": "(b) Explain why the data from the sensors cannot be read directly by the computer and name the",
+      "limitation": "",
+      "rationale": "Explains the need for an analogue-to-digital converter between river sensors and a computer."
+    },
+    {
+      "question": "0417/12/O/N/22 Q11(c)",
+      "chapter": 6,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 12,
+      "evidence": "(c) Describe how a microprocessor uses the data from the sensors to raise and lower the flood",
+      "limitation": "",
+      "rationale": "Explains sensor-driven processor control of the flood barrier as an ICT application."
+    },
+    {
+      "question": "0417/12/O/N/22 Q12",
+      "chapter": 1,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 13,
+      "evidence": "12 A computer system uses a Graphical User Interface (GUI).",
+      "limitation": "",
+      "rationale": "Identifies GUI features and explains their purpose as a way to interact with a computer system."
+    },
+    {
+      "question": "0417/12/O/N/22 Q13",
+      "chapter": 5,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 13,
+      "evidence": "13 Computers are being used in offices.",
+      "limitation": "",
+      "rationale": "Assesses effects of computers on employees’ work and working patterns."
+    },
+    {
+      "question": "0417/12/O/N/22 Q14",
+      "chapter": 11,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 14,
+      "evidence": "14 rtf and pdf are file types.",
+      "limitation": "",
+      "rationale": "Defines and compares RTF and PDF as document file formats."
+    },
+    {
+      "question": "0417/13/O/N/22 Q15(a)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 14,
+      "evidence": "(a) Discuss two different methods she could use to transfer this work to the office. Include in your",
+      "limitation": "",
+      "rationale": "Evaluates two methods for transferring confidential work and their advantages and disadvantages."
+    },
+    {
+      "question": "0417/13/O/N/22 Q15(b)",
+      "chapter": 8,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 14,
+      "evidence": "(b) Describe what is meant by the term encryption and why it is used.",
+      "limitation": "",
+      "rationale": "Explains encryption and its role in protecting confidential information during transfer."
+    },
+    {
+      "question": "0417/13/O/N/22 Q15(c)",
+      "chapter": 5,
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "page": 15,
+      "evidence": "(c) Tick (✓) the most appropriate working pattern to match the following statements.",
+      "limitation": "",
+      "rationale": "Classifies flexible, compressed-hours and part-time schedules as work-pattern effects associated with ICT."
+    },
+    {
+      "question": "0417/12/O/N/22 Q9(b)",
+      "chapter": 4,
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "page": 9,
+      "evidence": "(b) Explain the issues of storing data in the cloud.",
+      "limitation": "",
+      "rationale": "Explains issues associated with storing data in cloud services."
+    }
+  ],
+  "sources": [
+    {
+      "source_pdf": "papers/0417_m20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m20_qp_12.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "12",
+        "paper": "Paper 1 Theory",
+        "session": "February/March",
+        "year": 2020,
+        "duration": "2 hours"
+      },
+      "outcomes": [
+        "0417/12/F/M/20 Q1",
+        "0417/12/F/M/20 Q2",
+        "0417/12/F/M/20 Q3",
+        "0417/12/F/M/20 Q4",
+        "0417/12/F/M/20 Q5",
+        "0417/12/F/M/20 Q6",
+        "0417/12/F/M/20 Q7",
+        "0417/12/F/M/20 Q8",
+        "0417/12/F/M/20 Q9",
+        "0417/12/F/M/20 Q10",
+        "0417/12/F/M/20 Q11",
+        "0417/12/F/M/20 Q12",
+        "0417/12/F/M/20 Q13"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_s20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s20_qp_11.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "11",
+        "paper": "Paper 1 Theory",
+        "session": "M/J",
+        "year": 2020,
+        "duration": "2 hours",
+        "evidence": "™ Cambridge IGCSE INFORMATION AND COMMUNICATION TECHNOLOGY 0417/11 *7638064276* Paper 1 Theory May/June 2020 2 hours You must answer on the question paper. No additional materials are needed. INSTRUCTIONS • Answer all questions. • Use a black or dark blue pen. • Write your name, centre number and candidate number in the boxes at the top of the page. • Write your answer to each question in the spac"
+      },
+      "outcomes": [
+        "0417/11/M/J/20 Q1",
+        "0417/11/M/J/20 Q2",
+        "0417/11/M/J/20 Q3",
+        "0417/11/M/J/20 Q4",
+        "0417/11/M/J/20 Q5",
+        "0417/11/M/J/20 Q6",
+        "0417/11/M/J/20 Q7",
+        "0417/11/M/J/20 Q8",
+        "0417/11/M/J/20 Q9",
+        "0417/11/M/J/20 Q10",
+        "0417/11/M/J/20 Q11",
+        "0417/11/M/J/20 Q12"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_w20_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_11.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "11",
+        "paper": "Paper 1 Theory",
+        "session": "O/N",
+        "year": 2020,
+        "duration": "2 hours",
+        "evidence": "Cambridge IGCSE™ * 4 4 2 5 3 5 1 3 5 9 * INFORMATION AND COMMUNICATION TECHNOLOGY 0417/11 Paper 1 Theory October/November 2020 2 hours You must answer on the question paper. No additional materials are needed. INSTRUCTIONS ● Answer all questions. ● Use a black or dark blue pen. ● Write your name, centre number and candidate number in the boxes at the top of the page. ● Write your answer to each qu"
+      },
+      "outcomes": [
+        "0417/11/O/N/20 Q1",
+        "0417/11/O/N/20 Q2",
+        "0417/11/O/N/20 Q3",
+        "0417/11/O/N/20 Q4",
+        "0417/11/O/N/20 Q5",
+        "0417/11/O/N/20 Q6",
+        "0417/11/O/N/20 Q7",
+        "0417/11/O/N/20 Q8",
+        "0417/11/O/N/20 Q9",
+        "0417/11/O/N/20 Q10",
+        "0417/11/O/N/20 Q11",
+        "0417/11/O/N/20 Q12"
+      ],
+      "unresolved": [
+        {
+          "question": "0417/11/O/N/20 Q6(b)",
+          "status": "unresolved",
+          "reason": "Physical PDF page 8 explicitly states: \"Due to an issue with Question 6b, the question has been removed from the question paper.\" The removed prompt is unavailable, so no content classification is made."
+        }
+      ]
+    },
+    {
+      "source_pdf": "papers/0417_w20_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_12.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "12",
+        "paper": "Paper 1 Theory",
+        "session": "O/N",
+        "year": 2020,
+        "duration": "2 hours",
+        "evidence": "Cambridge IGCSE™ * 4 7 1 5 4 6 9 3 7 1 * INFORMATION AND COMMUNICATION TECHNOLOGY 0417/12 Paper 1 Theory October/November 2020 2 hours You must answer on the question paper. No additional materials are needed. INSTRUCTIONS ● Answer all questions. ● Use a black or dark blue pen. ● Write your name, centre number and candidate number in the boxes at the top of the page. ● Write your answer to each qu"
+      },
+      "outcomes": [
+        "0417/12/O/N/20 Q1",
+        "0417/12/O/N/20 Q2",
+        "0417/12/O/N/20 Q3",
+        "0417/12/O/N/20 Q4",
+        "0417/12/O/N/20 Q5",
+        "0417/12/O/N/20 Q6",
+        "0417/12/O/N/20 Q7",
+        "0417/12/O/N/20 Q8",
+        "0417/12/O/N/20 Q9",
+        "0417/12/O/N/20 Q10",
+        "0417/12/O/N/20 Q11",
+        "0417/12/O/N/20 Q12"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_w20_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w20_qp_13.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "13",
+        "paper": "Paper 1 Theory",
+        "session": "O/N",
+        "year": 2020,
+        "duration": "2 hours",
+        "evidence": "Cambridge IGCSE™ * 7 5 8 8 4 1 9 7 6 2 * INFORMATION AND COMMUNICATION TECHNOLOGY 0417/13 Paper 1 Theory October/November 2020 2 hours You must answer on the question paper. No additional materials are needed. INSTRUCTIONS ● Answer all questions. ● Use a black or dark blue pen. ● Write your name, centre number and candidate number in the boxes at the top of the page. ● Write your answer to each qu"
+      },
+      "outcomes": [
+        "0417/13/O/N/20 Q1",
+        "0417/13/O/N/20 Q2",
+        "0417/13/O/N/20 Q3",
+        "0417/13/O/N/20 Q4",
+        "0417/13/O/N/20 Q5",
+        "0417/13/O/N/20 Q6",
+        "0417/13/O/N/20 Q7",
+        "0417/13/O/N/20 Q8",
+        "0417/13/O/N/20 Q9",
+        "0417/13/O/N/20 Q10",
+        "0417/13/O/N/20 Q11",
+        "0417/13/O/N/20 Q12",
+        "0417/13/O/N/20 Q13"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_m21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m21_qp_12.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "12",
+        "paper": "Paper 1 Theory",
+        "session": "F/M",
+        "year": 2021,
+        "duration": "2 hours"
+      },
+      "outcomes": [
+        "0417/12/F/M/21 Q1",
+        "0417/12/F/M/21 Q2",
+        "0417/12/F/M/21 Q3",
+        "0417/12/F/M/21 Q4",
+        "0417/12/F/M/21 Q5",
+        "0417/12/F/M/21 Q6",
+        "0417/12/F/M/21 Q7",
+        "0417/12/F/M/21 Q8",
+        "0417/12/F/M/21 Q9",
+        "0417/12/F/M/21 Q10",
+        "0417/12/F/M/21 Q11",
+        "0417/12/F/M/21 Q12"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_s21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_11.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "11",
+        "paper": "Paper 1 Theory",
+        "session": "M/J",
+        "year": 2021,
+        "duration": "2 hours"
+      },
+      "outcomes": [
+        "0417/11/M/J/21 Q1",
+        "0417/11/M/J/21 Q2",
+        "0417/11/M/J/21 Q3",
+        "0417/11/M/J/21 Q4",
+        "0417/11/M/J/21 Q5",
+        "0417/11/M/J/21 Q6",
+        "0417/11/M/J/21 Q7",
+        "0417/11/M/J/21 Q8",
+        "0417/11/M/J/21 Q9",
+        "0417/11/M/J/21 Q10",
+        "0417/11/M/J/21 Q11",
+        "0417/11/M/J/21 Q12",
+        "0417/11/M/J/21 Q13",
+        "0417/11/M/J/21 Q14"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_s21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_12.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "12",
+        "paper": "Paper 1 Theory",
+        "session": "M/J",
+        "year": 2021,
+        "duration": "2 hours"
+      },
+      "outcomes": [
+        "0417/12/M/J/21 Q1",
+        "0417/12/M/J/21 Q2",
+        "0417/12/M/J/21 Q3",
+        "0417/12/M/J/21 Q4",
+        "0417/12/M/J/21 Q5",
+        "0417/12/M/J/21 Q6",
+        "0417/12/M/J/21 Q7",
+        "0417/12/M/J/21 Q8",
+        "0417/12/M/J/21 Q9",
+        "0417/12/M/J/21 Q10",
+        "0417/12/M/J/21 Q11",
+        "0417/12/M/J/21 Q12"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_s21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s21_qp_13.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "13",
+        "paper": "Paper 1 Theory",
+        "session": "M/J",
+        "year": 2021,
+        "duration": "2 hours"
+      },
+      "outcomes": [
+        "0417/13/M/J/21 Q1",
+        "0417/13/M/J/21 Q2",
+        "0417/13/M/J/21 Q3",
+        "0417/13/M/J/21 Q4",
+        "0417/13/M/J/21 Q5",
+        "0417/13/M/J/21 Q6",
+        "0417/13/M/J/21 Q7",
+        "0417/13/M/J/21 Q8",
+        "0417/13/M/J/21 Q9",
+        "0417/13/M/J/21 Q10",
+        "0417/13/M/J/21 Q11",
+        "0417/13/M/J/21 Q12",
+        "0417/13/M/J/21 Q13",
+        "0417/13/M/J/21 Q14",
+        "0417/13/M/J/21 Q15"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_w21_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_11.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "11",
+        "paper": "Paper 1 Theory",
+        "session": "October/November",
+        "year": 2021,
+        "duration": "2 hours",
+        "physical_pages": 16,
+        "evidence": "Cambridge IGCSE™ * 5 5 3 3 6 8 7 1 0 4 * INFORMATION AND COMMUNICATION TECHNOLOGY 0417/11 Paper 1 Theory October/November 2021 2 hours You must answer on the question paper. No additional materials are needed. INSTRUCTIONS ● Answer all questions. ● Use a black or dark blue pen. ● Write your name, centre number and candidate number in the boxes at the top of the page. ● Write your answer to each question in the space provided. ● Do not use an erasable pen or correction fluid. ● Do not write on an"
+      },
+      "outcomes": [
+        "0417/11/O/N/21 Q1",
+        "0417/11/O/N/21 Q2",
+        "0417/11/O/N/21 Q3",
+        "0417/11/O/N/21 Q4",
+        "0417/11/O/N/21 Q5",
+        "0417/11/O/N/21 Q6",
+        "0417/11/O/N/21 Q7",
+        "0417/11/O/N/21 Q8",
+        "0417/11/O/N/21 Q9",
+        "0417/11/O/N/21 Q10",
+        "0417/11/O/N/21 Q11",
+        "0417/11/O/N/21 Q12",
+        "0417/11/O/N/21 Q13"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_w21_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_12.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "12",
+        "paper": "Paper 1 Theory",
+        "session": "October/November",
+        "year": 2021,
+        "duration": "2 hours",
+        "physical_pages": 16,
+        "evidence": "Cambridge IGCSE™ * 9 2 0 1 7 1 7 2 6 4 * INFORMATION AND COMMUNICATION TECHNOLOGY 0417/12 Paper 1 Theory October/November 2021 2 hours You must answer on the question paper. No additional materials are needed. INSTRUCTIONS ● Answer all questions. ● Use a black or dark blue pen. ● Write your name, centre number and candidate number in the boxes at the top of the page. ● Write your answer to each question in the space provided. ● Do not use an erasable pen or correction fluid. ● Do not write on an"
+      },
+      "outcomes": [
+        "0417/12/O/N/21 Q1",
+        "0417/12/O/N/21 Q2",
+        "0417/12/O/N/21 Q3",
+        "0417/12/O/N/21 Q4",
+        "0417/12/O/N/21 Q5",
+        "0417/12/O/N/21 Q6",
+        "0417/12/O/N/21 Q7",
+        "0417/12/O/N/21 Q8",
+        "0417/12/O/N/21 Q9",
+        "0417/12/O/N/21 Q10",
+        "0417/12/O/N/21 Q11",
+        "0417/12/O/N/21 Q12",
+        "0417/12/O/N/21 Q13",
+        "0417/12/O/N/21 Q14"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_w21_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w21_qp_13.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "13",
+        "paper": "Paper 1 Theory",
+        "session": "October/November",
+        "year": 2021,
+        "duration": "2 hours",
+        "physical_pages": 20,
+        "evidence": "Cambridge IGCSE™ * 5 8 2 3 9 8 9 1 4 7 * INFORMATION AND COMMUNICATION TECHNOLOGY 0417/13 Paper 1 Theory October/November 2021 2 hours You must answer on the question paper. No additional materials are needed. INSTRUCTIONS ● Answer all questions. ● Use a black or dark blue pen. ● Write your name, centre number and candidate number in the boxes at the top of the page. ● Write your answer to each question in the space provided. ● Do not use an erasable pen or correction fluid. ● Do not write on an"
+      },
+      "outcomes": [
+        "0417/13/O/N/21 Q1",
+        "0417/13/O/N/21 Q2",
+        "0417/13/O/N/21 Q3",
+        "0417/13/O/N/21 Q4",
+        "0417/13/O/N/21 Q5",
+        "0417/13/O/N/21 Q6",
+        "0417/13/O/N/21 Q7",
+        "0417/13/O/N/21 Q8",
+        "0417/13/O/N/21 Q9",
+        "0417/13/O/N/21 Q10",
+        "0417/13/O/N/21 Q11",
+        "0417/13/O/N/21 Q12"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_m22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_m22_qp_12.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "12",
+        "paper": "Paper 1 Theory",
+        "session": "February/March",
+        "year": 2022,
+        "duration": "2 hours",
+        "physical_pages": 16,
+        "evidence": "™ Cambridge IGCSE INFORMATION AND COMMUNICATION TECHNOLOGY 0417/12 *4639429146* Paper 1 Theory February/March 2022 2 hours You must answer on the question paper. No additional materials are needed. INSTRUCTIONS • Answer all questions. • Use a black or dark blue pen. • Write your name, centre number and candidate number in the boxes at the top of the page. • Write your answer to each question in the space provided. • Do not use an erasable pen or correction fluid. • Do not write on any bar codes."
+      },
+      "outcomes": [
+        "0417/12/F/M/22 Q1",
+        "0417/12/F/M/22 Q2",
+        "0417/12/F/M/22 Q3",
+        "0417/12/F/M/22 Q4",
+        "0417/12/F/M/22 Q5",
+        "0417/12/F/M/22 Q6",
+        "0417/12/F/M/22 Q7",
+        "0417/12/F/M/22 Q8",
+        "0417/12/F/M/22 Q9",
+        "0417/12/F/M/22 Q10",
+        "0417/12/F/M/22 Q11",
+        "0417/12/F/M/22 Q12",
+        "0417/12/F/M/22 Q13"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_s22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_11.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "11",
+        "paper": "Paper 1 Theory",
+        "session": "May/June",
+        "year": 2022,
+        "duration": "2 hours",
+        "physical_pages": 16,
+        "evidence": "™ Cambridge IGCSE INFORMATION AND COMMUNICATION TECHNOLOGY 0417/11 *6189791534* Paper 1 Theory May/June 2022 2 hours You must answer on the question paper. No additional materials are needed. INSTRUCTIONS • Answer all questions. • Use a black or dark blue pen. • Write your name, centre number and candidate number in the boxes at the top of the page. • Write your answer to each question in the space provided. • Do not use an erasable pen or correction fluid. • Do not write on any bar codes. • You"
+      },
+      "outcomes": [
+        "0417/11/M/J/22 Q1",
+        "0417/11/M/J/22 Q2",
+        "0417/11/M/J/22 Q3",
+        "0417/11/M/J/22 Q4",
+        "0417/11/M/J/22 Q5",
+        "0417/11/M/J/22 Q6",
+        "0417/11/M/J/22 Q7",
+        "0417/11/M/J/22 Q8",
+        "0417/11/M/J/22 Q9",
+        "0417/11/M/J/22 Q10",
+        "0417/11/M/J/22 Q11",
+        "0417/11/M/J/22 Q12",
+        "0417/11/M/J/22 Q13",
+        "0417/11/M/J/22 Q14",
+        "0417/11/M/J/22 Q15"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_s22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_12.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "12",
+        "paper": "Paper 1 Theory",
+        "session": "May/June",
+        "year": 2022,
+        "duration": "2 hours",
+        "physical_pages": 16,
+        "evidence": "™ Cambridge IGCSE INFORMATION AND COMMUNICATION TECHNOLOGY 0417/12 *8667658371* Paper 1 Theory May/June 2022 2 hours You must answer on the question paper. No additional materials are needed. INSTRUCTIONS • Answer all questions. • Use a black or dark blue pen. • Write your name, centre number and candidate number in the boxes at the top of the page. • Write your answer to each question in the space provided. • Do not use an erasable pen or correction fluid. • Do not write on any bar codes. • You"
+      },
+      "outcomes": [
+        "0417/12/M/J/22 Q1",
+        "0417/12/M/J/22 Q2",
+        "0417/12/M/J/22 Q3",
+        "0417/12/M/J/22 Q4",
+        "0417/12/M/J/22 Q5",
+        "0417/12/M/J/22 Q6",
+        "0417/12/M/J/22 Q7",
+        "0417/12/M/J/22 Q8",
+        "0417/12/M/J/22 Q9",
+        "0417/12/M/J/22 Q10",
+        "0417/12/M/J/22 Q11",
+        "0417/12/M/J/22 Q12",
+        "0417/12/M/J/22 Q13",
+        "0417/12/M/J/22 Q14",
+        "0417/12/M/J/22 Q15",
+        "0417/12/M/J/22 Q16"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_s22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_s22_qp_13.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "13",
+        "paper": "Paper 1 Theory",
+        "session": "May/June",
+        "year": 2022,
+        "duration": "2 hours",
+        "physical_pages": 16,
+        "evidence": "™ Cambridge IGCSE INFORMATION AND COMMUNICATION TECHNOLOGY 0417/13 *2949337011* Paper 1 Theory May/June 2022 2 hours You must answer on the question paper. No additional materials are needed. INSTRUCTIONS • Answer all questions. • Use a black or dark blue pen. • Write your name, centre number and candidate number in the boxes at the top of the page. • Write your answer to each question in the space provided. • Do not use an erasable pen or correction fluid. • Do not write on any bar codes. • You"
+      },
+      "outcomes": [
+        "0417/13/M/J/22 Q1",
+        "0417/13/M/J/22 Q2",
+        "0417/13/M/J/22 Q3",
+        "0417/13/M/J/22 Q4",
+        "0417/13/M/J/22 Q5",
+        "0417/13/M/J/22 Q6",
+        "0417/13/M/J/22 Q7",
+        "0417/13/M/J/22 Q8",
+        "0417/13/M/J/22 Q9",
+        "0417/13/M/J/22 Q10",
+        "0417/13/M/J/22 Q11",
+        "0417/13/M/J/22 Q12",
+        "0417/13/M/J/22 Q13",
+        "0417/13/M/J/22 Q14"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_w22_qp_11.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_11.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "11",
+        "paper": "Paper 1 Theory",
+        "session": "October/November",
+        "year": 2022,
+        "duration": "2 hours",
+        "physical_pages": 16,
+        "evidence": "™ Cambridge IGCSE INFORMATION AND COMMUNICATION TECHNOLOGY 0417/11 *8329717149* Paper 1 Theory October/November 2022 2 hours You must answer on the question paper. No additional materials are needed. INSTRUCTIONS • Answer all questions. • Use a black or dark blue pen. • Write your name, centre number and candidate number in the boxes at the top of the page. • Write your answer to each question in the space provided. • Do not use an erasable pen or correction fluid. • Do not write on any bar code"
+      },
+      "outcomes": [
+        "0417/11/O/N/22 Q1",
+        "0417/11/O/N/22 Q2",
+        "0417/11/O/N/22 Q3",
+        "0417/11/O/N/22 Q4",
+        "0417/11/O/N/22 Q5",
+        "0417/11/O/N/22 Q6",
+        "0417/11/O/N/22 Q7",
+        "0417/11/O/N/22 Q8",
+        "0417/11/O/N/22 Q9",
+        "0417/11/O/N/22 Q10",
+        "0417/11/O/N/22 Q11",
+        "0417/11/O/N/22 Q12",
+        "0417/11/O/N/22 Q13",
+        "0417/11/O/N/22 Q14"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_w22_qp_12.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_12.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "12",
+        "paper": "Paper 1 Theory",
+        "session": "October/November",
+        "year": 2022,
+        "duration": "2 hours",
+        "physical_pages": 16,
+        "evidence": "™ Cambridge IGCSE INFORMATION AND COMMUNICATION TECHNOLOGY 0417/12 *5122596074* Paper 1 Theory October/November 2022 2 hours You must answer on the question paper. No additional materials are needed. INSTRUCTIONS • Answer all questions. • Use a black or dark blue pen. • Write your name, centre number and candidate number in the boxes at the top of the page. • Write your answer to each question in the space provided. • Do not use an erasable pen or correction fluid. • Do not write on any bar code"
+      },
+      "outcomes": [
+        "0417/12/O/N/22 Q1",
+        "0417/12/O/N/22 Q2",
+        "0417/12/O/N/22 Q3",
+        "0417/12/O/N/22 Q4",
+        "0417/12/O/N/22 Q5",
+        "0417/12/O/N/22 Q6",
+        "0417/12/O/N/22 Q7",
+        "0417/12/O/N/22 Q8",
+        "0417/12/O/N/22 Q9(a)",
+        "0417/12/O/N/22 Q9(b)",
+        "0417/12/O/N/22 Q9(c)",
+        "0417/12/O/N/22 Q10",
+        "0417/12/O/N/22 Q11(a)",
+        "0417/12/O/N/22 Q11(b)",
+        "0417/12/O/N/22 Q11(c)",
+        "0417/12/O/N/22 Q12",
+        "0417/12/O/N/22 Q13",
+        "0417/12/O/N/22 Q14",
+        "0417/12/O/N/22 Q15"
+      ],
+      "unresolved": []
+    },
+    {
+      "source_pdf": "papers/0417_w22_qp_13.pdf",
+      "source_txt": "papers_txt/0417_w22_qp_13.txt",
+      "cover": {
+        "qualification": "Cambridge IGCSE Information and Communication Technology",
+        "code": "0417",
+        "component": "13",
+        "paper": "Paper 1 Theory",
+        "session": "October/November",
+        "year": 2022,
+        "duration": "2 hours",
+        "physical_pages": 16,
+        "evidence": "™ Cambridge IGCSE INFORMATION AND COMMUNICATION TECHNOLOGY 0417/13 *0243543375* Paper 1 Theory October/November 2022 2 hours You must answer on the question paper. No additional materials are needed. INSTRUCTIONS • Answer all questions. • Use a black or dark blue pen. • Write your name, centre number and candidate number in the boxes at the top of the page. • Write your answer to each question in the space provided. • Do not use an erasable pen or correction fluid. • Do not write on any bar code"
+      },
+      "outcomes": [
+        "0417/13/O/N/22 Q1",
+        "0417/13/O/N/22 Q2",
+        "0417/13/O/N/22 Q3",
+        "0417/13/O/N/22 Q4",
+        "0417/13/O/N/22 Q5",
+        "0417/13/O/N/22 Q6",
+        "0417/13/O/N/22 Q7",
+        "0417/13/O/N/22 Q8",
+        "0417/13/O/N/22 Q9",
+        "0417/13/O/N/22 Q10",
+        "0417/13/O/N/22 Q11",
+        "0417/13/O/N/22 Q12",
+        "0417/13/O/N/22 Q13",
+        "0417/13/O/N/22 Q14",
+        "0417/13/O/N/22 Q15(a)",
+        "0417/13/O/N/22 Q15(b)",
+        "0417/13/O/N/22 Q15(c)"
+      ],
+      "unresolved": []
+    }
+  ]
+}

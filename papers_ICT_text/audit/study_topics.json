@@ -1,0 +1,4050 @@
+{
+  "1:0417/11/M/J/26 Q2": {
+    "label": "Types of computer",
+    "description": "Describes desktop computer characteristics and motherboard as an internal system component."
+  },
+  "1:0417/11/M/J/26 Q7(a)": {
+    "label": "Gesture interfaces",
+    "description": "Evaluates gesture-based interface use in a game."
+  },
+  "1:0417/11/M/J/26 Q9(a)": {
+    "label": "Artificial intelligence",
+    "description": "Evaluates AI use in online information search as an emerging technology."
+  },
+  "1:0417/12/M/J/26 Q10": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Assesses characteristics of RAM and other internal memory."
+  },
+  "1:0417/12/M/J/26 Q11": {
+    "label": "Dialogue interfaces",
+    "description": "Compares graphical and dialogue-based user interfaces."
+  },
+  "1:0417/13/M/J/26 Q2(a)": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Compares volatile RAM and non-volatile ROM characteristics."
+  },
+  "1:0417/13/M/J/26 Q5": {
+    "label": "Types of computer",
+    "description": "Evaluates a tablet computer as a device type for classroom learning."
+  },
+  "1:0417/12/F/M/26 Q1": {
+    "label": "Hardware and software",
+    "description": "Identifies hardware and software as physical components and controlling programs."
+  },
+  "1:0417/12/F/M/26 Q3": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Assesses ROM characteristics and another type of internal memory."
+  },
+  "1:0417/12/F/M/26 Q4": {
+    "label": "Dialogue interfaces",
+    "description": "Compares command-line and dialogue-based interfaces."
+  },
+  "1:0417/12/F/M/26 Q5(a)": {
+    "label": "Types of computer",
+    "description": "Compares tablet and smartphone suitability for collecting and analysing river data."
+  },
+  "1:0417/12/F/M/26 Q9": {
+    "label": "Virtual and augmented reality",
+    "description": "Identifies types of extended reality as emerging technologies."
+  },
+  "1:0417/11/O/N/25 Q1": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Identifies RAM and ROM as internal memory."
+  },
+  "1:0417/11/O/N/25 Q2": {
+    "label": "Analogue and digital data",
+    "description": "Distinguishes analogue sensor data and digital microprocessor data."
+  },
+  "1:0417/11/O/N/25 Q5": {
+    "label": "Processors and internal hardware",
+    "description": "Explains CPU instruction processing."
+  },
+  "1:0417/11/O/N/25 Q6(a)": {
+    "label": "Types of computer",
+    "description": "Evaluates desktop computer type for a school library suite."
+  },
+  "1:0417/11/O/N/25 Q7(b)": {
+    "label": "Artificial intelligence",
+    "description": "Evaluates AI impact in online shopping as emerging computer technology."
+  },
+  "1:0417/12/O/N/25 Q2": {
+    "label": "Analogue and digital data",
+    "description": "Assesses ADC/DAC roles in computer systems and compatible input/output data."
+  },
+  "1:0417/12/O/N/25 Q6": {
+    "label": "Types of computer",
+    "description": "Identifies examples of mobile computers."
+  },
+  "1:0417/13/O/N/25 Q2": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Describes RAM internal-memory characteristics."
+  },
+  "1:0417/11/M/J/25 Q2": {
+    "label": "Analogue and digital data",
+    "description": "Describes application software types and reasons for analogue/digital conversion in computer systems."
+  },
+  "1:0417/11/M/J/25 Q3": {
+    "label": "Types of computer",
+    "description": "Evaluates smartphone suitability for video calls as a mobile computer type."
+  },
+  "1:0417/12/M/J/25 Q2": {
+    "label": "Software",
+    "description": "Describes CAD, measurement and video-editing application software and its purpose."
+  },
+  "1:0417/13/M/J/25 Q2": {
+    "label": "System and application software",
+    "description": "Describes audio-editing applications and identifies system software."
+  },
+  "1:0417/12/F/M/25 Q2": {
+    "label": "System and application software",
+    "description": "Describes application software categories and types of system software."
+  },
+  "1:0417/12/F/M/25 Q6": {
+    "label": "Types of computer",
+    "description": "Evaluates satellite phones against smartphones as computer/communication device types for remote travel."
+  },
+  "1:0417/11/O/N/24 Q1": {
+    "label": "Analogue and digital data",
+    "description": "Explains analogue/digital conversion requirements in a computer system."
+  },
+  "1:0417/11/O/N/24 Q2": {
+    "label": "Hardware and software",
+    "description": "Identifies applications/system software, hardware and the CPU from functions."
+  },
+  "1:0417/11/O/N/24 Q3(b)": {
+    "label": "Internal memory",
+    "description": "Giving an example of internal memory."
+  },
+  "1:0417/11/O/N/24 Q4(a)": {
+    "label": "Graphical user interfaces",
+    "description": "Evaluates the graphical user interface independently of its expert-system setting."
+  },
+  "1:0417/11/O/N/24 Q5": {
+    "label": "Types of computer",
+    "description": "Contrasts laptop and desktop computer characteristics."
+  },
+  "1:0417/12/O/N/24 Q5(a)": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Compares RAM and ROM internal memory."
+  },
+  "1:0417/12/O/N/24 Q6": {
+    "label": "Dialogue interfaces",
+    "description": "Evaluates dialogue-based interfaces for satnav control."
+  },
+  "1:0417/12/O/N/24 Q8": {
+    "label": "Types of computer",
+    "description": "Compares phablet and smartphone computer types."
+  },
+  "1:0417/13/O/N/24 Q1(a)": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Describes RAM and ROM characteristics."
+  },
+  "1:0417/13/O/N/24 Q1(b)": {
+    "label": "RAM and ROM",
+    "description": "Describing uses of RAM and ROM inside a computer."
+  },
+  "1:0417/13/O/N/24 Q6": {
+    "label": "Types of computer",
+    "description": "Compares smartphone and desktop computer types for gaming."
+  },
+  "1:0417/13/O/N/24 Q10": {
+    "label": "Gesture interfaces",
+    "description": "Evaluates gesture-based gaming interfaces."
+  },
+  "1:0417/11/M/J/24 Q1": {
+    "label": "Computer hardware",
+    "description": "Identifies internal hardware components from the mixed list."
+  },
+  "1:0417/11/M/J/24 Q5": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Assesses CLI benefits and other interface types."
+  },
+  "1:0417/11/M/J/24 Q7(a)": {
+    "label": "Types of computer",
+    "description": "Identifies employee benefits of laptops for work in multiple locations."
+  },
+  "1:0417/11/M/J/24 Q7(b)": {
+    "label": "Types of computer",
+    "description": "Assesses issues from supplying portable laptop computers to employees."
+  },
+  "1:0417/11/M/J/24 Q8": {
+    "label": "Virtual and augmented reality",
+    "description": "Assesses virtual reality uses and its everyday impact as an emerging technology."
+  },
+  "1:0417/12/M/J/24 Q1": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Identifies RAM and ROM as internal memory."
+  },
+  "1:0417/12/M/J/24 Q5": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Compares CLI and GUI and names other user interfaces."
+  },
+  "1:0417/12/M/J/24 Q7(a)": {
+    "label": "Types of computer",
+    "description": "Compares laptops and smartphones for taking lesson notes."
+  },
+  "1:0417/12/M/J/24 Q8": {
+    "label": "Virtual and augmented reality",
+    "description": "Compares VR and AR and assesses AR impact as emerging computer technology."
+  },
+  "1:0417/13/M/J/24 Q5": {
+    "label": "Graphical user interfaces",
+    "description": "Assesses GUI benefits and other user-interface types."
+  },
+  "1:0417/13/M/J/24 Q8": {
+    "label": "Artificial intelligence",
+    "description": "Defines AI and evaluates its use in social media as an emerging technology."
+  },
+  "1:0417/12/F/M/24 Q2": {
+    "label": "System and application software",
+    "description": "Distinguishes applications and system software with examples."
+  },
+  "1:0417/12/F/M/24 Q3": {
+    "label": "Analogue and digital data",
+    "description": "Contrasts analogue and digital representation of data in computer systems."
+  },
+  "1:0417/12/F/M/24 Q4": {
+    "label": "Processors and internal hardware",
+    "description": "Describes the CPU processing instructions to generate output."
+  },
+  "1:0417/12/F/M/24 Q5": {
+    "label": "Gesture interfaces",
+    "description": "Identifies alternative user-interface types to gesture-based interaction."
+  },
+  "1:0417/12/F/M/24 Q6": {
+    "label": "Virtual and augmented reality",
+    "description": "Assesses augmented-reality uses and differences from virtual reality as emerging technologies."
+  },
+  "1:0417/12/F/M/24 Q11(a)": {
+    "label": "Types of computer",
+    "description": "Evaluates desktop and tablet computer types for work at home."
+  },
+  "1:0417/11/O/N/23 Q2": {
+    "label": "Analogue and digital data",
+    "description": "Assesses analogue sensor input, digital microprocessor data and ADC hardware."
+  },
+  "1:0417/11/O/N/23 Q3(a)": {
+    "label": "Types of computer",
+    "description": "Evaluates tablet versus smartphone suitability for water-quality monitoring."
+  },
+  "1:0417/11/O/N/23 Q9(b)": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Identifies examples of internal memory."
+  },
+  "1:0417/12/O/N/23 Q1": {
+    "label": "Computer hardware",
+    "description": "Distinguishes external pen-drive hardware from internal components."
+  },
+  "1:0417/12/O/N/23 Q2": {
+    "label": "Analogue and digital data",
+    "description": "Assesses analogue/digital data and conversion in a computer system, with sensor/actuator examples."
+  },
+  "1:0417/12/O/N/23 Q5": {
+    "label": "Types of computer",
+    "description": "Defines phablets and compares them with smartphones for project work."
+  },
+  "1:0417/12/O/N/23 Q8(b)": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Identifies RAM from storage of the current instruction."
+  },
+  "1:0417/13/O/N/23 Q7(a)": {
+    "label": "Virtual and augmented reality",
+    "description": "Defines extended reality used in pilot training."
+  },
+  "1:0417/11/M/J/23 Q2(a)": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Identifies RAM from volatility and internal-memory function."
+  },
+  "1:0417/11/M/J/23 Q2(b)": {
+    "label": "Processors and internal hardware",
+    "description": "Identifies the motherboard as the board carrying CPU and components."
+  },
+  "1:0417/11/M/J/23 Q2(c)": {
+    "label": "Computer hardware",
+    "description": "Identifies the graphics card from its monitor-output role."
+  },
+  "1:0417/11/M/J/23 Q10": {
+    "label": "Dialogue interfaces",
+    "description": "Defines and evaluates dialogue-based interfaces for a car audio system."
+  },
+  "1:0417/12/M/J/23 Q2": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Identifies ROM, a sound card and the processor from internal-component descriptions."
+  },
+  "1:0417/12/M/J/23 Q11": {
+    "label": "Gesture interfaces",
+    "description": "Defines gesture-based interfaces and evaluates drawbacks for gaming."
+  },
+  "1:0417/13/M/J/23 Q3(a)": {
+    "label": "Types of computer",
+    "description": "Evaluates laptop versus smartphone suitability for newsletter typing."
+  },
+  "1:0417/12/F/M/23 Q1": {
+    "label": "System and application software",
+    "description": "Defines software and distinguishes system and application software."
+  },
+  "1:0417/12/F/M/23 Q14": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Compares RAM and ROM as internal memory components."
+  },
+  "1:0417/11/O/N/22 Q2": {
+    "label": "Types of computer",
+    "description": "Compares smartphone and smartwatch applications and form factors."
+  },
+  "1:0417/11/O/N/22 Q9": {
+    "label": "Types of computer",
+    "description": "Compares mobile smartphone and desktop computing for internet access."
+  },
+  "1:0417/12/O/N/22 Q3": {
+    "label": "Graphical user interfaces",
+    "description": "Explains GUI benefits and smartphone characteristics."
+  },
+  "1:0417/12/O/N/22 Q11(b)": {
+    "label": "Analogue and digital data",
+    "description": "Explains the need for an analogue-to-digital converter between river sensors and a computer."
+  },
+  "1:0417/12/O/N/22 Q12": {
+    "label": "Graphical user interfaces",
+    "description": "Identifies GUI features and explains their purpose as a way to interact with a computer system."
+  },
+  "1:0417/13/O/N/22 Q5": {
+    "label": "System and application software",
+    "description": "Selects application software for restaurant tasks and evaluates systems-analysis methods."
+  },
+  "1:0417/11/M/J/22 Q2(a)": {
+    "label": "Computer hardware",
+    "description": "Defines computer hardware."
+  },
+  "1:0417/11/M/J/22 Q2(b)": {
+    "label": "Software",
+    "description": "Identifies software."
+  },
+  "1:0417/11/M/J/22 Q2(c)": {
+    "label": "Software",
+    "description": "Identifies an applet as a small software application."
+  },
+  "1:0417/11/M/J/22 Q9(c)": {
+    "label": "Software",
+    "description": "Selects application software for producing content to insert in a presentation."
+  },
+  "1:0417/12/F/M/22 Q1(a)": {
+    "label": "Types of computer",
+    "description": "Defines the physical components of a tablet computer."
+  },
+  "1:0417/12/F/M/22 Q1(c)": {
+    "label": "Software",
+    "description": "Identifies software that supports computer operation."
+  },
+  "1:0417/12/F/M/22 Q3(a)": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Describes internal memory and distinguishes RAM from ROM."
+  },
+  "1:0417/12/F/M/22 Q8": {
+    "label": "Types of computer",
+    "description": "Compares smartphone and laptop characteristics for accessing the internet."
+  },
+  "1:0417/11/O/N/21 Q1": {
+    "label": "Hardware and software",
+    "description": "Defines hardware and software identifies internal components and supplies application-software examples."
+  },
+  "1:0417/11/O/N/21 Q3": {
+    "label": "Types of computer",
+    "description": "Compares tablet and laptop characteristics."
+  },
+  "1:0417/12/O/N/21 Q1(b)": {
+    "label": "System and application software",
+    "description": "Identifies system software rather than applications."
+  },
+  "1:0417/12/O/N/21 Q3(a)": {
+    "label": "Types of computer",
+    "description": "Compares limitations of a tablet against a laptop computer."
+  },
+  "1:0417/13/O/N/21 Q9(b)": {
+    "label": "Virtual and augmented reality",
+    "description": "Defines virtual reality technology and simulated environments."
+  },
+  "1:0417/11/M/J/21 Q3": {
+    "label": "Types of computer",
+    "description": "Describes tablet computer characteristics."
+  },
+  "1:0417/12/M/J/21 Q2(b)": {
+    "label": "Types of computer",
+    "description": "Describes capabilities and uses of smartphones."
+  },
+  "1:0417/12/M/J/21 Q3": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Distinguishes RAM ROM and backing-storage roles in system architecture."
+  },
+  "1:0417/13/M/J/21 Q1": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Distinguishes volatile RAM startup ROM and backing storage roles."
+  },
+  "1:0417/12/F/M/21 Q1": {
+    "label": "Computer hardware",
+    "description": "Classifies internal hardware and external peripherals."
+  },
+  "1:0417/11/O/N/20 Q2": {
+    "label": "Processors and internal hardware",
+    "description": "Distinguishes ALU, control unit and immediate-access memory functions."
+  },
+  "1:0417/12/O/N/20 Q3": {
+    "label": "Analogue and digital data",
+    "description": "Identifies firmware storage, 3D output printing and analogue-sensing hardware."
+  },
+  "1:0417/12/O/N/20 Q12": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Compares graphical and command-line interfaces."
+  },
+  "1:0417/13/O/N/20 Q1(a)": {
+    "label": "System and application software",
+    "description": "Classifies application and system software types."
+  },
+  "1:0417/13/O/N/20 Q1(b)": {
+    "label": "Computer hardware",
+    "description": "Identifies internal computer components."
+  },
+  "1:0417/11/M/J/20 Q1": {
+    "label": "System and application software",
+    "description": "Defines software and identifies application and system software."
+  },
+  "1:0417/11/M/J/20 Q2": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Distinguishes command-line and graphical interfaces."
+  },
+  "1:0417/11/M/J/20 Q3(a)": {
+    "label": "Processors and internal hardware",
+    "description": "Explains the central processing unit and its processing role."
+  },
+  "1:0417/11/M/J/20 Q7": {
+    "label": "Types of computer",
+    "description": "Evaluates laptop versus desktop computer characteristics."
+  },
+  "1:0417/12/F/M/20 Q1(b)": {
+    "label": "Computer hardware",
+    "description": "Identifies internal hardware components from a hardware list."
+  },
+  "1:0417/12/F/M/20 Q4": {
+    "label": "Types of computer",
+    "description": "Compares desktop computers, tablets, smartwatches and smartphones as types of computer."
+  },
+  "1:0417/11/O/N/19 Q1": {
+    "label": "Hardware and software",
+    "description": "Classifies linker/database/operating system/applet software and internal versus external hardware."
+  },
+  "1:0417/11/O/N/19 Q5": {
+    "label": "Types of computer",
+    "description": "Compares smartphone and desktop-computer characteristics."
+  },
+  "1:0417/12/O/N/19 Q2": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Compares CLI and GUI characteristics and operation."
+  },
+  "1:0417/12/O/N/19 Q3(a)": {
+    "label": "Software",
+    "description": "Identifies a linker as system software from the given alternatives."
+  },
+  "1:0417/12/O/N/19 Q5": {
+    "label": "Types of computer",
+    "description": "Evaluates laptop portability and use compared with desktop computers."
+  },
+  "1:0417/13/O/N/19 Q3": {
+    "label": "Types of computer",
+    "description": "Identifies common smartphone applications beyond telephone calls."
+  },
+  "1:0417/11/M/J/19 Q3": {
+    "label": "Software",
+    "description": "Identifies processor and sound card as internal hardware, excluding a linker and external peripherals."
+  },
+  "1:0417/11/M/J/19 Q5(c)": {
+    "label": "Virtual and augmented reality",
+    "description": "Distinguishes virtual-reality simulations for medical training and house tours from real robotic manufacture."
+  },
+  "1:0417/11/M/J/19 Q6": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Evaluates a command-line versus graphical interface when configuring a school file server."
+  },
+  "1:0417/11/M/J/19 Q8(c)": {
+    "label": "Types of computer",
+    "description": "Compares smartphones and laptops for creating a report in a jungle."
+  },
+  "1:0417/12/M/J/19 Q1": {
+    "label": "Hardware and software",
+    "description": "Defines hardware and software, identifies software types and touchscreen input/output hardware."
+  },
+  "1:0417/12/M/J/19 Q2": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Compares ROM start-up instructions, RAM volatile current work and HDD backing storage."
+  },
+  "1:0417/12/M/J/19 Q14": {
+    "label": "Analogue and digital data",
+    "description": "Explains differences between analogue and digital data."
+  },
+  "1:0417/13/M/J/19 Q2": {
+    "label": "Types of computer",
+    "description": "Distinguishes desktop, laptop and smartphone characteristics such as portability, power, screen and keyboard."
+  },
+  "1:0417/13/M/J/19 Q5": {
+    "label": "System and application software",
+    "description": "Defines system and application software and identifies linker/operating-system examples."
+  },
+  "1:0417/12/F/M/19 Q2": {
+    "label": "System and application software",
+    "description": "Distinguishes compiler/operating-system software from word-processing/spreadsheet applications."
+  },
+  "1:0417/12/F/M/19 Q3": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Gives advantages of graphical over command-line interfaces."
+  },
+  "1:0417/12/F/M/19 Q10(d)": {
+    "label": "Analogue and digital data",
+    "description": "Explains why analogue sensor data must be converted to digital data for processing."
+  },
+  "1:0417/12/F/M/19 Q18": {
+    "label": "Types of computer",
+    "description": "Evaluates smartphone characteristics and uses for tourists travelling overseas."
+  },
+  "1:0417/12/O/N/18 Q1": {
+    "label": "System and application software",
+    "description": "Classifies control software, compilers, word processing and device drivers as system/application software."
+  },
+  "1:0417/12/O/N/18 Q5": {
+    "label": "Graphical user interfaces",
+    "description": "Evaluates graphical user interfaces against other operating-system interfaces."
+  },
+  "1:0417/12/O/N/18 Q7": {
+    "label": "Analogue and digital data",
+    "description": "Conversion of analogue sensor data to digital input."
+  },
+  "1:0417/13/O/N/18 Q1": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Identifies processor, hardware, RAM and touchscreen roles in a computer system."
+  },
+  "1:0417/13/O/N/18 Q12": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Evaluates drawbacks of the command-line operating-system interface."
+  },
+  "1:0417/11/M/J/18 Q1": {
+    "label": "Software",
+    "description": "An interpreter that analyses and executes a program line by line as system software."
+  },
+  "1:0417/11/M/J/18 Q5(a)": {
+    "label": "Analogue and digital data",
+    "description": "Explains analogue-to-digital conversion for a microprocessor."
+  },
+  "1:0417/11/M/J/18 Q14": {
+    "label": "Virtual and augmented reality",
+    "description": "Defines virtual reality and identifies hardware used as a computer-system interface."
+  },
+  "1:0417/12/M/J/18 Q1": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Identifies internal computer hardware including CPU, motherboard, sound card and volatile memory."
+  },
+  "1:0417/12/M/J/18 Q14": {
+    "label": "Virtual and augmented reality",
+    "description": "Explains augmented reality as an emerging computer technology and gives everyday uses."
+  },
+  "1:0417/13/M/J/18 Q1": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Identifies ROM start-up instructions, internal magnetic hard disk, volatile RAM and a video card from hardware descriptions."
+  },
+  "1:0417/13/M/J/18 Q2": {
+    "label": "Types of computer",
+    "description": "Identifies desktop, laptop and smartphone computers from their power, size, keyboard and portability characteristics."
+  },
+  "1:0417/13/M/J/18 Q5": {
+    "label": "Analogue and digital data",
+    "description": "Explains conversion of sensor readings into digital form for computer processing."
+  },
+  "1:0417/12/F/M/18 Q1": {
+    "label": "System and application software",
+    "description": "Identifies system/application software, CPU, printer and compiler from definitions."
+  },
+  "1:0417/12/F/M/18 Q7": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Tests CPU, RAM, ROM, touchscreen input/output and external-storage characteristics."
+  },
+  "1:0417/11/O/N/17 Q5": {
+    "label": "Types of computer",
+    "description": "Desktop and laptop types of computer, including expandability and portability."
+  },
+  "1:0417/12/O/N/17 Q2": {
+    "label": "Artificial intelligence",
+    "description": "Artificial intelligence as computer mimicry of human brain functions."
+  },
+  "1:0417/12/O/N/17 Q15": {
+    "label": "Graphical user interfaces",
+    "description": "Explains GUI features using a word processor as context."
+  },
+  "1:0417/13/O/N/17 Q1": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Parts (b,d) identify nonvolatile ROM and volatile RAM internal memory."
+  },
+  "1:0417/13/O/N/17 Q2": {
+    "label": "System and application software",
+    "description": "Distinguishes linker/compiler system software from database and photo-editing applications."
+  },
+  "1:0417/13/O/N/17 Q15": {
+    "label": "Analogue and digital data",
+    "description": "Analogue-to-digital conversion of sensor readings for computer processing."
+  },
+  "1:0417/11/M/J/17 Q1": {
+    "label": "Hardware and software",
+    "description": "Distinguishing physical computer components from software."
+  },
+  "1:0417/11/M/J/17 Q3": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Tests internal memory, RAM volatility and ROM alongside the distinction from external backing storage."
+  },
+  "1:0417/11/M/J/17 Q14": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Compares command-line and graphical interfaces, including their interaction characteristics."
+  },
+  "1:0417/12/M/J/17 Q5(a)": {
+    "label": "Analogue and digital data",
+    "description": "Explains analogue-to-digital conversion of sensor readings for microprocessor processing."
+  },
+  "1:0417/13/M/J/17 Q2": {
+    "label": "Hardware and software",
+    "description": "Tests hardware/software definitions and the distinction between application and system software."
+  },
+  "1:0417/13/M/J/17 Q9": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Compares the characteristics of ROM and RAM internal memory."
+  },
+  "1:0417/12/F/M/17 Q2": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Distinguishes RAM internal memory from portable disk, pen drive and tape backing storage."
+  },
+  "1:0417/11/O/N/16 Q1(a)": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Identifies RAM, motherboard, ROM and sound hardware."
+  },
+  "1:0417/11/O/N/16 Q1(b)": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Identifies RAM, motherboard, ROM and sound hardware."
+  },
+  "1:0417/11/O/N/16 Q1(c)": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Identifies RAM, motherboard, ROM and sound hardware."
+  },
+  "1:0417/11/O/N/16 Q1(d)": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Identifies RAM, motherboard, ROM and sound hardware."
+  },
+  "1:0417/11/O/N/16 Q2(a)": {
+    "label": "Graphical user interfaces",
+    "description": "Identifies GUI, icons and selection methods."
+  },
+  "1:0417/11/O/N/16 Q2(b)": {
+    "label": "Graphical user interfaces",
+    "description": "Identifies GUI, icons and selection methods."
+  },
+  "1:0417/11/O/N/16 Q2(c)": {
+    "label": "Graphical user interfaces",
+    "description": "Identifies GUI, icons and selection methods."
+  },
+  "1:0417/11/O/N/16 Q9(b)": {
+    "label": "Virtual and augmented reality",
+    "description": "Identifies real-life uses of virtual reality as an emerging technology."
+  },
+  "1:0417/12/O/N/16 Q2(a)": {
+    "label": "System and application software",
+    "description": "Distinguishes system and application software."
+  },
+  "1:0417/12/O/N/16 Q2(b)": {
+    "label": "System and application software",
+    "description": "Distinguishes system and application software."
+  },
+  "1:0417/13/O/N/16 Q1": {
+    "label": "Types of computer",
+    "description": "Tests tablet and smartphone characteristics."
+  },
+  "1:0417/13/O/N/16 Q2(a)": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Compares command-line and graphical interfaces."
+  },
+  "1:0417/13/O/N/16 Q2(b)": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Compares command-line and graphical interfaces."
+  },
+  "1:0417/13/O/N/16 Q2(c)": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Compares command-line and graphical interfaces."
+  },
+  "1:0417/13/O/N/16 Q3": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Compares RAM and ROM memory."
+  },
+  "1:0417/11/M/J/16 Q2": {
+    "label": "System and application software",
+    "description": "Distinguishes application and system software."
+  },
+  "1:0417/11/M/J/16 Q3": {
+    "label": "Types of computer",
+    "description": "Identifies computer types and features."
+  },
+  "1:0417/12/M/J/16 Q2": {
+    "label": "Computer hardware",
+    "description": "Tests internal computer architecture and input/output roles."
+  },
+  "1:0417/12/M/J/16 Q18": {
+    "label": "Graphical user interfaces",
+    "description": "Compares user-interface requirements and input devices."
+  },
+  "1:0417/12/F/M/16 Q1(a)": {
+    "label": "Types of computer",
+    "description": "Identifies desktop, laptop, tablet and smartphone."
+  },
+  "1:0417/12/F/M/16 Q1(b)": {
+    "label": "Types of computer",
+    "description": "Identifies desktop, laptop, tablet and smartphone."
+  },
+  "1:0417/12/F/M/16 Q1(c)": {
+    "label": "Types of computer",
+    "description": "Identifies desktop, laptop, tablet and smartphone."
+  },
+  "1:0417/12/F/M/16 Q1(d)": {
+    "label": "Types of computer",
+    "description": "Identifies desktop, laptop, tablet and smartphone."
+  },
+  "1:0417/12/F/M/16 Q2": {
+    "label": "Graphical user interfaces",
+    "description": "Distinguishes operating system interfaces."
+  },
+  "1:0417/11/O/N/15 Q5(b)": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Identifies RAM as working memory."
+  },
+  "1:0417/11/O/N/15 Q16": {
+    "label": "Types of computer",
+    "description": "Evaluates tablet computers against other device types."
+  },
+  "1:0417/12/O/N/15 Q2": {
+    "label": "Software",
+    "description": "Selects word processing, modeling and database software."
+  },
+  "1:0417/12/O/N/15 Q3": {
+    "label": "Types of computer",
+    "description": "Selects computer types for mobile survey, transactions, school and personal use."
+  },
+  "1:0417/13/O/N/15 Q5(c)": {
+    "label": "Software",
+    "description": "Identifies spreadsheet software for financial modelling."
+  },
+  "1:0417/13/M/J/15 Q3": {
+    "label": "Hardware and software",
+    "description": "Defines hardware and software."
+  },
+  "1:0417/13/M/J/15 Q5(c)": {
+    "label": "Software",
+    "description": "Identifies desktop publishing software for printed magazines."
+  },
+  "1:0417/12/F/M/15 Q10": {
+    "label": "Types of computer",
+    "description": "Explains continuing uses of different computer types."
+  },
+  "1:0417/12/F/M/15 Q11(b)": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Explains the role of primary RAM and ROM memory."
+  },
+  "1:0417/11/O/N/14 Q1": {
+    "label": "Computer hardware",
+    "description": "Identifies internal and external computer components and ports."
+  },
+  "1:0417/11/O/N/14 Q4": {
+    "label": "Software",
+    "description": "Classifies spreadsheet software, digital camera, barcode reader and web authoring software."
+  },
+  "1:0417/11/O/N/14 Q5": {
+    "label": "Software",
+    "description": "Identifies control and data-recording application software."
+  },
+  "1:0417/11/O/N/14 Q8(c)": {
+    "label": "Software",
+    "description": "Identifies software used to store measured results."
+  },
+  "1:0417/11/O/N/14 Q8(d)": {
+    "label": "Software",
+    "description": "Identifies software used to prepare a report containing graphs."
+  },
+  "1:0417/12/O/N/14 Q4": {
+    "label": "Software",
+    "description": "Selects application software for monitoring, control, modeling, presentation and web browsing."
+  },
+  "1:0417/12/O/N/14 Q6(a)": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Identifies command-line and graphical interfaces."
+  },
+  "1:0417/12/O/N/14 Q6(b)": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Identifies command-line and graphical interfaces."
+  },
+  "1:0417/11/M/J/14 Q1": {
+    "label": "Types of computer",
+    "description": "Identifies computer types, storage components and output hardware."
+  },
+  "1:0417/11/M/J/14 Q4": {
+    "label": "Software",
+    "description": "Tests application software choice alongside input technology and health statements."
+  },
+  "1:0417/11/M/J/14 Q10(b)": {
+    "label": "Analogue and digital data",
+    "description": "Explains analogue sensor output and analogue-to-digital conversion."
+  },
+  "1:0417/11/M/J/14 Q15(c)": {
+    "label": "Types of computer",
+    "description": "Compares portable and desktop computer characteristics in a networked school."
+  },
+  "1:0417/12/M/J/14 Q19": {
+    "label": "Types of computer",
+    "description": "Compares devices for Internet access."
+  },
+  "1:0417/13/M/J/14 Q2": {
+    "label": "Graphical user interfaces",
+    "description": "Identifies operating-system interface features."
+  },
+  "1:0417/13/M/J/14 Q3": {
+    "label": "Software",
+    "description": "Selects application software by task."
+  },
+  "1:0417/13/M/J/14 Q8": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Compares memory types and applications."
+  },
+  "1:0417/11/O/N/13 Q6(a)": {
+    "label": "Types of computer",
+    "description": "Compares computer types and suitability for Internet access."
+  },
+  "1:0417/11/O/N/13 Q6(b)": {
+    "label": "Types of computer",
+    "description": "Compares computer types and suitability for Internet access."
+  },
+  "1:0417/11/O/N/13 Q13": {
+    "label": "Graphical user interfaces",
+    "description": "Compares operating-system user interfaces."
+  },
+  "1:0417/12/O/N/13 Q3": {
+    "label": "Hardware and software",
+    "description": "Classifies hardware and software."
+  },
+  "1:0417/12/O/N/13 Q11(b)": {
+    "label": "Analogue and digital data",
+    "description": "Explains analogue-to-digital conversion for sensor signals."
+  },
+  "1:0417/13/O/N/13 Q3": {
+    "label": "Graphical user interfaces",
+    "description": "Tests hardware/software, GUI, storage capacity and printer properties."
+  },
+  "1:0417/11/M/J/13 Q3": {
+    "label": "Software",
+    "description": "Tests presentation software use and device/software capabilities."
+  },
+  "1:0417/11/M/J/13 Q14": {
+    "label": "Graphical user interfaces",
+    "description": "Describes operating system user-interface characteristics."
+  },
+  "1:0417/12/M/J/13 Q3": {
+    "label": "Software",
+    "description": "Mixed recognition statements about computer types, application software and input/output capabilities."
+  },
+  "1:0417/12/M/J/13 Q8": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Describes read-only primary memory."
+  },
+  "1:0417/12/M/J/13 Q11": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Compares GUI and CLI user interfaces."
+  },
+  "1:0417/13/M/J/13 Q1": {
+    "label": "Types of computer",
+    "description": "Identifies computer types and hardware in a mixed device list."
+  },
+  "1:0417/13/M/J/13 Q3": {
+    "label": "Software",
+    "description": "Mixed recognition of application-software uses and computer size."
+  },
+  "1:0417/13/M/J/13 Q5": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Compares primary memory characteristics and uses."
+  },
+  "1:0417/13/M/J/13 Q14": {
+    "label": "Types of computer",
+    "description": "Compares mobile and desktop device suitability for Internet access."
+  },
+  "1:0417/11/O/N/12 Q3": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Distinguish hardware, software and command-line interface components."
+  },
+  "1:0417/11/O/N/12 Q12(b)": {
+    "label": "Analogue and digital data",
+    "description": "Explain analogue sensor signals and analogue-to-digital conversion."
+  },
+  "1:0417/12/O/N/12 Q2": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Identify ROM as internal memory storing data."
+  },
+  "1:0417/12/O/N/12 Q3": {
+    "label": "Hardware and software",
+    "description": "Distinguish hardware, software and operating-system concepts."
+  },
+  "1:0417/12/O/N/12 Q5": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Evaluate RAM/ROM volatility and startup versus working-data storage."
+  },
+  "1:0417/13/O/N/12 Q5": {
+    "label": "Software",
+    "description": "Match software types to school data/publishing/diagnosis tasks."
+  },
+  "1:0417/13/O/N/12 Q6": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Compare CLI and GUI interaction."
+  },
+  "1:0417/13/O/N/12 Q14(a)": {
+    "label": "Types of computer",
+    "description": "Identify portable computers for banking away from home."
+  },
+  "1:0417/11/M/J/12 Q3": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Judge input-device, word-processing, database-software, CLI and sensor statements."
+  },
+  "1:0417/11/M/J/12 Q9": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Explain complementary roles of backing storage and RAM."
+  },
+  "1:0417/12/M/J/12 Q3": {
+    "label": "Software",
+    "description": "Judge software roles and laptop portability."
+  },
+  "1:0417/12/M/J/12 Q14": {
+    "label": "Types of computer",
+    "description": "Compare mobile phone and laptop internet access."
+  },
+  "1:0417/13/M/J/12 Q3": {
+    "label": "Hardware and software",
+    "description": "Judge software purposes, computer types and hardware categories."
+  },
+  "1:0417/13/M/J/12 Q16": {
+    "label": "Graphical user interfaces",
+    "description": "Describe GUI features."
+  },
+  "1:0417/11/O/N/11 Q3": {
+    "label": "Hardware, software and interfaces",
+    "description": "Distinguishing hardware, software and command-line interaction."
+  },
+  "1:0417/11/O/N/11 Q18(b)": {
+    "label": "Analogue and digital data",
+    "description": "Explain analogue-to-digital conversion of sensor signals."
+  },
+  "1:0417/12/O/N/11 Q3": {
+    "label": "Hardware and software",
+    "description": "Distinguish hardware, software and operating system concepts."
+  },
+  "1:0417/12/O/N/11 Q6": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Distinguish RAM volatility and ROM/startup instruction storage."
+  },
+  "1:0417/13/O/N/11 Q5": {
+    "label": "Software",
+    "description": "Match software types to letters, student records, slides, searches and measurements."
+  },
+  "1:0417/13/O/N/11 Q9(b)": {
+    "label": "Analogue and digital data",
+    "description": "Explain analogue readings versus digital computer data."
+  },
+  "1:0417/13/O/N/11 Q15": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Compare command-line and graphical user interfaces."
+  },
+  "1:0417/11/M/J/11 Q3": {
+    "label": "Graphical user interfaces",
+    "description": "Judge software roles, GUI icons and hardware characteristics."
+  },
+  "1:0417/11/M/J/11 Q11": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Compare RAM and ROM."
+  },
+  "1:0417/12/M/J/11 Q3": {
+    "label": "Software",
+    "description": "Evaluate application software purposes and portable-device properties."
+  },
+  "1:0417/12/M/J/11 Q18(b)": {
+    "label": "Analogue and digital data",
+    "description": "Explain analogue sensor signals versus digital computer processing."
+  },
+  "1:0417/12/M/J/11 Q20": {
+    "label": "Types of computer",
+    "description": "Evaluate smartphone versus PC internet access."
+  },
+  "1:0417/13/M/J/11 Q3": {
+    "label": "Software",
+    "description": "Judge software uses, laptop ports and device categories."
+  },
+  "1:0417/11/O/N/10 Q3": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Evaluate application software purposes and command-line user interfaces; PDA terminology is historical."
+  },
+  "1:0417/11/O/N/10 Q5": {
+    "label": "Hardware and software",
+    "description": "Identify software rather than hardware required on an internet-connected PC."
+  },
+  "1:0417/11/O/N/10 Q11": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Explain the purposes of RAM and ROM as internal memory."
+  },
+  "1:0417/12/O/N/10 Q3": {
+    "label": "Graphical user interfaces",
+    "description": "Evaluate GUI, portability and application software purposes."
+  },
+  "1:0417/13/O/N/10 Q3": {
+    "label": "Hardware and software",
+    "description": "Evaluate browser, DTP, measurement software and computer hardware characteristics."
+  },
+  "1:0417/13/O/N/10 Q5": {
+    "label": "Software",
+    "description": "Select word processing, spreadsheet and database software for school reports, predictions and records."
+  },
+  "1:0417/13/O/N/10 Q19(b)": {
+    "label": "Analogue and digital data",
+    "description": "Explain why analogue sensor signals cannot be processed directly by a digital computer."
+  },
+  "1:0417/13/O/N/10 Q19(c)": {
+    "label": "Analogue and digital data",
+    "description": "Identify analogue-to-digital conversion for sensor data."
+  },
+  "1:0417/11/M/J/10 Q3": {
+    "label": "Graphical user interfaces",
+    "description": "Classify hardware/software, graphical user interface and portability of laptops."
+  },
+  "1:0417/11/M/J/10 Q10(b)": {
+    "label": "Analogue and digital data",
+    "description": "Explain analogue-to-digital conversion of greenhouse sensor data."
+  },
+  "1:0417/12/M/J/10 Q3": {
+    "label": "Graphical user interfaces",
+    "description": "Classify hardware/software, graphical user interface and portability of laptops."
+  },
+  "1:0417/12/M/J/10 Q10(b)": {
+    "label": "Analogue and digital data",
+    "description": "Explain analogue-to-digital conversion of greenhouse sensor data."
+  },
+  "1:0417/13/M/J/10 Q3": {
+    "label": "Command-line and graphical interfaces",
+    "description": "Judge statements about command-line interfaces, desktop portability and hardware/software."
+  },
+  "1:0417/13/M/J/10 Q10(b)": {
+    "label": "Analogue and digital data",
+    "description": "Explain analogue physical measurements and conversion for computer processing."
+  },
+  "1:0417/1/O/N/09 Q5": {
+    "label": "Internal memory: RAM and ROM",
+    "description": "Distinguish RAM volatility and working storage from ROM and BIOS storage."
+  },
+  "1:0417/1/O/N/09 Q12(b)": {
+    "label": "Analogue and digital data",
+    "description": "Explain analogue-to-digital conversion for washing-machine sensor inputs."
+  },
+  "1:0417/1/M/J/09 Q4": {
+    "label": "Software",
+    "description": "Match application software to the tasks it performs."
+  },
+  "1:0417/1/M/J/09 Q16(b)": {
+    "label": "Analogue and digital data",
+    "description": "Explain why analogue patient-monitoring signals require conversion for digital processing."
+  },
+  "2:0417/11/M/J/26 Q7(b)": {
+    "label": "Cameras and scanners",
+    "description": "Explains camera image input for gesture-based control."
+  },
+  "2:0417/12/M/J/26 Q3(b)": {
+    "label": "Input devices",
+    "description": "Identifies the input device used to scan an electronic ticket."
+  },
+  "2:0417/12/M/J/26 Q7": {
+    "label": "Input and output devices",
+    "description": "Identifies sensor input devices for weather data collection. Evaluates printer and monitor output devices for weather data."
+  },
+  "2:0417/12/M/J/26 Q9(a)": {
+    "label": "RFID readers",
+    "description": "Explains RFID reader input from a pet microchip."
+  },
+  "2:0417/13/M/J/26 Q1": {
+    "label": "Optical mark recognition",
+    "description": "Identifies OMR and RFID as direct data-entry devices."
+  },
+  "2:0417/13/M/J/26 Q4": {
+    "label": "Optical character recognition",
+    "description": "Evaluates OCR as an input method that converts scanned printed text."
+  },
+  "2:0417/12/F/M/26 Q2": {
+    "label": "Audio input and output",
+    "description": "Explains microphone capture and audio output including analogue/digital conversion for recording and replay."
+  },
+  "2:0417/12/F/M/26 Q5(b)": {
+    "label": "Sensors and measurement",
+    "description": "Evaluates automatic sensor input rather than manual collection and typing."
+  },
+  "2:0417/11/O/N/25 Q4": {
+    "label": "Printers and plotters",
+    "description": "Compares laser-printer and plotter output devices."
+  },
+  "2:0417/12/O/N/25 Q3": {
+    "label": "Touch screens",
+    "description": "Evaluates touch-screen input against keyboard/mouse input."
+  },
+  "2:0417/12/O/N/25 Q7(a)": {
+    "label": "RFID and barcode readers",
+    "description": "Compares RFID tags with barcodes as automated ticket data-entry methods."
+  },
+  "2:0417/12/O/N/25 Q14": {
+    "label": "Output devices",
+    "description": "Identifies school-crossing control output devices."
+  },
+  "2:0417/13/O/N/25 Q1": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies direct data-entry devices from the list."
+  },
+  "2:0417/13/O/N/25 Q8": {
+    "label": "3D printing",
+    "description": "Contrasts 3D-printer and inkjet-printer output methods."
+  },
+  "2:0417/11/M/J/25 Q1": {
+    "label": "Printers and plotters",
+    "description": "Identifies actuator and printer output devices."
+  },
+  "2:0417/12/M/J/25 Q1": {
+    "label": "RFID readers",
+    "description": "Identifies QR scanner and RFID reader as direct data-entry devices."
+  },
+  "2:0417/12/M/J/25 Q3": {
+    "label": "Biometric input devices",
+    "description": "Evaluates handprint-scanner input for pupil registration rather than magnetic cards."
+  },
+  "2:0417/13/M/J/25 Q3": {
+    "label": "Printers and plotters",
+    "description": "Evaluates plotter output for an architect."
+  },
+  "2:0417/12/F/M/25 Q1": {
+    "label": "Input devices",
+    "description": "Identifies keyboard and mouse as input devices."
+  },
+  "2:0417/11/O/N/24 Q6": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies direct data-entry devices."
+  },
+  "2:0417/11/O/N/24 Q12": {
+    "label": "3D printing",
+    "description": "Identifies output devices and explains 3D printing a customised tablet."
+  },
+  "2:0417/12/O/N/24 Q4": {
+    "label": "Input and output devices",
+    "description": "Compares input/output device functions and gives examples."
+  },
+  "2:0417/12/M/J/24 Q10": {
+    "label": "Sensors and measurement",
+    "description": "Explains an obstacle sensor capturing and sending data to a microprocessor."
+  },
+  "2:0417/12/M/J/24 Q13(b)": {
+    "label": "Input and output devices",
+    "description": "Distinguishes input and output device functions."
+  },
+  "2:0417/12/M/J/24 Q13(c)": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies direct data-entry readers for the illustrated data types; all four images assess the same input-device topic."
+  },
+  "2:0417/13/M/J/24 Q13(b)": {
+    "label": "Barcode and QR readers",
+    "description": "Compares barcode scanning with manual keyboard input."
+  },
+  "2:0417/13/M/J/24 Q13(c)": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies other direct data-entry devices."
+  },
+  "2:0417/12/F/M/24 Q11(b)": {
+    "label": "Input and output devices",
+    "description": "Identifies desktop input and output hardware for home working."
+  },
+  "2:0417/11/O/N/23 Q3(b)": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies data-entry devices for student measurements."
+  },
+  "2:0417/13/O/N/23 Q3(b)": {
+    "label": "Barcode and QR readers",
+    "description": "Explains QR codes as direct data-entry sources."
+  },
+  "2:0417/13/O/N/23 Q7(b)": {
+    "label": "3D printing",
+    "description": "Evaluates 3D printing output of aircraft components versus hand manufacture."
+  },
+  "2:0417/13/O/N/23 Q8(b)": {
+    "label": "Sensors and measurement",
+    "description": "Identifies sensors for home-security input."
+  },
+  "2:0417/11/M/J/23 Q8": {
+    "label": "Optical mark and character recognition",
+    "description": "Compares OMR and OCR input methods and identifies OMR uses."
+  },
+  "2:0417/12/M/J/23 Q3": {
+    "label": "Cameras and scanners",
+    "description": "Compares digital-camera and scanner input of hard-copy photographs."
+  },
+  "2:0417/12/M/J/23 Q9": {
+    "label": "RFID and barcode readers",
+    "description": "Compares barcode and RFID data readers and gives other RFID input uses."
+  },
+  "2:0417/12/M/J/23 Q13(b)": {
+    "label": "Sensors and measurement",
+    "description": "Identifies weather-data sensors as input hardware."
+  },
+  "2:0417/12/M/J/23 Q13(c)": {
+    "label": "Output devices",
+    "description": "Identifies output devices for processed weather data."
+  },
+  "2:0417/13/M/J/23 Q2(c)": {
+    "label": "Output devices",
+    "description": "Identifies an input device attached to a monitor."
+  },
+  "2:0417/13/M/J/23 Q3(b)": {
+    "label": "Input and output devices",
+    "description": "Choosing smartphone input and output devices for creating a newsletter."
+  },
+  "2:0417/12/F/M/23 Q2": {
+    "label": "Printers and plotters",
+    "description": "Identifies the laser printer as the hard-copy output device."
+  },
+  "2:0417/12/F/M/23 Q10": {
+    "label": "Input and output devices",
+    "description": "Explains benefits of touch screens as input/output devices."
+  },
+  "2:0417/12/F/M/23 Q16(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identifies camera, microphone and sensor input hardware in the barrier system."
+  },
+  "2:0417/11/M/J/22 Q2(d)": {
+    "label": "Sensors and measurement",
+    "description": "Identifies a sensor for measurement input."
+  },
+  "2:0417/11/M/J/22 Q3": {
+    "label": "Input and output devices",
+    "description": "Identifies input/output devices used in computer control."
+  },
+  "2:0417/11/M/J/22 Q9(b)": {
+    "label": "Input and output devices",
+    "description": "Identifies microphone input and speaker/headphone output for audio recording and checking."
+  },
+  "2:0417/11/M/J/22 Q10(a)": {
+    "label": "Sensors and measurement",
+    "description": "Selects environmental sensors for water-quality measurement."
+  },
+  "2:0417/12/M/J/22 Q1": {
+    "label": "Cameras and scanners",
+    "description": "Identifies camera and keyboard as input devices."
+  },
+  "2:0417/12/M/J/22 Q2": {
+    "label": "Output devices",
+    "description": "Identifies control-system outputs used to grow plants."
+  },
+  "2:0417/12/M/J/22 Q5": {
+    "label": "RFID and barcode readers",
+    "description": "Compares direct data capture using RFID tags versus barcodes in a library."
+  },
+  "2:0417/13/M/J/22 Q3": {
+    "label": "Input devices",
+    "description": "Identifies inputs used in automated control."
+  },
+  "2:0417/13/M/J/22 Q5(b)": {
+    "label": "Barcode and QR readers",
+    "description": "Explains benefits of QR-coded automatic data entry on tickets."
+  },
+  "2:0417/13/M/J/22 Q8": {
+    "label": "RFID readers",
+    "description": "Compares reader operation contact requirements and data-capture features of magnetic stripe and RFID access cards."
+  },
+  "2:0417/12/F/M/22 Q1(b)": {
+    "label": "Touch screens",
+    "description": "Identifies tablet input hardware besides its touch screen."
+  },
+  "2:0417/12/F/M/22 Q10": {
+    "label": "Input and output devices",
+    "description": "Evaluates combined touch-screen input/output against a separate monitor and keyboard."
+  },
+  "2:0417/12/O/N/21 Q1(a)": {
+    "label": "Input devices",
+    "description": "Identifies laptop input peripherals."
+  },
+  "2:0417/12/O/N/21 Q2": {
+    "label": "3D printing",
+    "description": "Distinguishes laser dot matrix and 3D printer characteristics."
+  },
+  "2:0417/12/O/N/21 Q11": {
+    "label": "Input and output devices",
+    "description": "Identifies temperature sensor digital-to-analogue interface and fan motor from their input/output roles."
+  },
+  "2:0417/13/O/N/21 Q1": {
+    "label": "Input and output devices",
+    "description": "Identifies built-in tablet input and output devices."
+  },
+  "2:0417/13/O/N/21 Q2": {
+    "label": "Direct data-entry devices",
+    "description": "Matches recognition methods to cheque text number plate and marked-media examples."
+  },
+  "2:0417/13/O/N/21 Q9(a)": {
+    "label": "Input and output devices",
+    "description": "Identifies VR input/output equipment for a virtual car test drive."
+  },
+  "2:0417/11/M/J/21 Q2": {
+    "label": "Input devices",
+    "description": "Identifies smartphone input hardware."
+  },
+  "2:0417/12/M/J/21 Q2(a)": {
+    "label": "Output devices",
+    "description": "Identifies smartphone output devices."
+  },
+  "2:0417/12/F/M/21 Q6": {
+    "label": "RFID and barcode readers",
+    "description": "Identifies RFID OCR and barcode data-capture devices."
+  },
+  "2:0417/12/F/M/21 Q9(a)": {
+    "label": "Optical mark recognition",
+    "description": "Explains OMR input processing of shaded attendance lozenges."
+  },
+  "2:0417/12/F/M/21 Q9(b)": {
+    "label": "Biometric input devices",
+    "description": "Compares facial-recognition input against OMR registration."
+  },
+  "2:0417/11/O/N/20 Q1(a)": {
+    "label": "Output devices",
+    "description": "Identifies output hardware."
+  },
+  "2:0417/11/O/N/20 Q12(a)": {
+    "label": "Input and output devices",
+    "description": "Identifies virtual reality input/output equipment."
+  },
+  "2:0417/12/O/N/20 Q1(b)": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies automatic/direct data-capture hardware."
+  },
+  "2:0417/12/O/N/20 Q4(b)": {
+    "label": "Sensors and measurement",
+    "description": "Selects sensors as control-system input devices."
+  },
+  "2:0417/13/O/N/20 Q7(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identifies sensors as input devices in a control system."
+  },
+  "2:0417/13/O/N/20 Q11(b)": {
+    "label": "3D printing",
+    "description": "Describes 3D printers as output devices and their benefits."
+  },
+  "2:0417/11/M/J/20 Q3(b)": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies automatic data capture devices from the supplied examples."
+  },
+  "2:0417/11/M/J/20 Q9(a)": {
+    "label": "Input and output devices",
+    "description": "Classifies POS peripherals as input, output or both."
+  },
+  "2:0417/11/M/J/20 Q10(b)": {
+    "label": "Biometric input devices",
+    "description": "Compares biometric input and magnetic card data capture for registration."
+  },
+  "2:0417/12/F/M/20 Q1(a)": {
+    "label": "Input devices",
+    "description": "Identifies input devices from a hardware list."
+  },
+  "2:0417/11/O/N/19 Q4": {
+    "label": "Sensors and measurement",
+    "description": "Sensors appropriate to a computerised greenhouse."
+  },
+  "2:0417/11/O/N/19 Q13": {
+    "label": "Printers and plotters",
+    "description": "Distinguishes 3D, laser and dot-matrix printer characteristics."
+  },
+  "2:0417/12/O/N/19 Q3(b)": {
+    "label": "Input and output devices",
+    "description": "Identifies a touchscreen as a device that can perform both input and output."
+  },
+  "2:0417/12/O/N/19 Q4": {
+    "label": "Input and output devices",
+    "description": "Parts (a,c) identify smartphone input and output devices."
+  },
+  "2:0417/12/O/N/19 Q10": {
+    "label": "Printers and plotters",
+    "description": "Evaluates dot-matrix and laser printer output for the company's printing needs."
+  },
+  "2:0417/13/O/N/19 Q1": {
+    "label": "Input and output devices",
+    "description": "Identifies plotter, driving wheel, touchpad and speaker as computer input and output devices."
+  },
+  "2:0417/11/M/J/19 Q1": {
+    "label": "RFID and barcode readers",
+    "description": "The PIN, barcode and contactless RFID matching rows assess current input methods."
+  },
+  "2:0417/11/M/J/19 Q4": {
+    "label": "3D printing",
+    "description": "Distinguishes dot-matrix, laser and 3D printers by stationery, toner, noise and solid-object output."
+  },
+  "2:0417/11/M/J/19 Q5(a)": {
+    "label": "Input devices",
+    "description": "Selects VR input devices for nuclear-plant training."
+  },
+  "2:0417/11/M/J/19 Q5(b)": {
+    "label": "Output devices",
+    "description": "Selects VR output devices for nuclear-plant training."
+  },
+  "2:0417/12/M/J/19 Q3": {
+    "label": "RFID readers",
+    "description": "RFID assesses a current direct-entry device."
+  },
+  "2:0417/12/M/J/19 Q4(a)": {
+    "label": "Sensors and measurement",
+    "description": "Selects a temperature sensor for ski-course conditions."
+  },
+  "2:0417/12/M/J/19 Q4(b)": {
+    "label": "Sensors and measurement",
+    "description": "Selects a finish-line timing sensor."
+  },
+  "2:0417/12/M/J/19 Q4(c)": {
+    "label": "Sensors and measurement",
+    "description": "Selects a pressure sensor for altitude measurement."
+  },
+  "2:0417/13/M/J/19 Q4": {
+    "label": "Printers and plotters",
+    "description": "Evaluates dot-matrix against laser printers for invoices in a truck repair shop."
+  },
+  "2:0417/13/M/J/19 Q11(a)": {
+    "label": "Direct data-entry devices",
+    "description": "Evaluates direct and manual input devices for identifying the borrower and book in library lending."
+  },
+  "2:0417/12/F/M/19 Q6": {
+    "label": "Output devices",
+    "description": "Selects buzzer, LCD monitor and speaker as output devices."
+  },
+  "2:0417/12/F/M/19 Q8(a)": {
+    "label": "Input and output devices",
+    "description": "Identifies joystick input, camera capture and monitor output in a flood-monitoring drone."
+  },
+  "2:0417/12/F/M/19 Q10(b)": {
+    "label": "Sensors and measurement",
+    "description": "Selects a sensor for detecting air pollution."
+  },
+  "2:0417/11/O/N/18 Q1": {
+    "label": "Audio input and output",
+    "description": "Identifies microphone, numeric keypad, touchpad and graphics tablet from their sound/PIN/pointing/drawing input functions."
+  },
+  "2:0417/11/O/N/18 Q6": {
+    "label": "Sensors and measurement",
+    "description": "Part (b) selects physical variables for wearable sensors and part (c) chooses a printer with justification."
+  },
+  "2:0417/12/O/N/18 Q2(a)": {
+    "label": "Input and output devices",
+    "description": "Part (a) assesses current input/output printer or speaker characteristics from the matching table."
+  },
+  "2:0417/12/O/N/18 Q2(c)": {
+    "label": "Input and output devices",
+    "description": "Part (c) assesses current input/output printer or speaker characteristics from the matching table."
+  },
+  "2:0417/12/O/N/18 Q2(d)": {
+    "label": "Input and output devices",
+    "description": "Part (d) assesses current input/output printer or speaker characteristics from the matching table."
+  },
+  "2:0417/12/O/N/18 Q7": {
+    "label": "Sensors and measurement",
+    "description": "Sensor measurements collected by a remotely operated drone."
+  },
+  "2:0417/13/O/N/18 Q4": {
+    "label": "Input and output devices",
+    "description": "Parts (a,b) identify input and output devices at a POS terminal."
+  },
+  "2:0417/11/M/J/18 Q1": {
+    "label": "Input and output devices",
+    "description": "Parts (a,c,d) identify PIN keypad input, 3D printed solid output and speaker sound output."
+  },
+  "2:0417/11/M/J/18 Q4": {
+    "label": "Input and output devices",
+    "description": "Selects mouse, touchscreen and remote control as input devices from the offered storage and output alternatives."
+  },
+  "2:0417/11/M/J/18 Q5(b)": {
+    "label": "Sensors and measurement",
+    "description": "Evaluates temperature sensors and microprocessors instead of manual monitoring at a geyser."
+  },
+  "2:0417/12/M/J/18 Q2": {
+    "label": "Printers and plotters",
+    "description": "Distinguishes 3D, dot-matrix and laser printers by how they produce output."
+  },
+  "2:0417/12/M/J/18 Q7": {
+    "label": "RFID readers",
+    "description": "Explains how a passive RFID tag is activated and used to identify a goat for correct feed delivery."
+  },
+  "2:0417/12/M/J/18 Q9(a)": {
+    "label": "Sensors and measurement",
+    "description": "Evaluates proximity sensors used for automatic car parking."
+  },
+  "2:0417/13/M/J/18 Q3": {
+    "label": "Optical mark and character recognition",
+    "description": "The OMR examination-reading and OCR number-plate/handwriting rows assess current direct-entry devices."
+  },
+  "2:0417/13/M/J/18 Q4": {
+    "label": "Output devices",
+    "description": "Identifies output devices from the options presented."
+  },
+  "2:0417/12/F/M/18 Q2": {
+    "label": "Direct data-entry devices",
+    "description": "Matches cheque, exam response, debit-card and product-label reading to direct-entry devices."
+  },
+  "2:0417/11/O/N/17 Q1": {
+    "label": "3D printing",
+    "description": "Identifies dot-matrix, inkjet, laser and 3D printer mechanisms as output technologies."
+  },
+  "2:0417/11/O/N/17 Q3": {
+    "label": "Optical mark recognition",
+    "description": "The OMR and RFID statements assess current direct-entry devices."
+  },
+  "2:0417/11/O/N/17 Q7": {
+    "label": "RFID and barcode readers",
+    "description": "RFID and barcode readers for identifying hospital medicines and shelf locations."
+  },
+  "2:0417/12/O/N/17 Q2": {
+    "label": "3D printing",
+    "description": "A 3D printer producing physical objects."
+  },
+  "2:0417/12/O/N/17 Q3": {
+    "label": "Sensors and measurement",
+    "description": "Selects sound, pressure and light sensors for race timing and methods for transferring camera and printed photographs to a computer."
+  },
+  "2:0417/13/O/N/17 Q3": {
+    "label": "Input and output devices",
+    "description": "Tests monitor power use, touchscreen input/output, printer quality and motor output."
+  },
+  "2:0417/13/O/N/17 Q9": {
+    "label": "Direct data-entry devices",
+    "description": "Direct methods for reading credit card data."
+  },
+  "2:0417/13/O/N/17 Q11": {
+    "label": "Direct data-entry devices",
+    "description": "Direct-entry devices for book and borrower information."
+  },
+  "2:0417/13/O/N/17 Q16": {
+    "label": "Optical mark recognition",
+    "description": "The OMR definition and example assess a current direct-entry device."
+  },
+  "2:0417/11/M/J/17 Q1": {
+    "label": "Microphone input",
+    "description": "Identifying the device used to input sound."
+  },
+  "2:0417/11/M/J/17 Q2": {
+    "label": "3D printing",
+    "description": "Classifies dot matrix, inkjet, laser and 3D printers as impact or non-impact output devices."
+  },
+  "2:0417/11/M/J/17 Q9(a)": {
+    "label": "RFID readers",
+    "description": "Explains RFID reader capture of data from a chip sewn into clothing."
+  },
+  "2:0417/12/M/J/17 Q1": {
+    "label": "Input and output devices",
+    "description": "Identifies input and output devices used at a supermarket checkout."
+  },
+  "2:0417/12/M/J/17 Q7(a)": {
+    "label": "Sensors and measurement",
+    "description": "Selects a sensor to detect a pedestrian in front of an autonomous vehicle."
+  },
+  "2:0417/13/M/J/17 Q1": {
+    "label": "3D printing",
+    "description": "Selects plotter, speaker, 3D printer and monitor for specified types of output."
+  },
+  "2:0417/13/M/J/17 Q6(a)": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies direct-entry methods for reading library cards."
+  },
+  "2:0417/13/M/J/17 Q6(b)": {
+    "label": "Biometric input devices",
+    "description": "Identifies biometric input methods for library users."
+  },
+  "2:0417/12/F/M/17 Q1(a)": {
+    "label": "Barcode input",
+    "description": "Choosing the input device used to read a product barcode."
+  },
+  "2:0417/12/F/M/17 Q1(b)": {
+    "label": "Microphone input",
+    "description": "Choosing the input device used to capture a human voice."
+  },
+  "2:0417/12/F/M/17 Q1(d)": {
+    "label": "Biometric eye scans",
+    "description": "Choosing an input device that captures biometric details of the eye."
+  },
+  "2:0417/12/F/M/17 Q12(b)": {
+    "label": "Output devices",
+    "description": "Selects output devices for showing slides and producing participant handouts."
+  },
+  "2:0417/11/O/N/16 Q9(a)": {
+    "label": "Input and output devices",
+    "description": "Identifies VR input/output equipment."
+  },
+  "2:0417/11/O/N/16 Q11(a)": {
+    "label": "Sensors and measurement",
+    "description": "Explains sensors, monitoring and autonomous measurement benefits."
+  },
+  "2:0417/11/O/N/16 Q11(b)": {
+    "label": "Sensors and measurement",
+    "description": "Explains sensors, monitoring and autonomous measurement benefits."
+  },
+  "2:0417/12/O/N/16 Q3": {
+    "label": "Input and output devices",
+    "description": "Classifies device roles."
+  },
+  "2:0417/13/O/N/16 Q4(a)": {
+    "label": "Printers and plotters",
+    "description": "Selects printer and display types by use."
+  },
+  "2:0417/13/O/N/16 Q4(b)": {
+    "label": "Printers and plotters",
+    "description": "Selects printer and display types by use."
+  },
+  "2:0417/13/O/N/16 Q4(c)": {
+    "label": "Printers and plotters",
+    "description": "Selects printer and display types by use."
+  },
+  "2:0417/13/O/N/16 Q4(d)": {
+    "label": "Printers and plotters",
+    "description": "Selects printer and display types by use."
+  },
+  "2:0417/13/O/N/16 Q14(a)": {
+    "label": "Sensors and measurement",
+    "description": "Explains sensors and cameras in industrial robotics."
+  },
+  "2:0417/13/O/N/16 Q14(d)": {
+    "label": "3D printing",
+    "description": "Explains 3D printing a model."
+  },
+  "2:0417/11/M/J/16 Q1(a)": {
+    "label": "Direct data-entry devices",
+    "description": "Matches direct data entry devices to passport, ID and bank-card data."
+  },
+  "2:0417/11/M/J/16 Q1(b)": {
+    "label": "Direct data-entry devices",
+    "description": "Matches direct data entry devices to passport, ID and bank-card data."
+  },
+  "2:0417/11/M/J/16 Q1(c)": {
+    "label": "Direct data-entry devices",
+    "description": "Matches direct data entry devices to passport, ID and bank-card data."
+  },
+  "2:0417/11/M/J/16 Q1(d)": {
+    "label": "Direct data-entry devices",
+    "description": "Matches direct data entry devices to passport, ID and bank-card data."
+  },
+  "2:0417/12/M/J/16 Q1(a)": {
+    "label": "Input devices",
+    "description": "Identifies input hardware by task."
+  },
+  "2:0417/12/M/J/16 Q1(b)": {
+    "label": "Input devices",
+    "description": "Identifies input hardware by task."
+  },
+  "2:0417/12/M/J/16 Q1(c)": {
+    "label": "Input devices",
+    "description": "Identifies input hardware by task."
+  },
+  "2:0417/12/M/J/16 Q1(d)": {
+    "label": "Input devices",
+    "description": "Identifies input hardware by task."
+  },
+  "2:0417/12/M/J/16 Q7(b)": {
+    "label": "Input and output devices",
+    "description": "Identifies audio input and output hardware for VoIP."
+  },
+  "2:0417/13/M/J/16 Q1(a)": {
+    "label": "Input devices",
+    "description": "Selects input devices for text, pointing, temperature and games."
+  },
+  "2:0417/13/M/J/16 Q1(b)": {
+    "label": "Input devices",
+    "description": "Selects input devices for text, pointing, temperature and games."
+  },
+  "2:0417/13/M/J/16 Q1(c)": {
+    "label": "Input devices",
+    "description": "Selects input devices for text, pointing, temperature and games."
+  },
+  "2:0417/13/M/J/16 Q1(d)": {
+    "label": "Input devices",
+    "description": "Selects input devices for text, pointing, temperature and games."
+  },
+  "2:0417/12/F/M/16 Q3": {
+    "label": "Output devices",
+    "description": "Tests output device characteristics."
+  },
+  "2:0417/11/O/N/15 Q2": {
+    "label": "Printers and plotters",
+    "description": "Selects printer technology by output use."
+  },
+  "2:0417/11/O/N/15 Q5(a)": {
+    "label": "Input devices",
+    "description": "Identifies joystick, memory, and backup medium applications."
+  },
+  "2:0417/11/O/N/15 Q7(a)": {
+    "label": "Sensors and measurement",
+    "description": "Explains sensor-based data collection and presentation."
+  },
+  "2:0417/12/O/N/15 Q5(a)": {
+    "label": "Input devices",
+    "description": "Identifies laptop pointing and alternative input devices."
+  },
+  "2:0417/12/O/N/15 Q5(b)": {
+    "label": "Input devices",
+    "description": "Identifies laptop pointing and alternative input devices."
+  },
+  "2:0417/12/O/N/15 Q5(c)": {
+    "label": "Input devices",
+    "description": "Identifies laptop pointing and alternative input devices."
+  },
+  "2:0417/12/O/N/15 Q7(a)": {
+    "label": "Sensors and measurement",
+    "description": "Selects sensors and explains sensor position and monitoring."
+  },
+  "2:0417/13/O/N/15 Q2": {
+    "label": "Cameras and scanners",
+    "description": "Matches keyboard, scanner and webcam to capture tasks."
+  },
+  "2:0417/13/O/N/15 Q3": {
+    "label": "Optical mark recognition",
+    "description": "Explains MICR and OMR input."
+  },
+  "2:0417/13/O/N/15 Q9(a)": {
+    "label": "Sensors and measurement",
+    "description": "Explains sensor measurement and processing."
+  },
+  "2:0417/11/M/J/15 Q1(a)": {
+    "label": "Input devices",
+    "description": "Identifies input hardware."
+  },
+  "2:0417/11/M/J/15 Q1(b)": {
+    "label": "Output devices",
+    "description": "Identifies output hardware."
+  },
+  "2:0417/11/M/J/15 Q2": {
+    "label": "Sensors and measurement",
+    "description": "Matches MICR, sensors and trackerballs to input applications."
+  },
+  "2:0417/11/M/J/15 Q3": {
+    "label": "Printers and plotters",
+    "description": "Selects printer types by print application."
+  },
+  "2:0417/11/M/J/15 Q5(c)": {
+    "label": "Actuators and control outputs",
+    "description": "Identifies the motor used to open greenhouse windows."
+  },
+  "2:0417/11/M/J/15 Q7(a)": {
+    "label": "Sensors and measurement",
+    "description": "Selects sensors and explains alarm monitoring/control."
+  },
+  "2:0417/12/M/J/15 Q1(a)": {
+    "label": "Input devices",
+    "description": "Identifies PC input devices."
+  },
+  "2:0417/12/M/J/15 Q1(c)": {
+    "label": "Output devices",
+    "description": "Identifies PC output devices."
+  },
+  "2:0417/12/M/J/15 Q3": {
+    "label": "Input and output devices",
+    "description": "Matches input, output and storage devices to tasks."
+  },
+  "2:0417/12/M/J/15 Q5(a)": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies direct data entry devices and methods."
+  },
+  "2:0417/12/M/J/15 Q5(b)": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies direct data entry devices and methods."
+  },
+  "2:0417/12/M/J/15 Q5(c)": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies direct data entry devices and methods."
+  },
+  "2:0417/12/M/J/15 Q7(a)": {
+    "label": "Sensors and measurement",
+    "description": "Explains sensors and automated washing control."
+  },
+  "2:0417/13/M/J/15 Q1(a)": {
+    "label": "Input devices",
+    "description": "Identifies smartphone input devices."
+  },
+  "2:0417/13/M/J/15 Q2": {
+    "label": "Optical mark recognition",
+    "description": "Matches OMR/MICR/barcode readers to data capture."
+  },
+  "2:0417/13/M/J/15 Q9(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identifies sensors and explains feedback temperature control."
+  },
+  "2:0417/12/F/M/15 Q1(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identifies sensors and keypad as input devices."
+  },
+  "2:0417/12/F/M/15 Q1(b)": {
+    "label": "Actuators and control outputs",
+    "description": "Identifies actuators and display/light outputs."
+  },
+  "2:0417/12/F/M/15 Q3": {
+    "label": "Optical character recognition",
+    "description": "Selects graphics tablet, OCR, camera and joystick."
+  },
+  "2:0417/12/F/M/15 Q5(a)": {
+    "label": "Printers and plotters",
+    "description": "Identifies remote control, OMR and printer types."
+  },
+  "2:0417/12/F/M/15 Q5(b)": {
+    "label": "Optical mark recognition",
+    "description": "Identifies OMR for reading candidate examination answers."
+  },
+  "2:0417/12/F/M/15 Q5(c)": {
+    "label": "Printers and plotters",
+    "description": "Selects a laser printer for high-volume quality output."
+  },
+  "2:0417/12/F/M/15 Q8(a)": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies customer/card data entry in banking."
+  },
+  "2:0417/11/O/N/14 Q8(a)": {
+    "label": "Sensors and measurement",
+    "description": "Selects environmental sensors and distinguishes monitoring from control."
+  },
+  "2:0417/12/O/N/14 Q1(a)": {
+    "label": "Input devices",
+    "description": "Identifies laptop input devices."
+  },
+  "2:0417/12/O/N/14 Q1(b)": {
+    "label": "Output devices",
+    "description": "Identifies laptop output devices."
+  },
+  "2:0417/12/O/N/14 Q3": {
+    "label": "Printers and plotters",
+    "description": "Identifies printer applications."
+  },
+  "2:0417/12/O/N/14 Q15(a)": {
+    "label": "Barcode and QR readers",
+    "description": "Identifies barcode and card readers at EFTPOS."
+  },
+  "2:0417/13/O/N/14 Q1(a)": {
+    "label": "Input devices",
+    "description": "Identifies desktop input hardware."
+  },
+  "2:0417/13/O/N/14 Q1(b)": {
+    "label": "Output devices",
+    "description": "Identifies desktop output hardware."
+  },
+  "2:0417/13/O/N/14 Q2": {
+    "label": "Optical mark and character recognition",
+    "description": "Distinguishes MICR, OCR and OMR applications."
+  },
+  "2:0417/13/O/N/14 Q3": {
+    "label": "Printers and plotters",
+    "description": "Matches printers and readers to data capture and backup."
+  },
+  "2:0417/13/O/N/14 Q5(c)": {
+    "label": "Sensors and measurement",
+    "description": "Identifies a temperature sensor as an input device."
+  },
+  "2:0417/13/O/N/14 Q13(e)": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies electronic card reader and input benefits."
+  },
+  "2:0417/13/O/N/14 Q13(f)": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies electronic card reader and input benefits."
+  },
+  "2:0417/11/M/J/14 Q2": {
+    "label": "Output devices",
+    "description": "Identifies output devices in control systems."
+  },
+  "2:0417/11/M/J/14 Q8(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identifies sensor input devices in a control system."
+  },
+  "2:0417/11/M/J/14 Q10(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identifies physical variables measured using sensors."
+  },
+  "2:0417/11/M/J/14 Q12(b)": {
+    "label": "Input and output devices",
+    "description": "Identifies audio input and output devices for recording and playback."
+  },
+  "2:0417/12/M/J/14 Q1": {
+    "label": "Input and output devices",
+    "description": "Identifies hardware from a device list."
+  },
+  "2:0417/12/M/J/14 Q2": {
+    "label": "Input devices",
+    "description": "Identifies input devices in phones."
+  },
+  "2:0417/12/M/J/14 Q5": {
+    "label": "Sensors and measurement",
+    "description": "Explains advantages of sensor-based measurement."
+  },
+  "2:0417/12/M/J/14 Q12(a)": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies card input device for attendance."
+  },
+  "2:0417/12/M/J/14 Q15(c)": {
+    "label": "Printers and plotters",
+    "description": "Selects printer type for a high-volume document run."
+  },
+  "2:0417/13/M/J/14 Q1": {
+    "label": "Input and output devices",
+    "description": "Identifies input, output and storage hardware."
+  },
+  "2:0417/13/M/J/14 Q5": {
+    "label": "Input devices",
+    "description": "Selects point-of-sale input devices."
+  },
+  "2:0417/13/M/J/14 Q10": {
+    "label": "Input devices",
+    "description": "Matches input equipment and automated production to tasks."
+  },
+  "2:0417/13/M/J/14 Q11(j)": {
+    "label": "Input devices",
+    "description": "Evaluates input devices for library checkout."
+  },
+  "2:0417/13/M/J/14 Q14": {
+    "label": "Optical mark recognition",
+    "description": "Matches OMR and input-interface devices to tasks."
+  },
+  "2:0417/13/M/J/14 Q15(a)": {
+    "label": "Sensors and measurement",
+    "description": "Explains sensor suitability for traffic measurement."
+  },
+  "2:0417/11/O/N/13 Q1": {
+    "label": "Input devices",
+    "description": "Recognises hardware input devices."
+  },
+  "2:0417/11/O/N/13 Q4(d)": {
+    "label": "Printers and plotters",
+    "description": "Identifies a printer suited to multipart stationery."
+  },
+  "2:0417/11/O/N/13 Q5": {
+    "label": "Direct data-entry devices",
+    "description": "Matches input devices to scanning, menu selection and data capture uses."
+  },
+  "2:0417/12/O/N/13 Q2": {
+    "label": "Output devices",
+    "description": "Selects hardware output devices."
+  },
+  "2:0417/12/O/N/13 Q4(a)": {
+    "label": "Input and output devices",
+    "description": "Matches output, drawing, control input and presentation devices to applications."
+  },
+  "2:0417/12/O/N/13 Q4(b)": {
+    "label": "Input and output devices",
+    "description": "Matches output, drawing, control input and presentation devices to applications."
+  },
+  "2:0417/12/O/N/13 Q4(c)": {
+    "label": "Input and output devices",
+    "description": "Matches output, drawing, control input and presentation devices to applications."
+  },
+  "2:0417/12/O/N/13 Q4(d)": {
+    "label": "Input and output devices",
+    "description": "Matches output, drawing, control input and presentation devices to applications."
+  },
+  "2:0417/12/O/N/13 Q4(e)": {
+    "label": "Input and output devices",
+    "description": "Matches output, drawing, control input and presentation devices to applications."
+  },
+  "2:0417/12/O/N/13 Q8(b)": {
+    "label": "Direct data-entry devices",
+    "description": "Selects an automatic card-data input device."
+  },
+  "2:0417/12/O/N/13 Q8(c)": {
+    "label": "Direct data-entry devices",
+    "description": "Evaluates card input compared with manual typing."
+  },
+  "2:0417/12/O/N/13 Q11(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identifies greenhouse sensors."
+  },
+  "2:0417/12/O/N/13 Q12(a)": {
+    "label": "Input devices",
+    "description": "Identifies retail transaction input devices."
+  },
+  "2:0417/13/O/N/13 Q1": {
+    "label": "Input and output devices",
+    "description": "Identifies input and output devices."
+  },
+  "2:0417/13/O/N/13 Q4": {
+    "label": "Output devices",
+    "description": "Matches input devices to POS, game, text, alarm and projector tasks."
+  },
+  "2:0417/13/O/N/13 Q13(a)": {
+    "label": "Output devices",
+    "description": "Identifies POS output devices."
+  },
+  "2:0417/13/O/N/13 Q13(b)": {
+    "label": "Direct data-entry devices",
+    "description": "Identifies the input device that reads payment-card data."
+  },
+  "2:0417/11/M/J/13 Q1": {
+    "label": "Output devices",
+    "description": "Identifies hardware output devices."
+  },
+  "2:0417/11/M/J/13 Q2": {
+    "label": "Input devices",
+    "description": "Selects hardware input devices."
+  },
+  "2:0417/11/M/J/13 Q4(b)": {
+    "label": "Sensors and measurement",
+    "description": "Identifies sensor input in a control system."
+  },
+  "2:0417/11/M/J/13 Q4(e)": {
+    "label": "Input devices",
+    "description": "Identifies a graphics input device."
+  },
+  "2:0417/11/M/J/13 Q8": {
+    "label": "Input devices",
+    "description": "Identifies input devices and the data they capture at a retail POS."
+  },
+  "2:0417/12/M/J/13 Q1": {
+    "label": "Input devices",
+    "description": "Identifies hardware input devices."
+  },
+  "2:0417/12/M/J/13 Q2": {
+    "label": "Output devices",
+    "description": "Selects hardware output devices."
+  },
+  "2:0417/12/M/J/13 Q3": {
+    "label": "Sensors and measurement",
+    "description": "Tests sensor input and printer suitability alongside other hardware facts."
+  },
+  "2:0417/13/M/J/13 Q3": {
+    "label": "Printers and plotters",
+    "description": "Tests printer and plotter applications alongside software statements."
+  },
+  "2:0417/13/M/J/13 Q6": {
+    "label": "Direct data-entry devices",
+    "description": "Matches bank-card, register, retail and game input devices."
+  },
+  "2:0417/13/M/J/13 Q8": {
+    "label": "Optical character recognition",
+    "description": "Explains optical character recognition and an application."
+  },
+  "2:0417/13/M/J/13 Q12(a)": {
+    "label": "Sensors and measurement",
+    "description": "Describes keypad and sensor inputs and feedback control."
+  },
+  "2:0417/11/O/N/12 Q1": {
+    "label": "Input devices",
+    "description": "Identify pictured peripherals."
+  },
+  "2:0417/11/O/N/12 Q2": {
+    "label": "Printers and plotters",
+    "description": "Identify laser printer and motor outputs."
+  },
+  "2:0417/11/O/N/12 Q4": {
+    "label": "Input and output devices",
+    "description": "Select multipart, sound, large-format, high-volume output devices and a pointing input."
+  },
+  "2:0417/11/O/N/12 Q12(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identify greenhouse sensors."
+  },
+  "2:0417/11/O/N/12 Q15": {
+    "label": "Optical mark and character recognition",
+    "description": "Describe OCR/OMR and compare them with keyboard entry."
+  },
+  "2:0417/12/O/N/12 Q1": {
+    "label": "Input and output devices",
+    "description": "Identify pictured input/output peripherals."
+  },
+  "2:0417/12/O/N/12 Q4": {
+    "label": "Optical mark recognition",
+    "description": "Match mouse, joystick, OMR, microphone and keypad to input tasks."
+  },
+  "2:0417/12/O/N/12 Q8(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identify measured weather variables and sensor uses."
+  },
+  "2:0417/12/O/N/12 Q13(a)": {
+    "label": "Barcode and QR readers",
+    "description": "Identify barcode, scale and keypad POS input devices."
+  },
+  "2:0417/13/O/N/12 Q1": {
+    "label": "Barcode and QR readers",
+    "description": "Identify illustrated input peripherals using barcode/chip/stripe readers and pointing-device choices."
+  },
+  "2:0417/13/O/N/12 Q4(d)": {
+    "label": "Printers and plotters",
+    "description": "Select inkjet photograph output."
+  },
+  "2:0417/13/O/N/12 Q8(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identify measured greenhouse variables."
+  },
+  "2:0417/11/M/J/12 Q1": {
+    "label": "Cameras and scanners",
+    "description": "Identify illustrated camera, keypad, scanner and pointing devices."
+  },
+  "2:0417/11/M/J/12 Q8(ii)": {
+    "label": "Cameras and scanners",
+    "description": "Identify the graphics tablet as an input device for retouching photographs."
+  },
+  "2:0417/11/M/J/12 Q8(iii)": {
+    "label": "Printers and plotters",
+    "description": "Select inkjet printer for photograph output."
+  },
+  "2:0417/11/M/J/12 Q8(iv)": {
+    "label": "Actuators and control outputs",
+    "description": "Identify motor actuator use in opening greenhouse windows."
+  },
+  "2:0417/11/M/J/12 Q8(v)": {
+    "label": "Optical mark recognition",
+    "description": "Identify OMR as examination-answer input."
+  },
+  "2:0417/11/M/J/12 Q10(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identify sensor types for monitoring river pollution."
+  },
+  "2:0417/12/M/J/12 Q1": {
+    "label": "Printers and plotters",
+    "description": "Identify monitor, printer, projector and speaker outputs."
+  },
+  "2:0417/12/M/J/12 Q2": {
+    "label": "Input devices",
+    "description": "Identify joystick and touchpad inputs."
+  },
+  "2:0417/12/M/J/12 Q8": {
+    "label": "Sensors and measurement",
+    "description": "Match sensor, OCR, barcode, webcam and light pen to direct-entry and input tasks."
+  },
+  "2:0417/12/M/J/12 Q12(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identify burglar-alarm sensor inputs."
+  },
+  "2:0417/13/M/J/12 Q1": {
+    "label": "Cameras and scanners",
+    "description": "Identify the camera, scanner and touch-pad input devices pictured."
+  },
+  "2:0417/13/M/J/12 Q2": {
+    "label": "Printers and plotters",
+    "description": "Identify monitor and plotter outputs."
+  },
+  "2:0417/13/M/J/12 Q4(a)": {
+    "label": "Printers and plotters",
+    "description": "Identify dot-matrix printing in harsh conditions."
+  },
+  "2:0417/13/M/J/12 Q4(b)": {
+    "label": "Audio input and output",
+    "description": "Identify microphone sound input."
+  },
+  "2:0417/13/M/J/12 Q4(c)": {
+    "label": "Output devices",
+    "description": "Select multimedia projector to display slides."
+  },
+  "2:0417/13/M/J/12 Q5": {
+    "label": "Sensors and measurement",
+    "description": "Choose weather-station sensors."
+  },
+  "2:0417/13/M/J/12 Q6": {
+    "label": "Optical mark recognition",
+    "description": "Match keyboard, OMR, chip reader and mouse to input tasks."
+  },
+  "2:0417/11/O/N/11 Q1": {
+    "label": "Optical mark recognition",
+    "description": "Identify barcode, chip, magnetic stripe and optical marks as direct-entry representations."
+  },
+  "2:0417/11/O/N/11 Q2": {
+    "label": "Output devices",
+    "description": "Identify buzzer and monitor output devices."
+  },
+  "2:0417/11/O/N/11 Q4": {
+    "label": "Audio input and output",
+    "description": "Choose microphone, remote, keyboard, card reader and joystick for specified input uses."
+  },
+  "2:0417/11/O/N/11 Q15(a)": {
+    "label": "Optical mark recognition",
+    "description": "Describe optical mark recognition and a suitable application."
+  },
+  "2:0417/11/O/N/11 Q15(b)": {
+    "label": "Optical character recognition",
+    "description": "Describe optical character recognition and a suitable application."
+  },
+  "2:0417/11/O/N/11 Q18(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identify sensors in a washing machine."
+  },
+  "2:0417/12/O/N/11 Q1": {
+    "label": "Output devices",
+    "description": "Identify illustrated output devices."
+  },
+  "2:0417/12/O/N/11 Q2": {
+    "label": "Optical mark recognition",
+    "description": "Identify graphics tablet and OMR input devices."
+  },
+  "2:0417/12/O/N/11 Q10(a)": {
+    "label": "Sensors and measurement",
+    "description": "Select sensors for a computer-controlled greenhouse."
+  },
+  "2:0417/13/O/N/11 Q1": {
+    "label": "Input devices",
+    "description": "Identify input peripherals from illustrations."
+  },
+  "2:0417/13/O/N/11 Q4(d)": {
+    "label": "Barcode and QR readers",
+    "description": "Identify the barcode reader used to scan products at a POS."
+  },
+  "2:0417/13/O/N/11 Q9(a)": {
+    "label": "Sensors and measurement",
+    "description": "Select physical patient variables measured with sensors."
+  },
+  "2:0417/11/M/J/11 Q1": {
+    "label": "Input devices",
+    "description": "Identify illustrated input peripherals."
+  },
+  "2:0417/11/M/J/11 Q2": {
+    "label": "Printers and plotters",
+    "description": "Recognise buzzer and plotter as output devices."
+  },
+  "2:0417/11/M/J/11 Q17(c)": {
+    "label": "Direct data-entry devices",
+    "description": "Identify data-entry methods for books and borrowers."
+  },
+  "2:0417/12/M/J/11 Q1": {
+    "label": "Output devices",
+    "description": "Identify illustrated output devices."
+  },
+  "2:0417/12/M/J/11 Q4": {
+    "label": "Input and output devices",
+    "description": "Select graphics/pointing input, sensors and output devices for uses."
+  },
+  "2:0417/12/M/J/11 Q11": {
+    "label": "Optical character recognition",
+    "description": "Match OCR, barcode and chip readers to data entry."
+  },
+  "2:0417/12/M/J/11 Q18(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identify light, temperature and moisture sensors for greenhouse monitoring."
+  },
+  "2:0417/13/M/J/11 Q1": {
+    "label": "Audio input and output",
+    "description": "Identify illustrated camera, pointing and audio input devices."
+  },
+  "2:0417/13/M/J/11 Q2": {
+    "label": "Input devices",
+    "description": "Identify graphics tablet and touchpad as inputs."
+  },
+  "2:0417/13/M/J/11 Q4": {
+    "label": "Sensors and measurement",
+    "description": "Choose barcode reader, printer, temperature sensor, graphics tablet and speaker for tasks."
+  },
+  "2:0417/13/M/J/11 Q7": {
+    "label": "Printers and plotters",
+    "description": "Match plotter, projector, buzzer and dot-matrix printer to tasks."
+  },
+  "2:0417/13/M/J/11 Q17(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identify burglar-alarm sensors and uses."
+  },
+  "2:0417/11/O/N/10 Q1": {
+    "label": "Audio input and output",
+    "description": "Identify illustrated input devices including numeric keypad and pointing/audio devices."
+  },
+  "2:0417/11/O/N/10 Q4": {
+    "label": "Sensors and measurement",
+    "description": "Select sensors, card readers, joystick, camera and OMR for their stated input tasks."
+  },
+  "2:0417/11/O/N/10 Q20": {
+    "label": "Printers and plotters",
+    "description": "Evaluate laser, inkjet and dot matrix printers for a car workshop."
+  },
+  "2:0417/12/O/N/10 Q1": {
+    "label": "Printers and plotters",
+    "description": "Identify illustrated monitors and printing/output devices."
+  },
+  "2:0417/12/O/N/10 Q4": {
+    "label": "Input and output devices",
+    "description": "Choose OCR, camera, printer, actuator and barcode input/output devices for given tasks."
+  },
+  "2:0417/12/O/N/10 Q13": {
+    "label": "Barcode and QR readers",
+    "description": "Match touch screen, barcode reader, keypad and graphics tablet to input uses."
+  },
+  "2:0417/12/O/N/10 Q20": {
+    "label": "Printers and plotters",
+    "description": "Justify laser, plotter and dot matrix output devices in a car manufacturer."
+  },
+  "2:0417/13/O/N/10 Q1": {
+    "label": "Input devices",
+    "description": "Identify illustrated input peripherals."
+  },
+  "2:0417/13/O/N/10 Q4": {
+    "label": "Sensors and measurement",
+    "description": "Match output devices, sensors, pointing devices and microphones to tasks."
+  },
+  "2:0417/13/O/N/10 Q13": {
+    "label": "Printers and plotters",
+    "description": "Match laser/dot-matrix printers, motors and speakers to output applications."
+  },
+  "2:0417/13/O/N/10 Q19(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identify sensors used to monitor weather variables."
+  },
+  "2:0417/13/O/N/10 Q20": {
+    "label": "Printers and plotters",
+    "description": "Evaluate printers for high-volume payroll output."
+  },
+  "2:0417/11/M/J/10 Q2": {
+    "label": "Input and output devices",
+    "description": "Distinguish output devices from storage and input devices."
+  },
+  "2:0417/11/M/J/10 Q4": {
+    "label": "Touch screens",
+    "description": "Match remote, keyboard, touch screen, chip reader and graphics tablet to appropriate input tasks."
+  },
+  "2:0417/11/M/J/10 Q10(a)": {
+    "label": "Sensors and measurement",
+    "description": "Select sensors for environmental measurements in a greenhouse."
+  },
+  "2:0417/11/M/J/10 Q10(d)": {
+    "label": "Printers and plotters",
+    "description": "Explain the suitability of a dot matrix printer in greenhouse conditions."
+  },
+  "2:0417/11/M/J/10 Q10(e)": {
+    "label": "Printers and plotters",
+    "description": "Explain advantages of inkjet printed readings."
+  },
+  "2:0417/12/M/J/10 Q2": {
+    "label": "Input and output devices",
+    "description": "Distinguish output devices from storage and input devices."
+  },
+  "2:0417/12/M/J/10 Q4": {
+    "label": "Touch screens",
+    "description": "Match remote, keyboard, touch screen, chip reader and graphics tablet to appropriate input tasks."
+  },
+  "2:0417/12/M/J/10 Q10(a)": {
+    "label": "Sensors and measurement",
+    "description": "Select sensors for environmental measurements in a greenhouse."
+  },
+  "2:0417/12/M/J/10 Q10(d)": {
+    "label": "Printers and plotters",
+    "description": "Explain the suitability of a dot matrix printer in greenhouse conditions."
+  },
+  "2:0417/12/M/J/10 Q10(e)": {
+    "label": "Printers and plotters",
+    "description": "Explain advantages of inkjet printed readings."
+  },
+  "2:0417/13/M/J/10 Q1": {
+    "label": "Output devices",
+    "description": "Identify illustrated output devices."
+  },
+  "2:0417/13/M/J/10 Q4": {
+    "label": "Input devices",
+    "description": "Match input devices to voiceovers, menu selection, PIN entry, registers and product scanning."
+  },
+  "2:0417/13/M/J/10 Q10(a)": {
+    "label": "Sensors and measurement",
+    "description": "Identify physical variables measured by patient-monitoring sensors."
+  },
+  "2:0417/13/M/J/10 Q10(d)": {
+    "label": "Printers and plotters",
+    "description": "Explain the suitability of a graph plotter for a continuous patient record."
+  },
+  "2:0417/13/M/J/10 Q10(e)": {
+    "label": "Input devices",
+    "description": "Explain light-pen input-device suitability during surgery."
+  },
+  "2:0417/1/O/N/09 Q1": {
+    "label": "Sensors and measurement",
+    "description": "Identify illustrated peripheral devices using camera, keyboard, scanner, sensor and output-device alternatives."
+  },
+  "2:0417/1/O/N/09 Q3": {
+    "label": "Printers and plotters",
+    "description": "Compare printer and plotter characteristics and applications."
+  },
+  "2:0417/1/O/N/09 Q4(a)": {
+    "label": "Input devices",
+    "description": "Choose the pointing input device used to select menu options."
+  },
+  "2:0417/1/O/N/09 Q4(d)": {
+    "label": "Audio input and output",
+    "description": "Choose a microphone for sound input."
+  },
+  "2:0417/1/O/N/09 Q12(a)": {
+    "label": "Sensors and measurement",
+    "description": "Select appropriate sensors in an automatic washing machine."
+  },
+  "2:0417/1/M/J/09 Q1": {
+    "label": "Optical mark recognition",
+    "description": "Identify direct-data-entry representations including barcodes, optical marks and magnetic characters."
+  },
+  "2:0417/1/M/J/09 Q2": {
+    "label": "Input and output devices",
+    "description": "Identify input peripherals among output devices."
+  },
+  "2:0417/1/M/J/09 Q15": {
+    "label": "Input devices",
+    "description": "Compare methods of capturing book and borrower data, as an application of input-device choice."
+  },
+  "3:0417/11/M/J/26 Q8(a)": {
+    "label": "Solid-state storage",
+    "description": "Evaluates portable solid-state storage for backup of confidential files."
+  },
+  "3:0417/13/M/J/26 Q2(b)": {
+    "label": "Backing storage",
+    "description": "Contrasts internal memory and backing storage."
+  },
+  "3:0417/13/M/J/26 Q2(c)": {
+    "label": "Backing storage",
+    "description": "Identifies examples of secondary backing storage."
+  },
+  "3:0417/11/O/N/25 Q9(b)": {
+    "label": "Optical storage",
+    "description": "Identifies optical and solid-state storage media."
+  },
+  "3:0417/12/O/N/25 Q4": {
+    "label": "Backing storage",
+    "description": "Compares internal memory with secondary backing storage."
+  },
+  "3:0417/12/O/N/25 Q10(a)": {
+    "label": "Magnetic tape and sequential access",
+    "description": "Evaluates magnetic tape for school-network backups."
+  },
+  "3:0417/13/O/N/25 Q12": {
+    "label": "Tape and flash backups",
+    "description": "Compares magnetic tape with portable SSD backup storage."
+  },
+  "3:0417/13/M/J/25 Q1": {
+    "label": "Optical storage",
+    "description": "Identifies optical storage-reading devices."
+  },
+  "3:0417/12/F/M/25 Q8": {
+    "label": "Solid-state and magnetic storage",
+    "description": "Identifies devices that read optical, magnetic and solid-state media."
+  },
+  "3:0417/11/O/N/24 Q3(a)": {
+    "label": "Backing storage",
+    "description": "Compares backing storage with internal memory."
+  },
+  "3:0417/11/O/N/24 Q3(b)": {
+    "label": "Backing storage",
+    "description": "Giving an example of backing storage."
+  },
+  "3:0417/12/O/N/24 Q5(b)": {
+    "label": "Backing storage",
+    "description": "Describes secondary backing-storage characteristics."
+  },
+  "3:0417/13/O/N/24 Q1(b)": {
+    "label": "Optical and magnetic storage",
+    "description": "Describing uses of Blu-ray and magnetic tape storage."
+  },
+  "3:0417/13/O/N/24 Q3": {
+    "label": "Solid-state and magnetic storage",
+    "description": "Compares SSD and HDD portable secondary storage."
+  },
+  "3:0417/12/M/J/24 Q14": {
+    "label": "Solid-state and magnetic storage",
+    "description": "Compares solid-state and magnetic secondary storage."
+  },
+  "3:0417/13/M/J/24 Q1": {
+    "label": "Solid-state storage",
+    "description": "Identifies pen drive and SSD as solid-state storage devices."
+  },
+  "3:0417/12/F/M/24 Q1": {
+    "label": "Solid-state storage",
+    "description": "Identifies flash memory and SD card as solid-state storage media."
+  },
+  "3:0417/11/O/N/23 Q9(a)": {
+    "label": "Solid-state and magnetic storage",
+    "description": "Chooses different purposes for SSD and HDD based on backing-storage capacity/speed."
+  },
+  "3:0417/12/O/N/23 Q8(c)": {
+    "label": "Solid-state storage",
+    "description": "Identifies solid-state camera storage."
+  },
+  "3:0417/12/O/N/23 Q8(d)": {
+    "label": "Optical storage",
+    "description": "Identifies Blu-ray optical storage for HD movies."
+  },
+  "3:0417/11/M/J/23 Q11": {
+    "label": "Solid-state and magnetic storage",
+    "description": "Compares SSD and HDD properties for portable storage."
+  },
+  "3:0417/12/M/J/23 Q12": {
+    "label": "Optical storage",
+    "description": "Compares Blu-ray and hard-disk movie storage and assesses backing-storage characteristics."
+  },
+  "3:0417/13/M/J/23 Q2(b)": {
+    "label": "Backing storage",
+    "description": "Identifies external nonvolatile backing storage."
+  },
+  "3:0417/13/M/J/23 Q3(b)": {
+    "label": "Backing storage",
+    "description": "Choosing storage devices for a newsletter."
+  },
+  "3:0417/11/O/N/22 Q12": {
+    "label": "Solid-state storage",
+    "description": "Compares pen drives with portable magnetic hard drives."
+  },
+  "3:0417/13/O/N/22 Q10": {
+    "label": "Magnetic, optical and solid-state storage",
+    "description": "Identifies magnetic and optical storage media and compares technologies."
+  },
+  "3:0417/12/M/J/22 Q6": {
+    "label": "Solid-state and magnetic storage",
+    "description": "Compares disadvantages of solid-state versus magnetic laptop storage."
+  },
+  "3:0417/13/M/J/22 Q1": {
+    "label": "Optical storage",
+    "description": "Identifies DVD-RAM drive and memory stick as storage devices."
+  },
+  "3:0417/12/F/M/22 Q3(b)": {
+    "label": "Solid-state and magnetic storage",
+    "description": "Compares solid-state and magnetic storage for laptop use."
+  },
+  "3:0417/12/M/J/21 Q3": {
+    "label": "Magnetic tape backups",
+    "description": "Using magnetic tape to back up a network."
+  },
+  "3:0417/13/M/J/21 Q1": {
+    "label": "Solid-state storage",
+    "description": "Includes SSD as backing storage."
+  },
+  "3:0417/13/M/J/21 Q14": {
+    "label": "Tape and flash backups",
+    "description": "Compares tape and flash memory for backups."
+  },
+  "3:0417/12/F/M/21 Q10(b)": {
+    "label": "Backing storage",
+    "description": "Classifies physical storage technologies."
+  },
+  "3:0417/11/O/N/20 Q1(b)": {
+    "label": "Optical storage",
+    "description": "Identifies optical storage drives."
+  },
+  "3:0417/12/O/N/20 Q1(a)": {
+    "label": "Solid-state storage",
+    "description": "Identifies solid-state storage media."
+  },
+  "3:0417/12/O/N/19 Q4": {
+    "label": "Backing storage",
+    "description": "Storage available within a smartphone."
+  },
+  "3:0417/13/O/N/19 Q2": {
+    "label": "Solid-state and magnetic storage",
+    "description": "Classifies hard disk, SD card, CD-ROM and memory stick by magnetic, optical and solid-state storage."
+  },
+  "3:0417/13/M/J/19 Q1": {
+    "label": "Solid-state and magnetic storage",
+    "description": "Classifies Blu-ray disc, hard disk, pen drive and flash memory card as magnetic, optical or solid-state media."
+  },
+  "3:0417/11/M/J/18 Q2": {
+    "label": "Optical storage",
+    "description": "Distinguishes magnetic tape, Blu-ray and DVD-RAM storage properties and uses."
+  },
+  "3:0417/12/M/J/18 Q5": {
+    "label": "Backing storage",
+    "description": "Identifies external storage media and distinguishes them from internal memory and non-storage peripherals."
+  },
+  "3:0417/13/M/J/18 Q10": {
+    "label": "Tape and flash backups",
+    "description": "Compares pen-drive and magnetic-tape backing storage for a home user's backup needs."
+  },
+  "3:0417/12/F/M/18 Q4": {
+    "label": "Optical storage",
+    "description": "Distinguishes optical CD, DVD and Blu-ray media by capacity and uses."
+  },
+  "3:0417/12/F/M/18 Q12(a)": {
+    "label": "Solid-state storage",
+    "description": "Compares a local SSD with cloud storage for a student’s data."
+  },
+  "3:0417/11/O/N/17 Q5": {
+    "label": "Solid-state and magnetic storage",
+    "description": "Solid-state and magnetic storage drives."
+  },
+  "3:0417/13/O/N/17 Q1": {
+    "label": "Magnetic, optical and solid-state storage",
+    "description": "Parts (a,c) identify Blu-ray optical media and serial-access magnetic tape."
+  },
+  "3:0417/11/M/J/17 Q1": {
+    "label": "Backing storage",
+    "description": "Identifying a hard disk as a storage device."
+  },
+  "3:0417/11/M/J/17 Q3": {
+    "label": "Magnetic tape and sequential access",
+    "description": "Tests a portable hard drive and magnetic tape backups alongside internal RAM/ROM statements."
+  },
+  "3:0417/12/M/J/17 Q6(b)": {
+    "label": "Optical storage",
+    "description": "Compares pen drive and CD-R storage for transporting school work."
+  },
+  "3:0417/12/O/N/16 Q6": {
+    "label": "Backing storage",
+    "description": "Selects media for databases, photos, films and backups."
+  },
+  "3:0417/11/O/N/15 Q3": {
+    "label": "Backing storage",
+    "description": "Selects storage media for booking data, photos, portable transfer and music."
+  },
+  "3:0417/11/O/N/15 Q5(c)": {
+    "label": "Backing storage",
+    "description": "Identifies backup storage."
+  },
+  "3:0417/11/O/N/15 Q12(f)": {
+    "label": "Backing storage",
+    "description": "Explains need for persistent secondary storage."
+  },
+  "3:0417/11/O/N/15 Q17": {
+    "label": "Optical storage",
+    "description": "Compares optical disc formats and uses."
+  },
+  "3:0417/13/O/N/15 Q11": {
+    "label": "Backing storage",
+    "description": "Compares storage media."
+  },
+  "3:0417/11/M/J/15 Q1(c)": {
+    "label": "Backing storage",
+    "description": "Identifies secondary storage devices."
+  },
+  "3:0417/11/M/J/15 Q5(b)": {
+    "label": "Direct and sequential storage access",
+    "description": "Identifies random/direct disk access."
+  },
+  "3:0417/12/M/J/15 Q1(b)": {
+    "label": "Backing storage",
+    "description": "Identifies storage hardware."
+  },
+  "3:0417/13/M/J/15 Q1(b)": {
+    "label": "Backing storage",
+    "description": "Identifies smartphone storage."
+  },
+  "3:0417/13/M/J/15 Q5(b)": {
+    "label": "Magnetic tape and sequential access",
+    "description": "Identifies sequential access."
+  },
+  "3:0417/12/F/M/15 Q2": {
+    "label": "Backing storage",
+    "description": "Matches storage media to photo, backup, film and payroll uses."
+  },
+  "3:0417/12/F/M/15 Q11(a)": {
+    "label": "Backing storage",
+    "description": "Explains why persistent backing storage is required."
+  },
+  "3:0417/12/O/N/14 Q2": {
+    "label": "Backing storage",
+    "description": "Identifies bank-card storage technologies."
+  },
+  "3:0417/12/O/N/14 Q5": {
+    "label": "Backing storage",
+    "description": "Tests storage capacity, access and rewritability facts."
+  },
+  "3:0417/12/O/N/14 Q14(a)": {
+    "label": "Backing storage",
+    "description": "Compares portable storage media."
+  },
+  "3:0417/12/O/N/14 Q14(b)": {
+    "label": "Backing storage",
+    "description": "Compares portable storage media."
+  },
+  "3:0417/13/O/N/14 Q1(c)": {
+    "label": "Backing storage",
+    "description": "Identifies secondary storage devices."
+  },
+  "3:0417/13/O/N/14 Q5(b)": {
+    "label": "Magnetic tape and sequential access",
+    "description": "Identifies sequential storage access."
+  },
+  "3:0417/13/O/N/14 Q13(c)": {
+    "label": "Backing storage",
+    "description": "Selects backing storage for database files."
+  },
+  "3:0417/13/O/N/14 Q17": {
+    "label": "Backing storage",
+    "description": "Explains distinct roles of backing storage and RAM."
+  },
+  "3:0417/11/M/J/14 Q3": {
+    "label": "Optical storage",
+    "description": "Compares hard disc and optical disc storage."
+  },
+  "3:0417/12/M/J/14 Q11(b)": {
+    "label": "Direct and sequential storage access",
+    "description": "Selects a storage medium supporting direct access and explains the choice."
+  },
+  "3:0417/13/M/J/14 Q11(a)": {
+    "label": "Direct and sequential storage access",
+    "description": "Selects storage media allowing rapid direct retrieval of records."
+  },
+  "3:0417/11/O/N/13 Q4(a)": {
+    "label": "Backing storage",
+    "description": "Selects a storage medium for a bank card."
+  },
+  "3:0417/11/O/N/13 Q4(c)": {
+    "label": "Optical storage",
+    "description": "Identifies a rewritable optical storage medium."
+  },
+  "3:0417/12/O/N/13 Q1": {
+    "label": "Solid-state and magnetic storage",
+    "description": "Identifies storage media including optical, magnetic and solid state."
+  },
+  "3:0417/12/O/N/13 Q8(a)": {
+    "label": "Direct and sequential storage access",
+    "description": "Identifies direct access for retrieving a database record from a hard disc."
+  },
+  "3:0417/12/O/N/13 Q14(b)": {
+    "label": "Backing storage",
+    "description": "Compares storage media for backups."
+  },
+  "3:0417/13/O/N/13 Q5": {
+    "label": "Optical storage",
+    "description": "Distinguishes storage access, optical capacity and online processing uses."
+  },
+  "3:0417/11/M/J/13 Q6": {
+    "label": "Backing storage",
+    "description": "Compares media and storage applications."
+  },
+  "3:0417/11/M/J/13 Q15": {
+    "label": "Backing storage",
+    "description": "Compares storage media and uses."
+  },
+  "3:0417/12/M/J/13 Q7": {
+    "label": "Magnetic, optical and solid-state storage",
+    "description": "Matches optical, magnetic and flash media to uses."
+  },
+  "3:0417/13/M/J/13 Q2": {
+    "label": "Backing storage",
+    "description": "Identifies secondary storage media."
+  },
+  "3:0417/11/O/N/12 Q3": {
+    "label": "Solid-state storage",
+    "description": "Identify flash memory as solid-state storage used in a mobile phone."
+  },
+  "3:0417/12/O/N/12 Q2": {
+    "label": "Magnetic storage",
+    "description": "Identify magnetic-disk backing storage."
+  },
+  "3:0417/12/O/N/12 Q3": {
+    "label": "Optical storage",
+    "description": "Assess optical-disc capacity and flash-card storage uses."
+  },
+  "3:0417/13/O/N/12 Q4(a)": {
+    "label": "Magnetic storage",
+    "description": "Choose magnetic disk for server data storage."
+  },
+  "3:0417/13/O/N/12 Q4(c)": {
+    "label": "Optical storage",
+    "description": "Identify read-only optical storage."
+  },
+  "3:0417/11/M/J/12 Q2": {
+    "label": "Optical storage",
+    "description": "Identify DVD-R and magnetic tape as data storage."
+  },
+  "3:0417/11/M/J/12 Q8(i)": {
+    "label": "Optical storage",
+    "description": "Select Blu-ray as storage for high-definition movie data."
+  },
+  "3:0417/12/M/J/12 Q6": {
+    "label": "Tape and flash backups",
+    "description": "Match disk, Blu-ray, pen drive and tape storage to use cases."
+  },
+  "3:0417/13/M/J/12 Q1": {
+    "label": "Solid-state storage",
+    "description": "Identify the flash-memory card and magnetic disk storage media pictured."
+  },
+  "3:0417/13/M/J/12 Q4(e)": {
+    "label": "Magnetic tape and sequential access",
+    "description": "Select magnetic tape for server backups."
+  },
+  "3:0417/11/O/N/11 Q6": {
+    "label": "Optical storage",
+    "description": "Compare memory-stick and CD portability and reusability for student work."
+  },
+  "3:0417/12/O/N/11 Q3": {
+    "label": "Optical storage",
+    "description": "Compare CD and DVD storage capacities."
+  },
+  "3:0417/12/O/N/11 Q4": {
+    "label": "Direct and sequential storage access",
+    "description": "Choose storage for backups, file transport, software distribution, rapid access and photographs."
+  },
+  "3:0417/13/O/N/11 Q2": {
+    "label": "Optical storage",
+    "description": "Identify CD-RW and hard disk as data storage."
+  },
+  "3:0417/13/O/N/11 Q4(a)": {
+    "label": "Magnetic tape and sequential access",
+    "description": "Select magnetic tape for server backups."
+  },
+  "3:0417/13/O/N/11 Q4(c)": {
+    "label": "Optical storage",
+    "description": "Identify rewritable optical storage."
+  },
+  "3:0417/13/O/N/11 Q6": {
+    "label": "Magnetic, optical and solid-state storage",
+    "description": "Explain suitable optical-media uses and compare random access with magnetic tape."
+  },
+  "3:0417/11/M/J/11 Q13": {
+    "label": "Optical storage",
+    "description": "Identify optical media and compare them with fixed disks."
+  },
+  "3:0417/12/M/J/11 Q2": {
+    "label": "Optical storage",
+    "description": "Identify DVD-RAM and memory-stick storage."
+  },
+  "3:0417/13/M/J/11 Q12": {
+    "label": "Backing storage",
+    "description": "Explain the need for permanent backing storage despite large main memory."
+  },
+  "3:0417/11/O/N/10 Q2": {
+    "label": "Magnetic, optical and solid-state storage",
+    "description": "Identify magnetic and optical storage media."
+  },
+  "3:0417/11/O/N/10 Q11": {
+    "label": "Backing storage",
+    "description": "Explain why backing storage is needed in addition to internal memory."
+  },
+  "3:0417/11/O/N/10 Q13": {
+    "label": "Optical storage",
+    "description": "Match optical, fixed disk, tape and pen-drive storage to applications and backup."
+  },
+  "3:0417/12/O/N/10 Q2": {
+    "label": "Optical storage",
+    "description": "Identify Blu-ray and CD-ROM optical media."
+  },
+  "3:0417/12/O/N/10 Q11": {
+    "label": "Optical storage",
+    "description": "Explain magnetic tape, CD-R and DVD-ROM applications."
+  },
+  "3:0417/13/O/N/10 Q2": {
+    "label": "Solid-state storage",
+    "description": "Recognise flash-memory cards and magnetic disks as storage media."
+  },
+  "3:0417/13/O/N/10 Q11": {
+    "label": "Optical storage",
+    "description": "Explain uses of pen drives, Blu-ray and fixed hard drives."
+  },
+  "3:0417/11/M/J/10 Q1": {
+    "label": "Backing storage",
+    "description": "Identify backing storage media from illustrations."
+  },
+  "3:0417/11/M/J/10 Q6": {
+    "label": "Optical storage",
+    "description": "Compare pen drives and CDs for storing and transporting student work."
+  },
+  "3:0417/12/M/J/10 Q1": {
+    "label": "Backing storage",
+    "description": "Identify backing storage media from illustrations."
+  },
+  "3:0417/12/M/J/10 Q6": {
+    "label": "Optical storage",
+    "description": "Compare pen drives and CDs for storing and transporting student work."
+  },
+  "3:0417/13/M/J/10 Q2": {
+    "label": "Magnetic, optical and solid-state storage",
+    "description": "Identify optical and magnetic storage media."
+  },
+  "3:0417/13/M/J/10 Q6": {
+    "label": "Magnetic, optical and solid-state storage",
+    "description": "Compare optical media with magnetic tape and fixed hard disks."
+  },
+  "3:0417/1/O/N/09 Q2": {
+    "label": "Backing storage",
+    "description": "Identify backing storage devices among input and output devices."
+  },
+  "3:0417/1/O/N/09 Q4(c)": {
+    "label": "Backing storage",
+    "description": "Choose removable storage for moving a large file."
+  },
+  "4:0417/11/M/J/26 Q8(b)": {
+    "label": "Cloud storage and computing",
+    "description": "Assesses cloud backup risks and network-dependent access."
+  },
+  "4:0417/12/M/J/26 Q4": {
+    "label": "Malware and virus protection",
+    "description": "Explains computer-virus behaviour and its security implications."
+  },
+  "4:0417/12/M/J/26 Q13": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Explains WLAN characteristics, benefits, drawbacks and network types."
+  },
+  "4:0417/13/M/J/26 Q3": {
+    "label": "Network hardware",
+    "description": "Explains the purpose of a NIC for network communication."
+  },
+  "4:0417/12/F/M/26 Q5(c)": {
+    "label": "Cloud storage and computing",
+    "description": "Evaluates cloud storage rather than a local portable SSD."
+  },
+  "4:0417/12/F/M/26 Q6": {
+    "label": "Malware and virus protection",
+    "description": "Distinguishes antivirus and antimalware protection and explains why both are needed."
+  },
+  "4:0417/12/F/M/26 Q8": {
+    "label": "Electronic conferencing",
+    "description": "Evaluates replacing landline telephones with network-based VoIP."
+  },
+  "4:0417/12/F/M/26 Q11": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Assesses WAN characteristics and other network types."
+  },
+  "4:0417/11/O/N/25 Q8(a)": {
+    "label": "Cloud storage and computing",
+    "description": "Explain cloud computing and network-based storage and software."
+  },
+  "4:0417/11/O/N/25 Q9(a)": {
+    "label": "Network security and confidentiality",
+    "description": "Explains secure file upload from portable media with precautions against malicious files and disclosure."
+  },
+  "4:0417/12/O/N/25 Q10(b)": {
+    "label": "Wi-Fi and Bluetooth",
+    "description": "Explains Bluetooth headphone pairing and connection."
+  },
+  "4:0417/12/O/N/25 Q11": {
+    "label": "Network security and confidentiality",
+    "description": "Explains encryption of confidential email and encrypted data transfer."
+  },
+  "4:0417/13/O/N/25 Q4": {
+    "label": "Biometric authentication",
+    "description": "Evaluates biometric voice-recognition and zero-login authentication."
+  },
+  "4:0417/13/O/N/25 Q7": {
+    "label": "Electronic conferencing",
+    "description": "Assesses video-conference equipment, software and benefits."
+  },
+  "4:0417/11/M/J/25 Q9": {
+    "label": "Network hardware",
+    "description": "Explains a hub and its drawbacks on a LAN."
+  },
+  "4:0417/11/M/J/25 Q13": {
+    "label": "Passwords and authentication",
+    "description": "Explains hacking and password rules to protect against it."
+  },
+  "4:0417/12/M/J/25 Q3": {
+    "label": "Biometric authentication",
+    "description": "Evaluates handprint-scanner input for pupil registration rather than magnetic cards."
+  },
+  "4:0417/12/M/J/25 Q9": {
+    "label": "Wi-Fi and Bluetooth",
+    "description": "Explains network switches and connecting a smart TV to Wi-Fi."
+  },
+  "4:0417/12/M/J/25 Q11": {
+    "label": "Cloud storage and computing",
+    "description": "Assesses transferring project files between computers, including cloud upload/download."
+  },
+  "4:0417/13/M/J/25 Q7": {
+    "label": "Cloud storage and computing",
+    "description": "Defines private cloud and explains cloud data storage/management for collaboration."
+  },
+  "4:0417/12/F/M/25 Q5(a)": {
+    "label": "Network security and confidentiality",
+    "description": "Evaluates cloud gaming excluding personal-data protection."
+  },
+  "4:0417/12/F/M/25 Q9": {
+    "label": "Wi-Fi and Bluetooth",
+    "description": "Explains NIC purpose and pairing Bluetooth headphones to a computer."
+  },
+  "4:0417/11/O/N/24 Q3(c)": {
+    "label": "Cloud storage and computing",
+    "description": "Evaluates cloud storage as network-based data storage."
+  },
+  "4:0417/11/O/N/24 Q7": {
+    "label": "Routers and network addressing",
+    "description": "Explains router functions and routing data packets."
+  },
+  "4:0417/11/O/N/24 Q8": {
+    "label": "Authentication tokens",
+    "description": "Explains physical tokens used for authentication. Specifies security precautions when downloading an email attachment."
+  },
+  "4:0417/11/O/N/24 Q10": {
+    "label": "Electronic conferencing",
+    "description": "Explains VoIP and collaborative sharing/management of a cloud report."
+  },
+  "4:0417/12/O/N/24 Q9": {
+    "label": "Routers and network addressing",
+    "description": "Explains router operations and connecting devices to the internet."
+  },
+  "4:0417/12/O/N/24 Q10": {
+    "label": "Authentication tokens",
+    "description": "Explains electronic-token authentication and antivirus/antimalware protection."
+  },
+  "4:0417/13/O/N/24 Q4(a)": {
+    "label": "Routers and network addressing",
+    "description": "Explains switch and router operation."
+  },
+  "4:0417/13/O/N/24 Q4(b)": {
+    "label": "Network hardware",
+    "description": "Explains use of network bridges."
+  },
+  "4:0417/13/O/N/24 Q4(c)": {
+    "label": "Passwords and authentication",
+    "description": "Evaluates passwords as protection for privacy and confidentiality."
+  },
+  "4:0417/11/M/J/24 Q3": {
+    "label": "Passwords and authentication",
+    "description": "Selects a strong password and a method of avoiding password interception."
+  },
+  "4:0417/11/M/J/24 Q6": {
+    "label": "Electronic conferencing",
+    "description": "Compares audio- and video-conferencing for remote employees."
+  },
+  "4:0417/12/M/J/24 Q3": {
+    "label": "Two-factor authentication",
+    "description": "Defines two-factor authentication and gives examples."
+  },
+  "4:0417/12/M/J/24 Q6": {
+    "label": "Electronic conferencing",
+    "description": "Defines electronic conferencing and justifies the required hardware."
+  },
+  "4:0417/12/M/J/24 Q12": {
+    "label": "Authentication and passwords",
+    "description": "Explains shoulder surfing and measures against it."
+  },
+  "4:0417/13/M/J/24 Q3": {
+    "label": "Biometric authentication",
+    "description": "Explains zero-login authentication and names biometric methods."
+  },
+  "4:0417/13/M/J/24 Q6": {
+    "label": "Electronic conferencing",
+    "description": "Compares web/video conferencing and specifies conferencing equipment/software."
+  },
+  "4:0417/13/M/J/24 Q12": {
+    "label": "Network security and confidentiality",
+    "description": "Explains key logging and preventative security measures."
+  },
+  "4:0417/12/F/M/24 Q12": {
+    "label": "Cloud storage and computing",
+    "description": "Describes storage and management of data through cloud computing."
+  },
+  "4:0417/11/O/N/23 Q5": {
+    "label": "Routers and network addressing",
+    "description": "Compares bridge and router network devices. Explains IP addressing in computer networks. Explains routing-table function in network traffic."
+  },
+  "4:0417/11/O/N/23 Q7": {
+    "label": "Biometric authentication",
+    "description": "Assesses weak-password security risks. Identifies encryption, biometrics, digital certificates and firewall security. Explains password-reuse security risks across accounts."
+  },
+  "4:0417/12/O/N/23 Q3": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Identifies network communication hardware and explains its functions."
+  },
+  "4:0417/12/O/N/23 Q8(a)": {
+    "label": "Cloud storage and computing",
+    "description": "Identifies cloud storage from its internet-based description."
+  },
+  "4:0417/12/O/N/23 Q10(d)": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Distinguishes WAN and WLAN network types."
+  },
+  "4:0417/13/O/N/23 Q4": {
+    "label": "Biometric authentication",
+    "description": "Explains authentication using user ID/password and biometric methods."
+  },
+  "4:0417/13/O/N/23 Q5": {
+    "label": "Cloud storage and computing",
+    "description": "Evaluates local SSD versus cloud-dependent laptop data storage."
+  },
+  "4:0417/11/M/J/23 Q2(d)": {
+    "label": "Network hardware",
+    "description": "Identifies the NIC as the board enabling network connection."
+  },
+  "4:0417/11/M/J/23 Q3": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Identifies communication methods for transferring photographs to a school network."
+  },
+  "4:0417/11/M/J/23 Q6": {
+    "label": "Biometric authentication",
+    "description": "Evaluates password strength and biometric two-factor authentication."
+  },
+  "4:0417/11/M/J/23 Q7(b)": {
+    "label": "Cloud storage and computing",
+    "description": "Explains collaborative sharing of documentation through cloud services."
+  },
+  "4:0417/11/M/J/23 Q7(c)": {
+    "label": "Electronic conferencing",
+    "description": "Evaluates video-conferencing drawbacks relative to in-person meetings."
+  },
+  "4:0417/12/M/J/23 Q6": {
+    "label": "Passwords and authentication",
+    "description": "Assesses password-change risks and digital certificates for authentication."
+  },
+  "4:0417/12/M/J/23 Q8": {
+    "label": "Electronic conferencing",
+    "description": "Defines and evaluates web-conferencing for holiday revision lessons."
+  },
+  "4:0417/13/M/J/23 Q2(a)": {
+    "label": "Network hardware",
+    "description": "Identifies a NIC from its LAN-connection function."
+  },
+  "4:0417/13/M/J/23 Q6": {
+    "label": "Two-factor authentication",
+    "description": "Assesses forms and purpose of two-factor authentication."
+  },
+  "4:0417/13/M/J/23 Q9": {
+    "label": "Electronic conferencing",
+    "description": "Assesses audio-conferencing meaning, comparison with video conferencing and required equipment/software."
+  },
+  "4:0417/12/F/M/23 Q6": {
+    "label": "Wi-Fi and Bluetooth",
+    "description": "Identifies home devices connected using Bluetooth wireless networking."
+  },
+  "4:0417/12/F/M/23 Q11": {
+    "label": "Malware and virus protection",
+    "description": "Assesses virus effects, prevention, detection and quarantine."
+  },
+  "4:0417/11/O/N/22 Q3": {
+    "label": "Passwords and authentication",
+    "description": "Contrasts strong and weak passwords using security properties."
+  },
+  "4:0417/11/O/N/22 Q6": {
+    "label": "Biometric authentication",
+    "description": "Evaluates facial recognition versus manual screening and identifies biometric data."
+  },
+  "4:0417/12/O/N/22 Q4": {
+    "label": "Passwords and authentication",
+    "description": "Evaluates weak personal passwords and protection from keylogging spyware."
+  },
+  "4:0417/12/O/N/22 Q9(a)": {
+    "label": "Cloud storage and computing",
+    "description": "Explains the meaning of cloud computing."
+  },
+  "4:0417/12/O/N/22 Q9(b)": {
+    "label": "Cloud storage and computing",
+    "description": "Explains issues associated with storing data in cloud services."
+  },
+  "4:0417/12/O/N/22 Q9(c)": {
+    "label": "Biometric authentication",
+    "description": "Evaluates biometric authentication as an alternative to typed passwords."
+  },
+  "4:0417/13/O/N/22 Q8": {
+    "label": "Biometric authentication",
+    "description": "Evaluates handprint biometrics against keypad access and identifies other biometrics."
+  },
+  "4:0417/13/O/N/22 Q15(b)": {
+    "label": "Network security and confidentiality",
+    "description": "Explains encryption and its role in protecting confidential information during transfer."
+  },
+  "4:0417/11/M/J/22 Q1": {
+    "label": "Network hardware",
+    "description": "Identifies network bridge and hub hardware."
+  },
+  "4:0417/11/M/J/22 Q4": {
+    "label": "Cloud storage and computing",
+    "description": "Compares local memory-stick use with cloud storage access and control."
+  },
+  "4:0417/11/M/J/22 Q12(c)": {
+    "label": "Passwords and authentication",
+    "description": "Explain user IDs and passwords."
+  },
+  "4:0417/12/M/J/22 Q3": {
+    "label": "Routers and network addressing",
+    "description": "Identifies modem router switch and NIC by their transmission and connection functions."
+  },
+  "4:0417/12/M/J/22 Q15(a)": {
+    "label": "Cloud storage and computing",
+    "description": "Explains network-based cloud storage and uses."
+  },
+  "4:0417/12/M/J/22 Q15(b)": {
+    "label": "Network security and confidentiality",
+    "description": "Describes security issues affecting remotely stored data."
+  },
+  "4:0417/13/M/J/22 Q4": {
+    "label": "Cloud storage and computing",
+    "description": "Evaluates benefits and drawbacks of cloud rather than local storage."
+  },
+  "4:0417/13/M/J/22 Q8": {
+    "label": "Passwords and authentication",
+    "description": "Compares authentication and security implications of replacing magnetic stripe hotel keys with RFID cards."
+  },
+  "4:0417/13/M/J/22 Q9(a)": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Explains addressing devices on a network."
+  },
+  "4:0417/13/M/J/22 Q9(b)": {
+    "label": "Routers and network addressing",
+    "description": "Explains inter-network packet routing."
+  },
+  "4:0417/13/M/J/22 Q9(c)": {
+    "label": "Firewalls and network security",
+    "description": "Explains firewall filtering to protect the IoT network."
+  },
+  "4:0417/12/F/M/22 Q13(a)": {
+    "label": "Network hardware",
+    "description": "Identifies network hardware needed to connect household devices to the internet."
+  },
+  "4:0417/12/F/M/22 Q13(d)": {
+    "label": "Passwords and authentication",
+    "description": "Explains limitations of user-ID/password authentication and proposes more secure user identification."
+  },
+  "4:0417/11/O/N/21 Q7": {
+    "label": "Wi-Fi and Bluetooth",
+    "description": "Explains pairing and connecting a smartphone to another device using Bluetooth."
+  },
+  "4:0417/11/O/N/21 Q8(b)": {
+    "label": "Passwords and authentication",
+    "description": "Matches facial voice and password authentication methods to their security characteristics."
+  },
+  "4:0417/11/O/N/21 Q11(b)": {
+    "label": "Passwords and authentication",
+    "description": "State strong-password rules."
+  },
+  "4:0417/12/O/N/21 Q4": {
+    "label": "Routers and network addressing",
+    "description": "Identifies switch hub router and bridge from their packet-forwarding or network-connection roles."
+  },
+  "4:0417/12/O/N/21 Q5": {
+    "label": "Network security and confidentiality",
+    "description": "Describes security measures for wireless IoT data and home-device control."
+  },
+  "4:0417/12/O/N/21 Q14(a)": {
+    "label": "Firewalls and network security",
+    "description": "Explains firewall protection and traffic filtering for a college network."
+  },
+  "4:0417/13/O/N/21 Q5": {
+    "label": "Passwords and authentication",
+    "description": "Defines encryption and describes ways to prevent disclosure or capture of passwords."
+  },
+  "4:0417/11/M/J/21 Q7(d)": {
+    "label": "Network security and confidentiality",
+    "description": "Evaluates methods securing medical records."
+  },
+  "4:0417/11/M/J/21 Q8": {
+    "label": "Network hardware",
+    "description": "Compares network switch and hub forwarding behaviour."
+  },
+  "4:0417/13/M/J/21 Q7(a)": {
+    "label": "Passwords and authentication",
+    "description": "Explains security risk of default router passwords."
+  },
+  "4:0417/13/M/J/21 Q7(b)": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Describes joining a wireless network."
+  },
+  "4:0417/13/M/J/21 Q7(c)": {
+    "label": "Cloud storage and computing",
+    "description": "Explains network/cloud file transfer when email size limits prevent attachments."
+  },
+  "4:0417/13/M/J/21 Q7(d)": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Describes preventative measures protecting network data."
+  },
+  "4:0417/12/F/M/21 Q9(b)": {
+    "label": "Biometric authentication",
+    "description": "Compares facial-recognition input against OMR registration."
+  },
+  "4:0417/12/F/M/21 Q10(a)": {
+    "label": "Cloud storage and computing",
+    "description": "Explains cloud storage and its advantages over local storage."
+  },
+  "4:0417/12/F/M/21 Q12": {
+    "label": "Firewalls and network security",
+    "description": "Evaluates firewall protection between LAN and internet."
+  },
+  "4:0417/11/O/N/20 Q3": {
+    "label": "Routers and network addressing",
+    "description": "Identifies network hardware and explains router addressing and routing."
+  },
+  "4:0417/11/O/N/20 Q9": {
+    "label": "Authentication and passwords",
+    "description": "Evaluates methods to protect sensitive data on a lost laptop."
+  },
+  "4:0417/13/O/N/20 Q9(b)": {
+    "label": "Malware and virus protection",
+    "description": "Explains safe handling and malware scanning of email attachments."
+  },
+  "4:0417/13/O/N/20 Q9(c)": {
+    "label": "Malware and virus protection",
+    "description": "Describes effects of computer viruses."
+  },
+  "4:0417/11/M/J/20 Q6": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Distinguishes LAN, WAN and WLAN coverage and connection methods."
+  },
+  "4:0417/11/M/J/20 Q10(b)": {
+    "label": "Biometric authentication",
+    "description": "Compares biometric input and magnetic card data capture for registration."
+  },
+  "4:0417/11/M/J/20 Q10(c)": {
+    "label": "Biometric authentication",
+    "description": "Identifies biometric methods distinct from fingerprints."
+  },
+  "4:0417/12/F/M/20 Q7": {
+    "label": "Biometric authentication",
+    "description": "Evaluates biometric authentication and facial-recognition security limitations."
+  },
+  "4:0417/12/F/M/20 Q10(c)": {
+    "label": "Passwords and authentication",
+    "description": "Assesses security-question suitability for banking authentication."
+  },
+  "4:0417/11/O/N/19 Q3": {
+    "label": "Electronic conferencing",
+    "description": "Compares international video-conferencing with face-to-face meetings, including advantages and drawbacks."
+  },
+  "4:0417/11/O/N/19 Q6": {
+    "label": "Wi-Fi and Bluetooth",
+    "description": "Compares Bluetooth and Wi-Fi characteristics and uses."
+  },
+  "4:0417/11/O/N/19 Q14": {
+    "label": "Cloud storage and computing",
+    "description": "Evaluates cloud-hosted applications against locally installed software."
+  },
+  "4:0417/12/O/N/19 Q6": {
+    "label": "Wi-Fi and Bluetooth",
+    "description": "Describes installing a local school network, router forwarding, and Wi-Fi data transmission."
+  },
+  "4:0417/13/O/N/19 Q4": {
+    "label": "Routers and network addressing",
+    "description": "Explains router purpose in connecting and directing data between networks."
+  },
+  "4:0417/13/O/N/19 Q14": {
+    "label": "Wi-Fi and Bluetooth",
+    "description": "Explains how a computer uses Bluetooth to connect with a device."
+  },
+  "4:0417/13/O/N/19 Q15": {
+    "label": "Biometric authentication",
+    "description": "Evaluates biometric authentication for controlling access to a computer system."
+  },
+  "4:0417/12/M/J/19 Q6(b)(ii)": {
+    "label": "Malware and virus protection",
+    "description": "Explains protection against email-borne viruses."
+  },
+  "4:0417/13/M/J/19 Q7": {
+    "label": "Wi-Fi and Bluetooth",
+    "description": "Compares hubs and switches and explains Bluetooth connection between tablet and printer."
+  },
+  "4:0417/12/F/M/19 Q1": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Identifies LAN, WAN and WLAN from scale, cabling and interconnection descriptions."
+  },
+  "4:0417/12/F/M/19 Q4": {
+    "label": "Routers and network addressing",
+    "description": "Explains router packet addressing and forwarding between networks."
+  },
+  "4:0417/12/F/M/19 Q5": {
+    "label": "Malware and virus protection",
+    "description": "Explains a computer virus as a security threat in an email attachment."
+  },
+  "4:0417/12/F/M/19 Q14": {
+    "label": "Passwords and authentication",
+    "description": "Explains encryption's protection of data and distinguishes authentication preventing unauthorised computer access."
+  },
+  "4:0417/11/O/N/18 Q5": {
+    "label": "Cloud storage and computing",
+    "description": "Evaluates cloud storage advantages and disadvantages for festival records."
+  },
+  "4:0417/12/O/N/18 Q3": {
+    "label": "Passwords and authentication",
+    "description": "Applies strong-password principles and secure password-management practices on a school network."
+  },
+  "4:0417/12/O/N/18 Q9": {
+    "label": "Routers and network addressing",
+    "description": "Explains router forwarding of data packets between networks."
+  },
+  "4:0417/13/O/N/18 Q2": {
+    "label": "Routers and network addressing",
+    "description": "Identifies hub, switch and router roles in a network."
+  },
+  "4:0417/13/O/N/18 Q9": {
+    "label": "Electronic conferencing",
+    "description": "Explains video-conferencing and evaluates it against face-to-face meetings."
+  },
+  "4:0417/13/O/N/18 Q11(a)": {
+    "label": "Passwords and authentication",
+    "description": "Identify alternatives to passwords."
+  },
+  "4:0417/13/O/N/18 Q14": {
+    "label": "Malware and virus protection",
+    "description": "Explains virus effects and keylogging as a data-security threat."
+  },
+  "4:0417/11/M/J/18 Q3": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Identifies WAN between London and New York and cabled LAN within an office."
+  },
+  "4:0417/11/M/J/18 Q12(a)": {
+    "label": "Electronic conferencing",
+    "description": "Identifies additional conferencing input/output equipment for the remote design meeting."
+  },
+  "4:0417/11/M/J/18 Q12(b)": {
+    "label": "Electronic conferencing",
+    "description": "Explains problems with video-conferencing instead of a face-to-face international design meeting."
+  },
+  "4:0417/11/M/J/18 Q12(c)": {
+    "label": "Network security and confidentiality",
+    "description": "Explains encryption and why it protects transmitted documents."
+  },
+  "4:0417/12/M/J/18 Q3": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Classifies LAN, WAN and WLAN from cabling, geographical reach and wireless use."
+  },
+  "4:0417/12/M/J/18 Q4(d)": {
+    "label": "Passwords and authentication",
+    "description": "Identifies PIN authentication for a debit-card payment."
+  },
+  "4:0417/12/M/J/18 Q11": {
+    "label": "Malware and virus protection",
+    "description": "Explains virus infection effects and anti-virus scanning and protection against malware."
+  },
+  "4:0417/12/M/J/18 Q12": {
+    "label": "Electronic conferencing",
+    "description": "Compares audio-conferencing with video-conferencing, including advantages in the stated supplier context."
+  },
+  "4:0417/12/M/J/18 Q15(a)": {
+    "label": "Biometric authentication",
+    "description": "Compares biometric authentication with other methods of protecting bank customer data."
+  },
+  "4:0417/13/M/J/18 Q13": {
+    "label": "Electronic conferencing",
+    "description": "Compares online training and web conferencing with video conferencing as network-based communication."
+  },
+  "4:0417/13/M/J/18 Q16": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Describes wireless LAN characteristics compared with a cabled LAN."
+  },
+  "4:0417/13/M/J/18 Q18": {
+    "label": "Network security and confidentiality",
+    "description": "Evaluates protections against malicious downloads and theft of payment data on a home computer."
+  },
+  "4:0417/11/O/N/17 Q2": {
+    "label": "Routers and network addressing",
+    "description": "Identifies hub, router, bridge and switch network roles."
+  },
+  "4:0417/11/O/N/17 Q9": {
+    "label": "Malware and virus protection",
+    "description": "Identifies symptoms that may indicate a computer virus infection."
+  },
+  "4:0417/11/O/N/17 Q10(a)": {
+    "label": "Passwords and authentication",
+    "description": "State rules for choosing strong passwords."
+  },
+  "4:0417/11/O/N/17 Q10(b)": {
+    "label": "Passwords and authentication",
+    "description": "Explain why the chosen password is strong."
+  },
+  "4:0417/11/O/N/17 Q16": {
+    "label": "Cloud storage and computing",
+    "description": "Evaluates advantages and drawbacks of cloud storage compared with other storage methods."
+  },
+  "4:0417/12/O/N/17 Q1": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Classifies internet, wired building networks, wireless networks and geographically dispersed networks as LAN/WAN/WLAN."
+  },
+  "4:0417/12/O/N/17 Q2(d)": {
+    "label": "Biometric authentication",
+    "description": "Identify biometric authentication from fingerprints and retina scans."
+  },
+  "4:0417/11/M/J/17 Q8": {
+    "label": "Electronic conferencing",
+    "description": "Identifies conferencing hardware and explains web conferencing, all within electronic conferencing."
+  },
+  "4:0417/12/M/J/17 Q2": {
+    "label": "Routers and network addressing",
+    "description": "Tests LAN internet routing, restricted intranet access and internet service providers."
+  },
+  "4:0417/12/M/J/17 Q16": {
+    "label": "Wi-Fi and Bluetooth",
+    "description": "Compares Bluetooth and Wi-Fi connections and their advantages and disadvantages."
+  },
+  "4:0417/13/M/J/17 Q6(b)": {
+    "label": "Biometric authentication",
+    "description": "Identifies biometric input methods for library users."
+  },
+  "4:0417/12/F/M/17 Q1(d)": {
+    "label": "Biometric eye scans",
+    "description": "Choosing an input device that captures biometric details of the eye."
+  },
+  "4:0417/12/F/M/17 Q3": {
+    "label": "Routers and network addressing",
+    "description": "Tests roles of hubs, routers, bridges and switches in networks."
+  },
+  "4:0417/12/F/M/17 Q5": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Explains methods for securing a wireless network and preventing unauthorised network access."
+  },
+  "4:0417/12/F/M/17 Q9": {
+    "label": "Malware and virus protection",
+    "description": "Explains effects of opening a virus-containing download and methods to prevent infection."
+  },
+  "4:0417/11/O/N/16 Q3": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Distinguishes LAN, WAN and WLAN."
+  },
+  "4:0417/11/O/N/16 Q5(a)": {
+    "label": "Computer viruses",
+    "description": "Explaining a virus and its effects on a computer."
+  },
+  "4:0417/11/O/N/16 Q5(b)": {
+    "label": "Virus prevention",
+    "description": "Protecting a home computer from infection through files and removable media."
+  },
+  "4:0417/11/O/N/16 Q5(c)": {
+    "label": "Virus quarantine",
+    "description": "Dealing with an infected file that must not be deleted."
+  },
+  "4:0417/12/O/N/16 Q1(a)": {
+    "label": "Routers",
+    "description": "Identifying the network device used to connect a LAN to the internet."
+  },
+  "4:0417/12/O/N/16 Q1(b)": {
+    "label": "Network switches",
+    "description": "Identifying the device that sends data to specific computers."
+  },
+  "4:0417/12/O/N/16 Q1(c)": {
+    "label": "Network hubs",
+    "description": "Identifying the device that broadcasts data to computers in a network."
+  },
+  "4:0417/12/O/N/16 Q1(d)": {
+    "label": "Network bridges",
+    "description": "Identifying the device used to connect compatible local networks."
+  },
+  "4:0417/12/O/N/16 Q5(a)": {
+    "label": "Web conferencing",
+    "description": "Using web conferencing for meetings in different locations."
+  },
+  "4:0417/12/O/N/16 Q5(b)": {
+    "label": "Video-conferencing equipment",
+    "description": "Choosing hardware for a video conference."
+  },
+  "4:0417/12/O/N/16 Q5(c)": {
+    "label": "Video conferencing",
+    "description": "Describing drawbacks of setting up and using video conferences."
+  },
+  "4:0417/12/O/N/16 Q8": {
+    "label": "Biometric authentication",
+    "description": "Evaluates biometric authentication."
+  },
+  "4:0417/13/O/N/16 Q6(b)": {
+    "label": "Network security and confidentiality",
+    "description": "Explains hacking and protective measures."
+  },
+  "4:0417/13/O/N/16 Q10(a)": {
+    "label": "Electronic conferencing",
+    "description": "Describes audio conference setup."
+  },
+  "4:0417/13/O/N/16 Q10(b)": {
+    "label": "Firewalls and network security",
+    "description": "Explains firewall security purpose."
+  },
+  "4:0417/13/O/N/16 Q11(a)": {
+    "label": "Cloud storage and computing",
+    "description": "Explains cloud storage and evaluates benefits and drawbacks."
+  },
+  "4:0417/13/O/N/16 Q11(b)": {
+    "label": "Cloud storage and computing",
+    "description": "Explains cloud storage and evaluates benefits and drawbacks."
+  },
+  "4:0417/13/O/N/16 Q15(a)": {
+    "label": "Routers and network addressing",
+    "description": "Explains router function and wireless, satellite and cellular network links."
+  },
+  "4:0417/13/O/N/16 Q15(b)": {
+    "label": "Routers and network addressing",
+    "description": "Explains router function and wireless, satellite and cellular network links."
+  },
+  "4:0417/11/M/J/16 Q8": {
+    "label": "Routers and network addressing",
+    "description": "Describes routing and network addressing."
+  },
+  "4:0417/11/M/J/16 Q9(a)": {
+    "label": "Passwords and authentication",
+    "description": "Describes secure password handling."
+  },
+  "4:0417/11/M/J/16 Q19": {
+    "label": "Network security and confidentiality",
+    "description": "Evaluates laptop access security methods."
+  },
+  "4:0417/12/M/J/16 Q4(a)": {
+    "label": "Computer viruses",
+    "description": "Identifying malicious code that deletes files."
+  },
+  "4:0417/12/M/J/16 Q6(a)": {
+    "label": "Wireless LANs",
+    "description": "Identifying the type of wireless network in the scenario."
+  },
+  "4:0417/12/M/J/16 Q6(b)": {
+    "label": "Wireless access points",
+    "description": "Identifying the network device that provides Wi-Fi coverage."
+  },
+  "4:0417/12/M/J/16 Q6(c)": {
+    "label": "Wi-Fi coverage",
+    "description": "Explaining the limited range of a Wi-Fi connection."
+  },
+  "4:0417/13/M/J/16 Q3": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Distinguishes LAN, WAN and WLAN."
+  },
+  "4:0417/12/F/M/16 Q6": {
+    "label": "Passwords and authentication",
+    "description": "Explains password strength."
+  },
+  "4:0417/12/F/M/16 Q8": {
+    "label": "Routers and network addressing",
+    "description": "Explains network routing and data delivery."
+  },
+  "4:0417/11/O/N/15 Q8": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Defines LAN, WAN and WLAN."
+  },
+  "4:0417/11/O/N/15 Q15": {
+    "label": "Network hardware",
+    "description": "Explains data handling by network devices."
+  },
+  "4:0417/12/O/N/15 Q8(b)": {
+    "label": "Passwords and authentication",
+    "description": "Explains user ID and password roles."
+  },
+  "4:0417/12/O/N/15 Q11": {
+    "label": "Network security and confidentiality",
+    "description": "Explains encryption for transmitted data."
+  },
+  "4:0417/13/O/N/15 Q6": {
+    "label": "Passwords and authentication",
+    "description": "Explains authentication."
+  },
+  "4:0417/13/O/N/15 Q10": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Compares wireless networking and short-range device communication."
+  },
+  "4:0417/11/M/J/15 Q12(a)": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Identifies hardware to provide network and Internet access."
+  },
+  "4:0417/11/M/J/15 Q12(d)": {
+    "label": "Passwords and authentication",
+    "description": "Evaluates authentication and additional security factors."
+  },
+  "4:0417/12/M/J/15 Q11": {
+    "label": "Network hardware",
+    "description": "Identifies networking components and their functions."
+  },
+  "4:0417/13/M/J/15 Q10": {
+    "label": "Network security and confidentiality",
+    "description": "Describes proxy server roles beyond security."
+  },
+  "4:0417/13/M/J/15 Q14(a)": {
+    "label": "Biometric authentication",
+    "description": "Evaluates biometrics for authentication."
+  },
+  "4:0417/13/M/J/15 Q14(b)": {
+    "label": "Biometric authentication",
+    "description": "Evaluates biometrics for authentication."
+  },
+  "4:0417/13/M/J/15 Q15": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Compares wireless and cabled networks."
+  },
+  "4:0417/12/F/M/15 Q4": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Distinguishes WAN, LAN and WLAN."
+  },
+  "4:0417/11/O/N/14 Q2": {
+    "label": "Network hardware",
+    "description": "Identifies network hardware."
+  },
+  "4:0417/11/O/N/14 Q9": {
+    "label": "Malware and virus protection",
+    "description": "Identifies security practices that prevent malware infection."
+  },
+  "4:0417/11/O/N/14 Q10(a)": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Defines LAN and WAN and identifies connecting hardware."
+  },
+  "4:0417/11/O/N/14 Q10(b)": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Defines LAN and WAN and identifies connecting hardware."
+  },
+  "4:0417/11/O/N/14 Q16(b)": {
+    "label": "Passwords and authentication",
+    "description": "Identifies personal security questions for authentication."
+  },
+  "4:0417/12/O/N/14 Q9(a)": {
+    "label": "Network security and confidentiality",
+    "description": "Explains file access protection."
+  },
+  "4:0417/12/O/N/14 Q9(b)": {
+    "label": "Routers and network addressing",
+    "description": "Identifies router as network connection hardware."
+  },
+  "4:0417/12/O/N/14 Q9(d)": {
+    "label": "Network security and confidentiality",
+    "description": "Evaluates encryption for confidential data."
+  },
+  "4:0417/12/O/N/14 Q10(b)": {
+    "label": "Computer viruses",
+    "description": "Describing viruses and their effects on a computer."
+  },
+  "4:0417/12/O/N/14 Q10(c)": {
+    "label": "Spyware",
+    "description": "Explaining how spyware threatens data security."
+  },
+  "4:0417/12/O/N/14 Q12(a)": {
+    "label": "Electronic conferencing",
+    "description": "Identifies conferencing equipment and evaluates disadvantages."
+  },
+  "4:0417/12/O/N/14 Q12(b)": {
+    "label": "Electronic conferencing",
+    "description": "Identifies conferencing equipment and evaluates disadvantages."
+  },
+  "4:0417/13/O/N/14 Q9(d)": {
+    "label": "Passwords and authentication",
+    "description": "Identifies a password as an access-control credential."
+  },
+  "4:0417/11/M/J/14 Q13(a)": {
+    "label": "Network hardware",
+    "description": "Explains the role of a network switch."
+  },
+  "4:0417/11/M/J/14 Q13(b)": {
+    "label": "Routers and network addressing",
+    "description": "Explains the role of a network router."
+  },
+  "4:0417/11/M/J/14 Q14(b)": {
+    "label": "Passwords and authentication",
+    "description": "Explains authentication methods for access control."
+  },
+  "4:0417/11/M/J/14 Q15(a)": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Evaluates benefits and drawbacks of networked computer use."
+  },
+  "4:0417/11/M/J/14 Q15(b)": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Evaluates benefits and drawbacks of networked computer use."
+  },
+  "4:0417/12/M/J/14 Q10": {
+    "label": "Electronic conferencing",
+    "description": "Identifies video conferencing audio/video and connectivity devices."
+  },
+  "4:0417/12/M/J/14 Q11(c)": {
+    "label": "Authentication and passwords",
+    "description": "Describes methods preventing unauthorised access to library records."
+  },
+  "4:0417/12/M/J/14 Q12(b)": {
+    "label": "Biometric authentication",
+    "description": "Evaluates fingerprint recognition for school registration."
+  },
+  "4:0417/13/M/J/14 Q11(k)": {
+    "label": "Passwords and authentication",
+    "description": "Explains identity and authentication credentials."
+  },
+  "4:0417/13/M/J/14 Q16(a)": {
+    "label": "Electronic conferencing",
+    "description": "Explains video conference device functions and business benefits."
+  },
+  "4:0417/13/M/J/14 Q16(b)": {
+    "label": "Electronic conferencing",
+    "description": "Explains video conference device functions and business benefits."
+  },
+  "4:0417/11/O/N/13 Q2": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Identifies devices used to connect computers in networks."
+  },
+  "4:0417/12/O/N/13 Q5": {
+    "label": "Passwords and authentication",
+    "description": "Describes access control methods for network security."
+  },
+  "4:0417/12/O/N/13 Q9": {
+    "label": "Electronic conferencing",
+    "description": "Describes networked video conferencing and the required equipment/software."
+  },
+  "4:0417/13/O/N/13 Q2": {
+    "label": "Network hardware",
+    "description": "Identifies network hardware."
+  },
+  "4:0417/13/O/N/13 Q7(a)": {
+    "label": "Electronic conferencing",
+    "description": "Evaluates advantages and disadvantages of networked conferencing."
+  },
+  "4:0417/13/O/N/13 Q7(b)": {
+    "label": "Electronic conferencing",
+    "description": "Evaluates advantages and disadvantages of networked conferencing."
+  },
+  "4:0417/13/O/N/13 Q9(b)": {
+    "label": "Network security and confidentiality",
+    "description": "Describes network security controls."
+  },
+  "4:0417/11/M/J/13 Q9": {
+    "label": "Passwords and authentication",
+    "description": "Assesses password practices and protection against unauthorised access."
+  },
+  "4:0417/11/M/J/13 Q17": {
+    "label": "Network security and confidentiality",
+    "description": "Describes ICT security controls against unauthorised access and alteration."
+  },
+  "4:0417/12/M/J/13 Q4": {
+    "label": "Network hardware",
+    "description": "Identifies connecting network devices."
+  },
+  "4:0417/12/M/J/13 Q13(a)": {
+    "label": "Malware and virus protection",
+    "description": "Explains viruses and infection-prevention practices."
+  },
+  "4:0417/12/M/J/13 Q13(b)": {
+    "label": "Malware and virus protection",
+    "description": "Explains viruses and infection-prevention practices."
+  },
+  "4:0417/12/M/J/13 Q16": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Evaluates wireless network connection drawbacks."
+  },
+  "4:0417/13/M/J/13 Q16(a)": {
+    "label": "Routers and network addressing",
+    "description": "Explains proxy server and router roles."
+  },
+  "4:0417/13/M/J/13 Q16(b)": {
+    "label": "Routers and network addressing",
+    "description": "Explains proxy server and router roles."
+  },
+  "4:0417/11/O/N/12 Q5": {
+    "label": "Firewalls and network security",
+    "description": "Explain firewall protection for internet-connected data."
+  },
+  "4:0417/11/O/N/12 Q6(b)": {
+    "label": "Malware and virus protection",
+    "description": "Explain viruses and why a backup does not prevent infection."
+  },
+  "4:0417/11/O/N/12 Q10": {
+    "label": "Electronic conferencing",
+    "description": "Evaluate video conferencing for companies."
+  },
+  "4:0417/12/O/N/12 Q6": {
+    "label": "Electronic conferencing",
+    "description": "Specify video-conference hardware."
+  },
+  "4:0417/12/O/N/12 Q9(a)": {
+    "label": "Network hardware",
+    "description": "Identify local-network hardware."
+  },
+  "4:0417/13/O/N/12 Q2": {
+    "label": "Network hardware",
+    "description": "Identify hub and switch network devices."
+  },
+  "4:0417/13/O/N/12 Q10": {
+    "label": "Routers and network addressing",
+    "description": "Explain benefits and drawbacks of a networked workplace and router internet access."
+  },
+  "4:0417/13/O/N/12 Q11": {
+    "label": "Passwords and authentication",
+    "description": "Explain authentication and encryption for internet banking."
+  },
+  "4:0417/11/M/J/12 Q5": {
+    "label": "Network hardware",
+    "description": "Describe functions of common network devices."
+  },
+  "4:0417/11/M/J/12 Q6": {
+    "label": "Network security and confidentiality",
+    "description": "Compare wired LAN with WLAN transmission, security and cost."
+  },
+  "4:0417/11/M/J/12 Q14": {
+    "label": "Passwords and authentication",
+    "description": "Evaluate authentication methods protecting bank data."
+  },
+  "4:0417/12/M/J/12 Q16": {
+    "label": "Malware and virus protection",
+    "description": "Describe virus effects on data stored on disk."
+  },
+  "4:0417/13/M/J/12 Q11": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Describe LAN devices and functions."
+  },
+  "4:0417/11/O/N/11 Q17": {
+    "label": "Network hardware",
+    "description": "Specify home-network hardware and software for internet access."
+  },
+  "4:0417/12/O/N/11 Q8": {
+    "label": "Network hardware",
+    "description": "Identify hub, switch and bridge network devices."
+  },
+  "4:0417/12/O/N/11 Q13(a)": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Identify hardware connecting a home network to the internet."
+  },
+  "4:0417/12/O/N/11 Q13(d)": {
+    "label": "Network connections and data transfer",
+    "description": "Identify an internet service provider connection requirement."
+  },
+  "4:0417/12/O/N/11 Q14(a)": {
+    "label": "Biometric authentication",
+    "description": "Explain encryption, passwords and biometrics protecting banking data."
+  },
+  "4:0417/12/O/N/11 Q15": {
+    "label": "Electronic conferencing",
+    "description": "Evaluate video conferencing against face-to-face meetings."
+  },
+  "4:0417/13/O/N/11 Q12": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Evaluate internet-connected home networking."
+  },
+  "4:0417/13/O/N/11 Q13": {
+    "label": "Passwords and authentication",
+    "description": "Explain authentication and encryption for network data confidentiality."
+  },
+  "4:0417/13/O/N/11 Q16(a)": {
+    "label": "Network connections and data transfer",
+    "description": "Identify connection requirements for laptop internet shopping."
+  },
+  "4:0417/11/M/J/11 Q5": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Specify LAN hardware and an internet-connection device."
+  },
+  "4:0417/11/M/J/11 Q9": {
+    "label": "Electronic conferencing",
+    "description": "Evaluate video conferencing against international face-to-face meetings."
+  },
+  "4:0417/11/M/J/11 Q14": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Compare LAN and WLAN including wireless benefits and drawbacks."
+  },
+  "4:0417/11/M/J/11 Q16": {
+    "label": "Network security and confidentiality",
+    "description": "Evaluate measures protecting online-banking data from hackers."
+  },
+  "4:0417/12/M/J/11 Q12": {
+    "label": "Passwords and authentication",
+    "description": "Describe authentication methods securing company data."
+  },
+  "4:0417/12/M/J/11 Q14": {
+    "label": "Electronic conferencing",
+    "description": "Evaluate video conferencing between international schools."
+  },
+  "4:0417/13/M/J/11 Q13": {
+    "label": "Network hardware",
+    "description": "Specify network hardware and evaluate staff internet access."
+  },
+  "4:0417/13/M/J/11 Q19": {
+    "label": "Electronic conferencing",
+    "description": "Describe video-conferencing hardware and benefits."
+  },
+  "4:0417/11/O/N/10 Q9": {
+    "label": "Electronic conferencing",
+    "description": "Evaluate advantages and drawbacks of international video conferencing."
+  },
+  "4:0417/11/O/N/10 Q15(a)": {
+    "label": "Network hardware",
+    "description": "Identify network devices in an isolated LAN."
+  },
+  "4:0417/11/O/N/10 Q15(b)": {
+    "label": "Routers and network addressing",
+    "description": "Explain router operation when linking separate networks."
+  },
+  "4:0417/11/O/N/10 Q15(c)": {
+    "label": "Passwords and authentication",
+    "description": "Describe authentication methods preventing unauthorised payroll-data access."
+  },
+  "4:0417/11/O/N/10 Q17(a)": {
+    "label": "Malware and virus protection",
+    "description": "Explain a computer virus; part (b), hacking, remains in chapter 8."
+  },
+  "4:0417/12/O/N/10 Q10": {
+    "label": "Electronic conferencing",
+    "description": "Specify hardware, network and codec requirements for video conferencing."
+  },
+  "4:0417/12/O/N/10 Q14(a)": {
+    "label": "Wi-Fi and Bluetooth",
+    "description": "Identify peripherals connected by Bluetooth."
+  },
+  "4:0417/12/O/N/10 Q14(b)": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Compare WLAN with cabled LAN networking."
+  },
+  "4:0417/12/O/N/10 Q14(c)": {
+    "label": "Passwords and authentication",
+    "description": "Describe non-authentication measures to improve company-data security."
+  },
+  "4:0417/13/O/N/10 Q10": {
+    "label": "Electronic conferencing",
+    "description": "Evaluate equipment requirements and information sharing in video conferencing."
+  },
+  "4:0417/13/O/N/10 Q14(a)": {
+    "label": "Network hardware",
+    "description": "Identify a network-interface device needed in each LAN computer."
+  },
+  "4:0417/13/O/N/10 Q14(b)": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Compare WLAN advantages over cabling."
+  },
+  "4:0417/13/O/N/10 Q14(c)": {
+    "label": "Wi-Fi and Bluetooth",
+    "description": "Explain limitations of Bluetooth for an office LAN."
+  },
+  "4:0417/13/O/N/10 Q14(d)": {
+    "label": "Network security and confidentiality",
+    "description": "Explain payroll data security risks introduced by networking."
+  },
+  "4:0417/13/O/N/10 Q14(e)": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Identify actions to protect networked data."
+  },
+  "4:0417/11/M/J/10 Q5(a)": {
+    "label": "Network hardware",
+    "description": "Identify a hub as a LAN connection device."
+  },
+  "4:0417/11/M/J/10 Q5(d)": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Identify wireless local area networking."
+  },
+  "4:0417/11/M/J/10 Q12": {
+    "label": "Routers and network addressing",
+    "description": "Explain router and ISP roles in a home internet connection."
+  },
+  "4:0417/11/M/J/10 Q13": {
+    "label": "Firewalls and network security",
+    "description": "Identify network-security risks and confidentiality measures including access levels and firewalls."
+  },
+  "4:0417/11/M/J/10 Q17": {
+    "label": "Electronic conferencing",
+    "description": "Specify additional hardware for video conferencing."
+  },
+  "4:0417/12/M/J/10 Q5(a)": {
+    "label": "Network hardware",
+    "description": "Identify a hub as a LAN connection device."
+  },
+  "4:0417/12/M/J/10 Q5(d)": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Identify wireless local area networking."
+  },
+  "4:0417/12/M/J/10 Q12": {
+    "label": "Routers and network addressing",
+    "description": "Explain router and ISP roles in a home internet connection."
+  },
+  "4:0417/12/M/J/10 Q13": {
+    "label": "Firewalls and network security",
+    "description": "Identify network-security risks and confidentiality measures including access levels and firewalls."
+  },
+  "4:0417/12/M/J/10 Q17": {
+    "label": "Electronic conferencing",
+    "description": "Specify additional hardware for video conferencing."
+  },
+  "4:0417/13/M/J/10 Q5": {
+    "label": "Wi-Fi and Bluetooth",
+    "description": "Identify WAN, WLAN, router and Bluetooth roles."
+  },
+  "4:0417/13/M/J/10 Q12": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Evaluate connecting a family computer network to the internet."
+  },
+  "4:0417/13/M/J/10 Q13": {
+    "label": "Passwords and authentication",
+    "description": "Distinguish authentication techniques and the purpose of data encryption."
+  },
+  "4:0417/1/O/N/09 Q13": {
+    "label": "LAN, WAN and WLAN",
+    "description": "Describe LAN/WAN differences and devices connecting networks."
+  },
+  "4:0417/1/O/N/09 Q15": {
+    "label": "Electronic conferencing",
+    "description": "Identify audio/video hardware for a conferencing system."
+  },
+  "4:0417/1/O/N/09 Q16": {
+    "label": "Network security and confidentiality",
+    "description": "Secure data transferred in online banking."
+  },
+  "4:0417/1/M/J/09 Q3": {
+    "label": "Passwords and authentication",
+    "description": "Judge password, logging-off, encryption and backup security claims."
+  },
+  "4:0417/1/M/J/09 Q7(c)(i)": {
+    "label": "Network hardware",
+    "description": "Identify a hub as a device that does not manage the traffic passing through it."
+  },
+  "4:0417/1/M/J/09 Q7(c)(ii)": {
+    "label": "Routers and network addressing",
+    "description": "Identify a switch as forwarding data packets to networked devices."
+  },
+  "4:0417/1/M/J/09 Q7(c)(iv)": {
+    "label": "Network hardware",
+    "description": "Identify a bridge by its usual two-port network connection; bridges are explicitly current in 4.1."
+  },
+  "4:0417/1/M/J/09 Q17": {
+    "label": "Electronic conferencing",
+    "description": "Evaluate video conferencing against face-to-face meetings."
+  }
+}

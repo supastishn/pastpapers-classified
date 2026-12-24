@@ -1,0 +1,331 @@
+{
+  "scope": "Historical calculator-flag audit follow-up; manually checked TXT subparts",
+  "calculator_flag_changes": 0,
+  "evidence_records_corrected": 19,
+  "printed_label_corrections": 3,
+  "changes": [
+    {
+      "source": "papers_MATH_text/paper4/0580_m20_qp_42.txt",
+      "before": {
+        "reference": "0580/42/F/M/20 Q2(b)(ii)",
+        "question": "2(b)(ii)",
+        "reason": "Tangent and curve gradient",
+        "evidence": "(i) On the grid, draw the tangent to the curve at x = 1.",
+        "evidence_line": 199
+      },
+      "after": {
+        "reference": "0580/42/F/M/20 Q2(b)(ii)",
+        "question": "2(b)(ii)",
+        "reason": "Tangent and curve gradient",
+        "evidence": "(ii) Use your tangent to estimate the gradient of the curve at x = 1.",
+        "evidence_line": 203
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_m21_qp_42.txt",
+      "before": {
+        "reference": "0580/42/F/M/21 Q4(b)(iii)",
+        "question": "4(b)(iii)",
+        "reason": "Sampling without replacement and combined probabilities",
+        "evidence": "(ii) Two of the 15 students are picked at random.",
+        "evidence_line": 263
+      },
+      "after": {
+        "reference": "0580/42/F/M/21 Q4(b)(iii)",
+        "question": "4(b)(iii)",
+        "reason": "Sampling without replacement and combined probabilities",
+        "evidence": "(iii) Three of the 15 students are picked at random.\nFind the probability that at least two of these three students wear red hats.",
+        "evidence_line": 271
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_m21_qp_42.txt",
+      "before": {
+        "reference": "0580/42/F/M/21 Q6(a)(iii)",
+        "question": "6(a)(iii)",
+        "reason": "Equations of tangents to quadratic",
+        "evidence": "(ii) Write down the equation of the tangent to the graph at (0, 4).",
+        "evidence_line": 356
+      },
+      "after": {
+        "reference": "0580/42/F/M/21 Q6(a)(iii)",
+        "question": "6(a)(iii)",
+        "reason": "Equations of tangents to quadratic",
+        "evidence": "(iii) The equation of the tangent to the graph at x =- 1 is y = 6x + 7 .\nFind the equation of the tangent to the graph at x = 1.",
+        "evidence_line": 358
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_s21_qp_41.txt",
+      "before": {
+        "reference": "0580/41/M/J/21 Q1(a)(ii)",
+        "question": "1(a)(ii)",
+        "reason": "Taxi rates and time",
+        "evidence": "(i) Calculate the total cost of a journey of 32 km that takes 30 minutes.",
+        "evidence_line": 71
+      },
+      "after": {
+        "reference": "0580/41/M/J/21 Q1(a)(ii)",
+        "question": "1(a)(ii)",
+        "reason": "Taxi rates and time",
+        "evidence": "(ii) The total cost of a journey of 100 km is $98.\nShow that the time taken is 2 hours.",
+        "evidence_line": 74
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_s21_qp_41.txt",
+      "before": {
+        "reference": "0580/41/M/J/21 Q6(c)(vi)",
+        "question": "6(c)(vi)",
+        "reason": "Single and conditional probabilities and equally likely events",
+        "evidence": "(v) One student is picked at random from the 30 students.",
+        "evidence_line": 324
+      },
+      "after": {
+        "reference": "0580/41/M/J/21 Q6(c)(vi)",
+        "question": "6(c)(vi)",
+        "reason": "Single and conditional probabilities and equally likely events",
+        "evidence": "(vi) Two students are picked at random from the students who have cousins.\nCalculate the probability that both these students have brothers.",
+        "evidence_line": 327
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_s21_qp_41.txt",
+      "before": {
+        "reference": "0580/41/M/J/21 Q6(c)(vii)",
+        "question": "6(c)(vii)",
+        "reason": "Single and conditional probabilities and equally likely events",
+        "evidence": "(v) One student is picked at random from the 30 students.",
+        "evidence_line": 324
+      },
+      "after": {
+        "reference": "0580/41/M/J/21 Q6(c)(vii)",
+        "question": "6(c)(vii)",
+        "reason": "Single and conditional probabilities and equally likely events",
+        "evidence": "(vii) One student is picked at random from the 30 students.\nEvent A This student has sisters.\nEvent B This student has cousins but does not have brothers.\nExplain why event A and event B are equally likely.",
+        "evidence_line": 331
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_s21_qp_41.txt",
+      "before": {
+        "reference": "0580/41/M/J/21 Q8(a)(ii)",
+        "question": "8(a)(ii)",
+        "reason": "Cumulative table graph and threshold count",
+        "evidence": "(i) Complete the cumulative frequency table.",
+        "evidence_line": 415
+      },
+      "after": {
+        "reference": "0580/41/M/J/21 Q8(a)(ii)",
+        "question": "8(a)(ii)",
+        "reason": "Cumulative table graph and threshold count",
+        "evidence": "(ii) On the grid, draw a cumulative frequency diagram to show this information.",
+        "evidence_line": 430
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_s21_qp_41.txt",
+      "before": {
+        "reference": "0580/41/M/J/21 Q8(a)(iii)",
+        "question": "8(a)(iii)",
+        "reason": "Cumulative table graph and threshold count",
+        "evidence": "(i) Complete the cumulative frequency table.",
+        "evidence_line": 415
+      },
+      "after": {
+        "reference": "0580/41/M/J/21 Q8(a)(iii)",
+        "question": "8(a)(iii)",
+        "reason": "Cumulative table graph and threshold count",
+        "evidence": "(iii) Use your diagram to find an estimate of the number of children with a mass of 32 kg or less.",
+        "evidence_line": 457
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_s21_qp_42.txt",
+      "before": {
+        "reference": "0580/42/M/J/21 Q4(a)(iv)",
+        "question": "4(a)(iv)",
+        "reason": "Parcel probabilities and sampling without replacement",
+        "evidence": "(iii) A parcel is picked at random from the 40 parcels.",
+        "evidence_line": 320
+      },
+      "after": {
+        "reference": "0580/42/M/J/21 Q4(a)(iv)",
+        "question": "4(a)(iv)",
+        "reason": "Parcel probabilities and sampling without replacement",
+        "evidence": "(iv) Two parcels are picked at random without replacement from those with a mass\ngreater than 2 kg.\nWork out the probability that one of them has a mass greater than 7 kg and the other has a\nmass of 4 kg or less.",
+        "evidence_line": 331
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_w21_qp_41.txt",
+      "before": {
+        "reference": "0580/41/O/N/21 Q1(a)(ii)",
+        "question": "1(a)(ii)",
+        "reason": "Cuboid surface area volume and density-derived mass",
+        "evidence": "(i) Calculate the total surface area of the brick.",
+        "evidence_line": 69
+      },
+      "after": {
+        "reference": "0580/41/O/N/21 Q1(a)(ii)",
+        "question": "1(a)(ii)",
+        "reason": "Cuboid surface area volume and density-derived mass",
+        "evidence": "(ii) The density of the brick is 1.9 g/cm 3 .\nWork out the mass of the brick.\nGive your answer in kilograms.\n[Density = mass \u00f7 volume]",
+        "evidence_line": 72
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_w21_qp_41.txt",
+      "before": {
+        "reference": "0580/41/O/N/21 Q7(a)(i)",
+        "question": "7(a)(i)",
+        "reason": "Enlargement and reflection",
+        "evidence": "(i) On the grid, draw the image of",
+        "evidence_line": 551
+      },
+      "after": {
+        "reference": "0580/41/O/N/21 Q7(a)(i)(a)",
+        "question": "7(a)(i)(a)",
+        "reason": "Draw an enlargement with the given scale factor and centre",
+        "evidence": "(i) On the grid, draw the image of\n(a) shape A after an enlargement, scale factor 2, centre (0, 1),",
+        "evidence_line": 551
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_w21_qp_41.txt",
+      "before": {
+        "reference": "0580/41/O/N/21 Q7(a)(ii)",
+        "question": "7(a)(ii)",
+        "reason": "Enlargement and reflection",
+        "evidence": "(i) On the grid, draw the image of",
+        "evidence_line": 551
+      },
+      "after": {
+        "reference": "0580/41/O/N/21 Q7(a)(i)(b)",
+        "question": "7(a)(i)(b)",
+        "reason": "Draw a reflection in the specified line",
+        "evidence": "(b) shape A after a reflection in the line y = x - 1.",
+        "evidence_line": 556
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_w21_qp_41.txt",
+      "before": {
+        "reference": "0580/41/O/N/21 Q7(a)(iii)",
+        "question": "7(a)(iii)",
+        "reason": "Describe single transformation",
+        "evidence": "(ii) Describe fully the single transformation that maps shape A onto shape B.",
+        "evidence_line": 560
+      },
+      "after": {
+        "reference": "0580/41/O/N/21 Q7(a)(ii)",
+        "question": "7(a)(ii)",
+        "reason": "Describe the single transformation mapping shape A onto shape B",
+        "evidence": "(ii) Describe fully the single transformation that maps shape A onto shape B.",
+        "evidence_line": 560
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_w20_qp_41.txt",
+      "before": {
+        "reference": "0580/41/O/N/20 Q9(a)(iii)",
+        "question": "9(a)(iii)",
+        "reason": "Simple and conditional probabilities from Venn counts",
+        "evidence": "(ii) A student is chosen at random.",
+        "evidence_line": 677
+      },
+      "after": {
+        "reference": "0580/41/O/N/20 Q9(a)(iii)",
+        "question": "9(a)(iii)",
+        "reason": "Simple and conditional probabilities from Venn counts",
+        "evidence": "(iii) A student who studies German is chosen at random.\nFind the probability that this student also studies Spanish.",
+        "evidence_line": 681
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_w20_qp_43.txt",
+      "before": {
+        "reference": "0580/43/O/N/20 Q1(a)(ii)",
+        "question": "1(a)(ii)",
+        "reason": "Write Earth surface area in standard form and calculate water-covered area",
+        "evidence": "(i) Write this surface area in standard form.",
+        "evidence_line": 61
+      },
+      "after": {
+        "reference": "0580/43/O/N/20 Q1(a)(ii)",
+        "question": "1(a)(ii)",
+        "reason": "Write Earth surface area in standard form and calculate water-covered area",
+        "evidence": "(ii) Water covers 70.8% of the Earth\u2019s surface.\nWork out the area of the Earth\u2019s surface covered by water.",
+        "evidence_line": 63
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_w20_qp_43.txt",
+      "before": {
+        "reference": "0580/43/O/N/20 Q1(b)(ii)",
+        "question": "1(b)(ii)",
+        "reason": "Calculate country surface-area sum, ratio, percentage and population density",
+        "evidence": "(i) Find the total surface area of Brunei and the Maldives.",
+        "evidence_line": 98
+      },
+      "after": {
+        "reference": "0580/43/O/N/20 Q1(b)(ii)",
+        "question": "1(b)(ii)",
+        "reason": "Calculate country surface-area sum, ratio, percentage and population density",
+        "evidence": "(ii) The ratio surface area of the Maldives : surface area of China\ncan be written in the form 1 : n.\nFind the value of n.",
+        "evidence_line": 101
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_w20_qp_43.txt",
+      "before": {
+        "reference": "0580/43/O/N/20 Q1(b)(iii)",
+        "question": "1(b)(iii)",
+        "reason": "Calculate country surface-area sum, ratio, percentage and population density",
+        "evidence": "(i) Find the total surface area of Brunei and the Maldives.",
+        "evidence_line": 98
+      },
+      "after": {
+        "reference": "0580/43/O/N/20 Q1(b)(iii)",
+        "question": "1(b)(iii)",
+        "reason": "Calculate country surface-area sum, ratio, percentage and population density",
+        "evidence": "(iii) Find the surface area of France as a percentage of the surface area of China.",
+        "evidence_line": 106
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_w20_qp_43.txt",
+      "before": {
+        "reference": "0580/43/O/N/20 Q1(b)(iv)",
+        "question": "1(b)(iv)",
+        "reason": "Calculate country surface-area sum, ratio, percentage and population density",
+        "evidence": "(i) Find the total surface area of Brunei and the Maldives.",
+        "evidence_line": 98
+      },
+      "after": {
+        "reference": "0580/43/O/N/20 Q1(b)(iv)",
+        "question": "1(b)(iv)",
+        "reason": "Calculate country surface-area sum, ratio, percentage and population density",
+        "evidence": "(iv) Find the population density of the Maldives.\n[Population density = population \u00f7 surface area]",
+        "evidence_line": 115
+      }
+    },
+    {
+      "source": "papers_MATH_text/paper4/0580_w20_qp_43.txt",
+      "before": {
+        "reference": "0580/43/O/N/20 Q1(c)(ii)",
+        "question": "1(c)(ii)",
+        "reason": "Calculate population percentage increase and exponential growth rate",
+        "evidence": "(i) Work out the percentage increase in the Earth\u2019s estimated population from 2000 to 2017.",
+        "evidence_line": 121
+      },
+      "after": {
+        "reference": "0580/43/O/N/20 Q1(c)(ii)",
+        "question": "1(c)(ii)",
+        "reason": "Calculate population percentage increase and exponential growth rate",
+        "evidence": "(ii) Assume that the population of the Earth increased exponentially by y% each year for these\n17 years.\nFind the value of y.",
+        "evidence_line": 124
+      }
+    }
+  ]
+}

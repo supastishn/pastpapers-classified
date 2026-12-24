@@ -4,8 +4,9 @@ const HISTORY_STORAGE_KEY = "caie_paper_opener_history_v1";
 const CLICKED_QUESTIONS_STORAGE_KEY = "caie_clicked_questions_v1";
 const MAX_HISTORY_ITEMS = 8;
 const physicsPaperSources = new Map();
-const chemistryAliases = new Map();
-const DEFAULT_SUBJECTS = ["BIO", "PHYS", "CHEM", "BUS", "ISL", "MATH"];
+const paperAliases = new Map();
+const ictPaperSources = new Map();
+const DEFAULT_SUBJECTS = ["BIO", "PHYS", "CHEM", "BUS", "ISL", "MATH", "ICT"];
 const SUBJECT_DISPLAY_LABELS = {
   BIO: "BIO (0610)",
   PHYS: "PHYS (4PH1)",
@@ -13,6 +14,7 @@ const SUBJECT_DISPLAY_LABELS = {
   BUS: "Business (0450)",
   ISL: "Islamiyat (0493)",
   MATH: "Maths (0580)",
+  ICT: "ICT (0417)",
 };
 const PROBE_PAPER_NAMES = ["paper1", "paper2", "paper3", "paper4", "paper5", "paper6"];
 const MAX_CHAPTER_PROBE = 40;
@@ -72,6 +74,36 @@ const chapterClickedCount = document.getElementById("chapterClickedCount");
 const questionFilterInput = document.getElementById("questionFilterInput");
 const clearClickedBtn = document.getElementById("clearClickedBtn");
 const chapterQuestionsList = document.getElementById("chapterQuestionsList");
+const pdfReader = document.getElementById("pdfReader");
+const pdfReaderTitle = document.getElementById("pdfReaderTitle");
+const pdfReaderFrame = document.getElementById("pdfReaderFrame");
+const pdfReaderOpenLink = document.getElementById("pdfReaderOpenLink");
+const closePdfReaderBtn = document.getElementById("closePdfReaderBtn");
+let pdfReaderReturnFocus = null;
+function openPdfReader(url, title) {
+  pdfReaderReturnFocus = document.activeElement;
+  pdfReaderTitle.textContent = title || "Past Paper";
+  pdfReaderOpenLink.href = url;
+  pdfReaderFrame.src = url;
+  if (!pdfReader.open) pdfReader.showModal();
+  document.body.classList.add("pdf-reader-open");
+  closePdfReaderBtn.focus();
+}
+function closePdfReader() {
+  if (!pdfReader.open) return;
+  pdfReader.close();
+  document.body.classList.remove("pdf-reader-open");
+  pdfReaderFrame.src = "about:blank";
+  if (pdfReaderReturnFocus instanceof HTMLElement) pdfReaderReturnFocus.focus();
+}
+closePdfReaderBtn.addEventListener("click", closePdfReader);
+pdfReader.addEventListener("click", (event) => {
+  if (event.target === pdfReader) closePdfReader();
+});
+pdfReader.addEventListener("cancel", (event) => {
+  event.preventDefault();
+  closePdfReader();
+});
 function loadClickedQuestions() {
   try {
     const raw = localStorage.getItem(CLICKED_QUESTIONS_STORAGE_KEY);
@@ -171,7 +203,9 @@ function parsePaperReference(rawInput, selectedDocType) {
     const paperCode = slashMatch[2];
     const sessionCode = mapSessionToken(slashMatch[3]);
     const yearTwoDigit = normalizeTwoDigitYear(slashMatch[4]);
-    const questionInfo = parseQuestionNumber(slashMatch[5] || "");
+    // Older bundled papers include a variant marker before Q. The CSV page
+    // selects the variant inside the shared PDF.
+    const questionInfo = parseQuestionNumber((slashMatch[5] || "").replace(/^\(v[12]\)\s+(?=Q\d)/i, ""));
     if (!sessionCode || !yearTwoDigit) {
       return { error: "Unrecognized exam session or year. Expected M/J, O/N, or F/M followed by a 2-digit year like 23." };
     }
@@ -303,13 +337,17 @@ function buildPaperUrls(parsed, overrideDocType, page) {
       downloadUrl: basePdfUrl, searchTerm, docType };
   }
   const requested = `${parsed.subjectCode}_${parsed.sessionCode}${parsed.yearTwoDigit}_${docType}_${parsed.paperCode}.pdf`;
-  const filename = chemistryAliases.get(requested) || requested;
-  const basePdfUrl = `${PAPACAMBRIDGE_UPLOAD_BASE}${filename}`;
+  const ictSession = { m: "F/M", s: "M/J", w: "O/N" }[parsed.sessionCode];
+  const ictSource = parsed.subjectCode === "0417" && docType === "qp"
+    ? ictPaperSources.get(`0417/${parsed.paperCode}/${ictSession}/${parsed.yearTwoDigit}`) : null;
+  const localPdf = ictSource && ictSource.pdf;
+  const filename = localPdf ? localPdf.split("/").pop() : paperAliases.get(requested) || requested;
+  const basePdfUrl = localPdf || `${PAPACAMBRIDGE_UPLOAD_BASE}${filename}`;
   const searchTerm = buildSearchTerm(parsed.questionNumber, prefixQCheckbox.checked);
-  const viewerPdfUrl = page
+  const viewerPdfUrl = page && docType === "qp"
     ? buildChapterPdfUrl(basePdfUrl, searchTerm || parsed.rawQuestion || `Q${parsed.questionNumber}`, page)
     : searchTerm ? `${basePdfUrl}#search=${encodeURIComponent(searchTerm)}` : basePdfUrl;
-  const downloadUrl = `${PAPACAMBRIDGE_DOWNLOAD_BASE}${encodeURIComponent(basePdfUrl)}`;
+  const downloadUrl = localPdf || `${PAPACAMBRIDGE_DOWNLOAD_BASE}${encodeURIComponent(basePdfUrl)}`;
   return {
     filename,
     basePdfUrl,
@@ -458,14 +496,9 @@ function openCurrentPaper() {
   }
   const urls = renderPreview(parsed);
   saveHistoryItem(raw);
-  const openedWindow = window.open(urls.viewerPdfUrl, "_blank", "noopener");
-  if (!openedWindow) {
-    showStatus("Your browser blocked the new tab popup.", "warning", urls.viewerPdfUrl);
-    statusBanner.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    return;
-  }
+  openPdfReader(urls.viewerPdfUrl, urls.filename);
   const searchNote = urls.searchTerm ? ` with search "${urls.searchTerm}"` : "";
-  showStatus(`Opened ${urls.filename} on PapaCambridge${searchNote}.`, "success");
+  showStatus(`Opened ${urls.filename} in the in-page reader${searchNote}.`, "success");
 }
 paperForm.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -933,14 +966,9 @@ function openChapterQuestion(row) {
   const urls = buildPaperUrls(parsed, undefined, row.page);
   renderPreview(parsed);
   saveHistoryItem(row.reference);
-  const openedWindow = window.open(urls.viewerPdfUrl, "_blank", "noopener");
-  if (!openedWindow) {
-    showStatus("Your browser blocked the new tab popup.", "warning", urls.viewerPdfUrl);
-    statusBanner.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    return;
-  }
-  const locationNote = row.page ? ` on PDF page ${row.page}` : ` with search "${urls.searchTerm}"`;
-  showStatus(`Opened ${urls.filename}${locationNote}.`, "success");
+  openPdfReader(urls.viewerPdfUrl, urls.filename);
+  const locationNote = urls.viewerPdfUrl.includes("#page=") ? ` on PDF page ${row.page}` : ` with search "${urls.searchTerm}"`;
+  showStatus(`Opened ${urls.filename}${locationNote} in the in-page reader.`, "success");
 }
 async function selectChapter(chapterObj, paperObj) {
   classifiedState.selectedChapterId = chapterObj.id;
@@ -1320,12 +1348,20 @@ renderSubjectChoices();
       }
     }
   } catch { /* Archive links remain available when no local source manifest exists. */ }
+  for (const path of ["papers_CHEM_text/paper_aliases.json", "page_pdf_aliases.json"]) {
+    try {
+      const aliases = await fetch(path);
+      if (aliases.ok) {
+        for (const [name, bundle] of Object.entries(await aliases.json())) paperAliases.set(name, bundle);
+      }
+    } catch { /* Direct references still work without the alias file. */ }
+  }
   try {
-    const aliases = await fetch('papers_CHEM_text/paper_aliases.json');
-    if (aliases.ok) {
-      for (const [name, bundle] of Object.entries(await aliases.json())) chemistryAliases.set(name, bundle);
+    const response = await fetch("papers_ICT_text/paper_sources.json");
+    if (response.ok) {
+      for (const [key, value] of Object.entries(await response.json())) ictPaperSources.set(key, value);
     }
-  } catch { /* Direct references still work without the alias file. */ }
+  } catch { /* Direct archive links remain available without local ICT sources. */ }
   await scanRootForSubjects();
   loadClassifiedSubject(classifiedState.selectedSubject);
 })();

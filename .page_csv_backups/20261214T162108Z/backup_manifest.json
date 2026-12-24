@@ -1,0 +1,778 @@
+[
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter10.csv",
+    "sha256": "9741755526f2ddc9e4f2ca8184472881152ada0439dd92581e5f162c64a1e936"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter20.csv",
+    "sha256": "8f9b9e0888ca608468fa61330799919af3020886964d3fbc4eca510ebbb4d672"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter4.csv",
+    "sha256": "3912feb3ef4d9d29aab177c5c559ba09bbed1624a502993430d96cf792cca2e3"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter5.csv",
+    "sha256": "cae688225d31fa9f6361fc7ca8cdf9eeb4768bc90b0eb18886e7ed08a9831956"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter6.csv",
+    "sha256": "9d728d7d242ea321152b6711abe442465f806d59064476140e06edbb00ed916f"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter7.csv",
+    "sha256": "9fc5e59ab0c2353bc3d8659f32963d3c9e1a77e5e48f7b9dc143b50bbc0b46eb"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter8.csv",
+    "sha256": "1198743ddfadb6dec31ada9bfafa691586eea1d22d16e7ed3d69dc47478d239c"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter9.csv",
+    "sha256": "261bb55102d9284c3d56760b321a06535bff18df29fe56b736d055decf09029a"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter11.csv",
+    "sha256": "fdc64a19561afcbc3689d67fb365342d36749261a47bd4af154857c37ad35b39"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter12.csv",
+    "sha256": "4f7b85e37d34abd7c91efa42f32db1d7dd5003437d758e7029042729977a7c7c"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter13.csv",
+    "sha256": "b598f2009056ff044cd32fc298ef6ed52532a144bcc078ba2ae9ac815350e234"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter14.csv",
+    "sha256": "1578c2dcef52fd99e652521e252ed14d85f4185dcbeb4bd418fce993fdf5f554"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter15.csv",
+    "sha256": "59d742c1168ca3f4c6fc91f70fe02f80ef42c7b30f5820d3847f19eabd4295de"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter16.csv",
+    "sha256": "b23cac114926759a7d4535e99a405fc666e2d1299c18b5194572d32e4750367e"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter17.csv",
+    "sha256": "33b2a4884e2efa7710f030a469a19f3cd0cf1e4485a91ef2f0280d476d61acd1"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter18.csv",
+    "sha256": "5ff494d5d1c1c22e0075ec41f353fe836506b8b969ab6a2d73823e1c718bf4f2"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter19.csv",
+    "sha256": "d714ba8bf03b8505843386592e793829708e3f46ce8d8cce01cf356a1b39f54a"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter2.csv",
+    "sha256": "f6c703802f6168f2e0ae3b56dae63b1c17bdb6c8b9c9dd022ef373e63d089a51"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter21.csv",
+    "sha256": "7267fee5f55f50c146c21c60c4bbec2e34d035d0320911280329b2ec4bd8d19d"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter3.csv",
+    "sha256": "d5bbf0a2e10c4cbd97f995ad7fb24201aaaa5cae2df9a06cf32ddc7a6146f71d"
+  },
+  {
+    "path": "papers_BIO_text/paper4/CLASSIFIED/chapter1.csv",
+    "sha256": "b3b2bc5623d48d42fd80f75075233bc20a97179aaf9c8a0a412d031ce62cf379"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter1.csv",
+    "sha256": "28a2250b0ec2d8adaebffffc28638dcbafcc0218ca7e146ef1881b9892d032d6"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter2.csv",
+    "sha256": "d7d8f6f376ab032c6de51db79d174f7566d5371a41ed3dfdaf724cae0c59233e"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter3.csv",
+    "sha256": "5700fe2a88b291867ff7f3174fe988488c4132f00bd1599613a44ba618171ad9"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter4.csv",
+    "sha256": "0c3c01fa323abc0ef839dc700196ce60846a4f56a25d797b1a50d8c6b684a99f"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter5.csv",
+    "sha256": "1de350363e5a259c82fa39b69c00951c94dde388bc0ab9325f1373efc94ef612"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter6.csv",
+    "sha256": "2678d26e2713c9889ef3328f66eef65e10e9c4694ce4c43b46a86f965fd281d1"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter7.csv",
+    "sha256": "e86d2d8c018b643d4d7846784e2036f081012253eb5fcc32fadce8e870e1e941"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter8.csv",
+    "sha256": "3b17cd496bf0fa543e6cd57713974ca0ced280afeac1f1dfe08616add468182d"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter9.csv",
+    "sha256": "5e3c2311651c53b3a840fef703a5794f7c01db56d8badad07dfa5e38773562a7"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter10.csv",
+    "sha256": "e398b6056849aa067fea151d33caa8a8b2dfbbd42488c854910cf03503af85f9"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter11.csv",
+    "sha256": "8065f5829ac03e1c38d966ec22ac64eea7cf3c72df3837623c0c70a1d17eff49"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter12.csv",
+    "sha256": "fa18726187aae62fbfd354374d9c30c34e3c09237e0741d0d4e2b9ac5a61aed9"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter13.csv",
+    "sha256": "6223f9f6f3398bc25567daf17a532a11bc5833f9a081a2abe425a0b62864666c"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter14.csv",
+    "sha256": "9e42b6af1c370f79723b6eba8481fa1f53f870c8e7365298ad67bbfee9658add"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter15.csv",
+    "sha256": "bc1149762aacb84fea49290b2313d816f418715770e39ec6b7ff4c24177d8c82"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter16.csv",
+    "sha256": "228cfc496d8c9641add0b6d5a8b3521a597c3d237860a84384123686c3279e63"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter17.csv",
+    "sha256": "105508b96fa917c137f6cfb3c9f0e359a87aa0c92a4a5edb9e184db2b4508c2e"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter18.csv",
+    "sha256": "05ca31d4042f44dbaaac875c1be97ad92852687a782e06ef501f207779f3d1f9"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter19.csv",
+    "sha256": "05d54bd6ad26864977a388fff7c551c9180b3e8e6292be24b48e84d6e4e2f15c"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter20.csv",
+    "sha256": "7e3db8be58bda71502369549ba7b5c68ab64213614ace6e20c2ec33629144cc3"
+  },
+  {
+    "path": "papers_BIO_text/paper2/CLASSIFIED/chapter21.csv",
+    "sha256": "dd0d178486330a00ddc78e2aefc3881e2b30a8172cc0c9b35484159ce8d80f40"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter1.csv",
+    "sha256": "70b36ac18fec14468f5fedd24d70ba69884d1ea18aacd9973b448d1512e5e1cf"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter2.csv",
+    "sha256": "e32856cdc6b337cca8ff0d433d1ab6893c47a3dd83f60fc1d92aef2f5251663e"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter3.csv",
+    "sha256": "64131d804010f8c62a18fd6cc87f9581fac446323ba0df9a29f9377754a211e5"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter4.csv",
+    "sha256": "0cd40c756e98c50200a9d5930d87f950a392ff6b845ea2e33271512b1a666066"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter5.csv",
+    "sha256": "17a7290e566088c1f3766a9a7f653524ac30c308dd8c7844c527089eee6209ad"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter6.csv",
+    "sha256": "acd4d5fd6b8b91b84cc2b7c713aa4b09dae2218b016b1c073064a18fd040943c"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter7.csv",
+    "sha256": "5233d4ce68c9ae991d8db69f69bedd560cb02a7166c6eeea940050f8e3ffbcb9"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter8.csv",
+    "sha256": "6725f47084fa0fd2c1f8199137a084d8ee84259e9e7cb4d0851a128601763e0c"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter9.csv",
+    "sha256": "580d49d67992da068d12ec2332d0f1976e2a55ef47e84a73c280d09bd72205ca"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter10.csv",
+    "sha256": "ecbd51b111cbd4373a4d1db4df3152cf734d34d6f07161788a3f291c2bbc2d74"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter11.csv",
+    "sha256": "523e2cafabc7c1c9d291761847cb4d9e0018b22eacfc280f7075d9d92eaadef5"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter12.csv",
+    "sha256": "dc9d50dc1641191ba02059cb4bee14c944c8c33277b5ceb7828a1bde41bcaba5"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter13.csv",
+    "sha256": "23a8f71d578fc1a77fc7f13c6b046b8e38a2aa34144a2da7817cbe76ed9bfa88"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter14.csv",
+    "sha256": "a2aed04c7d95075be194181c81425cfe85c88a274a5ee92f8a80e49d3c3b8ba2"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter15.csv",
+    "sha256": "5d6fa69d12dbc06276e62ac12b2f830cb115202d89af3a2e1f793151b2a04d71"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter16.csv",
+    "sha256": "dc05a3521a61f4e7e656e01d2bc4f2d9a1cd4d56bc6f7649380ed288d9e1f948"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter17.csv",
+    "sha256": "7796f8c5a6e58872731d185faed3f4a1fad5527ff3f8fce8de653fa8133f804d"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter18.csv",
+    "sha256": "84c1c1b4ee19ee84bdbe55048efc077d29f1c46ea4a3ea805ec85cf8ceaae4a9"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter19.csv",
+    "sha256": "80d71d2549b822fa3506d9149d79094017f7469df11daca167a47647716ba7bd"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter20.csv",
+    "sha256": "4f4ede069a3bc2a4a24ad9c71f7534c138c646d9c09dd27da2a4ffa7aba073ba"
+  },
+  {
+    "path": "papers_BIO_text/paper6/CLASSIFIED/chapter21.csv",
+    "sha256": "ab1689dd31ae9c4956a0b52ffe77f69b8ceee47e916e53fd57fbec241befc535"
+  },
+  {
+    "path": "papers_BUS_text/paper1/CLASSIFIED/chapter1.csv",
+    "sha256": "48ffb7396caa88363c3a3acdf788461c05a0309b7e4b4bae188cb01df68fddf9"
+  },
+  {
+    "path": "papers_BUS_text/paper1/CLASSIFIED/chapter2.csv",
+    "sha256": "308b39cc55bd1e1fa589d88529421f65c7216faee21ba705f84a01e7eef0c8c6"
+  },
+  {
+    "path": "papers_BUS_text/paper1/CLASSIFIED/chapter3.csv",
+    "sha256": "828f737c05c42b3330ee0c01f656972c7e8c3b733043f982002b7eeab916529f"
+  },
+  {
+    "path": "papers_BUS_text/paper1/CLASSIFIED/chapter4.csv",
+    "sha256": "035c88b3bd47672ec12964092f3b60c702fa5ceaf60a8cf387dbb6619ea97a67"
+  },
+  {
+    "path": "papers_BUS_text/paper1/CLASSIFIED/chapter5.csv",
+    "sha256": "1bf1a097169f67c6c3d8ffd7255460410bd81a460719f4cd52146c770f3a13d0"
+  },
+  {
+    "path": "papers_BUS_text/paper1/CLASSIFIED/chapter6.csv",
+    "sha256": "3fd82b3cba75c3c9446c76e83e1e500a4c67bd4a35d0117f4e252047f191e072"
+  },
+  {
+    "path": "papers_BUS_text/paper2/CLASSIFIED/chapter1.csv",
+    "sha256": "4387c7a0ed20733ee6699142da09ad487583fee2ad0ba2dfc0596756b1928d9e"
+  },
+  {
+    "path": "papers_BUS_text/paper2/CLASSIFIED/chapter2.csv",
+    "sha256": "ecf51c6243f49ef0098b59950ac9a34dd085e0cd0c7dfdbc55d61836918c7e1d"
+  },
+  {
+    "path": "papers_BUS_text/paper2/CLASSIFIED/chapter3.csv",
+    "sha256": "a6840d6fa83d6a1bcb906b8ca8be0c39921d78998afe67710899c9ed716f9c89"
+  },
+  {
+    "path": "papers_BUS_text/paper2/CLASSIFIED/chapter4.csv",
+    "sha256": "e10e86445bf64343961e56f37d0258b6f5200869a6ec36e9cfe41031472610b7"
+  },
+  {
+    "path": "papers_BUS_text/paper2/CLASSIFIED/chapter5.csv",
+    "sha256": "71b8e5d637dcd0b8c13ffd5e969cfbcf0736f6edc331f4cd07dfcafeed05ffb3"
+  },
+  {
+    "path": "papers_BUS_text/paper2/CLASSIFIED/chapter6.csv",
+    "sha256": "88d397783751c58d63ebe05876c97ecd3301a08d9487291b28ec9a1bc52ad6c3"
+  },
+  {
+    "path": "papers_CHEM_text/paper4/CLASSIFIED/chapter1.csv",
+    "sha256": "542b53b54d949f001a8c660bc94f70cf598350f24615c25dc81e36522f24907b"
+  },
+  {
+    "path": "papers_CHEM_text/paper4/CLASSIFIED/chapter2.csv",
+    "sha256": "88cde6d21756f1add47d2d03c04dca2631a0cc5bdb9d216b4b11f5d16efa3d96"
+  },
+  {
+    "path": "papers_CHEM_text/paper4/CLASSIFIED/chapter3.csv",
+    "sha256": "6a408ee0401f113b37ac2a172a1f27bf9202b09329eb32f33d6ca5526675cbfe"
+  },
+  {
+    "path": "papers_CHEM_text/paper4/CLASSIFIED/chapter4.csv",
+    "sha256": "ff82c63a87dcf3a2b90cc4725d5527a4da8b56fac41ecf5de2cd15e724572c78"
+  },
+  {
+    "path": "papers_CHEM_text/paper4/CLASSIFIED/chapter5.csv",
+    "sha256": "0272c8939725ed4314c368504af9d5a648d897865de5c47f8954e815969296ce"
+  },
+  {
+    "path": "papers_CHEM_text/paper4/CLASSIFIED/chapter6.csv",
+    "sha256": "b97bc9a915d377465a8c755c92ca2125c600c983d532c71997a50ff038da35f2"
+  },
+  {
+    "path": "papers_CHEM_text/paper4/CLASSIFIED/chapter7.csv",
+    "sha256": "63c416048539620bdc8a6db503d82cb497b95e293262e905f291104fb34af103"
+  },
+  {
+    "path": "papers_CHEM_text/paper4/CLASSIFIED/chapter8.csv",
+    "sha256": "57704f12de0959fd70006627e08a56b4ce2ff4de3fcc449ba5e5943e5bc807eb"
+  },
+  {
+    "path": "papers_CHEM_text/paper4/CLASSIFIED/chapter9.csv",
+    "sha256": "8d6a1f8085833bd00f9df5174ec294741ac3b8fc8d839a85f7c1e86698dba652"
+  },
+  {
+    "path": "papers_CHEM_text/paper4/CLASSIFIED/chapter10.csv",
+    "sha256": "38c245a4ab0d9a12b4d05026f0c893a53e4416dc0bea82b4ccf887c66d96ea10"
+  },
+  {
+    "path": "papers_CHEM_text/paper4/CLASSIFIED/chapter11.csv",
+    "sha256": "205694caee367f4cde12cad56b3fc2c4c16de8ad4a2ef4eaf4c2bba7e7d97f69"
+  },
+  {
+    "path": "papers_CHEM_text/paper4/CLASSIFIED/chapter12.csv",
+    "sha256": "d6b7a31ec47190685e9bd0af14a1a0d1a911898ad5ba4267ae0166a600f3c339"
+  },
+  {
+    "path": "papers_CHEM_text/paper6/CLASSIFIED/chapter1.csv",
+    "sha256": "6d3f86bee1cf6bbe67db474cd623cc2b5e53479bbfbf4ac36488f274a1ee1064"
+  },
+  {
+    "path": "papers_CHEM_text/paper6/CLASSIFIED/chapter2.csv",
+    "sha256": "6d3f86bee1cf6bbe67db474cd623cc2b5e53479bbfbf4ac36488f274a1ee1064"
+  },
+  {
+    "path": "papers_CHEM_text/paper6/CLASSIFIED/chapter3.csv",
+    "sha256": "659603f529d5999a817a21df092efa0f7016f2d7e942b052c3b2711d4058525d"
+  },
+  {
+    "path": "papers_CHEM_text/paper6/CLASSIFIED/chapter4.csv",
+    "sha256": "f20fd18ceb0c97d06c2682b0149113868e9367f7f981ed11b05ade275d63fb31"
+  },
+  {
+    "path": "papers_CHEM_text/paper6/CLASSIFIED/chapter5.csv",
+    "sha256": "aa38691a7afc2dfae8fdd53f30647c9176a3191fe6fc55b2d0c6e62f52fb072b"
+  },
+  {
+    "path": "papers_CHEM_text/paper6/CLASSIFIED/chapter6.csv",
+    "sha256": "a008677f224d6308a412263389bd667f242102448e6ebef12aa103993fe83770"
+  },
+  {
+    "path": "papers_CHEM_text/paper6/CLASSIFIED/chapter7.csv",
+    "sha256": "2578e8ed56bd80820f704a3f8d2c2886093ee7ec27bcaf7323b6229157139582"
+  },
+  {
+    "path": "papers_CHEM_text/paper6/CLASSIFIED/chapter8.csv",
+    "sha256": "5efc143a5f6f66a01395a86f4818c2220074bed3d7fdc6db6ae0c0b6c1427afb"
+  },
+  {
+    "path": "papers_CHEM_text/paper6/CLASSIFIED/chapter9.csv",
+    "sha256": "72faea0ccc53b734c76d450451db0e4a5bfb935a636b98386cc824a239f75995"
+  },
+  {
+    "path": "papers_CHEM_text/paper6/CLASSIFIED/chapter10.csv",
+    "sha256": "5eafd45399767c2a53b91ca1850d2bcce559c5f9ed68b6b8928aa6527cabb36a"
+  },
+  {
+    "path": "papers_CHEM_text/paper6/CLASSIFIED/chapter11.csv",
+    "sha256": "e0a7aa7f072d8ef721f3b14957df472d49122931f016836c27f929593de3ee33"
+  },
+  {
+    "path": "papers_CHEM_text/paper6/CLASSIFIED/chapter12.csv",
+    "sha256": "1ea6678770022639dd6c2c4835dd053ca42e809cb33891c6afb819527b0ebfe5"
+  },
+  {
+    "path": "papers_CHEM_text/paper2/CLASSIFIED/chapter1.csv",
+    "sha256": "5e1486e04af748b1d9715f55a7445baa4b3df022ebb57b2d0966493e5e8556ed"
+  },
+  {
+    "path": "papers_CHEM_text/paper2/CLASSIFIED/chapter2.csv",
+    "sha256": "2702999b7ca5fa6035d59aebaa6253f818e4dcd8807f0b61fc9c58f28ec4cec8"
+  },
+  {
+    "path": "papers_CHEM_text/paper2/CLASSIFIED/chapter3.csv",
+    "sha256": "6ffeea446c61fa81c0383464bec8344e56942cc70e9f6122ee1339f97c73c297"
+  },
+  {
+    "path": "papers_CHEM_text/paper2/CLASSIFIED/chapter4.csv",
+    "sha256": "343452faa157bb657ee4ebe50286a75645d798f53353f128e45d3c65ccf5f7ee"
+  },
+  {
+    "path": "papers_CHEM_text/paper2/CLASSIFIED/chapter5.csv",
+    "sha256": "8215ea75588a933a1b760aff0fea07fba86d9f2b898f993c9bbdc2eb1dfc405d"
+  },
+  {
+    "path": "papers_CHEM_text/paper2/CLASSIFIED/chapter6.csv",
+    "sha256": "64c32e9db0e14d34e2122ae4c4086293f6debc44e1a724b14ebefdd14774c56a"
+  },
+  {
+    "path": "papers_CHEM_text/paper2/CLASSIFIED/chapter7.csv",
+    "sha256": "c1e3a6022f5e2429d044b57b509372737d4e4df995182953e14d8f260ed7037e"
+  },
+  {
+    "path": "papers_CHEM_text/paper2/CLASSIFIED/chapter8.csv",
+    "sha256": "391ae7632cb56e6b84dd6d4f6644fb7b657d6ec3971281f76aeba04d97958663"
+  },
+  {
+    "path": "papers_CHEM_text/paper2/CLASSIFIED/chapter9.csv",
+    "sha256": "3110bb1475fdbecc022cb909efb8c85cd178acd4a9348af92129e0aa40795bce"
+  },
+  {
+    "path": "papers_CHEM_text/paper2/CLASSIFIED/chapter10.csv",
+    "sha256": "02cbb265ff5b15417a9451bbd1f1d7beb0c413dc3d85b658b4a17386e9b99cb9"
+  },
+  {
+    "path": "papers_CHEM_text/paper2/CLASSIFIED/chapter11.csv",
+    "sha256": "277f15d4a137a8a089369f3207802074d8768be62919de15fbeb8bc8b327bb5e"
+  },
+  {
+    "path": "papers_CHEM_text/paper2/CLASSIFIED/chapter12.csv",
+    "sha256": "c61882b65cd85e55d66a709ea618c1089316a3fdab084c9bf23a3fafabc02450"
+  },
+  {
+    "path": "papers_CHEM_text/paper5/CLASSIFIED/chapter1.csv",
+    "sha256": "6d3f86bee1cf6bbe67db474cd623cc2b5e53479bbfbf4ac36488f274a1ee1064"
+  },
+  {
+    "path": "papers_CHEM_text/paper5/CLASSIFIED/chapter2.csv",
+    "sha256": "6d3f86bee1cf6bbe67db474cd623cc2b5e53479bbfbf4ac36488f274a1ee1064"
+  },
+  {
+    "path": "papers_CHEM_text/paper5/CLASSIFIED/chapter3.csv",
+    "sha256": "9eb6490db6878da210aafbdc77054b8972d07194f3bbd0b6832fd8f8407408ff"
+  },
+  {
+    "path": "papers_CHEM_text/paper5/CLASSIFIED/chapter4.csv",
+    "sha256": "7f8bc9252966cefdde071651d35bad6674b1b5fd62d2c983b25978cbc11bf90f"
+  },
+  {
+    "path": "papers_CHEM_text/paper5/CLASSIFIED/chapter5.csv",
+    "sha256": "5d7e088b761faf3dbd394055b2ac8143142f7c66f9a6d84e0eb79be7024b07df"
+  },
+  {
+    "path": "papers_CHEM_text/paper5/CLASSIFIED/chapter6.csv",
+    "sha256": "85c8d78bc58bb480c5288a937b6410cf45a5c405ae3747bd07cdce2177701343"
+  },
+  {
+    "path": "papers_CHEM_text/paper5/CLASSIFIED/chapter7.csv",
+    "sha256": "618e346bb42ab914f15871d5989ac603c719ebee8c049ecdd41ec8fe907a117a"
+  },
+  {
+    "path": "papers_CHEM_text/paper5/CLASSIFIED/chapter8.csv",
+    "sha256": "975b1a58d843b224adee5eac9468624934d0e250c754695c1754f36a013be3a1"
+  },
+  {
+    "path": "papers_CHEM_text/paper5/CLASSIFIED/chapter9.csv",
+    "sha256": "9c713510b5a134c66a9663820dad35aaeb1cc2a49227509e4de5dc3546c0cf6c"
+  },
+  {
+    "path": "papers_CHEM_text/paper5/CLASSIFIED/chapter10.csv",
+    "sha256": "c17e8654e08707d8403e7bf00d897e72367aca7ac38fae9d6277531cb4c85126"
+  },
+  {
+    "path": "papers_CHEM_text/paper5/CLASSIFIED/chapter11.csv",
+    "sha256": "8d18061dd0547445e79f4fd17412445afc9ad3e16ce4007dbb9e7cf091372418"
+  },
+  {
+    "path": "papers_CHEM_text/paper5/CLASSIFIED/chapter12.csv",
+    "sha256": "8a52562d8ba712b63fe70adb4f78b109339e44d37c8abaa9764db42acb923a6a"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter1.csv",
+    "sha256": "bae5433a66b2b9df5f32d4e3318c10e389343df6bbe403515afa974d053ca2f2"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter2.csv",
+    "sha256": "f4575a3371b02996f9781fc823933c0a5173994c5d98d53f050f2e1420ac52c7"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter3.csv",
+    "sha256": "cb037d785266845a3c8ab4415b6b1e701d2398cb0190feb0847b60ae65ebe09e"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter4.csv",
+    "sha256": "ab4b03e92d2ee07c6904c6a366b1cdcf208b1bc89dfd81fe74847509be41a49a"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter5.csv",
+    "sha256": "61f40d8230ddb5119e920f043bd87b6cd7f3e9a4c54d8c242e2cbb1f19980043"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter6.csv",
+    "sha256": "c02279396eebd9dc744ae52daeb7c514a66b84f8c77069b60c4973308e593120"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter7.csv",
+    "sha256": "6c585f0e3ac4d498b42f6ceeca3ef68b87f6f9defc02e7a5fa9a0ac0ba8d4e2f"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter8.csv",
+    "sha256": "05a80e363fa915a959d0643c8c9a0113791a68b638a68f176cec06137df6ab80"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter9.csv",
+    "sha256": "7734503e3e6900e426e8baf062e3b2fdff675b842c1e7652d7bbf78814da07ca"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter10.csv",
+    "sha256": "c1759e817707da7077b70d64edb6ab28cbd360d509a9cd51b94fd569468b5e6e"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter11.csv",
+    "sha256": "68d025e8eefbfbd99f122b17882cf35531497460a416785b97340fc1c0020125"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter12.csv",
+    "sha256": "2baa186f36e59d6bac25e1f2f88a312ec6f926118a4888c5dab6873ae14f8f47"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter13.csv",
+    "sha256": "32094d6424088c76576ce6f40aa20cf04f68397bac543a23b8df4facc466f9af"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter14.csv",
+    "sha256": "e5d79fc7001d8f069800b24754a628ffc74411b32675c8a1d79386b2a2e339eb"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter15.csv",
+    "sha256": "56b526d1b1dd01f5f70f45216b7d1cb4f6deaa833ba33aeee5dab930cd056fbc"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter16.csv",
+    "sha256": "0df24bcb94a121cb89f76d8eb681174d394a36d114680f40161bace7db29c4ba"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter17.csv",
+    "sha256": "f72f7566f848100583b08f937daa143fba4e01d24770269e43e5cdf1b1535754"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter18.csv",
+    "sha256": "c71ac399931237d33928cbe2c5fc33835a8c69485ac7a321e26fa8907d6d7061"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter19.csv",
+    "sha256": "4842258a361b751f6803ae91d853d5f8788cd51bc16f7ac12070f49aceade2a0"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter20.csv",
+    "sha256": "f3a89b73fa779b22427930480d087a3ff53f782f6d5625dd6a01c4b717115272"
+  },
+  {
+    "path": "papers_ICT_text/paper1/CLASSIFIED/chapter21.csv",
+    "sha256": "5702e877f22254d4e694effb4e534ff8ab6abdd2f6020fdc812665aa2f484a45"
+  },
+  {
+    "path": "papers_ISL_text/paper2/CLASSIFIED/chapter1.csv",
+    "sha256": "6d3f86bee1cf6bbe67db474cd623cc2b5e53479bbfbf4ac36488f274a1ee1064"
+  },
+  {
+    "path": "papers_ISL_text/paper2/CLASSIFIED/chapter2.csv",
+    "sha256": "c439f05931b931651ce3e6d074b9b2b9f54bca4df8a8d648ab434dc66864a4f5"
+  },
+  {
+    "path": "papers_ISL_text/paper2/CLASSIFIED/chapter3.csv",
+    "sha256": "e2d937395c8e7ea8d612d073a98a36b10650e055d8e59d8380018f2155be2e98"
+  },
+  {
+    "path": "papers_ISL_text/paper2/CLASSIFIED/chapter4.csv",
+    "sha256": "6d3f86bee1cf6bbe67db474cd623cc2b5e53479bbfbf4ac36488f274a1ee1064"
+  },
+  {
+    "path": "papers_ISL_text/paper2/CLASSIFIED/chapter5.csv",
+    "sha256": "63944adcdf3f30705b5b57cc70cdd5f8709baa644f4475e0e6ba335fe405b266"
+  },
+  {
+    "path": "papers_ISL_text/paper2/CLASSIFIED/chapter6.csv",
+    "sha256": "a4e6575f9a262603eecd603102f5c980f80438ce103113e96360d425dcdbd700"
+  },
+  {
+    "path": "papers_ISL_text/paper2/CLASSIFIED/chapter7.csv",
+    "sha256": "d20a1e29f2b69a52f1fda4550d2231629b7fc026a62684d3572f76990a1665a5"
+  },
+  {
+    "path": "papers_ISL_text/paper2/CLASSIFIED/chapter8.csv",
+    "sha256": "9dd94496e3f80f84d3c5d08bf442db6874c8e5a497ced82f4d4c2a2b8ec66534"
+  },
+  {
+    "path": "papers_ISL_text/paper1/CLASSIFIED/chapter1.csv",
+    "sha256": "f6a109bf2f037c987f8bd367ad732a2bf69fd1614fffa6fdbc416d099870e016"
+  },
+  {
+    "path": "papers_ISL_text/paper1/CLASSIFIED/chapter2.csv",
+    "sha256": "bf13a09ba330cd3de49060fca06ed87d2574db51aaa13a290c94902933ce3976"
+  },
+  {
+    "path": "papers_ISL_text/paper1/CLASSIFIED/chapter3.csv",
+    "sha256": "58f34d1c169114e35c1f3e877def5be0d74582f825e4cc32f287351ee5953b82"
+  },
+  {
+    "path": "papers_ISL_text/paper1/CLASSIFIED/chapter4.csv",
+    "sha256": "081a289f52facd7d973014685e8ffd2911d626b47adf3ecc0574047d19b9274e"
+  },
+  {
+    "path": "papers_ISL_text/paper1/CLASSIFIED/chapter5.csv",
+    "sha256": "6d3f86bee1cf6bbe67db474cd623cc2b5e53479bbfbf4ac36488f274a1ee1064"
+  },
+  {
+    "path": "papers_ISL_text/paper1/CLASSIFIED/chapter6.csv",
+    "sha256": "6d3f86bee1cf6bbe67db474cd623cc2b5e53479bbfbf4ac36488f274a1ee1064"
+  },
+  {
+    "path": "papers_ISL_text/paper1/CLASSIFIED/chapter7.csv",
+    "sha256": "6d3f86bee1cf6bbe67db474cd623cc2b5e53479bbfbf4ac36488f274a1ee1064"
+  },
+  {
+    "path": "papers_ISL_text/paper1/CLASSIFIED/chapter8.csv",
+    "sha256": "6d3f86bee1cf6bbe67db474cd623cc2b5e53479bbfbf4ac36488f274a1ee1064"
+  },
+  {
+    "path": "papers_MATH_text/paper4/CLASSIFIED/chapter1.csv",
+    "sha256": "4e581c15a63c1db8b7088c6a32163844f8e285754830c6c9d5173fbaf3c34c0a"
+  },
+  {
+    "path": "papers_MATH_text/paper4/CLASSIFIED/chapter2.csv",
+    "sha256": "58124ebbef34121f05e3b0037c1dd4a23a8b50af00ac31fdd568c6386a0dac13"
+  },
+  {
+    "path": "papers_MATH_text/paper4/CLASSIFIED/chapter3.csv",
+    "sha256": "877f30ea06906c8cd6e01719908560109743641dd76789e7b9ddf6b123d41004"
+  },
+  {
+    "path": "papers_MATH_text/paper4/CLASSIFIED/chapter4.csv",
+    "sha256": "889dfe1a236e854120e54505c21455cd15d8d03637e711b4127f1a9ef038cceb"
+  },
+  {
+    "path": "papers_MATH_text/paper4/CLASSIFIED/chapter5.csv",
+    "sha256": "cfb1039a49967f10204fb4a0481e2cf123679378f9cc9492a7e40968ca7a89d2"
+  },
+  {
+    "path": "papers_MATH_text/paper4/CLASSIFIED/chapter6.csv",
+    "sha256": "cffa4b75f1646c38ba2ba6bbb98947d21ed68510fa3a137004b5b069a86cdbf6"
+  },
+  {
+    "path": "papers_MATH_text/paper4/CLASSIFIED/chapter7.csv",
+    "sha256": "c11af535b4676c3e440b807df121d5c09328c5d61203fade72da20cbede44833"
+  },
+  {
+    "path": "papers_MATH_text/paper4/CLASSIFIED/chapter8.csv",
+    "sha256": "f2feb8d6e7555fde701c6fdac1966804c5bbb5d70fad75a81552067544be81da"
+  },
+  {
+    "path": "papers_MATH_text/paper4/CLASSIFIED/chapter9.csv",
+    "sha256": "ba56588350cea6f411bf48e0db70991b3b3d2d4eb038cdbcd7e4414137dd738f"
+  },
+  {
+    "path": "papers_MATH_text/paper2/CLASSIFIED/chapter1.csv",
+    "sha256": "ce5d78f6993d71ec34b7f71fc502600bb90c33173160e322f86e20f30a7f804e"
+  },
+  {
+    "path": "papers_MATH_text/paper2/CLASSIFIED/chapter2.csv",
+    "sha256": "f587856b4372bdccd93f3b1247fc71575b0fb6d5b182198a06cad95e5b2a3748"
+  },
+  {
+    "path": "papers_MATH_text/paper2/CLASSIFIED/chapter3.csv",
+    "sha256": "31b038374c3e56163329dbd48b042a58d48dacc2185432636750da73a2f3e7f0"
+  },
+  {
+    "path": "papers_MATH_text/paper2/CLASSIFIED/chapter4.csv",
+    "sha256": "88d5806a822aa3466383a8e3705fbdbfd503cc615bbfc6545186de85198a2d8a"
+  },
+  {
+    "path": "papers_MATH_text/paper2/CLASSIFIED/chapter5.csv",
+    "sha256": "eff7856262eb9da8cdbe12edbb26de0546afc21b52685a3494724d2fb4e8d5db"
+  },
+  {
+    "path": "papers_MATH_text/paper2/CLASSIFIED/chapter6.csv",
+    "sha256": "9096401dd47b40d54ce8cb7de97415d5e4272c4c7a8de2cbd88d97b4a54b8c96"
+  },
+  {
+    "path": "papers_MATH_text/paper2/CLASSIFIED/chapter7.csv",
+    "sha256": "ada1e4e3fce9b4c5e6515fa68cf95b704e1f36e394bf34a9c5037be8be0f0083"
+  },
+  {
+    "path": "papers_MATH_text/paper2/CLASSIFIED/chapter8.csv",
+    "sha256": "5f1b7d3b6096564483f32f4501e2d511175b3d075c53868ea94cdaf63743e93c"
+  },
+  {
+    "path": "papers_MATH_text/paper2/CLASSIFIED/chapter9.csv",
+    "sha256": "b46a3c6d6554f648321a25e60ca63f283d008beef3995a3c14853e25cdedf2a4"
+  },
+  {
+    "path": "papers_PHYS_text/paper1/CLASSIFIED/chapter1.csv",
+    "sha256": "45310eac4c86cc3f1e066e5780a824fb8bf04e7f30319a7dce33fc64c67eb5e4"
+  },
+  {
+    "path": "papers_PHYS_text/paper1/CLASSIFIED/chapter2.csv",
+    "sha256": "89e5cf1a0073dbdf9c50076c35e1c995ff13f86ba86e84ca84fdae0eb2a6b06f"
+  },
+  {
+    "path": "papers_PHYS_text/paper1/CLASSIFIED/chapter3.csv",
+    "sha256": "10e43ab2c036f5f4804b610ec62e2390e6723178ecdd8572d7cd65cbb042a9c9"
+  },
+  {
+    "path": "papers_PHYS_text/paper1/CLASSIFIED/chapter4.csv",
+    "sha256": "d52ff413db76ab036ca26d34444fdc2eaa461cded5076f2ec60f24bfdb792901"
+  },
+  {
+    "path": "papers_PHYS_text/paper1/CLASSIFIED/chapter5.csv",
+    "sha256": "ee7ee7f66015367fecbb0a1ca971563756632c8f6764761cea6744cc020d9d4a"
+  },
+  {
+    "path": "papers_PHYS_text/paper1/CLASSIFIED/chapter6.csv",
+    "sha256": "4e3f70e608393000d1e53f3de152f3def5762e7a9f80aff7ceccaf041900542c"
+  },
+  {
+    "path": "papers_PHYS_text/paper1/CLASSIFIED/chapter7.csv",
+    "sha256": "43740f9a8fdd52f3460853a64af2b750baab22d4b0e1710dc24c34eae43992a1"
+  },
+  {
+    "path": "papers_PHYS_text/paper1/CLASSIFIED/chapter8.csv",
+    "sha256": "d4ce07217db900a952cf9ed7049af216665ce06b9bc0af00f74bed507f27684a"
+  },
+  {
+    "path": "papers_PHYS_text/paper2/CLASSIFIED/chapter1.csv",
+    "sha256": "c8726932dfd60f615455a063138f8acc90eefad66e20cd96d1af5956d54f3b55"
+  },
+  {
+    "path": "papers_PHYS_text/paper2/CLASSIFIED/chapter2.csv",
+    "sha256": "4802255ee5403b8b1451ff43f2a77f5d680abb1d98cc25cd1f3d926e6768b26b"
+  },
+  {
+    "path": "papers_PHYS_text/paper2/CLASSIFIED/chapter3.csv",
+    "sha256": "2baf20b1e8baa14e1145632118cb6ce71c57d9c4c9e5ba1e7fe52a39673cd02e"
+  },
+  {
+    "path": "papers_PHYS_text/paper2/CLASSIFIED/chapter4.csv",
+    "sha256": "ca23ca0ea9024682be7cb39d321b41099485aae3bd7cfeb41f51f581055ae0e4"
+  },
+  {
+    "path": "papers_PHYS_text/paper2/CLASSIFIED/chapter5.csv",
+    "sha256": "52a0bd49a3c244d2bbb26cdd81d55fbc68773687759631d3cbe423bbc75b6272"
+  },
+  {
+    "path": "papers_PHYS_text/paper2/CLASSIFIED/chapter6.csv",
+    "sha256": "7cf1d137df621c4a5d9dfe8c38f83eac32158677ef76e534638a7e3da992f442"
+  },
+  {
+    "path": "papers_PHYS_text/paper2/CLASSIFIED/chapter7.csv",
+    "sha256": "a9e88c7cc7323e2a7fa8530a5d253bafa65373e2dd1f8d0abc002edc86237c5b"
+  },
+  {
+    "path": "papers_PHYS_text/paper2/CLASSIFIED/chapter8.csv",
+    "sha256": "3d04ab84f5793566eeeac49eac9485331c891a4d3d0b6bb9e7813470236908da"
+  }
+]

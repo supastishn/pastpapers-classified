@@ -1,0 +1,120 @@
+{
+  "changes": [
+    {
+      "before": {
+        "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+        "record_index": 1759,
+        "file": "papers_MATH_text/paper4/0580_s10_qp_43.txt",
+        "question": "4(d)(ii)",
+        "status": "unresolved",
+        "topics": [],
+        "reason": "Part (d)(ii) asks for triangle P\u2019s area as a multiple of triangle T\u2019s area; without the preceding mapped-shape grid, the scale/type and eligibility cannot be checked.",
+        "evidence": "Area of triangle P",
+        "remaining_source_limitation": "The omitted grid prevents identifying the map or its scale, so the area multiplier cannot be recovered.",
+        "original_status": "unresolved"
+      },
+      "after": {
+        "review_path": "papers_MATH_research/staging/review_2002_2011.json",
+        "record_index": 1759,
+        "file": "papers_MATH_text/paper4/0580_s10_qp_43.txt",
+        "question": "4(d)(ii)",
+        "status": "classified",
+        "topics": [
+          5
+        ],
+        "reason": "The printed leaf asks for the area of one triangle as a multiple of another. Area ratio is retained Mensuration; the preceding transformation need not be identified to establish this chapter.",
+        "evidence": "Area of triangle P",
+        "remaining_source_limitation": "The omitted grid prevents identifying the map or its scale, so the area multiplier cannot be recovered.",
+        "original_status": "unresolved"
+      }
+    },
+    {
+      "before": {
+        "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+        "record_index": 565,
+        "file": "papers_MATH_text/paper4/0580_s19_qp_41.txt",
+        "question": "3(b)",
+        "status": "classified",
+        "topics": [
+          4
+        ],
+        "reason": "The prompt asks for angle ABD in a field diagram; this is a geometric angle demand (Topic 4), and the missing connectivity is solve-specific.",
+        "evidence": "Calculate angle ABD.",
+        "remaining_source_limitation": "The field\u2019s vertex/edge relationships are missing, so the angle ABD calculation cannot be reconstructed.",
+        "original_status": "unresolved"
+      },
+      "after": {
+        "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+        "record_index": 565,
+        "file": "papers_MATH_text/paper4/0580_s19_qp_41.txt",
+        "question": "3(b)",
+        "status": "classified",
+        "topics": [
+          6
+        ],
+        "reason": "Calculate angle ABD in the field diagram whose supplied measurements are lengths in metres. Calculating a triangle angle from lengths is Trigonometry; missing diagram connections prevent solving but do not change the chapter.",
+        "evidence": "Calculate angle ABD.",
+        "remaining_source_limitation": "The field\u2019s vertex/edge relationships are missing, so the angle ABD calculation cannot be reconstructed.",
+        "original_status": "unresolved"
+      }
+    },
+    {
+      "before": {
+        "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+        "record_index": 566,
+        "file": "papers_MATH_text/paper4/0580_s19_qp_41.txt",
+        "question": "3(c)(i)",
+        "status": "classified",
+        "topics": [
+          4
+        ],
+        "reason": "The prompt asks for angle CBD in the same field diagram; this is a geometric angle demand (Topic 4), and the missing connectivity is solve-specific.",
+        "evidence": "Calculate angle CBD.",
+        "remaining_source_limitation": "The field\u2019s vertex/edge relationships are missing, so the angle CBD calculation cannot be reconstructed.",
+        "original_status": "unresolved"
+      },
+      "after": {
+        "review_path": "papers_MATH_research/staging/finish_2018_2019/records.json",
+        "record_index": 566,
+        "file": "papers_MATH_text/paper4/0580_s19_qp_41.txt",
+        "question": "3(c)(i)",
+        "status": "classified",
+        "topics": [
+          6
+        ],
+        "reason": "Calculate angle CBD in the same field diagram with supplied side lengths. The angle calculation belongs to Trigonometry; the missing diagram connections remain a source limitation.",
+        "evidence": "Calculate angle CBD.",
+        "remaining_source_limitation": "The field\u2019s vertex/edge relationships are missing, so the angle CBD calculation cannot be reconstructed.",
+        "original_status": "unresolved"
+      }
+    },
+    {
+      "before": {
+        "review_path": "papers_MATH_research/staging/finish_2020_2021/records.json",
+        "record_index": 984,
+        "file": "papers_MATH_text/paper4/0580_w21_qp_43.txt",
+        "question": "1(b)(ii)",
+        "status": "unresolved",
+        "topics": [],
+        "reason": "Part (b)(ii) follows a request to identify the map from triangle T to B; the omitted grid is needed both to identify that map and to verify it is retained.",
+        "evidence": "Calculate the distance that each point of triangle T moves",
+        "remaining_source_limitation": "The plotted triangle positions are omitted, so the motion and distance cannot be identified or checked against retained transformation content.",
+        "original_status": "unresolved"
+      },
+      "after": {
+        "review_path": "papers_MATH_research/staging/finish_2020_2021/records.json",
+        "record_index": 984,
+        "file": "papers_MATH_text/paper4/0580_w21_qp_43.txt",
+        "question": "1(b)(ii)",
+        "status": "classified",
+        "topics": [
+          7
+        ],
+        "reason": "The printed leaf asks for the distance moved when triangle T maps to B, within a transformation question. Transformations and vectors establish Topic 7; this 2021 paper follows removal of shear and stretch.",
+        "evidence": "Calculate the distance that each point of triangle T moves",
+        "remaining_source_limitation": "The plotted triangle positions are omitted, so the motion and distance cannot be identified or checked against retained transformation content.",
+        "original_status": "unresolved"
+      }
+    }
+  ]
+}
