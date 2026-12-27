@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Question viewer</title>
+<style>
+body{margin:0;background:#dbe3e8;font:14px system-ui;color:#173947}
+nav{position:sticky;top:0;background:#f5fafc;display:flex;align-items:center;justify-content:center;gap:10px;padding:5px}
+button{font:inherit;padding:7px 12px;border:1px solid #adbdc7;border-radius:6px;background:white}
+canvas{display:block;width:100%;max-width:1200px;margin:auto}
+a{color:#075c82}
+</style>
+<nav><button disabled aria-label="Previous page">‹</button><span role="status">Loading…</span><button disabled aria-label="Next page">›</button><a target="_blank" rel="noopener">Original PDF ↗</a></nav>
+<main></main>
+<script src="question-highlight.js"></script>
+<script type="module">
+const params = new URLSearchParams(location.search);
+const url = new URL(params.get('pdf'), location.href);
+if (url.origin !== location.origin || !url.pathname.endsWith('.pdf')) throw Error('Invalid PDF');
+const start = Number(url.hash.slice(6));
+url.hash = '';
+const [prev,next] = document.querySelectorAll('button');
+const link = document.querySelector('a');
+const main = document.querySelector('main');
+const status = document.querySelector('span');
+let doc, current = start;
+async function display(n) {
+  current = n;
+  prev.disabled = next.disabled = true;
+  link.href = url.href + '#page=' + n;
+  status.textContent = 'Loading…';
+  try {
+    if (!doc) {
+      const lib = await import('./pdfjs/pdf.min.mjs');
+      lib.GlobalWorkerOptions.workerSrc = './pdfjs/pdf.worker.min.mjs';
+      doc = await lib.getDocument({url:url.href,isEvalSupported:false}).promise;
+    }
+    const page = await doc.getPage(n);
+    const viewport = page.getViewport({scale:2});
+    const canvas = document.createElement('canvas');
+    canvas.width = viewport.width;
+    canvas.height = viewport.height;
+    canvas.setAttribute('aria-label', params.get('ref') + ' · Page ' + n);
+    await page.render({canvasContext:canvas.getContext('2d'),viewport}).promise;
+    const y = n === start ? await highlightQuestion(page,canvas,params.get('ref'),params.has('ms')) : null;
+    main.replaceChildren(canvas);
+    status.textContent = n + ' / ' + doc.numPages;
+    prev.disabled = n <= 1;
+    next.disabled = n >= doc.numPages;
+    window.scrollTo(0, y ? y * canvas.clientHeight - innerHeight * .35 : 0);
+  } catch {
+    location.replace(link.href);
+  }
+}
+prev.onclick = () => display(current-1);
+next.onclick = () => display(current+1);
+display(start);
+</script>
+</html>

@@ -1,0 +1,19 @@
+{
+  "chapter_1_to_4_displayed_rows": 1012,
+  "chapter_counts": {
+    "1": 263,
+    "2": 332,
+    "3": 117,
+    "4": 300
+  },
+  "chapter_1_to_4_unique_references": 984,
+  "mark_scheme_reference_mappings": 984,
+  "new_mark_scheme_mappings_reviewed": 115,
+  "topic_descriptions": 1012,
+  "source_papers": 111,
+  "all_classified_assignments": 2698,
+  "inline_pdf_templates": 2024,
+  "initial_live_pdf_frames": 0,
+  "scope": "Counts and consistency from sync_omar_ict_site.py; QP evidence validated by the canonical publisher. New MS mappings reviewed against extracted answer text. Existing MS mappings retained, including the corrected 2024 Q3(b) page 6. Browser behavior is checked separately by tests/check_omar_loading.cjs and tests/check_omar_ai.cjs.",
+  "grouping_policy": "papers_ICT_research/study_grouping.json"
+}
