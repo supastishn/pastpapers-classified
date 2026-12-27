@@ -543,5 +543,25 @@
     "text": "papers_PHYS_text/audit/ocr/4PH1_1P__June19_QP-IGCSE-Edexcel-Physics.txt",
     "pdf": "papers_PHYS/4PH1_1P__June19_QP-IGCSE-Edexcel-Physics.pdf",
     "sha256": "513325cc135cc8184bb93cfd6501db1f77012ac62ffda6acf961bb9f98bdd355"
+  },
+  "4PH0/1P/M/J/13": {
+    "pdf": "papers_PHYS/4PH0_1P_que_20130514.pdf",
+    "text": "papers_PHYS_text/audit/ocr/4PH0_1P_que_20130514.txt",
+    "sha256": "d5e58bfa02d9f789df9b397c0954590e007929a1987aa04f7c9ce74347af92ec"
+  },
+  "4PH0/1PR/M/J/13": {
+    "pdf": "papers_PHYS/4PH0_1PR_que_20130514.pdf",
+    "text": "papers_PHYS_text/audit/ocr/4PH0_1PR_que_20130514.txt",
+    "sha256": "b1835ba6a60ac227d5604b25a5d0d47a0fbf3e4036982fa5a79ae9508c3c4d23"
+  },
+  "4PH0/1P/M/J/15": {
+    "pdf": "papers_PHYS/4PH0_1P_que_20150520.pdf",
+    "text": "papers_PHYS_text/audit/ocr/4PH0_1P_que_20150520.txt",
+    "sha256": "d42c9b0d48b6a39917853cb5e05eb8869bd119cd40d53875cca2a60ce0f73bfd"
+  },
+  "4PH0/2PR/M/J/13": {
+    "pdf": "papers_PHYS/4PH0_2PR_que_20130605.pdf",
+    "text": "papers_PHYS_text/audit/ocr/4PH0_2PR_que_20130605.txt",
+    "sha256": "b4f85b480ba66108ea420d126c53b5f41c802dfc87ca9f0c681f5dde9b4c4fd3"
   }
 }

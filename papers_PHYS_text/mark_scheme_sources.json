@@ -1,0 +1,559 @@
+{
+  "subject": "PHYS",
+  "papers": {
+    "4PH0/1P/F/M/12": {
+      "question_pdf": "papers_PHYS/4PH0_1P_que_20120307.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1P_ms_20120307.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/January%202012%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1P/F/M/13": {
+      "question_pdf": "papers_PHYS/4PH0_1P_que_20130110.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1P_ms_20130110.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/January%202013%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1P/F/M/14": {
+      "question_pdf": "papers_PHYS/4PH0_1P_que_20140113.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1P_ms_20140113.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/January%202014%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1P/F/M/15": {
+      "question_pdf": "papers_PHYS/4PH0_1P_que_20150114.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1P_ms_20150114.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/January%202015%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1P/F/M/16": {
+      "question_pdf": "papers_PHYS/4PH0_1P_que_20160119.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1P_ms_20160119.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/January%202016%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1P/F/M/17": {
+      "question_pdf": "papers_PHYS/4PH0_1P_que_20170112.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1P_ms_20170112.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/January%202017%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1P/F/M/18": {
+      "question_pdf": "papers_PHYS/4PH0_1P_que_20180111.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1P_ms_20180111.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/January%202018%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1P/F/M/19": {
+      "question_pdf": "papers_PHYS/4PH0_1P_que_20190111.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1P_ms_20190111.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/January%202019%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1P/M/J/11": {
+      "question_pdf": "papers_PHYS/4PH0_1P_que_20110527.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1P_ms_20110527.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/June%202011%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1P/M/J/12": {
+      "question_pdf": "papers_PHYS/4PH0_1P_que_20120523.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1P_ms_20120523.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/June%202012%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1P/M/J/13": {
+      "question_pdf": "papers_PHYS/4PH0_1P_que_20130514.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1P_ms_20130514.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/June%202013%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1P/M/J/14": {
+      "question_pdf": "papers_PHYS/4ph0_1p_June_2014_QP_-_Paper_1P_Edexcel_Physics_IGCSE.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph0_1p_June_2014_MS_-_Paper_1P_Edexcel_Physics_IGCSE.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/June%202014%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1P/M/J/15": {
+      "question_pdf": "papers_PHYS/4PH0_1P_que_20150520.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1P_ms_20150520.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/June%202015%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1P/M/J/16": {
+      "question_pdf": "papers_PHYS/4PH0_1P_que_20160525.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1P_ms_20160525.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/June%202016%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1P/M/J/17": {
+      "question_pdf": "papers_PHYS/4PH0_1P_que_20170524.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1P_ms_20170524.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/June%202017%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1P/M/J/18": {
+      "question_pdf": "papers_PHYS/4PH0_1P_que_20180524.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1P_ms_20180524.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/June%202018%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1PR/M/J/13": {
+      "question_pdf": "papers_PHYS/4PH0_1PR_que_20130514.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1PR_ms_20130514.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/June%202013%20%28R%29%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1PR/M/J/14": {
+      "question_pdf": "papers_PHYS/4ph0_1p_June_2014_(R)_QP_-_Paper_1P_Edexcel_Physics_IGCSE.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph0_1p_June_2014_(R)_MS_-_Paper_1P_Edexcel_Physics_IGCSE.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/June%202014%20%28R%29%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1PR/M/J/15": {
+      "question_pdf": "papers_PHYS/4PH0_1PR_que_20150520.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1PR_ms_20150520.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/June%202015%20%28R%29%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1PR/M/J/16": {
+      "question_pdf": "papers_PHYS/4PH0_1PR_que_20160525.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1PR_ms_20160525.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/June%202016%20%28R%29%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1PR/M/J/17": {
+      "question_pdf": "papers_PHYS/4PH0_1PR_que_20170524.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1PR_ms_20170524.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/June%202017%20%28R%29%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/1PR/M/J/18": {
+      "question_pdf": "papers_PHYS/4PH0_1PR_que_20180523.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_1PR_ms_20180523.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-1/June%202018%20%28R%29%20MS%20-%20Paper%201P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/F/M/12": {
+      "question_pdf": "papers_PHYS/4PH0_2P_que_20120118.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2P_ms_20120118.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/January%202012%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/F/M/13": {
+      "question_pdf": "papers_PHYS/4PH0_2P_que_20130116.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2P_ms_20130116.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/January%202013%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/F/M/14": {
+      "question_pdf": "papers_PHYS/4PH0_2P_que_20140114.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2P_ms_20140114.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/January%202014%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/F/M/15": {
+      "question_pdf": "papers_PHYS/4PH0_2P_que_20150115.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2P_ms_20150115.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/January%202015%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/F/M/16": {
+      "question_pdf": "papers_PHYS/4PH0_2P_que_20160125.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2P_ms_20160125.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/January%202016%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/F/M/17": {
+      "question_pdf": "papers_PHYS/4PH0_2P_que_20170119.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2P_ms_20170119.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/January%202017%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/F/M/18": {
+      "question_pdf": "papers_PHYS/4PH0_2P_que_20180118.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2P_ms_20180118.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/January%202018%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/F/M/19": {
+      "question_pdf": "papers_PHYS/4PH0_2P_que_20190118.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2P_ms_20190118.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/January%202019%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/M/J/11": {
+      "question_pdf": "papers_PHYS/4PH0_2P_que_20110617.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2P_ms_20110617.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/June%202011%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/M/J/12": {
+      "question_pdf": "papers_PHYS/4PH0_2P_que_20120530.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2P_ms_20120530.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/June%202012%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/M/J/13": {
+      "question_pdf": "papers_PHYS/4PH0_2P_que_20130605.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2P_ms_20130605.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/June%202013%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/M/J/14": {
+      "question_pdf": "papers_PHYS/4ph0_2p_June_2014_QP_-_Paper_2P_Edexcel_Physics_IGCSE.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph0_2p_June_2014_MS_-_Paper_2P_Edexcel_Physics_IGCSE.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/June%202014%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/M/J/15": {
+      "question_pdf": "papers_PHYS/4PH0_2P_que_20150612.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2P_ms_20150612.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/June%202015%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/M/J/16": {
+      "question_pdf": "papers_PHYS/4PH0_2P_que_20160617.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2P_ms_20160617.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/June%202016%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/M/J/17": {
+      "question_pdf": "papers_PHYS/4PH0_2P_que_20170616.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2P_ms_20170616.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/June%202017%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2P/M/J/18": {
+      "question_pdf": "papers_PHYS/4PH0_2P_que_20180616.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2P_ms_20180616.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/June%202018%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2PR/M/J/13": {
+      "question_pdf": "papers_PHYS/4PH0_2PR_que_20130605.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2PR_ms_20130605.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/June%202013%20%28R%29%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2PR/M/J/14": {
+      "question_pdf": "papers_PHYS/4ph0_2p_June_2014_(R)_QP_-_Paper_2P_Edexcel_Physics_IGCSE.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph0_2p_June_2014_(R)_MS_-_Paper_2P_Edexcel_Physics_IGCSE.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/June%202014%20%28R%29%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2PR/M/J/15": {
+      "question_pdf": "papers_PHYS/4PH0_2PR_que_20150612.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2PR_ms_20150612.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/June%202015%20%28R%29%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2PR/M/J/16": {
+      "question_pdf": "papers_PHYS/4PH0_2PR_que_20160617.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2PR_ms_20160617.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/June%202016%20%28R%29%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2PR/M/J/17": {
+      "question_pdf": "papers_PHYS/4PH0_2PR_que_20170616.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2PR_ms_20170616.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/June%202017%20%28R%29%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH0/2PR/M/J/18": {
+      "question_pdf": "papers_PHYS/4PH0_2PR_que_20180616.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH0_2PR_ms_20180616.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/Paper-2/June%202018%20%28R%29%20MS%20-%20Paper%202P%20Edexcel%20Physics%20IGCSE.pdf"
+    },
+    "4PH1/1P/F/M/20": {
+      "question_pdf": "papers_PHYS/4ph1-1p-que-jan-2020.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1p-ms-jan-2020.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/January%202020%20MS.pdf"
+    },
+    "4PH1/1P/F/M/21": {
+      "question_pdf": "papers_PHYS/4ph1-1p-que-jan-2021.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1p-ms-jan-2021.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/January%202021%20MS.pdf"
+    },
+    "4PH1/1P/F/M/22": {
+      "question_pdf": "papers_PHYS/4ph1-1p-que-jan-2022.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1p-ms-jan-2022.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/January%202022%20MS.pdf"
+    },
+    "4PH1/1P/F/M/23": {
+      "question_pdf": "papers_PHYS/4ph1-1p-que-20230114.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1p-ms-20230114.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/January%202023%20MS.pdf"
+    },
+    "4PH1/1P/M/J/19": {
+      "question_pdf": "papers_PHYS/4PH1_1P__June19_QP-IGCSE-Edexcel-Physics.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH1_1P__June19_MS-IGCSE-Edexcel-Physics.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/June%202019%20MS.pdf"
+    },
+    "4PH1/1P/M/J/20": {
+      "question_pdf": "papers_PHYS/4ph1_1p_June_2020_QP.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1_1p_June_2020_MS.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/June%202020%20MS.pdf"
+    },
+    "4PH1/1P/M/J/21": {
+      "question_pdf": "papers_PHYS/4PH1_1P_que_20210428.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH1_1P_ms_20210428.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/June%202021%20MS.pdf"
+    },
+    "4PH1/1P/M/J/22": {
+      "question_pdf": "papers_PHYS/4ph1-june-2022-qp-1p-edexcel-igcse-physics.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-june-2022-ms-1p-edexcel-igcse-physics.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/June%202022%20MS.pdf"
+    },
+    "4PH1/1P/M/J/23": {
+      "question_pdf": "papers_PHYS/4ph1-1p-que-20230526.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1p-ms-20230526.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/June%202023%20MS.pdf"
+    },
+    "4PH1/1P/M/J/24": {
+      "question_pdf": "papers_PHYS/4ph1-1p-que-20240523.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1p-ms-20240523.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/June%202024%20MS.pdf"
+    },
+    "4PH1/1P/M/J/25": {
+      "question_pdf": "papers_PHYS/4ph1-1p-que-20250523.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1p-ms-20250523.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/June%202025%20MS.pdf"
+    },
+    "4PH1/1P/O/N/21": {
+      "question_pdf": "papers_PHYS/4PH1_1P_que_20211113.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH1_1P_ms_20211113.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/November%202021%20MS.pdf"
+    },
+    "4PH1/1P/O/N/23": {
+      "question_pdf": "papers_PHYS/4ph1-1p-que-20231117.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1p-ms-20231117.pdf",
+      "source_url": "https://thealevelphysicstutor.com/downloads/past-paper-questions/past-paper-questions-classification/gcse-physics/edexcel-igcse/paper-1-4ph1-1/november-2023/november-2023-mark-scheme.pdf"
+    },
+    "4PH1/1P/O/N/24": {
+      "question_pdf": "papers_PHYS/4ph1-1p-que-20241115.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1p-ms-20241115.pdf",
+      "source_url": "https://qualifications.pearson.com/content/dam/pdf/International-GCSE/Physics/2017/Exam-materials/4ph1-1p-rms-20250123.pdf"
+    },
+    "4PH1/1PR/F/M/20": {
+      "question_pdf": "papers_PHYS/4ph1-1pr-que-jan-2020.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1pr-ms-jan-2020.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/January%202020%20%28R%29%20MS.pdf"
+    },
+    "4PH1/1PR/F/M/21": {
+      "question_pdf": "papers_PHYS/4ph1-1pr-que-jan-2021.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1pr-ms-jan-2021.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/January%202021%20%28R%29%20MS.pdf"
+    },
+    "4PH1/1PR/F/M/22": {
+      "question_pdf": "papers_PHYS/4ph1-1pr-que-jan-2022.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1pr-ms-jan-2022.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/January%202022%20%28R%29%20MS.pdf"
+    },
+    "4PH1/1PR/F/M/23": {
+      "question_pdf": "papers_PHYS/4ph1-1pr-que-20230114.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1pr-ms-20230114.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/January%202023%20%28R%29%20MS.pdf"
+    },
+    "4PH1/1PR/M/J/19": {
+      "question_pdf": "papers_PHYS/4PH1_1PR__June19_QP-IGCSE-Edexcel-Physics.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH1_1PR__June19_MS-IGCSE-Edexcel-Physics.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/June%202019%20%28R%29%20MS.pdf"
+    },
+    "4PH1/1PR/M/J/20": {
+      "question_pdf": "papers_PHYS/4ph1_1p_June_2020_(R)_QP.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1_1p_June_2020_(R)_MS.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/June%202020%20%28R%29%20MS.pdf"
+    },
+    "4PH1/1PR/M/J/22": {
+      "question_pdf": "papers_PHYS/4ph1-june-2022-qp-1pr-edexcel-igcse-physics.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-june-2022-ms-1pr-edexcel-igcse-physics.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/June%202022%20%28R%29%20MS.pdf"
+    },
+    "4PH1/1PR/M/J/23": {
+      "question_pdf": "papers_PHYS/4ph1-1pr-que-20230526.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1pr-ms-20230526.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/June%202023%20%28R%29%20MS.pdf"
+    },
+    "4PH1/1PR/M/J/24": {
+      "question_pdf": "papers_PHYS/4ph1-1pr-que-20240523.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1pr-ms-20240523.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/June%202024%20%28R%29%20MS.pdf"
+    },
+    "4PH1/1PR/M/J/25": {
+      "question_pdf": "papers_PHYS/4ph1-1pr-que-20250523.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-1pr-ms-20250523.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/June%202025%20%28R%29%20MS.pdf"
+    },
+    "4PH1/2P/F/M/20": {
+      "question_pdf": "papers_PHYS/4ph1-2p-que-jan-2020.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2p-ms-jan-2020.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/January%202020%20MS.pdf"
+    },
+    "4PH1/2P/F/M/21": {
+      "question_pdf": "papers_PHYS/4ph1-2p-que-jan-2021.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2p-ms-jan-2021.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/January%202021%20MS.pdf"
+    },
+    "4PH1/2P/F/M/22": {
+      "question_pdf": "papers_PHYS/4ph1-2p-que-jan-2022.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2p-ms-jan-2022.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/January%202022%20MS.pdf"
+    },
+    "4PH1/2P/F/M/23": {
+      "question_pdf": "papers_PHYS/4ph1-2p-que-20230121.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2p-ms-20230121.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/January%202023%20MS.pdf"
+    },
+    "4PH1/2P/M/J/19": {
+      "question_pdf": "papers_PHYS/4PH1_2P_June19_QP-IGCSE-Edexcel-Physics.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH1_2P_June19_MS-IGCSE-Edexcel-Physics.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/June%202019%20MS.pdf"
+    },
+    "4PH1/2P/M/J/20": {
+      "question_pdf": "papers_PHYS/4ph1_2p_June_2020_QP.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1_2p_June_2020_MS.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/June%202020%20MS.pdf"
+    },
+    "4PH1/2P/M/J/21": {
+      "question_pdf": "papers_PHYS/4ph1-2p-que-20210430.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2p-ms-20210430.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/June%202021%20MS.pdf"
+    },
+    "4PH1/2P/M/J/22": {
+      "question_pdf": "papers_PHYS/4ph1-june-2022-qp-2p-edexcel-igcse-physics.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-june-2022-ms-2p-edexcel-igcse-physics.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/June%202022%20MS.pdf"
+    },
+    "4PH1/2P/M/J/23": {
+      "question_pdf": "papers_PHYS/4ph1-2p-que-20230617.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2p-ms-20230617.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/June%202023%20MS.pdf"
+    },
+    "4PH1/2P/M/J/24": {
+      "question_pdf": "papers_PHYS/4ph1-2p-que-20240615.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2p-ms-20240615.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/June%202024%20MS.pdf"
+    },
+    "4PH1/2P/M/J/25": {
+      "question_pdf": "papers_PHYS/4ph1-2p-que-20250617.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2p-ms-20250617.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/June%202025%20MS.pdf"
+    },
+    "4PH1/2P/O/N/21": {
+      "question_pdf": "papers_PHYS/4PH1_2P_que_20211124.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH1_2P_ms_20211124.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/November%202021%20MS.pdf"
+    },
+    "4PH1/2P/O/N/23": {
+      "question_pdf": "papers_PHYS/4ph1-2p-que-20231123.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2p-ms-20231123.pdf",
+      "source_url": "https://thealevelphysicstutor.com/downloads/past-paper-questions/past-paper-questions-classification/gcse-physics/edexcel-igcse/paper-2-4ph1-2/november-2023/november-2023-mark-scheme.pdf"
+    },
+    "4PH1/2P/O/N/24": {
+      "question_pdf": "papers_PHYS/4ph1-2p-que-20241121.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2p-ms-20241121.pdf",
+      "source_url": "https://qualifications.pearson.com/content/dam/pdf/International-GCSE/Physics/2017/Exam-materials/4ph1-2p-rms-20250123.pdf"
+    },
+    "4PH1/2PR/F/M/20": {
+      "question_pdf": "papers_PHYS/4ph1-2pr-que-jan-2020.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2pr-ms-jan-2020.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/January%202020%20%28R%29%20MS.pdf"
+    },
+    "4PH1/2PR/F/M/21": {
+      "question_pdf": "papers_PHYS/4ph1-2pr-que-jan-2021.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2pr-ms-jan-2021.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/January%202021%20%28R%29%20MS.pdf"
+    },
+    "4PH1/2PR/F/M/22": {
+      "question_pdf": "papers_PHYS/4ph1-2pr-que-jan-2022.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2pr-ms-jan-2022.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/January%202022%20%28R%29%20MS.pdf"
+    },
+    "4PH1/2PR/F/M/23": {
+      "question_pdf": "papers_PHYS/4ph1-2pr-que-20230121.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2pr-ms-20230121.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/January%202023%20%28R%29%20MS.pdf"
+    },
+    "4PH1/2PR/M/J/19": {
+      "question_pdf": "papers_PHYS/4PH1_2PR_June19_QP-IGCSE-Edexcel-Physics.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4PH1_2PR_June19_MS-IGCSE-Edexcel-Physics.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/June%202019%20%28R%29%20MS.pdf"
+    },
+    "4PH1/2PR/M/J/20": {
+      "question_pdf": "papers_PHYS/4ph1_2p_June_2020_(R)_QP.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1_2p_June_2020_(R)_MS.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/June%202020%20%28R%29%20MS.pdf"
+    },
+    "4PH1/2PR/M/J/22": {
+      "question_pdf": "papers_PHYS/4ph1-june-2022-qp-2pr-edexcel-igcse-physics.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-june-2022-ms-2pr-edexcel-igcse-physics.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/June%202022%20%28R%29%20MS.pdf"
+    },
+    "4PH1/2PR/M/J/23": {
+      "question_pdf": "papers_PHYS/4ph1-2pr-que-20230617.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2pr-ms-20230617.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/June%202023%20%28R%29%20MS.pdf"
+    },
+    "4PH1/2PR/M/J/24": {
+      "question_pdf": "papers_PHYS/4ph1-2pr-que-20240615.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2pr-ms-20240615.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/June%202024%20%28R%29%20MS.pdf"
+    },
+    "4PH1/2PR/M/J/25": {
+      "question_pdf": "papers_PHYS/4ph1-2pr-que-20250617.pdf",
+      "mark_scheme_pdf": "papers_PHYS/4ph1-2pr-ms-20250617.pdf",
+      "source_url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/June%202025%20%28R%29%20MS.pdf"
+    }
+  },
+  "sha256": {
+    "4PH0/1P/F/M/12": "50ec5486e69ae3bd286372e4a0d9439d996fb537487b808c2f11858619ccb040",
+    "4PH0/1P/F/M/13": "7c6a509f64cbe2dec310ce052041b1cd183f1f12d2a119f6299cc7415a9e5a08",
+    "4PH0/1P/F/M/14": "9f846442882db07a485fedbd6ad20dd4fc0f44e95029aebdb349358563a1f7e7",
+    "4PH0/1P/F/M/15": "d237d4e48663f222980a3ff95a59d7c1b3d9d9f629b1875b35e00a6885b29324",
+    "4PH0/1P/F/M/16": "5dbc193a5ae76baf09679399cbcaddc06f391a06136d3a053477ff421e35ca35",
+    "4PH0/1P/F/M/17": "94a221bf71431926e4a351437751d597a82d4f2db0d8a2d549cb027c3932290f",
+    "4PH0/1P/F/M/18": "eebcc5b2e2b2060aef80ec0363445e388be1b747220bc011ff4bbdc5c5178e3a",
+    "4PH0/1P/F/M/19": "c08c67c13f25ec8c3f936b567384808f8b05c75f10f113472a0e485627c5d4b2",
+    "4PH0/1P/M/J/11": "93873eb208265e9ebfc5b20d88a4bee5f94d73bb0735a648a42ccec8a283fca2",
+    "4PH0/1P/M/J/12": "47404f33355baa0b4b5a064c56b5e0d2494edd338316978b81328c8768720f85",
+    "4PH0/1P/M/J/13": "132d5fd5b1fb9a8cf57f51f6169abcd0d1a95cdd980b7ec58c67e9df29b5f086",
+    "4PH0/1P/M/J/14": "7c53e262b8884643e44abc6dd0b77d37ae69cf06696147bed915e46fe34162f5",
+    "4PH0/1P/M/J/15": "dc0884d9fa3c491bddb251eaff1f2fd482da198dd28ec4b15823bba56b50ed5e",
+    "4PH0/1P/M/J/16": "c5ecc8f51ead7882dd1c18a155d44704ce11d3d58c13854ba1e3352fae0eaac0",
+    "4PH0/1P/M/J/17": "0ce5633457f43bb8856f40928656b366a7e552bbcad05b3e1a862964f493f852",
+    "4PH0/1P/M/J/18": "3e53c0c8213cd2426fe402d91ed69172883d89f42e2d75738068d7624f5105b0",
+    "4PH0/1PR/M/J/13": "e24666c7da71c61f394fe280ff9c4e5f525376d70667ebc96e9455e712e65ec8",
+    "4PH0/1PR/M/J/14": "b2d6cfc4414d68c6612ff03e03d0d5c74132f14ef2f862f4bd8e32f01cd7fd10",
+    "4PH0/1PR/M/J/15": "88e01cd7aec1c101b286e572170efe5436deaa80ba7898796404f8041c8fc60f",
+    "4PH0/1PR/M/J/16": "58b19a9b7b31784ea9901902095201cbbb9d271e5fd53cafafd1874b321a4922",
+    "4PH0/1PR/M/J/17": "f3c48d06d6e37b9bcfa1c5d9745d83f30ce6e8863b92d216aefea7cceb2a60ec",
+    "4PH0/1PR/M/J/18": "2a40b8a1f19f5b5eaf4b23a41c84feb68c0f32360d7735bae867247812331f50",
+    "4PH0/2P/F/M/12": "48a39de3abc7772097c3c16d7f5b2dbf634e0c45a83e88393b5b6a3d3d7f4d06",
+    "4PH0/2P/F/M/13": "f0d83998dec158caf52a94457f5f19ae5d8571bad0615b074f6732b8422300a0",
+    "4PH0/2P/F/M/14": "64b574ab335962b1349e61484883271da35a2f852f0f183a6ee692c336b01df9",
+    "4PH0/2P/F/M/15": "d276243e5ea011cc5fcd8297116b0c43c09ee79a85097bc4445380c07e9fb1af",
+    "4PH0/2P/F/M/16": "6b6f1464a2e134a8ff515cf56bdfe2b0ac1b98517fea318c0cd56cc6fd52b681",
+    "4PH0/2P/F/M/17": "0e6a3ed60d931077e952c186a0f69d6b5536a2790aba4d27b0142ae4517eaa02",
+    "4PH0/2P/F/M/18": "c1736a3e2a0d610c8b4ecdf6276ca94f37592423825849e71555842cca828324",
+    "4PH0/2P/F/M/19": "73ad396e648083eb550ac10d12f4ee34d9f3463891bdbbbe8eaa9a6f497a1ac8",
+    "4PH0/2P/M/J/11": "8466bde00aca634a8453461b29241feb7815d67ce98ea97e98617ab9a9693839",
+    "4PH0/2P/M/J/12": "5785e0bc6900562d71e30c42e61ee7791ae127b81062db90744ca9185761ba4c",
+    "4PH0/2P/M/J/13": "b055802edf64e6b8537bf378eeedcb7737d17eba1120cc7775fab814eededc55",
+    "4PH0/2P/M/J/14": "f698b4df9b98d108a620263088e86e0606d1d4fb325d2a0c7b2fd12d17822f64",
+    "4PH0/2P/M/J/15": "02a316f6c1c6eafcc0982e6802b77aacee40233112b0653f232039eb5062bfd0",
+    "4PH0/2P/M/J/16": "cf1806390c5c23d621ad79051242e9ebc417c560abc185fec4b21d78ffe8af6d",
+    "4PH0/2P/M/J/17": "9cff43fd72df4a4573b1009399349157771d4000505614a2ed972bf81ffe195e",
+    "4PH0/2P/M/J/18": "a380277b71651f0b2ec1cfcab7c9675781b82a58fa124bd00b229890c1bf2103",
+    "4PH0/2PR/M/J/13": "3d61dd4dee8654b8c5bca64ad702c3a1dc1cbb2e188f65844e5507c3ad41786b",
+    "4PH0/2PR/M/J/14": "2c5795c6bf0f366b258c9b0948088665e9f281f8028895775f4585c38624cfb1",
+    "4PH0/2PR/M/J/15": "3ff5cd778cf8e0f1507409868fe61c2999297bfcb3bea7ac8dda6c5d022bf859",
+    "4PH0/2PR/M/J/16": "2ffe270a0ba94cb5ba830ad8ee3f94851b8c1f6f84eebfadd9aa8b3481cfdb4b",
+    "4PH0/2PR/M/J/17": "2ee5a826a4d98f8a36c5254eaa5e0ce9714c89b8791b0b746fe62f3b07e0e6ec",
+    "4PH0/2PR/M/J/18": "84e8fd64f0b980f58b04f09f86625b84216c3ee9fbd295b8f894b61dd15b6558",
+    "4PH1/1P/F/M/20": "71f1bc8848772eac0262886a5920ae4352ad2c477d4357fbef7f0e63e54927c8",
+    "4PH1/1P/F/M/21": "11cfe535d30be8b14fda7d088e09b29de0cb192d16711de57e3df52e277962d0",
+    "4PH1/1P/F/M/22": "9a0991eeef812246a1022d7a08a54807b11d5a42f451885b3256b9e96e6e0b35",
+    "4PH1/1P/F/M/23": "f56947cf1ad96506145fadaa778362ce49728b0d70bf38b0b8246e90434bb787",
+    "4PH1/1P/M/J/19": "4e6593b386d2df746ee9c62bd2d46949fc523b75b98e55de8e24f92db88d4c6b",
+    "4PH1/1P/M/J/20": "9a359a0cdbd468459b9f9696064f3d605945bab5831ddd0aaa91ff9f5ee6b86f",
+    "4PH1/1P/M/J/21": "183545127f7a1667b780f42eb5510e448bf9b4724da1fbe12eb0b6057b87191a",
+    "4PH1/1P/M/J/22": "a203f2ca341af8ec81d641626dbc0758063eefa326f79b8624094c922401153d",
+    "4PH1/1P/M/J/23": "5a52db53f7239cb6a0d5010e477bcd4bcd26d7fdab0f65cc3dc8b0f56ac247c8",
+    "4PH1/1P/M/J/24": "d5bd737edbf9df799e3cda9cba9a66b84970a9001591aa4ecbe5434cdf8a59ca",
+    "4PH1/1P/M/J/25": "6a43dbc8e683c09c6d6c06ac80f3b67486d78eb5092b40f89e73cb52cfc773e6",
+    "4PH1/1P/O/N/21": "95a34aaf88cb76f04e6e7343ad924a6ecda9b368fd6dda75598a319683d62ad6",
+    "4PH1/1P/O/N/23": "117dd30dfeaf9ff6a66c27c32a1d5fb94f2eb5ac3984ce73e0e96fc8f6ff7672",
+    "4PH1/1P/O/N/24": "1c3ba7a401902e2a8a5a2d83ff97eaab513ede612ed3afcd04b15b93b697ab16",
+    "4PH1/1PR/F/M/20": "2b3cb1372f391473a0d276f084f9af9d56f18eaa805650f9a6ccb55a61f1e61c",
+    "4PH1/1PR/F/M/21": "15b58e6a9412cfdb38adfc045f0a4a25c094cafac65386d5f0366b5a9700a20d",
+    "4PH1/1PR/F/M/22": "fa3fa63d97ba5baa89ff39fe38e93ea0a01e774b6cfcdc94e91cc888af35c02a",
+    "4PH1/1PR/F/M/23": "78833cefc3e5eb9184033f87a2d9d9f8a0387e1bb005b0e90dcd9c3296e97455",
+    "4PH1/1PR/M/J/19": "32699011f3efc60c9de6b68bc6050055fe8796750d7ec5e0ed74f6295ce720ff",
+    "4PH1/1PR/M/J/20": "a8a5b2875ee7df65ed819ef0920909b4a129631b2db27b7c251e1158cd504e42",
+    "4PH1/1PR/M/J/22": "48a80c297651f5d6b078d907a0157879d61ba3206db0c0522f19e14c20d52d94",
+    "4PH1/1PR/M/J/23": "3715d28b91189373f523f21283f82cdcb54ea47bf9cc907c405ddd608d7611d0",
+    "4PH1/1PR/M/J/24": "1767220e51e54fc27350b847342477cb6b387da2af06cc7d5beac929cd1cd680",
+    "4PH1/1PR/M/J/25": "6894b7e399ba8ee9b2eabeca2339f2023fc7b96e1341a094684821c31633a557",
+    "4PH1/2P/F/M/20": "fdd8a58f5ee45c100795388a8f4942141b94907dd80b1cf1f7f544587f81d950",
+    "4PH1/2P/F/M/21": "7eb7a94e849d018736b21f0321726c4bc666a73538e9a516fb62dd0a08f65aad",
+    "4PH1/2P/F/M/22": "a23175f997e06601f953df2ff0fab3b992424487a418553f7fbe96ad51d95c37",
+    "4PH1/2P/F/M/23": "a8844c860b52eca197a8d4bac1674f868687d9474dbdb8f93e36dc35eea16fb0",
+    "4PH1/2P/M/J/19": "25dfd1fe048d316b0f90263dc8639f1b60c88b5317df5e6f30802a653e42dac5",
+    "4PH1/2P/M/J/20": "0109ca31a39ab533cf10f8a7ec018cd6386347eb235d62e0634cd75222efa8cf",
+    "4PH1/2P/M/J/21": "06f99f2a3d793caf5e2785d49d8baecbaa0d3f1cda573a8e3ffcf3db488e0bf3",
+    "4PH1/2P/M/J/22": "b94e55135c5f958fb7e67c7cbbf4714b284501e2c4db51dda3a422034cf3cfb6",
+    "4PH1/2P/M/J/23": "d87e90b620c9577d1dd08db69d8932e9b6c4fe2c7bd5a27ca70070375d02ff9b",
+    "4PH1/2P/M/J/24": "a3cc85264fde2266ae0505aa5908b29b481c5dcd71c62dfc0ee9a529da25e793",
+    "4PH1/2P/M/J/25": "ab961b4be8194bd56753f26fcbbf1b00c67059e0ea74894b2946375a885734c6",
+    "4PH1/2P/O/N/21": "2ceafb055921803c1fb294016ea0cf515449908c41cfd0b97ae6d4f4008e5a8b",
+    "4PH1/2P/O/N/23": "9583221222c2b93b7e69348d9f43c756fa3d296d80877141b09e1066a25c6ec7",
+    "4PH1/2P/O/N/24": "6e63a1ea0f2474008013ee07db21e8c31d585338a517494f73c53463b580708d",
+    "4PH1/2PR/F/M/20": "2fcc56da803c17238753fed551592243527495ca63477359699e41064034bfec",
+    "4PH1/2PR/F/M/21": "b4ea944ce57e8700edb0f65f26deeb042f223e8dedde96fc28a79eaf8f9f518d",
+    "4PH1/2PR/F/M/22": "822954b7891c85fbae697fd04bf8ea2db072cb2cec8603d2282b5c9adb334f18",
+    "4PH1/2PR/F/M/23": "b849bd966329f39fc59ca16b3ce4706321f2a489e664c0c21ccca55f5d7b44c0",
+    "4PH1/2PR/M/J/19": "2031bec3ff67889cb5b7f862aabaa07902b7715280ed9c690117fe0905a745c2",
+    "4PH1/2PR/M/J/20": "364209864badddc5177de698b5e2dc11f8f69259c78412a2b7f1cef0f7ca6615",
+    "4PH1/2PR/M/J/22": "ccebb1e9c63fa25015b85dd12e07c5c6e9f2430dd3e2c95a978119ef23e6dbea",
+    "4PH1/2PR/M/J/23": "a7e85ef5077be8ebf87231c349c38ee8c52998fe13272031256bf3ff234bf8c3",
+    "4PH1/2PR/M/J/24": "2a91793c900581f2ee1c58eaa7730552b84343e4306d347ed477752a5fc072c2",
+    "4PH1/2PR/M/J/25": "7fb063e368db07b35ceaca518a134aa02c10762429684d09ac34c2f67cf105c5"
+  }
+}

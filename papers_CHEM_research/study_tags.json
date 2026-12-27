@@ -1,0 +1,3344 @@
+{
+  "tags": {
+    "0620/6/M/J/03 Q1": [
+      "apparatus"
+    ],
+    "0620/6/M/J/03 Q2": [
+      "explanation",
+      "graph"
+    ],
+    "0620/6/M/J/03 Q3": [
+      "explanation",
+      "readings"
+    ],
+    "0620/6/M/J/03 Q4": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/6/M/J/03 Q5": [
+      "calculation",
+      "explanation",
+      "graph"
+    ],
+    "0620/6/M/J/03 Q6": [
+      "plan"
+    ],
+    "0620/6/M/J/04 Q1(a)": [
+      "apparatus"
+    ],
+    "0620/6/M/J/04 Q1(b)": [
+      "explanation"
+    ],
+    "0620/6/M/J/04 Q1(c)": [
+      "explanation"
+    ],
+    "0620/6/M/J/04 Q2": [
+      "explanation"
+    ],
+    "0620/6/M/J/04 Q3": [
+      "diagram",
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/6/M/J/04 Q4": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/6/M/J/04 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/6/M/J/04 Q6": [
+      "diagram",
+      "explanation"
+    ],
+    "0620/6/M/J/04 Q7": [
+      "method"
+    ],
+    "0620/6/M/J/04 Q8": [
+      "plan"
+    ],
+    "0620/6/M/J/05 Q1": [
+      "apparatus",
+      "explanation"
+    ],
+    "0620/6/M/J/05 Q2": [
+      "identification",
+      "observations"
+    ],
+    "0620/6/M/J/05 Q3": [
+      "calculation",
+      "graph",
+      "readings"
+    ],
+    "0620/6/M/J/05 Q4": [
+      "explanation",
+      "readings"
+    ],
+    "0620/6/M/J/05 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/6/M/J/05 Q6": [
+      "explanation",
+      "plan"
+    ],
+    "0620/6/M/J/05 Q7": [
+      "explanation",
+      "graph"
+    ],
+    "0620/6/M/J/05 Q8": [
+      "plan"
+    ],
+    "0620/6/M/J/06 Q1": [
+      "diagram",
+      "method"
+    ],
+    "0620/6/M/J/06 Q2": [
+      "diagram",
+      "explanation"
+    ],
+    "0620/6/M/J/06 Q3": [
+      "calculation",
+      "diagram",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/6/M/J/06 Q4": [
+      "diagram",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "method",
+      "readings"
+    ],
+    "0620/6/M/J/06 Q5": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/6/M/J/06 Q6": [
+      "plan"
+    ],
+    "0620/6/M/J/07 Q1": [
+      "apparatus",
+      "explanation"
+    ],
+    "0620/6/M/J/07 Q2": [
+      "diagram",
+      "identification",
+      "observations"
+    ],
+    "0620/6/M/J/07 Q3": [
+      "explanation"
+    ],
+    "0620/6/M/J/07 Q4": [
+      "explanation",
+      "readings"
+    ],
+    "0620/6/M/J/07 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/6/M/J/07 Q6": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/6/M/J/07 Q7": [
+      "method",
+      "plan"
+    ],
+    "0620/6/M/J/08 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation"
+    ],
+    "0620/6/M/J/08 Q2": [
+      "diagram",
+      "method",
+      "observations"
+    ],
+    "0620/6/M/J/08 Q3": [
+      "diagram",
+      "error",
+      "explanation"
+    ],
+    "0620/6/M/J/08 Q4": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/6/M/J/08 Q5": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/6/M/J/08 Q6": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/6/M/J/08 Q7": [
+      "explanation"
+    ],
+    "0620/6/M/J/09 Q1": [
+      "apparatus",
+      "method"
+    ],
+    "0620/6/M/J/09 Q2": [
+      "calculation",
+      "diagram",
+      "explanation",
+      "graph"
+    ],
+    "0620/6/M/J/09 Q3": [
+      "method"
+    ],
+    "0620/6/M/J/09 Q4": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/6/M/J/09 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/6/M/J/09 Q6": [
+      "plan"
+    ],
+    "0620/6/O/N/02 Q1": [
+      "apparatus",
+      "explanation"
+    ],
+    "0620/6/O/N/02 Q2": [
+      "error",
+      "explanation",
+      "method"
+    ],
+    "0620/6/O/N/02 Q3": [
+      "explanation",
+      "graph"
+    ],
+    "0620/6/O/N/02 Q4": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/6/O/N/02 Q5": [
+      "observations",
+      "readings"
+    ],
+    "0620/6/O/N/02 Q6": [
+      "apparatus",
+      "explanation",
+      "identification"
+    ],
+    "0620/6/O/N/02 Q7": [
+      "plan"
+    ],
+    "0620/6/O/N/03 Q1": [
+      "apparatus",
+      "diagram"
+    ],
+    "0620/6/O/N/03 Q2": [
+      "diagram",
+      "explanation",
+      "method"
+    ],
+    "0620/6/O/N/03 Q3": [
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/6/O/N/03 Q4": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/6/O/N/03 Q5": [
+      "apparatus",
+      "error",
+      "explanation",
+      "identification"
+    ],
+    "0620/6/O/N/03 Q6": [
+      "plan"
+    ],
+    "0620/6/O/N/04 Q1": [
+      "apparatus",
+      "method"
+    ],
+    "0620/6/O/N/04 Q2": [
+      "explanation",
+      "graph"
+    ],
+    "0620/6/O/N/04 Q3": [
+      "explanation",
+      "method"
+    ],
+    "0620/6/O/N/04 Q4": [
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/6/O/N/04 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/6/O/N/04 Q6": [
+      "method"
+    ],
+    "0620/6/O/N/04 Q7": [
+      "plan"
+    ],
+    "0620/6/O/N/05 Q1": [
+      "apparatus",
+      "method",
+      "observations"
+    ],
+    "0620/6/O/N/05 Q2": [
+      "method",
+      "observations"
+    ],
+    "0620/6/O/N/05 Q3": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/6/O/N/05 Q4": [
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "method",
+      "readings"
+    ],
+    "0620/6/O/N/05 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/6/O/N/05 Q6": [
+      "diagram",
+      "explanation"
+    ],
+    "0620/6/O/N/05 Q7(a)": [
+      "explanation",
+      "plan"
+    ],
+    "0620/6/O/N/05 Q7(b)": [
+      "explanation",
+      "plan"
+    ],
+    "0620/6/O/N/06 Q1": [
+      "apparatus",
+      "explanation"
+    ],
+    "0620/6/O/N/06 Q2": [
+      "calculation",
+      "explanation"
+    ],
+    "0620/6/O/N/06 Q3": [
+      "explanation",
+      "graph",
+      "method",
+      "readings"
+    ],
+    "0620/6/O/N/06 Q4": [
+      "error",
+      "explanation",
+      "graph",
+      "identification",
+      "improvement",
+      "method",
+      "observations",
+      "readings"
+    ],
+    "0620/6/O/N/06 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/6/O/N/06 Q6": [
+      "method"
+    ],
+    "0620/6/O/N/08 Q1": [
+      "apparatus",
+      "diagram",
+      "identification"
+    ],
+    "0620/6/O/N/08 Q2": [
+      "explanation",
+      "method",
+      "observations"
+    ],
+    "0620/6/O/N/08 Q3": [
+      "error",
+      "method"
+    ],
+    "0620/6/O/N/08 Q4": [
+      "calculation",
+      "explanation",
+      "graph",
+      "observations",
+      "readings"
+    ],
+    "0620/6/O/N/08 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/6/O/N/08 Q6": [
+      "explanation",
+      "graph"
+    ],
+    "0620/6/O/N/08 Q7": [
+      "method"
+    ],
+    "0620/6/O/N/09 Q1": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/6/O/N/09 Q2": [
+      "explanation",
+      "identification"
+    ],
+    "0620/6/O/N/09 Q3": [
+      "identification",
+      "method"
+    ],
+    "0620/6/O/N/09 Q4": [
+      "calculation",
+      "error",
+      "explanation",
+      "graph",
+      "observations",
+      "readings"
+    ],
+    "0620/6/O/N/09 Q5": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/6/O/N/09 Q6": [
+      "explanation",
+      "graph"
+    ],
+    "0620/6/O/N/09 Q7": [
+      "diagram",
+      "plan"
+    ],
+    "0620/61/M/J/10 Q1": [
+      "apparatus",
+      "error",
+      "explanation"
+    ],
+    "0620/61/M/J/10 Q2": [
+      "method"
+    ],
+    "0620/61/M/J/10 Q3": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/M/J/10 Q4": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/M/J/10 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/61/M/J/10 Q6": [
+      "diagram",
+      "explanation"
+    ],
+    "0620/61/M/J/10 Q7": [
+      "method"
+    ],
+    "0620/61/M/J/11 Q1": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/61/M/J/11 Q2": [
+      "diagram",
+      "explanation",
+      "graph"
+    ],
+    "0620/61/M/J/11 Q3": [
+      "explanation",
+      "identification"
+    ],
+    "0620/61/M/J/11 Q4": [
+      "calculation",
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/61/M/J/11 Q5": [
+      "observations",
+      "readings"
+    ],
+    "0620/61/M/J/11 Q6": [
+      "diagram",
+      "graph",
+      "readings"
+    ],
+    "0620/61/M/J/11 Q7": [
+      "explanation"
+    ],
+    "0620/61/M/J/12 Q1": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/61/M/J/12 Q2": [
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/M/J/12 Q3": [
+      "apparatus",
+      "diagram",
+      "method"
+    ],
+    "0620/61/M/J/12 Q4": [
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/61/M/J/12 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/61/M/J/12 Q6": [
+      "plan"
+    ],
+    "0620/61/M/J/13 Q1": [
+      "apparatus",
+      "identification",
+      "method"
+    ],
+    "0620/61/M/J/13 Q2": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/61/M/J/13 Q3": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/M/J/13 Q4": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/61/M/J/13 Q5": [
+      "graph",
+      "method"
+    ],
+    "0620/61/M/J/13 Q6": [
+      "plan"
+    ],
+    "0620/61/M/J/14 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "method"
+    ],
+    "0620/61/M/J/14 Q2": [
+      "explanation",
+      "method"
+    ],
+    "0620/61/M/J/14 Q3": [
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/M/J/14 Q4(a)": [
+      "calculation",
+      "explanation",
+      "readings"
+    ],
+    "0620/61/M/J/14 Q4(b)": [
+      "calculation",
+      "explanation",
+      "readings"
+    ],
+    "0620/61/M/J/14 Q4(c)": [
+      "calculation",
+      "explanation",
+      "readings"
+    ],
+    "0620/61/M/J/14 Q4(f)": [
+      "calculation",
+      "explanation",
+      "readings"
+    ],
+    "0620/61/M/J/14 Q4(g)": [
+      "calculation",
+      "explanation",
+      "readings"
+    ],
+    "0620/61/M/J/14 Q4(h)": [
+      "calculation",
+      "explanation",
+      "readings"
+    ],
+    "0620/61/M/J/14 Q5": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/61/M/J/14 Q6": [
+      "explanation",
+      "plan"
+    ],
+    "0620/61/M/J/15 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "readings"
+    ],
+    "0620/61/M/J/15 Q2": [
+      "explanation",
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/61/M/J/15 Q3": [
+      "explanation",
+      "identification"
+    ],
+    "0620/61/M/J/15 Q4": [
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/61/M/J/15 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/61/M/J/15 Q6": [
+      "plan"
+    ],
+    "0620/61/M/J/16 Q1": [
+      "apparatus",
+      "diagram",
+      "error",
+      "explanation"
+    ],
+    "0620/61/M/J/16 Q2": [
+      "explanation",
+      "method",
+      "observations",
+      "readings"
+    ],
+    "0620/61/M/J/16 Q3": [
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/61/M/J/16 Q4": [
+      "plan"
+    ],
+    "0620/61/M/J/17 Q1": [
+      "apparatus",
+      "explanation",
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/61/M/J/17 Q2": [
+      "error",
+      "explanation",
+      "improvement",
+      "readings"
+    ],
+    "0620/61/M/J/17 Q3": [
+      "explanation",
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/61/M/J/17 Q4": [
+      "method",
+      "plan"
+    ],
+    "0620/61/M/J/18 Q1": [
+      "apparatus",
+      "calculation",
+      "explanation",
+      "identification"
+    ],
+    "0620/61/M/J/18 Q2": [
+      "apparatus",
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/M/J/18 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/61/M/J/18 Q4": [
+      "plan"
+    ],
+    "0620/61/M/J/19 Q1": [
+      "apparatus",
+      "error",
+      "explanation",
+      "method",
+      "observations"
+    ],
+    "0620/61/M/J/19 Q2": [
+      "explanation",
+      "graph",
+      "method",
+      "readings"
+    ],
+    "0620/61/M/J/19 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/61/M/J/19 Q4": [
+      "plan"
+    ],
+    "0620/61/M/J/20 Q1": [
+      "apparatus",
+      "error"
+    ],
+    "0620/61/M/J/20 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "improvement",
+      "observations",
+      "readings"
+    ],
+    "0620/61/M/J/20 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/61/M/J/20 Q4": [
+      "plan"
+    ],
+    "0620/61/M/J/21 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "identification"
+    ],
+    "0620/61/M/J/21 Q2": [
+      "calculation",
+      "diagram",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/61/M/J/21 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/61/M/J/21 Q4": [
+      "plan"
+    ],
+    "0620/61/M/J/22 Q1": [
+      "apparatus",
+      "explanation",
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/61/M/J/22 Q2": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/M/J/22 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/61/M/J/22 Q4": [
+      "calculation",
+      "plan"
+    ],
+    "0620/61/M/J/23 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "identification",
+      "method"
+    ],
+    "0620/61/M/J/23 Q2": [
+      "explanation",
+      "method",
+      "readings"
+    ],
+    "0620/61/M/J/23 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/61/M/J/23 Q4": [
+      "method"
+    ],
+    "0620/61/M/J/24 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "identification",
+      "method"
+    ],
+    "0620/61/M/J/24 Q2": [
+      "apparatus",
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/M/J/24 Q3": [
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/61/M/J/24 Q4": [
+      "identification",
+      "method"
+    ],
+    "0620/61/M/J/25 Q1": [
+      "apparatus",
+      "diagram",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/61/M/J/25 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "method",
+      "readings"
+    ],
+    "0620/61/M/J/25 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/61/M/J/25 Q4": [
+      "plan"
+    ],
+    "0620/61/M/J/26 Q1": [
+      "apparatus",
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/61/M/J/26 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/61/M/J/26 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/61/M/J/26 Q4": [
+      "plan"
+    ],
+    "0620/61/O/N/10 Q1": [
+      "diagram",
+      "explanation",
+      "identification"
+    ],
+    "0620/61/O/N/10 Q2": [
+      "explanation",
+      "method"
+    ],
+    "0620/61/O/N/10 Q3": [
+      "calculation",
+      "explanation",
+      "graph"
+    ],
+    "0620/61/O/N/10 Q4": [
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/61/O/N/10 Q5": [
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/61/O/N/10 Q6": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/61/O/N/10 Q7": [
+      "diagram",
+      "identification",
+      "method"
+    ],
+    "0620/61/O/N/11 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation"
+    ],
+    "0620/61/O/N/11 Q2": [
+      "calculation",
+      "explanation",
+      "graph",
+      "method"
+    ],
+    "0620/61/O/N/11 Q3": [
+      "diagram",
+      "explanation"
+    ],
+    "0620/61/O/N/11 Q4": [
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/O/N/11 Q5": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/61/O/N/11 Q6": [
+      "plan"
+    ],
+    "0620/61/O/N/12 Q1": [
+      "diagram"
+    ],
+    "0620/61/O/N/12 Q2": [
+      "explanation",
+      "graph",
+      "observations",
+      "readings"
+    ],
+    "0620/61/O/N/12 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/61/O/N/12 Q4": [
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/O/N/12 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/61/O/N/12 Q6": [
+      "plan"
+    ],
+    "0620/61/O/N/13 Q1": [
+      "apparatus",
+      "explanation",
+      "observations"
+    ],
+    "0620/61/O/N/13 Q2": [
+      "diagram",
+      "explanation",
+      "graph"
+    ],
+    "0620/61/O/N/13 Q3(a)": [
+      "calculation",
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/61/O/N/13 Q3(b)": [
+      "calculation",
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/61/O/N/13 Q3(d)": [
+      "calculation",
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/61/O/N/13 Q3(e)": [
+      "calculation",
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/61/O/N/13 Q3(f)": [
+      "calculation",
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/61/O/N/13 Q3(g)": [
+      "calculation",
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/61/O/N/13 Q3(h)": [
+      "calculation",
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/61/O/N/13 Q4": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/61/O/N/13 Q5": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/O/N/13 Q6": [
+      "plan"
+    ],
+    "0620/61/O/N/14 Q1": [
+      "apparatus",
+      "calculation",
+      "explanation",
+      "method"
+    ],
+    "0620/61/O/N/14 Q2": [
+      "explanation",
+      "graph"
+    ],
+    "0620/61/O/N/14 Q3": [
+      "explanation"
+    ],
+    "0620/61/O/N/14 Q4": [
+      "calculation",
+      "explanation",
+      "method",
+      "readings"
+    ],
+    "0620/61/O/N/14 Q5": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/61/O/N/14 Q6": [
+      "diagram",
+      "plan",
+      "readings"
+    ],
+    "0620/61/O/N/16 Q1": [
+      "explanation",
+      "observations"
+    ],
+    "0620/61/O/N/16 Q2": [
+      "error",
+      "explanation",
+      "graph",
+      "identification",
+      "improvement",
+      "readings"
+    ],
+    "0620/61/O/N/16 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/61/O/N/16 Q4": [
+      "plan"
+    ],
+    "0620/61/O/N/17 Q1": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/61/O/N/17 Q2": [
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/O/N/17 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/61/O/N/17 Q4": [
+      "plan"
+    ],
+    "0620/61/O/N/18 Q1": [
+      "apparatus",
+      "explanation"
+    ],
+    "0620/61/O/N/18 Q2": [
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/O/N/18 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/61/O/N/18 Q4": [
+      "plan"
+    ],
+    "0620/61/O/N/19 Q1": [
+      "apparatus",
+      "explanation",
+      "observations"
+    ],
+    "0620/61/O/N/19 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/61/O/N/19 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/61/O/N/19 Q4": [
+      "plan"
+    ],
+    "0620/61/O/N/20 Q1": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/61/O/N/20 Q2": [
+      "diagram",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "method",
+      "readings"
+    ],
+    "0620/61/O/N/20 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/61/O/N/20 Q4": [
+      "identification",
+      "plan"
+    ],
+    "0620/61/O/N/21 Q1": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/61/O/N/21 Q2": [
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "method",
+      "readings"
+    ],
+    "0620/61/O/N/21 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/61/O/N/21 Q4": [
+      "diagram",
+      "explanation",
+      "plan"
+    ],
+    "0620/61/O/N/22 Q1": [
+      "apparatus",
+      "diagram",
+      "error",
+      "explanation",
+      "identification"
+    ],
+    "0620/61/O/N/22 Q2": [
+      "apparatus",
+      "calculation",
+      "diagram",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/O/N/22 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/61/O/N/22 Q4": [
+      "plan"
+    ],
+    "0620/61/O/N/23 Q1": [
+      "explanation"
+    ],
+    "0620/61/O/N/23 Q2": [
+      "calculation",
+      "diagram",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/O/N/23 Q3": [
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/61/O/N/23 Q4": [
+      "plan"
+    ],
+    "0620/61/O/N/24 Q1": [
+      "identification"
+    ],
+    "0620/61/O/N/24 Q2": [
+      "diagram",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/61/O/N/24 Q3": [
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/61/O/N/24 Q4": [
+      "plan"
+    ],
+    "0620/61/O/N/25 Q1": [
+      "apparatus",
+      "error",
+      "explanation",
+      "identification"
+    ],
+    "0620/61/O/N/25 Q2": [
+      "explanation",
+      "graph",
+      "observations",
+      "readings"
+    ],
+    "0620/61/O/N/25 Q3": [
+      "explanation",
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/61/O/N/25 Q4": [
+      "plan"
+    ],
+    "0620/62/F/M/15 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "method"
+    ],
+    "0620/62/F/M/15 Q2": [
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/F/M/15 Q3": [
+      "explanation",
+      "identification"
+    ],
+    "0620/62/F/M/15 Q4": [
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "method",
+      "readings"
+    ],
+    "0620/62/F/M/15 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/62/F/M/15 Q6": [
+      "plan"
+    ],
+    "0620/62/F/M/16 Q1": [
+      "apparatus",
+      "diagram",
+      "method"
+    ],
+    "0620/62/F/M/16 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/62/F/M/16 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/F/M/16 Q4": [
+      "diagram",
+      "plan"
+    ],
+    "0620/62/F/M/17 Q1": [
+      "apparatus",
+      "explanation",
+      "method",
+      "observations"
+    ],
+    "0620/62/F/M/17 Q2": [
+      "calculation",
+      "explanation",
+      "method",
+      "readings"
+    ],
+    "0620/62/F/M/17 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/F/M/17 Q4": [
+      "method",
+      "plan"
+    ],
+    "0620/62/F/M/18 Q1": [
+      "calculation",
+      "diagram",
+      "explanation"
+    ],
+    "0620/62/F/M/18 Q2": [
+      "apparatus",
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/62/F/M/18 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/F/M/18 Q4": [
+      "plan"
+    ],
+    "0620/62/F/M/19 Q1": [
+      "explanation",
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/62/F/M/19 Q2": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/62/F/M/19 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/62/F/M/19 Q4": [
+      "diagram",
+      "plan"
+    ],
+    "0620/62/F/M/20 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "method"
+    ],
+    "0620/62/F/M/20 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/62/F/M/20 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/F/M/20 Q4": [
+      "plan"
+    ],
+    "0620/62/F/M/21 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "identification",
+      "method",
+      "observations",
+      "readings"
+    ],
+    "0620/62/F/M/21 Q2": [
+      "error",
+      "explanation",
+      "improvement",
+      "observations",
+      "readings"
+    ],
+    "0620/62/F/M/21 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/F/M/21 Q4": [
+      "plan"
+    ],
+    "0620/62/F/M/22 Q1": [
+      "explanation",
+      "method"
+    ],
+    "0620/62/F/M/22 Q2": [
+      "calculation",
+      "diagram",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/62/F/M/22 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/62/F/M/22 Q4": [
+      "calculation",
+      "plan"
+    ],
+    "0620/62/F/M/23 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation"
+    ],
+    "0620/62/F/M/23 Q2": [
+      "calculation",
+      "diagram",
+      "explanation",
+      "graph",
+      "method",
+      "readings"
+    ],
+    "0620/62/F/M/23 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/62/F/M/23 Q4": [
+      "plan"
+    ],
+    "0620/62/F/M/24 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "identification",
+      "method"
+    ],
+    "0620/62/F/M/24 Q2": [
+      "explanation",
+      "identification",
+      "method",
+      "readings"
+    ],
+    "0620/62/F/M/24 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/F/M/24 Q4": [
+      "plan"
+    ],
+    "0620/62/F/M/25 Q1": [
+      "apparatus",
+      "error",
+      "explanation"
+    ],
+    "0620/62/F/M/25 Q2": [
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/62/F/M/25 Q3": [
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/62/F/M/25 Q4": [
+      "method"
+    ],
+    "0620/62/F/M/26 Q1": [
+      "apparatus",
+      "identification",
+      "method"
+    ],
+    "0620/62/F/M/26 Q2": [
+      "calculation",
+      "diagram",
+      "explanation",
+      "graph",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/62/F/M/26 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/62/F/M/26 Q4": [
+      "method"
+    ],
+    "0620/62/M/J/10 Q1": [
+      "apparatus",
+      "diagram"
+    ],
+    "0620/62/M/J/10 Q2": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "method"
+    ],
+    "0620/62/M/J/10 Q3": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/M/J/10 Q4": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/M/J/10 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/62/M/J/10 Q6": [
+      "identification",
+      "method"
+    ],
+    "0620/62/M/J/10 Q7": [
+      "plan"
+    ],
+    "0620/62/M/J/11 Q1": [
+      "apparatus",
+      "method"
+    ],
+    "0620/62/M/J/11 Q2": [
+      "graph",
+      "observations",
+      "readings"
+    ],
+    "0620/62/M/J/11 Q3": [
+      "method",
+      "observations"
+    ],
+    "0620/62/M/J/11 Q4": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/M/J/11 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/62/M/J/11 Q6": [
+      "diagram",
+      "plan"
+    ],
+    "0620/62/M/J/12 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation"
+    ],
+    "0620/62/M/J/12 Q2": [
+      "explanation",
+      "graph"
+    ],
+    "0620/62/M/J/12 Q3": [
+      "explanation",
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/62/M/J/12 Q4": [
+      "explanation",
+      "method"
+    ],
+    "0620/62/M/J/12 Q5": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/M/J/12 Q6": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/62/M/J/12 Q7": [
+      "method",
+      "plan"
+    ],
+    "0620/62/M/J/13 Q1": [
+      "apparatus"
+    ],
+    "0620/62/M/J/13 Q2": [
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/62/M/J/13 Q3": [
+      "calculation",
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/62/M/J/13 Q4": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/62/M/J/13 Q5": [
+      "calculation",
+      "diagram",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/M/J/13 Q6": [
+      "plan"
+    ],
+    "0620/62/M/J/14 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "identification"
+    ],
+    "0620/62/M/J/14 Q2": [
+      "apparatus",
+      "calculation",
+      "explanation",
+      "graph",
+      "method"
+    ],
+    "0620/62/M/J/14 Q3": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/62/M/J/14 Q4": [
+      "diagram",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "observations",
+      "readings"
+    ],
+    "0620/62/M/J/14 Q5": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/62/M/J/14 Q6": [
+      "plan"
+    ],
+    "0620/62/M/J/15 Q1": [
+      "apparatus",
+      "explanation"
+    ],
+    "0620/62/M/J/15 Q2": [
+      "identification",
+      "method"
+    ],
+    "0620/62/M/J/15 Q3": [
+      "method"
+    ],
+    "0620/62/M/J/15 Q4": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/M/J/15 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/62/M/J/15 Q6": [
+      "explanation",
+      "identification",
+      "method"
+    ],
+    "0620/62/M/J/15 Q7": [
+      "plan"
+    ],
+    "0620/62/M/J/16 Q1": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/62/M/J/16 Q2": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/M/J/16 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/M/J/16 Q4": [
+      "plan"
+    ],
+    "0620/62/M/J/17 Q1": [
+      "apparatus",
+      "explanation",
+      "graph",
+      "observations"
+    ],
+    "0620/62/M/J/17 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "improvement",
+      "readings"
+    ],
+    "0620/62/M/J/17 Q3": [
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/62/M/J/17 Q4": [
+      "plan"
+    ],
+    "0620/62/M/J/18 Q1": [
+      "apparatus",
+      "explanation",
+      "graph",
+      "method"
+    ],
+    "0620/62/M/J/18 Q2": [
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/M/J/18 Q3": [
+      "explanation",
+      "observations"
+    ],
+    "0620/62/M/J/18 Q4": [
+      "plan"
+    ],
+    "0620/62/M/J/19 Q1": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/62/M/J/19 Q2": [
+      "explanation",
+      "graph",
+      "identification",
+      "method",
+      "observations",
+      "readings"
+    ],
+    "0620/62/M/J/19 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/M/J/19 Q4": [
+      "observations",
+      "plan"
+    ],
+    "0620/62/M/J/20 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/62/M/J/20 Q2": [
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/62/M/J/20 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/M/J/20 Q4": [
+      "plan"
+    ],
+    "0620/62/M/J/21 Q1": [
+      "apparatus",
+      "identification"
+    ],
+    "0620/62/M/J/21 Q2": [
+      "calculation",
+      "diagram",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/M/J/21 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/M/J/21 Q4": [
+      "calculation",
+      "plan"
+    ],
+    "0620/62/M/J/22 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "observations"
+    ],
+    "0620/62/M/J/22 Q2": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/62/M/J/22 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/M/J/22 Q4": [
+      "plan"
+    ],
+    "0620/62/M/J/23 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation"
+    ],
+    "0620/62/M/J/23 Q2": [
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "method",
+      "readings"
+    ],
+    "0620/62/M/J/23 Q3": [
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/62/M/J/23 Q4": [
+      "calculation",
+      "identification",
+      "plan"
+    ],
+    "0620/62/M/J/24 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation"
+    ],
+    "0620/62/M/J/24 Q2": [
+      "calculation",
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/62/M/J/24 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/M/J/24 Q4": [
+      "method"
+    ],
+    "0620/62/M/J/25 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation"
+    ],
+    "0620/62/M/J/25 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/62/M/J/25 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/62/M/J/25 Q4": [
+      "plan"
+    ],
+    "0620/62/M/J/26 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation"
+    ],
+    "0620/62/M/J/26 Q2": [
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/M/J/26 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/62/M/J/26 Q4": [
+      "method"
+    ],
+    "0620/62/O/N/10 Q1": [
+      "apparatus"
+    ],
+    "0620/62/O/N/10 Q2": [
+      "method"
+    ],
+    "0620/62/O/N/10 Q3": [
+      "explanation",
+      "graph"
+    ],
+    "0620/62/O/N/10 Q4": [
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/O/N/10 Q5": [
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/62/O/N/10 Q6": [
+      "explanation",
+      "identification"
+    ],
+    "0620/62/O/N/10 Q7": [
+      "plan"
+    ],
+    "0620/62/O/N/11 Q1": [
+      "diagram",
+      "explanation",
+      "identification"
+    ],
+    "0620/62/O/N/11 Q2": [
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/O/N/11 Q3": [
+      "explanation",
+      "method"
+    ],
+    "0620/62/O/N/11 Q4": [
+      "calculation",
+      "error",
+      "explanation",
+      "improvement",
+      "readings"
+    ],
+    "0620/62/O/N/11 Q5": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/62/O/N/11 Q6": [
+      "plan"
+    ],
+    "0620/62/O/N/12 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "identification"
+    ],
+    "0620/62/O/N/12 Q2": [
+      "calculation",
+      "explanation",
+      "graph"
+    ],
+    "0620/62/O/N/12 Q3": [
+      "explanation",
+      "identification"
+    ],
+    "0620/62/O/N/12 Q4": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/O/N/12 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/62/O/N/12 Q6": [
+      "method",
+      "plan"
+    ],
+    "0620/62/O/N/13 Q1": [
+      "diagram",
+      "explanation",
+      "method"
+    ],
+    "0620/62/O/N/13 Q2": [
+      "diagram",
+      "explanation"
+    ],
+    "0620/62/O/N/13 Q3": [
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/O/N/13 Q4": [
+      "explanation",
+      "graph",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/62/O/N/13 Q5": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/62/O/N/13 Q6": [
+      "plan"
+    ],
+    "0620/62/O/N/14 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "observations"
+    ],
+    "0620/62/O/N/14 Q2": [
+      "method"
+    ],
+    "0620/62/O/N/14 Q3": [
+      "explanation",
+      "identification",
+      "method"
+    ],
+    "0620/62/O/N/14 Q4": [
+      "calculation",
+      "diagram",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/O/N/14 Q5": [
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/62/O/N/14 Q6": [
+      "method",
+      "plan"
+    ],
+    "0620/62/O/N/15 Q1": [
+      "apparatus",
+      "calculation",
+      "explanation",
+      "identification",
+      "readings"
+    ],
+    "0620/62/O/N/15 Q2": [
+      "calculation",
+      "explanation"
+    ],
+    "0620/62/O/N/15 Q3": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/O/N/15 Q4": [
+      "identification",
+      "readings"
+    ],
+    "0620/62/O/N/15 Q5": [
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/62/O/N/15 Q6": [
+      "plan"
+    ],
+    "0620/62/O/N/16 Q1": [
+      "apparatus",
+      "diagram",
+      "readings"
+    ],
+    "0620/62/O/N/16 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/62/O/N/16 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/O/N/16 Q4": [
+      "plan"
+    ],
+    "0620/62/O/N/17 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "readings"
+    ],
+    "0620/62/O/N/17 Q2": [
+      "explanation",
+      "graph",
+      "identification",
+      "readings"
+    ],
+    "0620/62/O/N/17 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/62/O/N/17 Q4": [
+      "plan"
+    ],
+    "0620/62/O/N/18 Q1": [
+      "apparatus",
+      "explanation",
+      "identification",
+      "method"
+    ],
+    "0620/62/O/N/18 Q2": [
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/62/O/N/18 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/62/O/N/18 Q4": [
+      "plan"
+    ],
+    "0620/62/O/N/19 Q1": [
+      "apparatus",
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/62/O/N/19 Q2": [
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/62/O/N/19 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/O/N/19 Q4": [
+      "plan"
+    ],
+    "0620/62/O/N/20 Q1": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/62/O/N/20 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "observations",
+      "readings"
+    ],
+    "0620/62/O/N/20 Q3": [
+      "explanation",
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/62/O/N/20 Q4": [
+      "calculation",
+      "plan"
+    ],
+    "0620/62/O/N/21 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "method",
+      "readings"
+    ],
+    "0620/62/O/N/21 Q2": [
+      "error",
+      "explanation",
+      "improvement",
+      "method",
+      "observations",
+      "readings"
+    ],
+    "0620/62/O/N/21 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/62/O/N/21 Q4": [
+      "method"
+    ],
+    "0620/62/O/N/22 Q1": [
+      "apparatus",
+      "diagram"
+    ],
+    "0620/62/O/N/22 Q2": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/O/N/22 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/O/N/22 Q4": [
+      "plan"
+    ],
+    "0620/62/O/N/23 Q1": [
+      "apparatus",
+      "explanation",
+      "identification"
+    ],
+    "0620/62/O/N/23 Q2": [
+      "diagram",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/62/O/N/23 Q3": [
+      "explanation",
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/62/O/N/23 Q4": [
+      "plan"
+    ],
+    "0620/62/O/N/24 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation"
+    ],
+    "0620/62/O/N/24 Q2": [
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "method",
+      "observations",
+      "readings"
+    ],
+    "0620/62/O/N/24 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/O/N/24 Q4": [
+      "plan"
+    ],
+    "0620/62/O/N/25 Q1": [
+      "calculation",
+      "diagram"
+    ],
+    "0620/62/O/N/25 Q2": [
+      "error",
+      "explanation",
+      "improvement",
+      "readings"
+    ],
+    "0620/62/O/N/25 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/62/O/N/25 Q4": [
+      "method",
+      "plan"
+    ],
+    "0620/63/M/J/10 Q1": [
+      "apparatus",
+      "diagram"
+    ],
+    "0620/63/M/J/10 Q2": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "method"
+    ],
+    "0620/63/M/J/10 Q3": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/M/J/10 Q4": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/M/J/10 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/63/M/J/10 Q6": [
+      "identification",
+      "method"
+    ],
+    "0620/63/M/J/10 Q7": [
+      "plan"
+    ],
+    "0620/63/M/J/11 Q1": [
+      "apparatus",
+      "method"
+    ],
+    "0620/63/M/J/11 Q2": [
+      "graph",
+      "observations",
+      "readings"
+    ],
+    "0620/63/M/J/11 Q3": [
+      "method",
+      "observations"
+    ],
+    "0620/63/M/J/11 Q4": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/M/J/11 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/63/M/J/11 Q6": [
+      "diagram",
+      "plan"
+    ],
+    "0620/63/M/J/12 Q1(a)": [
+      "apparatus"
+    ],
+    "0620/63/M/J/12 Q1(b)": [
+      "explanation"
+    ],
+    "0620/63/M/J/12 Q1(c)": [
+      "identification"
+    ],
+    "0620/63/M/J/12 Q1(d)": [
+      "short"
+    ],
+    "0620/63/M/J/12 Q1(e)": [
+      "method"
+    ],
+    "0620/63/M/J/12 Q2": [
+      "method"
+    ],
+    "0620/63/M/J/12 Q3": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/M/J/12 Q4": [
+      "apparatus",
+      "explanation",
+      "identification",
+      "method"
+    ],
+    "0620/63/M/J/12 Q5": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/63/M/J/12 Q6": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "method",
+      "observations"
+    ],
+    "0620/63/M/J/12 Q7": [
+      "plan"
+    ],
+    "0620/63/M/J/13 Q1": [
+      "explanation",
+      "method"
+    ],
+    "0620/63/M/J/13 Q2": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/63/M/J/13 Q3": [
+      "calculation",
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/63/M/J/13 Q4": [
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/63/M/J/13 Q5": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/M/J/13 Q6": [
+      "plan"
+    ],
+    "0620/63/M/J/14 Q1": [
+      "diagram",
+      "explanation"
+    ],
+    "0620/63/M/J/14 Q2": [
+      "diagram",
+      "explanation",
+      "graph",
+      "method"
+    ],
+    "0620/63/M/J/14 Q3": [
+      "explanation",
+      "method",
+      "observations"
+    ],
+    "0620/63/M/J/14 Q4": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/M/J/14 Q5": [
+      "identification",
+      "observations"
+    ],
+    "0620/63/M/J/14 Q6": [
+      "diagram",
+      "plan"
+    ],
+    "0620/63/M/J/15 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation"
+    ],
+    "0620/63/M/J/15 Q2": [
+      "graph",
+      "readings"
+    ],
+    "0620/63/M/J/15 Q3": [
+      "calculation",
+      "explanation"
+    ],
+    "0620/63/M/J/15 Q4": [
+      "apparatus",
+      "diagram",
+      "error",
+      "explanation",
+      "improvement",
+      "observations",
+      "readings"
+    ],
+    "0620/63/M/J/15 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/63/M/J/15 Q6": [
+      "plan"
+    ],
+    "0620/63/M/J/16 Q1": [
+      "apparatus",
+      "calculation"
+    ],
+    "0620/63/M/J/16 Q2": [
+      "error",
+      "explanation",
+      "graph",
+      "identification",
+      "improvement",
+      "observations",
+      "readings"
+    ],
+    "0620/63/M/J/16 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/63/M/J/16 Q4": [
+      "observations",
+      "plan"
+    ],
+    "0620/63/M/J/17 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "method"
+    ],
+    "0620/63/M/J/17 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/63/M/J/17 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/63/M/J/17 Q4": [
+      "method"
+    ],
+    "0620/63/M/J/18 Q1": [
+      "apparatus",
+      "method"
+    ],
+    "0620/63/M/J/18 Q2": [
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/63/M/J/18 Q3": [
+      "explanation",
+      "observations"
+    ],
+    "0620/63/M/J/18 Q4": [
+      "diagram",
+      "plan"
+    ],
+    "0620/63/M/J/19 Q1": [
+      "error",
+      "explanation",
+      "identification"
+    ],
+    "0620/63/M/J/19 Q2": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/M/J/19 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/63/M/J/19 Q4": [
+      "plan"
+    ],
+    "0620/63/M/J/20 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation"
+    ],
+    "0620/63/M/J/20 Q2": [
+      "diagram",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/M/J/20 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/63/M/J/20 Q4": [
+      "plan"
+    ],
+    "0620/63/M/J/21 Q1": [
+      "apparatus",
+      "explanation",
+      "identification",
+      "method"
+    ],
+    "0620/63/M/J/21 Q2": [
+      "apparatus",
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/M/J/21 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/63/M/J/21 Q4": [
+      "explanation",
+      "method",
+      "plan"
+    ],
+    "0620/63/M/J/22 Q1": [
+      "apparatus",
+      "calculation",
+      "explanation"
+    ],
+    "0620/63/M/J/22 Q2": [
+      "explanation",
+      "readings"
+    ],
+    "0620/63/M/J/22 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/63/M/J/22 Q4": [
+      "observations",
+      "plan"
+    ],
+    "0620/63/M/J/23 Q1": [
+      "apparatus",
+      "diagram",
+      "identification",
+      "method"
+    ],
+    "0620/63/M/J/23 Q2": [
+      "diagram",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/M/J/23 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/63/M/J/23 Q4": [
+      "plan"
+    ],
+    "0620/63/M/J/24 Q1": [
+      "apparatus",
+      "explanation"
+    ],
+    "0620/63/M/J/24 Q2": [
+      "diagram",
+      "explanation",
+      "graph",
+      "method",
+      "readings"
+    ],
+    "0620/63/M/J/24 Q3": [
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/63/M/J/24 Q4": [
+      "plan"
+    ],
+    "0620/63/M/J/25 Q1": [
+      "method",
+      "observations"
+    ],
+    "0620/63/M/J/25 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/63/M/J/25 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/63/M/J/25 Q4": [
+      "method"
+    ],
+    "0620/63/M/J/26 Q1": [
+      "apparatus",
+      "method",
+      "observations"
+    ],
+    "0620/63/M/J/26 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/63/M/J/26 Q3": [
+      "explanation",
+      "method",
+      "observations"
+    ],
+    "0620/63/M/J/26 Q4": [
+      "plan"
+    ],
+    "0620/63/O/N/10 Q1": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/63/O/N/10 Q2": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "method"
+    ],
+    "0620/63/O/N/10 Q3": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/O/N/10 Q4": [
+      "error",
+      "explanation",
+      "improvement",
+      "readings"
+    ],
+    "0620/63/O/N/10 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/63/O/N/10 Q6": [
+      "explanation"
+    ],
+    "0620/63/O/N/10 Q7": [
+      "diagram",
+      "explanation",
+      "plan"
+    ],
+    "0620/63/O/N/11 Q1": [
+      "apparatus"
+    ],
+    "0620/63/O/N/11 Q2": [
+      "diagram",
+      "explanation",
+      "readings"
+    ],
+    "0620/63/O/N/11 Q3": [
+      "graph"
+    ],
+    "0620/63/O/N/11 Q4": [
+      "calculation",
+      "explanation",
+      "method",
+      "observations",
+      "readings"
+    ],
+    "0620/63/O/N/11 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/63/O/N/11 Q6": [
+      "explanation",
+      "method",
+      "plan"
+    ],
+    "0620/63/O/N/12 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation"
+    ],
+    "0620/63/O/N/12 Q2": [
+      "explanation",
+      "graph",
+      "identification",
+      "readings"
+    ],
+    "0620/63/O/N/12 Q3": [
+      "apparatus",
+      "calculation",
+      "explanation",
+      "readings"
+    ],
+    "0620/63/O/N/12 Q4": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/63/O/N/12 Q5": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/O/N/12 Q6": [
+      "explanation",
+      "plan"
+    ],
+    "0620/63/O/N/13 Q1": [
+      "apparatus"
+    ],
+    "0620/63/O/N/13 Q2": [
+      "error",
+      "explanation",
+      "method"
+    ],
+    "0620/63/O/N/13 Q3": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/O/N/13 Q4": [
+      "calculation",
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/63/O/N/13 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/63/O/N/13 Q6": [
+      "explanation",
+      "plan"
+    ],
+    "0620/63/O/N/14 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "method"
+    ],
+    "0620/63/O/N/14 Q2": [
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/O/N/14 Q3": [
+      "observations"
+    ],
+    "0620/63/O/N/14 Q4": [
+      "explanation",
+      "graph",
+      "observations",
+      "readings"
+    ],
+    "0620/63/O/N/14 Q5": [
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/63/O/N/14 Q6": [
+      "plan"
+    ],
+    "0620/63/O/N/15 Q1": [
+      "diagram",
+      "readings"
+    ],
+    "0620/63/O/N/15 Q2": [
+      "error",
+      "explanation",
+      "identification"
+    ],
+    "0620/63/O/N/15 Q3": [
+      "calculation",
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/O/N/15 Q4": [
+      "calculation",
+      "explanation",
+      "observations",
+      "readings"
+    ],
+    "0620/63/O/N/15 Q5": [
+      "explanation",
+      "identification",
+      "observations",
+      "readings"
+    ],
+    "0620/63/O/N/15 Q6": [
+      "plan"
+    ],
+    "0620/63/O/N/16 Q1": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/63/O/N/16 Q2": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/O/N/16 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/63/O/N/16 Q4": [
+      "identification",
+      "plan"
+    ],
+    "0620/63/O/N/17 Q1": [
+      "apparatus",
+      "explanation",
+      "identification"
+    ],
+    "0620/63/O/N/17 Q2": [
+      "error",
+      "explanation",
+      "graph",
+      "identification",
+      "improvement",
+      "readings"
+    ],
+    "0620/63/O/N/17 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/63/O/N/17 Q4": [
+      "plan"
+    ],
+    "0620/63/O/N/18 Q1": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/63/O/N/18 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "readings"
+    ],
+    "0620/63/O/N/18 Q3": [
+      "explanation",
+      "observations"
+    ],
+    "0620/63/O/N/18 Q4": [
+      "plan"
+    ],
+    "0620/63/O/N/19 Q1": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/63/O/N/19 Q2": [
+      "explanation",
+      "method",
+      "observations",
+      "readings"
+    ],
+    "0620/63/O/N/19 Q3": [
+      "explanation",
+      "observations"
+    ],
+    "0620/63/O/N/19 Q4": [
+      "explanation",
+      "plan"
+    ],
+    "0620/63/O/N/20 Q1": [
+      "apparatus",
+      "diagram",
+      "error",
+      "explanation",
+      "method"
+    ],
+    "0620/63/O/N/20 Q2": [
+      "explanation",
+      "method",
+      "readings"
+    ],
+    "0620/63/O/N/20 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/63/O/N/20 Q4": [
+      "calculation",
+      "plan"
+    ],
+    "0620/63/O/N/21 Q1": [
+      "apparatus",
+      "diagram",
+      "error",
+      "identification"
+    ],
+    "0620/63/O/N/21 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "method",
+      "readings"
+    ],
+    "0620/63/O/N/21 Q3": [
+      "identification",
+      "method",
+      "observations"
+    ],
+    "0620/63/O/N/21 Q4": [
+      "plan"
+    ],
+    "0620/63/O/N/22 Q1": [
+      "apparatus",
+      "diagram",
+      "explanation",
+      "method",
+      "readings"
+    ],
+    "0620/63/O/N/22 Q2": [
+      "explanation",
+      "graph",
+      "observations",
+      "readings"
+    ],
+    "0620/63/O/N/22 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/63/O/N/22 Q4": [
+      "plan"
+    ],
+    "0620/63/O/N/23 Q1": [
+      "apparatus",
+      "explanation",
+      "method"
+    ],
+    "0620/63/O/N/23 Q2": [
+      "calculation",
+      "explanation",
+      "identification",
+      "method",
+      "observations",
+      "readings"
+    ],
+    "0620/63/O/N/23 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/63/O/N/23 Q4": [
+      "plan"
+    ],
+    "0620/63/O/N/24 Q1": [
+      "apparatus",
+      "diagram",
+      "error",
+      "explanation",
+      "identification"
+    ],
+    "0620/63/O/N/24 Q2": [
+      "calculation",
+      "error",
+      "explanation",
+      "graph",
+      "improvement",
+      "observations",
+      "readings"
+    ],
+    "0620/63/O/N/24 Q3": [
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/63/O/N/24 Q4": [
+      "calculation",
+      "identification",
+      "plan"
+    ],
+    "0620/63/O/N/25 Q1": [
+      "apparatus",
+      "diagram",
+      "error",
+      "explanation",
+      "identification",
+      "observations"
+    ],
+    "0620/63/O/N/25 Q2": [
+      "explanation",
+      "graph",
+      "readings"
+    ],
+    "0620/63/O/N/25 Q3": [
+      "identification",
+      "observations"
+    ],
+    "0620/63/O/N/25 Q4": [
+      "calculation",
+      "plan"
+    ],
+    "0620/06/O/N/07 Q1(a)(i)": [
+      "diagram"
+    ],
+    "0620/06/O/N/07 Q1(a)(ii)": [
+      "diagram"
+    ],
+    "0620/06/O/N/07 Q1(b)": [
+      "explanation"
+    ],
+    "0620/06/O/N/07 Q1(c)": [
+      "observations"
+    ],
+    "0620/06/O/N/07 Q2(a)": [
+      "observations"
+    ],
+    "0620/06/O/N/07 Q2(b)(i)": [
+      "explanation"
+    ],
+    "0620/06/O/N/07 Q2(b)(ii)": [
+      "calculation"
+    ],
+    "0620/06/O/N/07 Q2(c)(i)": [
+      "explanation"
+    ],
+    "0620/06/O/N/07 Q2(c)(ii)": [
+      "explanation"
+    ],
+    "0620/06/O/N/07 Q3(a)": [
+      "explanation"
+    ],
+    "0620/06/O/N/07 Q3(b)": [
+      "method"
+    ],
+    "0620/06/O/N/07 Q3(c)(i)": [
+      "definition"
+    ],
+    "0620/06/O/N/07 Q3(c)(ii)": [
+      "method"
+    ],
+    "0620/06/O/N/07 Q3(d)": [
+      "explanation"
+    ],
+    "0620/06/O/N/07 Q4(a)": [
+      "observations"
+    ],
+    "0620/06/O/N/07 Q4(b)": [
+      "graph"
+    ],
+    "0620/06/O/N/07 Q4(c)(i)": [
+      "readings"
+    ],
+    "0620/06/O/N/07 Q4(c)(ii)": [
+      "readings"
+    ],
+    "0620/06/O/N/07 Q4(d)": [
+      "explanation"
+    ],
+    "0620/06/O/N/07 Q4(e)": [
+      "explanation"
+    ],
+    "0620/06/O/N/07 Q4(f)": [
+      "explanation"
+    ],
+    "0620/06/O/N/07 Q5(a)": [
+      "observations"
+    ],
+    "0620/06/O/N/07 Q5(b)(ii)": [
+      "observations"
+    ],
+    "0620/06/O/N/07 Q5(c)": [
+      "observations"
+    ],
+    "0620/06/O/N/07 Q5(e)": [
+      "observations"
+    ],
+    "0620/06/O/N/07 Q5(f)": [
+      "identification"
+    ],
+    "0620/06/O/N/07 Q5(g)": [
+      "identification"
+    ],
+    "0620/06/O/N/07 Q5(h)": [
+      "identification"
+    ],
+    "0620/06/O/N/07 Q5(i)": [
+      "explanation",
+      "identification"
+    ],
+    "0620/06/O/N/07 Q6(a)": [
+      "graph"
+    ],
+    "0620/06/O/N/07 Q6(b)(i)": [
+      "graph"
+    ],
+    "0620/06/O/N/07 Q6(b)(ii)": [
+      "graph"
+    ],
+    "0620/06/O/N/07 Q7": [
+      "plan"
+    ],
+    "0620/06/O/N/07 Q4 (table)": [
+      "calculation",
+      "readings"
+    ],
+    "0620/06/O/N/07 Q6 (table)": [
+      "readings"
+    ],
+    "0620/61/O/N/15 Q1(a)": [
+      "apparatus",
+      "diagram"
+    ],
+    "0620/61/O/N/15 Q1(b)(i)": [
+      "explanation"
+    ],
+    "0620/61/O/N/15 Q1(b)(ii)": [
+      "method"
+    ],
+    "0620/61/O/N/15 Q1(c)(i)": [
+      "observations"
+    ],
+    "0620/61/O/N/15 Q1(c)(ii)": [
+      "observations"
+    ],
+    "0620/61/O/N/15 Q2(a)": [
+      "graph"
+    ],
+    "0620/61/O/N/15 Q2(b)": [
+      "explanation",
+      "graph"
+    ],
+    "0620/61/O/N/15 Q2(c)": [
+      "graph"
+    ],
+    "0620/61/O/N/15 Q2(d)": [
+      "explanation",
+      "graph"
+    ],
+    "0620/61/O/N/15 Q3(a)": [
+      "identification"
+    ],
+    "0620/61/O/N/15 Q3(b)": [
+      "observations"
+    ],
+    "0620/61/O/N/15 Q3(c)": [
+      "identification"
+    ],
+    "0620/61/O/N/15 Q3(d)": [
+      "method"
+    ],
+    "0620/61/O/N/15 Q3(e)": [
+      "explanation"
+    ],
+    "0620/61/O/N/15 Q3(f)": [
+      "explanation"
+    ],
+    "0620/61/O/N/15 Q4(d)": [
+      "readings"
+    ],
+    "0620/61/O/N/15 Q4(e)": [
+      "graph"
+    ],
+    "0620/61/O/N/15 Q4(f)(i)": [
+      "graph"
+    ],
+    "0620/61/O/N/15 Q4(f)(ii)": [
+      "graph"
+    ],
+    "0620/61/O/N/15 Q4(g)": [
+      "explanation"
+    ],
+    "0620/61/O/N/15 Q4(h)": [
+      "readings"
+    ],
+    "0620/61/O/N/15 Q4(i)(i)": [
+      "identification"
+    ],
+    "0620/61/O/N/15 Q4(i)(ii)": [
+      "identification"
+    ],
+    "0620/61/O/N/15 Q4(i)(iii)": [
+      "explanation"
+    ],
+    "0620/61/O/N/15 Q4(j)": [
+      "method"
+    ],
+    "0620/61/O/N/15 Q5(a)": [
+      "observations"
+    ],
+    "0620/61/O/N/15 Q5(b)": [
+      "observations"
+    ],
+    "0620/61/O/N/15 Q5(c)": [
+      "observations"
+    ],
+    "0620/61/O/N/15 Q5(d)": [
+      "observations"
+    ],
+    "0620/61/O/N/15 Q5(e)": [
+      "observations"
+    ],
+    "0620/61/O/N/15 Q5(i)": [
+      "explanation",
+      "identification"
+    ],
+    "0620/61/O/N/15 Q6": [
+      "calculation",
+      "plan"
+    ]
+  }
+}

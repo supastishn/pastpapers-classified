@@ -2,13 +2,16 @@
 0*.pdf
 /omars_studies/*
 !/omars_studies/
+!/omars_studies/question-filters.js
 !/omars_studies/chemistry/
 /omars_studies/chemistry/*
 !/omars_studies/chemistry/index.html
 !/omars_studies/chemistry/manifest.json
+!/omars_studies/chemistry/study-tags.js
 !/omars_studies/physics/
 /omars_studies/physics/*
 !/omars_studies/physics/index.html
 !/omars_studies/physics/manifest.json
+!/omars_studies/physics/study-tags.js
 /omar-studies
 

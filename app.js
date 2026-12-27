@@ -827,6 +827,17 @@ async function discoverChaptersForPaper(subject, paperName) {
   }
   return Array.from(chapterMap.values()).sort((a, b) => naturalCompare(a.name, b.name));
 }
+function isRegularChemPractical(subject, paperName) {
+  return subject.trim().toUpperCase() === "CHEM" && /^paper5$/i.test(paperName);
+}
+function updateDirectPaperOptions() {
+  const practical = directPaperSelect.querySelector('option[value="5"]');
+  practical.hidden = practical.disabled = isRegularChemPractical(directSubjectInput.value, "paper5");
+  if (practical.disabled && practical.selected) directPaperSelect.value = "6";
+}
+directSubjectInput.addEventListener("input", updateDirectPaperOptions);
+updateDirectPaperOptions();
+
 async function discoverSubjectPapers(subject) {
   if (classifiedState.subjectCache.has(subject)) {
     return classifiedState.subjectCache.get(subject);
@@ -859,7 +870,7 @@ async function discoverSubjectPapers(subject) {
   let papers = [];
   try {
     const discovered = await Promise.all(
-      candidatePapers.map(async (paperName) => {
+      candidatePapers.filter(name => !isRegularChemPractical(subject, name)).map(async (paperName) => {
         const chapters = await discoverChaptersForPaper(subject, paperName);
         if (chapters.length === 0) {
           return null;
@@ -1119,6 +1130,7 @@ async function loadClassifiedSubject(subject) {
   classifiedState.selectedPaper = null;
   classifiedState.selectedChapterId = null;
   directSubjectInput.value = subject;
+  updateDirectPaperOptions();
   classifiedStatusBadge.textContent = "Scanning...";
   paperSelectorSection.classList.add("hidden");
   chapterSelectorSection.classList.add("hidden");
@@ -1132,6 +1144,7 @@ async function loadClassifiedSubject(subject) {
 }
 async function openChapterDirectly() {
   const rawSubject = directSubjectInput.value.trim();
+  updateDirectPaperOptions();
   const rawPaper = directPaperSelect.value;
   const rawChapter = directChapterInput.value.trim();
   if (!rawSubject || !rawChapter) {
@@ -1262,6 +1275,7 @@ function loadFromLocalFileList(fileList) {
     }
     const subject = match[1].toUpperCase();
     const paperName = match[2];
+    if (isRegularChemPractical(subject, paperName)) continue;
     const filename = match[3];
     if (isIgnoredTxtFilename(filename)) {
       continue;

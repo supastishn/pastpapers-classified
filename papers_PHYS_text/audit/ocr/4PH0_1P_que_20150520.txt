@@ -1,0 +1,595 @@
+Write your name here
+.. Centre Number Candidate Number
+Pearson Edexcel Certificate
+International GCSE
+Physics
+Unit: KPHO/4PHO
+Science (Double Award) KSC0/4SCO
+Paper: 1P
+— Paper Reference
+Wednesday 20 May 2015 - Afternoon KPHO/P aPHO/1P
+Time: 2 hours KSCO/1P 4SC0/1P
+You must have: Total Marks
+Ruler, calculator
+Instructions
+® Use black ink or ball-point pen.
+@ Fillin the boxes at the top of this page with your name,
+centre number and candidate number.
+® Answer all questions.
+® Answer the questions in the spaces provided
+— there may be more space than you need.
+@ Show all the steps in any calculations and state the units.
+® Some questions must be answered with a cross in a box [X. If you change
+your mind about an answer, put a line through the box $€ and then mark
+your new answer with a cross X.
+Information
+® The total mark for this paper is 120.
+® The marks for each question are shown in brackets
+— use this as a guide as to how much time to spend on each question.
+Advice
+® Read each question carefully before you start to answer it.
+® Keep an eye on the time.
+® Write your answers neatly and in good English.
+® Try to answer every question.
+® Check your answers if you have time at the end.
+Turn over
+2015 Pearson Education L1 P4 42 38A01 3 2
+11nnny
+ —
+EQUATIONS
+You may find the following equations useful.
+energy transferred = current x voltage x time E=IxVxt
+pressure x volume = constant p,xV =p,xV,
+f ! f=]
+TequUency = time period T
+work done w
+power = ———— P=—
+time taken t
+energy transferred w
+power = ——— P=—
+time taken t
+. 27 % orbital radius 2XmT XTI
+orbital speed = —————— VE—
+time period T
+Where necessary, assume the acceleration of free fall, g =10 m/s2.
+2
+— VA1 0000 0
+P4 42 38A0 2 3 2 |
+—
+Answer ALL questions.
+1 The diagram shows a nuclear reactor.
+L L L
+control rod .’ i H H ‘l
+‘ I| || ll ll Il —» coolant out
+I"' |
+moderator IIW N N N N m‘l reactor vessel
+fuel rod I <«—coolant in
+(@) A uranium nucleus in the fuel rod may split when a neutron hits it.
+This process of splitting is known as
+A fission —
+[J B moderation —
+[0 C reflection —
+] D refraction —
+(b) The control rods control the reaction by
+[0 A absorbing some of the neutrons —
+[0 B cooling the reactor vessel —
+[0 € removing uranium nuclei from the reaction S—
+O D slowing the neutrons slightly —
+(Total for Question 1 = 2 marks)
+3
+—
+VA 0000 O Turn over
+| P'4°4°2 38 A0 3 3 2
+2 Abus travels along a straight road.
+The graph shows how the velocity of the bus changes during a short journey.
+14
+12
+10
+8
+velocity in m/s
+6
+4
+2
+0
+0 10 20 30 40 50 60
+timeins
+(a) (i) State the velocity of the bus after 25 s.
+velocity = m/s
+(i) How long is the bus stationary during its journey?
+time = s
+4
+— VA 0000 O
+P4 42 38 A0 4 3 2 o
+‘i
+—
+(b) (i) State the equation linking acceleration, change in velocity and time taken.
+(1)
+(ii) Calculate the acceleration of the bus during the first 10 seconds.
+Give the unit.
+(3)
+acceleration = unit
+(c) (i) State the equation linking average speed, distance moved and time taken.
+(1)
+(i) The bus moves a total distance of 390 m during the journey.
+Calculate the average speed of the bus.
+(2)
+average speed = m/s
+(d) The bus travels further in the first 30 seconds of its journey than it does during
+the last 30 seconds.
+Explain how the graph shows this.
+(2)
+(Total for Question 2 = 11 marks)
+5
+VA1 0000 0 Tumover »
+‘7 P'4°4°2 38 A0 5 3 2
+3 The diagram shows a lighting circuit in a house.
+component X
+230\/% -
+(@) () Component X is
+(1)
+— [0 A adouble insulated wire
+— O B an earth connection
+— O ¢ afuse
+— O D aswitch
+(i) The lamps are connected in parallel.
+State an advantage of using a parallel circuit for lighting.
+(1)
+(b) The lighting circuit is connected to a mains supply that provides an alternating current.
+Explain what is meant by an alternating current.
+You may draw a diagram to help your answer.
+(2)
+6
+— V10000 0
+P4 42 38 A0G6 3 2 o
+‘i
+—
+(c) LampY is removed and replaced with a low-energy lamp.
+When the low-energy lamp is connected to a 230 V supply, the current in it is 0.12 A.
+(i) Calculate the amount of energy transferred by the low-energy lamp
+in 7 hours.
+(3)
+energy transferred = J
+(i) The low-energy lamp gives the same amount of light as lamp Y, but uses
+much less power.
+Which row of the table compares the low-energy lamp correctly to lamp Y?
+(1)
+compared to voltage across lamp Y compared to current in lamp Y
+Sa o ewe e | —
+Seames e | —
+—
+T RS R
+(Total for Question 3 = 8 marks)
+7
+VA1 0000 O 0 Tumover »
+‘7 P'4°4°2 38 A0 7 3 2
+ —
+4 A kitchen has a water supply, an electricity supply and electric lighting.
+There are several electrical appliances in the kitchen including a toaster, a kettle,
+a clothes iron, a microwave oven and a dishwasher.
+Discuss three hazards of using electricity in this kitchen.
+(6)
+1
+2
+3
+(Total for Question 4 = 6 marks)
+8
+— V10000 N
+P4 42 38 A0 8 3 2 |
+—
+5 A student uses this apparatus to investigate forces stretching a spring.
+She uses a ruler to measure the vertical distance h between the bottom of the mass hanger
+and the base of the stand.
+=
+= ==
+-
+E_g/" \
+E
+o 5
+|
+e |
+- %
+=
+-
+° h
+£
+(a) Suggest two ways that the student can measure distance h more accurately.
+(2)
+1
+2
+9
+V10000 —
+| P'4°4°2 38 A0 9 3 2 Turn over >
+-
+ —
+(b) The student continues her investigation by loading the spring with different masses.
+The table shows her results.
+B
+incm
+B BT RTR
+R T B R TR
+e e | om |
+ow o823
+e e
+T B RN
+(i) Name the dependent variable in this investigation.
+(1)
+(ii) Explain how the force values in the table are calculated.
+(2)
+10
+— VA 0O O 0
+P4 423 8A01 03 2 o
+‘i
+—
+(iii) Plot a graph of distance h against force, and draw the line of best fit.
+(5)
+T
+IEEMEEEES EMEESSEES §REESARAES uASEaESAE AmE S RN A nAE AuRE Anman aEanAn
+FeEH AP A A HHA AP A
+S oo Eess St S S R A
+Lo dcassSSal SAHA SANE AL AAR AR A Y
+HeH AR A A AP A
+.o ySassSsal SR ESHE S AERESH AR il
+E5BE6ESER .S8GSSES S {Sees SsssssaisdSEEaft A AMAHR st afaifant
+RS AEES EMEESSEE §REESANAES EEAE AN SRS ESEES iEAENAESEE AEmANaEaE sRERE
+oo {4 ySoss SSal sSSA ESHE S HAARSH AR S
+e e e e e e sn S TR SR
+R AEES EEEEESEE IREESSNAES EEAE AN AMESEESEES iEAENAESEE AEmANaEEESRERE
+IREEAEES ANMEEEEEEE SRESSARAES EEEANAESAE AREREESEES EEEEAEREE AEmEEEAEaEnnE
+e o e e e e e | e
+S e e e e e sn A TR S
+R e s AR Aa R AERa ERRRE IEHaE
+HREEAEERES RN SRS AREE R NS AR AR AREREEREER AEEAERE AEREEREAE AR
+e
+R
+FE R e e
+e
+R AR
+e e
+e e | e e e e R | s
+§552SEEEE e eeeem Eeee e EeesESERsESE EREE R AR SRR Rl
+(iv) Use your graph to find the force for which h is zero.
+(2)
+force = . N
+(v) Explain whether the spring obeys Hooke's law.
+(2)
+(Total for Question 5 = 14 marks)
+VA 0O 0 0 rumover
+| P44 23 8 A0 1 1 3 2
+-
+ —
+6 Magnetic fields can have different shapes.
+(a) (i) Describe an experiment to show the shape of the magnetic field around
+a bar magnet.
+(2)
+(i) The diagram shows a bar magnet.
+Complete the diagram to show the shape of the field around the magnet.
+(2)
+12
+— VA 0O 0 0
+P4 423 8A0 1 2 3 2 o
+‘i
+—
+(b) The diagram shows two bar magnets.
+They produce a uniform magnetic field.
+On the diagram, sketch the part of the field that is uniform and label the poles.
+(3)
+(Total for Question 6 = 7 marks)
+13
+VA 0O 0 0 Tumover »
+‘7 P44 23 8 A0 1 3 3 2
+-
+ —
+7 Aflying squirrel is an animal that can glide through the air.
+It spreads out its limbs to stretch a membrane that helps it to glide.
+el =
+4
+© Robert Savannah
+(a) The mass of a flying squirrel is 0.19 kg.
+It climbs 17 m up a tree.
+(i) State the equation linking gravitational potential energy (GPE), mass, g and height.
+(1)
+(i) Calculate the GPE gained by the squirrel during this climb.
+(2)
+GPE = J
+(iii) State the amount of work done against the force of gravity by the squirrel
+during this climb.
+(1)
+work done = J
+14
+— VA 0O A 0
+P4 4 23 8AO0 1 4 3 2 o
+‘i
+(b) The flying squirrel glides from P to Q with a constant velocity of 13 m/s.
+e N L
+T ™ T
+17m e .
+q
+ground level
+(i) Add labelled arrows to the diagram to show the directions of the forces of
+weight and drag acting on the squirrel.
+(i) State the equation linking kinetic energy (KE), mass and velocity.
+(iii) Calculate the KE of the squirrel as it glides.
+KE = J
+
+(iv) The velocity of the squirrel decreases to zero when it reaches the second tree because
+[0 A an unbalanced force acts on the squirrel —
+[0 B no force acts on the squirrel —
+[0 € the GPE of the squirrel increases —
+[0 D the KE of the squirrel increases —
+
+(Total for Question 7 = 10 marks)
+15
+VA 00O Turn over
+B P4 4 23 8 A0 1 5 3 2
+ —
+8 A hot air balloon is filled with air through an opening.
+The air is heated using a burner.
+balloon v
+[ ]
+i burner
+(a) Describe the effect of an increase in temperature on the average speed of
+the air molecules.
+(1)
+(b) The hot air causes a pressure on the inside of the balloon.
+Use ideas about molecules to explain how the hot air causes this pressure.
+(3)
+(c) Give a reason why the hottest air rises to the top of the balloon.
+(1)
+16
+— VA 0O 0 0
+P44 23 8A01 6 3 2 |
+‘i
+—
+(d) The average density of the hot air in the balloon is 0.95 kg/m?.
+The volume of this air is 2800 m®.
+(i) State the equation linking density, mass and volume.
+(1)
+(i) Calculate the mass of hot air in the balloon.
+(3)
+mass of hot air = kg
+(e) As the balloon climbs higher, the air pressure outside it decreases.
+(i) Suggest a reason for this change in the outside air pressure.
+(1)
+(i) Suggest how the decrease in air pressure outside the balloon affects
+the hot air inside.
+(1)
+(Total for Question 8 = 11 marks)
+17
+VA 0O 0 Tumover »
+‘7 P44 23 8 A0 1 7 3 2
+ —
+9 A student has two computer hard drives.
+One is black and one is white.
+The student places the white hard drive on top of the black one as shown in
+photograph A.
+Photograph A
+The student connects both hard drives to a computer so that they receive the same
+amount of electrical power. The temperature of the hard drives rises as they work.
+The student then rearranges the hard drives so that the black one is on top as shown
+in photograph B.
+Photograph B
+The hard drives are still working, but their temperature is lower than before.
+18
+— VA 0O 00
+P44 23 8A0T1 8 3 2 |
+—
+Explain why the hard drives work at a lower temperature when the black one is on top.
+(4)
+(Total for Question 9 = 4 marks)
+19
+VA 0O 0 —
+| P44 23 8 A0 1 9 3 2 Turn over >
+-
+ —
+10 (a) Which list gives the astronomical objects in order of size, starting with the largest?
+(1)
+— O A galaxy - Solar System - planet - Sun
+— [0 B galaxy - Solar System - Sun - planet
+— [0 € planet - galaxy - Solar System - Sun
+— [0 D planet - Solar System - Sun - galaxy
+(b) The Earth and Mars are planets in our Solar System.
+(i) State two ways in which the orbits of Earth and Mars are similar.
+(2)
+1
+2
+(ii) State one way in which the orbits of Earth and Mars are different.
+(1)
+20
+— VA 0.0 O 0
+P4 4 23 8A0 20 3 2 o
+‘i
+—
+(c) Deimos is a moon that orbits the planet Mars.
+The radius of its orbit is 23 500 km and its time period is 1.26 days.
+Calculate the orbital speed of Deimos.
+Give your answer to 2 significant figures.
+(3)
+orbital speed = km/day
+(d) Enceladus is a moon that orbits the planet Saturn.
+Enceladus has a similar orbital period to that of Deimos, but its orbital speed is
+about 10 times larger.
+Explain how this is possible.
+(2)
+(Total for Question 10 = 9 marks)
+21
+VA 0.0 0 0 Tumover »
+‘7 P44 23 8A0 213 2
+11 A doctor uses gamma radiation to produce an image of a person’s brain.
+A radioactive isotope called technetium-99m is used in this process.
+Technetium-99m emits gamma rays and has a short half-life.
+(a) (i) Gamma radiation consists of
+m— [0 A electromagnetic waves
+— [0 B negatively charged particles
+— [0 € positively charged particles
+— [0 D unstable atoms
+(i) What is meant by the term half-life?
+22
+— |V 00O OO
+P44 23 8A0 2 23 2
+‘i
+—
+(b) The doctor injects a solution of technetium-99m into the patient.
+A detector outside the patient receives gamma radiation to form the image.
+Suggest why isotopes that emit alpha particles or beta particles are not suitable
+for this use.
+(2)
+(c) Technetium-99m has a half-life of 6 hours.
+A sample of technetium-99m has an activity of 420 MBq.
+(i) Explain why the activity of a radioactive sample reduces with time.
+(2)
+(ii) Calculate the activity of the technetium-99m sample after 24 hours.
+(3)
+activity = MBq
+(Total for Question 11 = 10 marks)
+23
+VA 00O 0 Tumover »
+‘7 P44 23 8 A0 2 3 3 2
+ —
+12 A light ray can undergo total internal reflection.
+(@) (i) What is meant by the term total internal reflection?
+(2)
+(i) State two uses of total internal reflection.
+(2)
+1
+2
+24
+— VA 0.0 A 0
+P44 23 8 A0 2 4 3 2 |
+‘i
+—
+(b) The diagram shows a light ray entering a glass block and travelling towards point O.
+A
+B
+o C
+[/
+light ray
+The angleiis 25°.
+The critical angle of the glass is 42°.
+(i) Which path does the ray take after reaching point O?
+OA OA v —
+OB OB —
+Oc oc —
+Ob oD —
+(ii) State the equation linking critical angle and refractive index.
+(1)
+(iii) Calculate the refractive index of the glass.
+(2)
+refractive index =
+(Total for Question 12 = 8 marks)
+25
+VA 0.0 0 0 Tumover »
+‘7 P44 23 8 A0 2 5 3 2
+-
+ —
+13 Waves can travel on water, through air or in a vacuum.
+(a) The diagram shows the side-view of a wave on the surface of water.
+
+Each square on the grid represents 1 cm x 1 cm.
+NENENENENE
+AWNANARAWAN
+BVEVEVEVEY
+HMEMENENENM
+
+(i) State the wavelength of the wave shown.
+
+(1)
+wavelength = cm
+(i) On the grid sketch the trace of a wave travelling at the same speed, but with a
+larger amplitude and a lower frequency.
+(2)
+26
+— VA 00 0
+P4 423 8A026 3 2 o
+‘i
+—
+(b) Two students investigate the speed of sound waves in air.
+They use a stopwatch that shows times to the nearest 0.1 s.
+They use an outdoor running track as their measure of distance.
+The track is straight and 100 m long.
+Describe what else they must do to obtain a value for the speed of sound.
+(5)
+VA 0.0 0 -
+| P44 23 8 A0 2 7 3 2 Turn over -
+-
+ —
+(c) (i) State the equation linking wave speed, frequency and wavelength.
+(1)
+(i) The speed of radio waves is 300 000 000 m/s.
+A radio wave has a frequency of 31 MHz.
+Calculate the wavelength of this radio wave.
+(3)
+wavelength = m
+(d) A sound wave and a radio wave have the same wavelength.
+State why they have different frequencies.
+(1)
+(Total for Question 13 = 13 marks)
+28
+— VA 0.0 0
+P4 4 23 8A0 2 8 3 2 o
+—
+14 A student investigates the current in a thermistor at different temperatures, using the
+circuit shown in the diagram.
+(a) The student uses a voltmeter to check that the voltage across the thermistor stays
+constant throughout the investigation.
+(i) Add this voltmeter to the circuit diagram.
+(2)
+(ii) Give a reason for keeping the voltage across the thermistor constant.
+(1)
+(iii) Give a reason for including the variable resistor in the circuit.
+(1)
+29
+—
+A 0.0 0 Tum over »
+| P44 23 8 A0 2 9 3 2
+(b) The student increases the temperature of the thermistor and records the current
+and temperature readings.
+The graph shows the student’s results.
+100
+90
+80
+70
+60
+currentin
+mA 50
+40
+30
+20
+10
+0
+0 10 20 30 40 50 60 70 80 90 100
+temperature in °C
+The student plans to use his circuit to make an electronic thermometer.
+He notices that both the scales on the graph go up to 100.
+He thinks that the current reading, measured in mA, gives a direct indication of
+the temperature measured in °C.
+He labels the ammeter’s scale ‘temperature in °C'
+30
+— VA 000
+P44 23 8A030 3 2
+‘i
+—
+Give three reasons why the student’s electronic thermometer is unlikely to show
+the correct temperature.
+You may use information from the circuit and the graph to support your answer.
+(3)
+1
+2
+3
+(Total for Question 14 = 7 marks)
+TOTAL FOR PAPER = 120 MARKS
+31
+VA 0O 0 0 —
+‘7 P44 23 8A03 13 2
+—
+BLANK PAGE
+
+Every effort has been made to contact copyright holders to obtain their permission for the use of copyright material.
+
+Pearson Education Ltd. will, if notified, be happy to rectify any errors or omissions and include any such rectifications in
+
+future editions.
+
+32
+— N 00 00
+P 4 4 2 3 8 A0 3 2 3 2 ‘
+

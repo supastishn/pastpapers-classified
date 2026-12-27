@@ -1,5 +1,8 @@
 {
-  "downloaded": [
+  "downloaded": [],
+  "mirrored": [],
+  "total_expected": 699,
+  "existing": [
     "0620_m15_ms_12.pdf",
     "0620_m15_ms_22.pdf",
     "0620_m15_ms_32.pdf",
@@ -71,6 +74,16 @@
     "0620_m26_ms_42.pdf",
     "0620_m26_ms_52.pdf",
     "0620_m26_ms_62.pdf",
+    "0620_s03_ms_1.pdf",
+    "0620_s03_ms_2.pdf",
+    "0620_s03_ms_3.pdf",
+    "0620_s03_ms_5.pdf",
+    "0620_s03_ms_6.pdf",
+    "0620_s04_ms_1.pdf",
+    "0620_s04_ms_2.pdf",
+    "0620_s04_ms_3.pdf",
+    "0620_s04_ms_5.pdf",
+    "0620_s04_ms_6.pdf",
     "0620_s05_ms_1.pdf",
     "0620_s05_ms_2.pdf",
     "0620_s05_ms_3.pdf",
@@ -88,6 +101,7 @@
     "0620_s07_ms_6.pdf",
     "0620_s08_ms_1.pdf",
     "0620_s08_ms_2.pdf",
+    "0620_s08_ms_3.pdf",
     "0620_s08_ms_5.pdf",
     "0620_s08_ms_6.pdf",
     "0620_s09_ms_1.pdf",
@@ -382,6 +396,11 @@
     "0620_w02_ms_3.pdf",
     "0620_w02_ms_5.pdf",
     "0620_w02_ms_6.pdf",
+    "0620_w03_ms_1.pdf",
+    "0620_w03_ms_2.pdf",
+    "0620_w03_ms_3.pdf",
+    "0620_w03_ms_5.pdf",
+    "0620_w03_ms_6.pdf",
     "0620_w04_ms_1.pdf",
     "0620_w04_ms_2.pdf",
     "0620_w04_ms_3.pdf",
@@ -401,6 +420,7 @@
     "0620_w07_ms_2.pdf",
     "0620_w07_ms_3.pdf",
     "0620_w07_ms_5.pdf",
+    "0620_w08_ms_03.pdf",
     "0620_w08_ms_1.pdf",
     "0620_w08_ms_2.pdf",
     "0620_w08_ms_5.pdf",
@@ -427,6 +447,14 @@
     "0620_w10_ms_61.pdf",
     "0620_w10_ms_62.pdf",
     "0620_w10_ms_63.pdf",
+    "0620_w11_ms_11.pdf",
+    "0620_w11_ms_12.pdf",
+    "0620_w11_ms_13.pdf",
+    "0620_w11_ms_21.pdf",
+    "0620_w11_ms_22.pdf",
+    "0620_w11_ms_23.pdf",
+    "0620_w11_ms_31.pdf",
+    "0620_w11_ms_32.pdf",
     "0620_w11_ms_33.pdf",
     "0620_w11_ms_51.pdf",
     "0620_w11_ms_52.pdf",
@@ -672,120 +700,15 @@
     "0620_w25_ms_62.pdf",
     "0620_w25_ms_63.pdf"
   ],
-  "existing": [],
   "missing": [
     {
-      "file": "0620_s03_ms_1.pdf",
-      "status": 404
+      "file": "0620_s10_ms_23.pdf"
     },
     {
-      "file": "0620_s03_ms_2.pdf",
-      "status": 404
+      "file": "0620_s10_ms_53.pdf"
     },
     {
-      "file": "0620_s03_ms_3.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_s03_ms_5.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_s03_ms_6.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_s04_ms_1.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_s04_ms_2.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_s04_ms_3.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_s04_ms_5.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_s04_ms_6.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_s08_ms_3.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_s10_ms_23.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_s10_ms_53.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_w02_ms_1.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_w03_ms_1.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_w03_ms_2.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_w03_ms_3.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_w03_ms_5.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_w03_ms_6.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_w08_ms_03.pdf",
-      "status": 404
-    },
-    {
-      "file": "0620_w11_ms_11.pdf",
-      "status": 200
-    },
-    {
-      "file": "0620_w11_ms_12.pdf",
-      "status": 200
-    },
-    {
-      "file": "0620_w11_ms_13.pdf",
-      "status": 200
-    },
-    {
-      "file": "0620_w11_ms_21.pdf",
-      "status": 200
-    },
-    {
-      "file": "0620_w11_ms_22.pdf",
-      "status": 200
-    },
-    {
-      "file": "0620_w11_ms_23.pdf",
-      "status": 200
-    },
-    {
-      "file": "0620_w11_ms_31.pdf",
-      "status": 200
-    },
-    {
-      "file": "0620_w11_ms_32.pdf",
-      "status": 200
+      "file": "0620_w02_ms_1.pdf"
     }
-  ],
-  "errors": []
+  ]
 }

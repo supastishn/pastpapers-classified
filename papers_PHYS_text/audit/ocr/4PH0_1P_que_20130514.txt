@@ -1,0 +1,603 @@
+Write your name here
+Edexcel Certificate Centre Number Candidate Number
+International GCSE
+Physics
+Unit: KPHO/4PHO
+Science (Double Award) KSC0/4SCO
+Paper: 1P
+Tuesday 14 May 2013 - Mornin Paper Reference
+uesaay 1 May 9 KPHO/1P 4PHO/1P
+Time: 2 hours KSCO/1P_4SCO/1P
+You must have: Total Marks
+Ruler, calculator
+Instructions
+® Use black ink or ball-point pen.
+@ Fillin the boxes at the top of this page with your name,
+centre number and candidate number.
+® Answer all questions.
+® Answer the questions in the spaces provided
+— there may be more space than you need.
+@ Show all the steps in any calculations and state the units.
+® Some questions must be answered with a cross in a box [X. If you change
+your mind about an answer, put a line through the box $€ and then mark
+your new answer with a cross X.
+Information
+® The total mark for this paper is 120.
+® The marks for each question are shown in brackets
+— use this as a guide as to how much time to spend on each question.
+Advice
+® Read each question carefully before you start to answer it.
+® Keep an eye on the time.
+® Write your answers neatly and in good English.
+® Try to answer every question.
+® Check your answers if you have time at the end.
+Turn over
+2013 Pearson Education Lt P4 156 1 A0 1 36
+mnnns
+ —
+EQUATIONS
+You may find the following equations useful.
+energy transferred = current x voltage x time E=IxVxt
+pressure x volume = constant p,xV,=p,xV,
+f ! f=]
+TeQUENSY = Yime period T
+work done w
+power = ———— P=—
+time taken t
+energy transferred w
+power = ——— P=—
+time taken t
+. 27 % orbital radius 2XmT XTI
+orbital speed = —————— VE—
+time period T
+Where necessary, assume the acceleration of free fall, g =10 m/s2.
+2
+— VA0 000 00
+P4 156 1 A0 2 3 6 |
+Answer ALL questions.
+1 (a) Some units can be written in different ways.
+(i) A power of 1 watt is the same as
+[ A 1 joule per coulomb (1 J/C) —
+[ B 1 joule per second (1 J/s) —
+[ € 1 newton per square metre (1 N/m?) —
+[0 D 1 newton per kilogram (1 N/kg) —
+(i) A pressure of 1 pascal is the same as
+O A 1 joule per coulomb (1 J/C) —
+O B 1 joule per second (1 J/s) —
+[0 € 1 newton per square metre (1 N/m?) —
+[ D 1 newton per kilogram (1 N/kg) —
+(b) Magnetic fields can be indicated using lines.
+(i) The arrow on a magnetic field line shows
+[0 A the direction of a magnetic field S—
+[0 B the electrostatic attraction —
+[0 € the presence of an electric current —
+[ D the strength of a magnetic field —
+(i) Equal spaces between magnetic field lines show that the magnetic field
+[0 A has uniform strength —
+[0 B goes from a S-pole to a N-pole —
+[0 € mustbe caused by a current —
+[0 D must be caused by a bar magnet —
+(Total for Question 1 = 4 marks)
+3 —
+VA 00 10 0 O Turn over
+| P41 56 1 A0 3 3 6
+ —
+2 The Earth receives different types of electromagnetic wave from the Sun.
+These include
++ infrared
++ ultraviolet
+« visible light
+(a) Complete the table by arranging these three types of electromagnetic wave in
+order of decreasing wavelength.
+(1)
+longest wavelength _ shortest wavelength
+(b) Name two other types of electromagnetic wave.
+(2)
+1
+2
+4
+— VA0 000 O 00
+P41 56 1 A0 4 3 6 |
+—
+(c) Ultraviolet waves are useful, but they can be dangerous.
+(i) State two uses of ultraviolet waves.
+(2)
+1
+2
+(ii) State two dangers of ultraviolet waves.
+(2)
+1
+2
+(Total for Question 2 = 7 marks)
+5
+VA0 0000 —
+| P41 56 1 A0 5 3 6 Turn over >
+3 The diagram shows a piece of card and two wide bar magnets.
+
+(@) (i) Add to the diagram to show the shape and direction of the magnetic field
+
+pattern between the magnets.
+(i) Describe how to investigate the shape and direction of the magnetic field
+
+between the magnets.
+
+6
+
+— VA 010 0 O 0
+P4 156 1A0G6 36 o
+‘i
+—
+(b) A metal rod, X, is placed in a magnetic field as shown.
+Wires from a cell are connected to the ends of the rod so that there is a current
+fromXtoY.
+magnetic field lines
+———T——
+[ A
+I
+N
+AANAAANAA
+|
+X EEEEEEEE Y
+|
+EEREREEE
+EEREREEE
+EEREEREE
+[ N B
+L A
+Describe the effect on the rod.
+(2)
+(Total for Question 3 = 8 marks)
+7
+VA0 0000 Tumover »
+‘7 P4 156 1 AO0 7 3 6
+-
+ —
+4 The object shown in the photograph is an old, brass mass.
+It is marked 500 g.
+(a) A student puts the mass on an electronic balance.
+The electronic balance reading is 498.2 g.
+The student concludes:
+'
+is not working properly.”
+k, |
+Evaluate this conclusion.
+(2)
+8
+— VA0 0000
+P4 156 1 A0 B8 3 6 7‘
+‘i
+—
+(b) The student wants to find the density of the old, brass mass.
+First he obtains a correct value for the mass.
+What else must he do to find the density?
+(3)
+(Total for Question 4 = 5 marks)
+9
+VA0 000 0 Tamaver >
+‘7 P4°15 6 1 A0 9 3 6
+ —
+5 Aracing cyclist practises by riding around a track.
+A student wants to find the average speed of the cyclist.
+Describe a method that the student could use to find the average speed.
+(5)
+(Total for Question 5 = 5 marks)
+10
+— VA 00 O O 0 0
+P41 56 1A010 3 6 |
+‘i
+—
+6 This question is about the Solar System.
+(a) The object at the centre of our Solar System is
+(1)
+[0 A acomet —
+[0 B theEarth —
+O € the Moon —
+O D theSun —
+(b) Earth and Mars are planets in our Solar System.
+The table shows some data for these planets.
+b dsctonninin | uneototinas
+e | mwew | e
+(i) Calculate the orbital speed of Mars in km / day.
+(2)
+speed = km / day
+1
+VA 00 OO 0 0 0 Tumover »
+‘7 P41 56 1 A0 11 3 6
+-
+ —
+(i) The distance between Earth and Mars varies between 100 million km and
+400 million km.
+Explain why this distance is not constant.
+You may draw a diagram to help your answer.
+(2)
+(c) Visible light from Mars reaches the Earth.
+The speed of light is 300 000 km/s.
+(i) Show that when the planets are 170 000 000 km apart, it takes about 600 s for
+light to travel this distance.
+(3)
+12
+— VA 00 O 0 0 0
+P41 56 1A01 23 6 7‘
+—
+(i) Scientists land a remote-controlled vehicle on Mars.
+The vehicle sends images back to Earth showing its surroundings on Mars.
+Sometimes these images show rocks ahead that could damage the vehicle.
+A scientist on Earth sends radio signals that control this vehicle.
+The speed of the vehicle is limited to 0.04 m/s.
+Suggest why the speed is kept low.
+(2)
+(Total for Question 6 = 10 marks)
+13
+—
+VA 00 OO0 0 0 Tum over »
+| P41 56 1 A0 1 3 3 6
+—
+BLANK PAGE
+14
+— D O 0000 0
+P41 56 1 A0 1 4 3 6 ‘
+—
+7 A student investigates how the resistance of a thermistor varies with temperature.
+(a) Draw the circuit symbol for a thermistor.
+(1)
+(b) The student uses voltmeter and ammeter readings to find the resistance at each
+temperature.
+One set of readings is shown below.
+temperature voltmeter ammeter
+in°C reading inV reading in mA
+e o
+(i) State the equation linking voltage, current and resistance.
+(1)
+(i) Show that the resistance of the thermistor at 80 °C is about 5000 Q.
+(3)
+15
+—
+VA 00 OO 0 0 0 Tum over »
+| P41 56 1 A0 1 5 3 6
+(c) Another student takes measurements for two more components, A and B.
+The graphs show the results.
+Component A
+35000
+30000
+25000
+resistance 0 0o0
+inQ
+15000
+10000
+5000
+00 10 20 30 40 50 60 70 80 90 100
+temperature in °C
+Component B
+35000
+30000
+25000
+resistance 20000
+inQ
+15000
+10000
+5000
+0
+0O 10 20 30 40 50 60 70 80 90 100
+temperature in °C
+16
+— VA 00 O 0
+P41 56 1A016 3 6 o
+—
+Compare the results for component A and component B.
+(5)
+(Total for Question 7 = 10 marks)
+17
+—
+VA 00 O O 0 0 Tum over
+| P41 56 1 A0 1 7 3 6
+8 A car pulls a caravan along a horizontal road.
+7o/
+A Chl ~ —
+(a) The car pulls the caravan with a resultant force of 170 N for a distance of 110 m.
+(i) State the equation linking work done, force and distance.
+(i) Calculate the work done by the car on the caravan.
+work done = J
+(iii) State how much energy is transferred to the caravan.
+energy transferred = J
+18
+— VA 00 O 00
+P41 56 1A01 83 6 o
+(b) The mass of the car is 1650 kg.
+The mass of the caravan is 950 kg.
+(i) State the equation linking kinetic energy, mass and velocity.
+(i) Calculate the total kinetic energy when the car and caravan travel together at
+a constant speed of 23 m/s.
+total kinetic energy = J
+(c) The caravan is removed and the car makes the return journey without it.
+T
+P S—— —
+_A——
+Without the caravan, the car has greater acceleration and uses less fuel.
+Explain these changes.
+(Total for Question 8 = 11 marks)
+19
+|V 0 OO 0 Tamaver >
+| P41 56 1 A0 1 9 3 6
+-
+ —
+9 A student plans to measure the thickness of a sheet of paper with a ruler.
+(a) Explain why it is difficult to measure the thickness of a single piece of paper with
+aruler.
+(2)
+(b) The student puts a pile of 400 sheets of paper on a table.
+He uses a ruler to measure the height of the pile.
+- 85
+.E
+8-
+8
+The student records the thickness of the pile as 4.1 cm.
+(i) This means that the thickness of one piece of paper is about
+(1)
+m— O A 1cm
+m— O B 1Tmm
+— O € 01mm
+m— O D 001mm
+(i) Suggest two reasons why the student’s value for the thickness of the pile may
+be inaccurate.
+(2)
+1
+2
+20
+— VA 00 0 O 0
+P41 56 1A0 20 3 6 7‘
+‘i
+(c) The student folds the sheet of paper to make a paper aeroplane.
+He throws the paper aeroplane into the air and it flies at a constant velocity.
+(i) Explain why the forces on the paper aeroplane must be balanced.
+(2)
+(i) The diagram shows the paper aeroplane as it moves at a constant velocity
+towards the right and slightly downwards.
+Add labelled arrows to the diagram to show the directions of the forces of
+*  weight
+. lift
++ drag
+(3)
+(iii) As it flies, the paper aeroplane loses gravitational potential energy.
+What happens to this energy?
+(1)
+(Total for Question 9 = 11 marks)
+21
+VA 00 0 0 0 0 Tum over »
+‘7 P41 56 1 A0 21 3 6
+-
+ —
+10 An aeroplane takes two minutes to travel the short distance between airports on two
+islands.
+T —
+The graph shows how the speed of the aeroplane changes as it
+« takes off
+« flies across the sea
++ lands on the other island
+When it is flying across the sea, the aeroplane travels at a constant speed.
+P Y e e e e e e e e s O A B
+AT T T INC ]
+sod LT TP PN
+e A T T IN
+mrs st LTI TTEITTPENPLT
+NiEEEEEEEEEEEEEEEEEEEAuEn
+ol AP PPN
+L T T N
+NiEEEEEEEEEEEEEEEEEEEEEEAE
+0 20 40 60 80 100 120
+timeins
+(a) Use the graph to answer the following questions.
+(i) State the value of the constant speed.
+(M
+speed m/s
+22
+— VA 00 0 0 0
+P41 56 1A02 23 6 7‘
+—
+(ii) Calculate the acceleration of the aeroplane at the start of the journey and give
+the unit.
+(3)
+acceleration = unit
+(iii) Calculate the total distance that the aeroplane travels.
+(3)
+distance = m
+(b) Each airport has a runway that is about 500 m long.
+When it lands, the speed of the aeroplane is 40 m/s.
+Explain why the airline should not use an aeroplane that has more mass and
+needs a higher speed for landing.
+(3)
+(Total for Question 10 = 10 marks)
+23
+—
+VA 00 0O 0 0 Tum over »
+| P41 56 1 A0 2 3 3 6
+11 Aray of light enters a glass block and is refracted as shown in Figure 1.
+air il
+1
+I
+n
+glass
+Figure 1
+(a) Explain why the ray of light is refracted towards the normal.
+(b) Opals and diamonds are transparent stones used in jewellery.
+Jewellers shape the stones so that light is reflected inside.
+Figure 2 shows the path of a ray of light that enters and leaves a shaped piece of opal.
+This ray of light is totally internally reflected.
+45° 45°
+// 45° 45°, \\
+// \\
+Figure 2
+24
+— VA 00 O 0O A 00
+P41 56 1 A0 2 4 3 6 o
+‘i
+—
+(i) State the equation linking refractive index and critical angle.
+(1)
+(ii) The critical angle of opal is 43°.
+Show that the refractive index of opal is about 1.5.
+(2)
+(iii) The refractive index of diamond is 2.4.
+Explain why rays of light inside a diamond are more likely to be totally
+internally reflected than those inside an opal.
+(3)
+(Total for Question 11 = 8 marks)
+25
+VA 00 0 0 0 0 Tumover »
+‘7 P41 56 1 A0 2 5 3 6
+—
+BLANK PAGE
+26
+— U O 0000 O 0 0
+P41 56 1 A0 2 6 3 6 ‘
+‘i
+—
+12 The table shows information about three isotopes of uranium.
+e I e LR
+number natural uranium
+e o oo
+s s | e
+(@) (i) Complete the table by filling in the missing numbers.
+(2)
+(i) Explain what is meant by the term half-life.
+(2)
+(iii) Suggest why uranium-238 is the most common isotope of uranium.
+(1)
+(b) Nuclear power stations use a uranium isotope as fuel.
+What are the products of the fission of uranium nuclei?
+(3)
+27
+VA 00 0 0 Tumover »
+‘7 P4 156 1 A0 2 7 3 6
+—
+(c) The diagram shows the reactor in a nuclear power station.
+U L L L
+in H shielding
+| Il ll | ll — hot water out
+control rod II g
+moderator |I
+reactor vessel
+fuel rod |I
+<4— cold water in
+(i) What is the purpose of the moderator?
+(i) Describe what happens in the reactor when a control rod is removed.
+28
+— VA 0 00O 00
+P41 56 1A0 2 8 3 6
+—
+(d) There have been several accidents at nuclear power stations.
+The most serious accident caused an explosion in the reactor.
+This explosion spread material from inside the reactor to the surrounding area.
+Explain why it is difficult to make the surrounding area safe again after a serious
+nuclear accident.
+(5)
+(Total for Question 12 = 16 marks)
+29
+VA 00 0 0 —
+Turn over »
+| P41 56 1 A0 2 9 3 6
+—
+BLANK PAGE
+30
+— U O 1 0000 0
+P41 56 1 A0 3 0 3 6 ‘
+13 A student investigates the vertical forces acting on the ends of a horizontal ruler
+when it supports a load.
+The ruler hangs from two newtonmeters with a weight suspended from it as shown.
+newtonmeters
+force B force C
+A —»
+force D
+ruler
+= 5 N weight
+—
+o —
+(a) The student moves the weight along the ruler and records forces B and C by
+taking readings from the newtonmeters.
+(i) Which of these is the independent variable in this investigation?
+[0 A Distance A —
+[J B ForceB —
+[0 € ForceC —
+[0 D ForceD —
+(i) Which of these is a controlled variable in this investigation?
+[ A Distance A —
+[0 B ForceB —
+[0 € ForceC —
+[ D ForceD —
+31
+VA 00 O 00 Tamaver >
+| P41 56 1 A0 31 3 6
+-
+ —
+(b) The student records these readings.
+force Bin N forceCinN
+B
+I R
+I R
+B R .
+32
+— VA 00 0 0 0 0
+P41 56 1A03 23 6 7‘
+‘i
+She plots this graph to show how force C changes with distance A.
+6.0 X
+5.0
+4.0
+in
+b3
+3.0
+20
+10 *
+0.0
+0 20 40 60 80 100
+distance Ain cm
+(i) Complete the student’s graph by labelling the vertical axis.
+(i) Using the same grid and axes, plot a second line to show how force B varies
+with distance A.
+(iii) Use the lines on the graph to find distance A for which force B and force C are
+equal.
+Distance = cm
+(c) Suggest why neither force B nor force C are ever zero during the investigation.
+(Total for Question 13 = 8 marks)
+33
+| VA 0 O 0 00 Turn over
+‘7 P41 56 1 A0 3 3 3 6
+-
+ —
+14 The photograph shows two containers that store rainwater.
+The containers have taps that are joined by a pipe.
+The taps are closed.
+A B
+tap {;l tap
+The diagram shows the water levels inside the containers.
+A B
+91 cm
+| 34cm
+(a) The density of water is 1000 kg/m?.
+(i) State the equation linking pressure difference, height, density and g.
+(1)
+34
+— VA 00 O 0 0
+P41 56 1A 03 4 3 6 7‘
+‘i
+—
+(ii) Calculate the pressure that the water causes at the base of container A.
+(2)
+pressure = Pa
+(b) When the taps are opened, water flows in the pipe for some time. The diagram
+shows the final water level in container A.
+A B
+(i) Complete the diagram to show the final water level in container B.
+(1)
+(i) Explain why the water starts to flow and then stops.
+(3)
+(Total for Question 14 = 7 marks)
+TOTAL FOR PAPER = 120 MARKS
+35
+VA 0 O 0 0 0 —
+‘7 P41 56 1 A0 3 5 3 6
+—
+BLANK PAGE
+36
+— U O 1 0000 0 0
+P41 56 1 A0 3 6 3 6 ‘
+

@@ -123355,7 +123355,7 @@
       "subject": "CHEM",
       "chapter": "papers_CHEM_text/paper6/CLASSIFIED/chapter3.txt",
       "csv": "papers_CHEM_text/paper6/CLASSIFIED/chapter3.csv",
-      "chapter_sha256": "fa82a587e404dc081616f28f792979486b1ea78aa0e7fc5639a50e02975370db",
+      "chapter_sha256": "3c5ab9c6f8bdacda63e4f09b496f3f003342e0c9c9a53d38d0070c0edff8e7c2",
       "rows": [
         {
           "question": "0620/62/F/M/21 Q2",
@@ -123652,6 +123652,14 @@
           "evidence": "6 Beach sand is a mixture of sand and broken shells (calcium carbonate). Calcium carbonate",
           "source_sha256": "cdeaeb8e692b9b39e4f4c4d8fba6c5a4e0141b6002e2675d66a6fbf74ebf9391",
           "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q6",
+          "page": 13,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q6 on PDF page 13 of 0620/61/O/N/15",
+          "limitation": ""
         }
       ]
     },
@@ -123659,7 +123667,7 @@
       "subject": "CHEM",
       "chapter": "papers_CHEM_text/paper6/CLASSIFIED/chapter4.txt",
       "csv": "papers_CHEM_text/paper6/CLASSIFIED/chapter4.csv",
-      "chapter_sha256": "b7b65379a03a79ecaacca8b81a50cea682021ad53ffb2b7808465924cbf9f256",
+      "chapter_sha256": "745add50dbf11f6c31e5f02812d60669f61165c5e9b6602d68d401aa39ce8d39",
       "rows": [
         {
           "question": "0620/63/M/J/26 Q1",
@@ -123948,6 +123956,54 @@
           "evidence": "3 Lead bromide was placed in a tube and connected to an electrical circuit as shown below.",
           "source_sha256": "cd66e03c9ae401ccc1b588800d64c95e9a6ed5e404e94f1e00250a27715b814b",
           "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q3(a)",
+          "page": 5,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q3(a) on PDF page 5 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q3(b)",
+          "page": 5,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q3(b) on PDF page 5 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q3(c)",
+          "page": 5,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q3(c) on PDF page 5 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q3(d)",
+          "page": 5,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q3(d) on PDF page 5 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q3(e)",
+          "page": 5,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q3(e) on PDF page 5 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q3(f)",
+          "page": 5,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q3(f) on PDF page 5 of 0620/61/O/N/15",
+          "limitation": ""
         }
       ]
     },
@@ -123955,7 +124011,7 @@
       "subject": "CHEM",
       "chapter": "papers_CHEM_text/paper6/CLASSIFIED/chapter5.txt",
       "csv": "papers_CHEM_text/paper6/CLASSIFIED/chapter5.csv",
-      "chapter_sha256": "45b4819a4174ab5e43a1c47ae02ab5c53fa03b691ab25a1352ed419b32a1480b",
+      "chapter_sha256": "03335ecd98f00f95c3e1f06a36e2f31b9e370b7d159bf3d6ea826085687b0de8",
       "rows": [
         {
           "question": "0620/61/M/J/26 Q2",
@@ -124508,6 +124564,110 @@
           "evidence": "4 An investigation was carried out on the reactions of four different metals. Equal masses of",
           "source_sha256": "bca6af02d1e1283b311a595d06321a4aadfbadba2355e47577d26ab1a2bcc9f2",
           "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(a)",
+          "page": 6,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(a) on PDF page 6 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(b)",
+          "page": 7,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(b) on PDF page 7 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(c)(i)",
+          "page": 7,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(c)(i) on PDF page 7 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(c)(ii)",
+          "page": 7,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(c)(ii) on PDF page 7 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(d)",
+          "page": 7,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(d) on PDF page 7 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(e)",
+          "page": 8,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(e) on PDF page 8 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(f)",
+          "page": 8,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(f) on PDF page 8 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q7",
+          "page": 13,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q7 on PDF page 13 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4 (table)",
+          "page": 6,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4 (table) on PDF page 6 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q2(a)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q2(a) on PDF page 3 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q2(b)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q2(b) on PDF page 3 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q2(c)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q2(c) on PDF page 4 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q2(d)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q2(d) on PDF page 4 of 0620/61/O/N/15",
+          "limitation": ""
         }
       ]
     },
@@ -124515,7 +124675,7 @@
       "subject": "CHEM",
       "chapter": "papers_CHEM_text/paper6/CLASSIFIED/chapter6.txt",
       "csv": "papers_CHEM_text/paper6/CLASSIFIED/chapter6.csv",
-      "chapter_sha256": "a03bcd295b9b4f3985596d39f923922e9a968f56cab0c68780fc3b0682304f9e",
+      "chapter_sha256": "d06b11180bbb3558f41ce2c577ae7fa8da5e1afaed935f4ba871123b067179d9",
       "rows": [
         {
           "question": "0620/62/M/J/26 Q4",
@@ -125396,6 +125556,174 @@
           "evidence": "3 Dilute nitric acid was added to a large amount of magnesium carbonate in a conical flask as",
           "source_sha256": "bca6af02d1e1283b311a595d06321a4aadfbadba2355e47577d26ab1a2bcc9f2",
           "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(a)",
+          "page": 6,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(a) on PDF page 6 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(b)",
+          "page": 7,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(b) on PDF page 7 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(c)(i)",
+          "page": 7,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(c)(i) on PDF page 7 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(c)(ii)",
+          "page": 7,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(c)(ii) on PDF page 7 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(d)",
+          "page": 7,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(d) on PDF page 7 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(e)",
+          "page": 8,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(e) on PDF page 8 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(f)",
+          "page": 8,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(f) on PDF page 8 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q6(a)",
+          "page": 12,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q6(a) on PDF page 12 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q6(b)(i)",
+          "page": 12,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q6(b)(i) on PDF page 12 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q6(b)(ii)",
+          "page": 12,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q6(b)(ii) on PDF page 12 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q6 (table)",
+          "page": 11,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q6 (table) on PDF page 11 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(d)",
+          "page": 8,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(d) on PDF page 8 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(e)",
+          "page": 9,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(e) on PDF page 9 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(f)(i)",
+          "page": 9,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(f)(i) on PDF page 9 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(f)(ii)",
+          "page": 9,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(f)(ii) on PDF page 9 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(g)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(g) on PDF page 10 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(h)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(h) on PDF page 10 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(i)(i)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(i)(i) on PDF page 10 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(i)(ii)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(i)(ii) on PDF page 10 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(i)(iii)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(i)(iii) on PDF page 10 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(j)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(j) on PDF page 10 of 0620/61/O/N/15",
+          "limitation": ""
         }
       ]
     },
@@ -125403,7 +125731,7 @@
       "subject": "CHEM",
       "chapter": "papers_CHEM_text/paper6/CLASSIFIED/chapter7.txt",
       "csv": "papers_CHEM_text/paper6/CLASSIFIED/chapter7.csv",
-      "chapter_sha256": "365ed525424cb0456c2abc2a792660086dc3a6986bf8078da5877d712d7a95cb",
+      "chapter_sha256": "c932b2e7d3ab6f495198dfc1763d120bcd2160b2b21be0b5addb6e1ed8f3fb05",
       "rows": [
         {
           "question": "0620/62/F/M/24 Q1",
@@ -126548,6 +126876,110 @@
           "evidence": "6 The following paragraph was taken from a student\u2019s notebook.",
           "source_sha256": "bca6af02d1e1283b311a595d06321a4aadfbadba2355e47577d26ab1a2bcc9f2",
           "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q3(a)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q3(a) on PDF page 4 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q3(b)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q3(b) on PDF page 4 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q3(c)(i)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q3(c)(i) on PDF page 4 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q3(c)(ii)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q3(c)(ii) on PDF page 4 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q3(d)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q3(d) on PDF page 4 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(a)",
+          "page": 9,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(a) on PDF page 9 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(b)(ii)",
+          "page": 9,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(b)(ii) on PDF page 9 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(c)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(c) on PDF page 10 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(e)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(e) on PDF page 10 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(f)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(f) on PDF page 10 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(g)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(g) on PDF page 10 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(h)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(h) on PDF page 10 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(i)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(i) on PDF page 10 of 0620/06/O/N/07",
+          "limitation": ""
         }
       ]
     },
@@ -126587,7 +127019,7 @@
       "subject": "CHEM",
       "chapter": "papers_CHEM_text/paper6/CLASSIFIED/chapter9.txt",
       "csv": "papers_CHEM_text/paper6/CLASSIFIED/chapter9.csv",
-      "chapter_sha256": "09c73cd67c0457c88fc9022422e5368a4fca8f194ea6c80ff1a90eb1afce48d9",
+      "chapter_sha256": "d3fb060773ff588b964f796597cf2b0d2e83d3729b6462df1853897eecb8d4f6",
       "rows": [
         {
           "question": "0620/62/M/J/26 Q4",
@@ -126908,6 +127340,46 @@
           "evidence": "4 An investigation was carried out on the reactions of four different metals. Equal masses of",
           "source_sha256": "bca6af02d1e1283b311a595d06321a4aadfbadba2355e47577d26ab1a2bcc9f2",
           "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q2(a)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q2(a) on PDF page 3 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q2(b)(i)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q2(b)(i) on PDF page 3 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q2(b)(ii)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q2(b)(ii) on PDF page 3 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q2(c)(i)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q2(c)(i) on PDF page 3 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q2(c)(ii)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q2(c)(ii) on PDF page 3 of 0620/06/O/N/07",
+          "limitation": ""
         }
       ]
     },
@@ -127027,7 +127499,7 @@
       "subject": "CHEM",
       "chapter": "papers_CHEM_text/paper6/CLASSIFIED/chapter11.txt",
       "csv": "papers_CHEM_text/paper6/CLASSIFIED/chapter11.csv",
-      "chapter_sha256": "6eb26c5dfda6cc74f9dfb099bb2ce6ae810dcc845a8dff1c0ad3747a8c0c62a2",
+      "chapter_sha256": "6744e604050e27d73b19cb6cc71b46ccb85ec62b3db62949bab1ce10f0cab6c6",
       "rows": [
         {
           "question": "0620/61/M/J/23 Q1",
@@ -127300,6 +127772,38 @@
           "evidence": "5 Two liquids, F and G, were tested. The tests and some of the observations are in the",
           "source_sha256": "bca6af02d1e1283b311a595d06321a4aadfbadba2355e47577d26ab1a2bcc9f2",
           "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q2(a)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q2(a) on PDF page 3 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q2(b)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q2(b) on PDF page 3 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q2(c)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q2(c) on PDF page 4 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q2(d)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q2(d) on PDF page 4 of 0620/61/O/N/15",
+          "limitation": ""
         }
       ]
     },
@@ -127307,7 +127811,7 @@
       "subject": "CHEM",
       "chapter": "papers_CHEM_text/paper6/CLASSIFIED/chapter12.txt",
       "csv": "papers_CHEM_text/paper6/CLASSIFIED/chapter12.csv",
-      "chapter_sha256": "e90065d9837df31e12c7e17cc09f979dc5412efaa18489335fff25bbefb966b4",
+      "chapter_sha256": "d4171410cab6aec69c537ce84296036e438d8f6f19ca14c748f5a90c16e500a9",
       "rows": [
         {
           "question": "0620/61/M/J/26 Q1",
@@ -132371,6 +132875,542 @@
           "source_pdf": "papers_CHEM/0620_w02_qp_6.pdf",
           "evidence": "7 FASTGROW FERTILISER",
           "source_sha256": "bca6af02d1e1283b311a595d06321a4aadfbadba2355e47577d26ab1a2bcc9f2",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q1(a)(i)",
+          "page": 2,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q1(a)(i) on PDF page 2 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q1(a)(ii)",
+          "page": 2,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q1(a)(ii) on PDF page 2 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q1(b)",
+          "page": 2,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q1(b) on PDF page 2 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q1(c)",
+          "page": 2,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q1(c) on PDF page 2 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q2(a)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q2(a) on PDF page 3 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q2(b)(i)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q2(b)(i) on PDF page 3 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q2(b)(ii)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q2(b)(ii) on PDF page 3 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q2(c)(i)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q2(c)(i) on PDF page 3 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q2(c)(ii)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q2(c)(ii) on PDF page 3 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q3(a)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q3(a) on PDF page 4 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q3(b)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q3(b) on PDF page 4 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q3(c)(i)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q3(c)(i) on PDF page 4 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q3(c)(ii)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q3(c)(ii) on PDF page 4 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q3(d)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q3(d) on PDF page 4 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(a)",
+          "page": 6,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(a) on PDF page 6 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(b)",
+          "page": 7,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(b) on PDF page 7 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(c)(i)",
+          "page": 7,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(c)(i) on PDF page 7 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(c)(ii)",
+          "page": 7,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(c)(ii) on PDF page 7 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(d)",
+          "page": 7,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(d) on PDF page 7 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(e)",
+          "page": 8,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(e) on PDF page 8 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4(f)",
+          "page": 8,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4(f) on PDF page 8 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(a)",
+          "page": 9,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(a) on PDF page 9 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(b)(ii)",
+          "page": 9,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(b)(ii) on PDF page 9 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(c)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(c) on PDF page 10 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(e)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(e) on PDF page 10 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(f)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(f) on PDF page 10 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(g)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(g) on PDF page 10 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(h)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(h) on PDF page 10 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q5(i)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q5(i) on PDF page 10 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q6(a)",
+          "page": 12,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q6(a) on PDF page 12 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q6(b)(i)",
+          "page": 12,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q6(b)(i) on PDF page 12 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q6(b)(ii)",
+          "page": 12,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q6(b)(ii) on PDF page 12 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q7",
+          "page": 13,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q7 on PDF page 13 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q4 (table)",
+          "page": 6,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q4 (table) on PDF page 6 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/06/O/N/07 Q6 (table)",
+          "page": 11,
+          "source_pdf": "papers_CHEM/0620_w07_qp_6.pdf",
+          "source_sha256": "22cd56d5031e5b900d02d75581aead98e847aaddd6ea7a28dc2979eae9e66255",
+          "evidence": "Q6 (table) on PDF page 11 of 0620/06/O/N/07",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q1(a)",
+          "page": 2,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q1(a) on PDF page 2 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q1(b)(i)",
+          "page": 2,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q1(b)(i) on PDF page 2 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q1(b)(ii)",
+          "page": 2,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q1(b)(ii) on PDF page 2 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q1(c)(i)",
+          "page": 2,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q1(c)(i) on PDF page 2 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q1(c)(ii)",
+          "page": 2,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q1(c)(ii) on PDF page 2 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q2(a)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q2(a) on PDF page 3 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q2(b)",
+          "page": 3,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q2(b) on PDF page 3 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q2(c)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q2(c) on PDF page 4 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q2(d)",
+          "page": 4,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q2(d) on PDF page 4 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q3(a)",
+          "page": 5,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q3(a) on PDF page 5 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q3(b)",
+          "page": 5,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q3(b) on PDF page 5 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q3(c)",
+          "page": 5,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q3(c) on PDF page 5 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q3(d)",
+          "page": 5,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q3(d) on PDF page 5 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q3(e)",
+          "page": 5,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q3(e) on PDF page 5 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q3(f)",
+          "page": 5,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q3(f) on PDF page 5 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(d)",
+          "page": 8,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(d) on PDF page 8 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(e)",
+          "page": 9,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(e) on PDF page 9 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(f)(i)",
+          "page": 9,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(f)(i) on PDF page 9 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(f)(ii)",
+          "page": 9,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(f)(ii) on PDF page 9 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(g)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(g) on PDF page 10 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(h)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(h) on PDF page 10 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(i)(i)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(i)(i) on PDF page 10 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(i)(ii)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(i)(ii) on PDF page 10 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(i)(iii)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(i)(iii) on PDF page 10 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q4(j)",
+          "page": 10,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q4(j) on PDF page 10 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q5(a)",
+          "page": 11,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q5(a) on PDF page 11 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q5(b)",
+          "page": 11,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q5(b) on PDF page 11 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q5(c)",
+          "page": 11,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q5(c) on PDF page 11 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q5(d)",
+          "page": 11,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q5(d) on PDF page 11 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q5(e)",
+          "page": 11,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q5(e) on PDF page 11 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q5(i)",
+          "page": 12,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q5(i) on PDF page 12 of 0620/61/O/N/15",
+          "limitation": ""
+        },
+        {
+          "question": "0620/61/O/N/15 Q6",
+          "page": 13,
+          "source_pdf": "papers_CHEM/0620_w15_qp_61.pdf",
+          "source_sha256": "8b93cecc09dbca5291c8adbe0197b916ef4eab2c83e11c19c58487a82d336b04",
+          "evidence": "Q6 on PDF page 13 of 0620/61/O/N/15",
           "limitation": ""
         }
       ]

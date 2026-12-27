@@ -1564,5 +1564,29 @@
     "key": "4ph0_2018_jun_2p",
     "filename": "4ph0_2p_June_2018_QP_-_Paper_2P_Edexcel_Physics_IGCSE.pdf",
     "status": "equivalent_exists"
+  },
+  {
+    "url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/QP/Specimen 2017 QP.pdf",
+    "key": "4ph1_specimen_2017_1p_qp",
+    "filename": "4ph1-1p-specimen-2017-qp.pdf",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-1/MS/Specimen 2017 MS.pdf",
+    "key": "4ph1_specimen_2017_1p_ms",
+    "filename": "4ph1-1p-specimen-2017-ms.pdf",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/QP/Specimen 2017 QP.pdf",
+    "key": "4ph1_specimen_2017_2p_qp",
+    "filename": "4ph1-2p-specimen-2017-qp.pdf",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://pmt.physicsandmathstutor.com/download/Physics/GCSE/Past-Papers/Edexcel-IGCSE/New-Spec-Paper-2/MS/Specimen 2017 MS.pdf",
+    "key": "4ph1_specimen_2017_2p_ms",
+    "filename": "4ph1-2p-specimen-2017-ms.pdf",
+    "status": "downloaded"
   }
 ]
