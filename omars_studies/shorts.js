@@ -33,6 +33,9 @@
   let cards, index, side, links, generation = 0, gesture;
   let positions, lengths;
   const cache = new Map();
+  const preloadRadius = 3;
+  const openingPages = new Map();
+  let preloadTimer, preloading = false, session = 0;
 
   // PDF.js can reject internal worker requests if destroyed mid-render.
   function release(entry) {
@@ -42,13 +45,17 @@
 
   async function draw(url, page, which, original, reference) {
     let entry;
+    const currentSession = session;
     try {
       if (location.protocol === 'file:') throw new Error('Local file');
       const pdfjs = await import(new URL('pdf.min.mjs', library));
+      if (!dialog.open || currentSession !== session) return null;
       pdfjs.GlobalWorkerOptions.workerSrc = new URL('pdf.worker.min.mjs', library).href;
       if (!cache.has(url)) {
         if (cache.size >= 4) {
-          const oldest = cache.keys().next().value;
+          // Keep the active question's PDFs available for page turns and QP/MS flips.
+          const currentPapers = links.filter(Boolean).map(link => link.href.split('#')[0]);
+          const oldest = [...cache.keys()].find(cached => !currentPapers.includes(cached));
           release(cache.get(oldest));
           cache.delete(oldest);
         }
@@ -56,7 +63,13 @@
       }
       entry = cache.get(url);
       entry.active++;
-      const doc = await entry.task.promise;
+      const doc = await entry.task.promise.catch(error => {
+        if (cache.get(url) === entry) {
+          cache.delete(url);
+          release(entry);
+        }
+        throw error;
+      });
 
       const pdfPage = await doc.getPage(page);
       const viewport = pdfPage.getViewport({scale: 2});
@@ -79,10 +92,60 @@
     }
   }
 
+  function paperLinks(card) {
+    return [card.querySelector('a.pdf:not(.mark-scheme)'), card.querySelector('a.pdf.mark-scheme')];
+  }
+
+  function linkedPage(url) {
+    return Number(new URLSearchParams(url.hash.slice(1)).get('page')) || 1;
+  }
+
+  function openingPage(position, retry = false) {
+    const existing = openingPages.get(position);
+    if (existing && !(retry && existing.failed)) return existing.promise;
+
+    const card = cards[position];
+    const [questionPaper, markScheme] = paperLinks(card);
+    const original = new URL((questionPaper || markScheme).href);
+    const url = new URL(original);
+    url.hash = '';
+    const entry = {};
+    entry.promise = draw(url.href, linkedPage(original), !questionPaper, original,
+      card.querySelector('h3').textContent).then(result => {
+      entry.failed = !result;
+      return result;
+    });
+    openingPages.set(position, entry);
+    return entry.promise;
+  }
+
+  function preloadNearby() {
+    if (!dialog.open || preloading || preloadTimer !== undefined) return;
+    preloadTimer = setTimeout(async () => {
+      preloadTimer = undefined;
+      // Let the visible paper finish before starting another background render.
+      if (!dialog.open || sheet.firstElementChild?.tagName !== 'CANVAS') return;
+      for (let distance = 1; distance <= preloadRadius; distance++) {
+        for (const position of [index + distance, index - distance]) {
+          if (position < 0 || position >= cards.length || openingPages.has(position)) continue;
+          preloading = true;
+          try {
+            await openingPage(position);
+          } finally {
+            preloading = false;
+            preloadNearby();
+          }
+          return;
+        }
+      }
+    }, 0);
+  }
+
   async function render(url, page, token) {
     const initial = side === 0 && page === startPage;
-    const load = () => draw(url, page, side, new URL(links[side].href),
-      dialog.querySelector('strong').textContent);
+    const isOpeningPage = side === (links[0] ? 0 : 1) && page === linkedPage(links[side]);
+    const load = () => isOpeningPage ? openingPage(index, true) :
+      draw(url, page, side, new URL(links[side].href), dialog.querySelector('strong').textContent);
     if (startPage && !startRender) {
       const first = new URL(links[0].href);
       first.hash = '';
@@ -101,6 +164,7 @@
       updatePages();
       result.canvas.setAttribute('aria-label', link.textContent);
       sheet.replaceChildren(result.canvas);
+      preloadNearby();
     } else {
       if (initial) startRender = null;
       const frame = document.createElement('iframe');
@@ -139,7 +203,7 @@
     side = which;
     [qp, ms].forEach((button, i) => button.setAttribute('aria-pressed', i === side));
     const url = new URL(links[side].href);
-    const page = positions[side] ??= Number(new URLSearchParams(url.hash.slice(1)).get('page')) || 1;
+    const page = positions[side] ??= linkedPage(url);
     preview.hidden = !startPage;
     url.hash = 'page=' + page;
     link.href = url.href;
@@ -152,13 +216,16 @@
   function go(position) {
     if (position < 0 || position >= cards.length) return;
     index = position;
+    for (const cached of openingPages.keys()) {
+      if (Math.abs(cached - index) > preloadRadius) openingPages.delete(cached);
+    }
     positions = [];
     lengths = [];
     const card = cards[index];
-    links = [card.querySelector('a.pdf:not(.mark-scheme)'), card.querySelector('a.pdf.mark-scheme')];
+    links = paperLinks(card);
     startRender = null;
     thumbnail.removeAttribute('src');
-    startPage = links[0] ? Number(card.dataset.questionPage) || Number(new URLSearchParams(links[0].hash.slice(1)).get('page')) || 1 : null;
+    startPage = links[0] ? Number(card.dataset.questionPage) || linkedPage(links[0]) : null;
     preview.querySelector('span').textContent = card.querySelector('h3').textContent.match(/Q\d+/)[0] + ' start · Page ' + startPage;
     prev.disabled = !index;
     next.disabled = index === cards.length - 1;
@@ -183,22 +250,30 @@
 
   // Snapshot the filtered list so marking a question doesn't interrupt review.
   window.openShorts = (start) => {
+    if (dialog.open) return;
     cards = [...shortsCards.values()].filter(card => card.querySelector('a.pdf'));
     if (!cards.length) return;
+    resetSession();
     dialog.showModal();
     go(start ? Math.max(0, cards.indexOf(shortsCards.get(start.dataset.search))) : 0);
   };
   shortsButton.onclick = () => openShorts();
   close.onclick = () => dialog.close();
-  dialog.onclose = () => {
-    if (dialog.open) return;
+  function resetSession() {
     generation++;
+    session++;
+    clearTimeout(preloadTimer);
+    preloadTimer = undefined;
+    openingPages.clear();
     startRender = null;
     thumbnail.removeAttribute('src');
     sheet.replaceChildren();
     gesture = null;
     cache.forEach(release);
     cache.clear();
+  }
+  dialog.onclose = () => {
+    if (!dialog.open) resetSession();
   };
   qp.onclick = () => show(0);
   ms.onclick = () => show(1);
