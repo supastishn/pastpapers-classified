@@ -23,18 +23,21 @@ const [prev,next] = document.querySelectorAll('button');
 const link = document.querySelector('a');
 const main = document.querySelector('main');
 const status = document.querySelector('span');
-let doc, current = start;
-async function display(n) {
+let task, displayed, current = start, generation = 0, resumeFrame;
+async function display(n, restore = false) {
+  const token = ++generation;
   current = n;
   prev.disabled = next.disabled = true;
   link.href = url.href + '#page=' + n;
   status.textContent = 'Loading…';
   try {
-    if (!doc) {
+    if (!task) {
       const lib = await import('./pdfjs/pdf.min.mjs');
+      if (token !== generation) return;
       lib.GlobalWorkerOptions.workerSrc = './pdfjs/pdf.worker.min.mjs';
-      doc = await lib.getDocument({url:url.href,isEvalSupported:false}).promise;
+      task = lib.getDocument({url:url.href,isEvalSupported:false});
     }
+    const doc = await task.promise;
     const page = await doc.getPage(n);
     const viewport = page.getViewport({scale:2});
     const canvas = document.createElement('canvas');
@@ -43,15 +46,34 @@ async function display(n) {
     canvas.setAttribute('aria-label', params.get('ref') + ' · Page ' + n);
     await page.render({canvasContext:canvas.getContext('2d'),viewport}).promise;
     const y = n === start ? await highlightQuestion(page,canvas,params.get('ref'),params.has('ms')) : null;
+    if (token !== generation) return;
+    displayed = n;
     main.replaceChildren(canvas);
     status.textContent = n + ' / ' + doc.numPages;
     prev.disabled = n <= 1;
     next.disabled = n >= doc.numPages;
-    window.scrollTo(0, y ? y * canvas.clientHeight - innerHeight * .35 : 0);
+    if (!restore) window.scrollTo(0, y ? y * canvas.clientHeight - innerHeight * .35 : 0);
   } catch {
-    location.replace(link.href);
+    if (token === generation && !document.hidden) location.replace(link.href);
   }
 }
+function resumePaper() {
+  if (document.hidden || resumeFrame) return;
+  resumeFrame = requestAnimationFrame(() => {
+    resumeFrame = null;
+    if (document.hidden) return;
+    const previous = task;
+    task = null;
+    // Leave the previous canvas in place to preserve the scroll position.
+    display(current, displayed === current);
+    previous?.destroy().catch(console.warn);
+  });
+}
+document.addEventListener('visibilitychange', resumePaper);
+window.addEventListener('pageshow', event => {
+  if (event.persisted) resumePaper();
+});
+main.addEventListener('contextlost', resumePaper, true);
 prev.onclick = () => display(current-1);
 next.onclick = () => display(current+1);
 display(start);

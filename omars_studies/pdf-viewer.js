@@ -63,7 +63,7 @@
     ? new IntersectionObserver(entries => {
         entries.forEach(entry => {
           const details = entry.target;
-          if (entry.isIntersecting || !details.open) return;
+          if (document.hidden || entry.isIntersecting || !details.open) return;
           details.open = false;
           unloadPreview(details);
         });

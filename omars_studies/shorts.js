@@ -120,20 +120,23 @@
   }
 
   function preloadNearby() {
-    if (!dialog.open || preloading || preloadTimer !== undefined) return;
+    if (document.hidden || !dialog.open || preloading || preloadTimer !== undefined) return;
     preloadTimer = setTimeout(async () => {
       preloadTimer = undefined;
       // Let the visible paper finish before starting another background render.
-      if (!dialog.open || sheet.firstElementChild?.tagName !== 'CANVAS') return;
+      if (document.hidden || !dialog.open || sheet.firstElementChild?.tagName !== 'CANVAS') return;
       for (let distance = 1; distance <= preloadRadius; distance++) {
         for (const position of [index + distance, index - distance]) {
           if (position < 0 || position >= cards.length || openingPages.has(position)) continue;
+          const owner = session;
           preloading = true;
           try {
             await openingPage(position);
           } finally {
-            preloading = false;
-            preloadNearby();
+            if (owner === session) {
+              preloading = false;
+              preloadNearby();
+            }
           }
           return;
         }
@@ -262,6 +265,7 @@
   function resetSession() {
     generation++;
     session++;
+    preloading = false;
     clearTimeout(preloadTimer);
     preloadTimer = undefined;
     openingPages.clear();
@@ -275,6 +279,25 @@
   dialog.onclose = () => {
     if (!dialog.open) resetSession();
   };
+  // A suspended tab can lose both canvas pixels and PDF.js workers.
+  // Keep the selected question, side and page numbers across a fresh render.
+  let resumeFrame;
+  function resumePaper() {
+    if (!dialog.open || document.hidden || resumeFrame) return;
+    const owner = session;
+    resumeFrame = requestAnimationFrame(() => {
+      resumeFrame = null;
+      if (!dialog.open || document.hidden || session !== owner) return;
+      resetSession();
+      show(side);
+    });
+  }
+  document.addEventListener('visibilitychange', resumePaper);
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) resumePaper();
+  });
+  sheet.addEventListener('contextlost', resumePaper, true);
+
   qp.onclick = () => show(0);
   ms.onclick = () => show(1);
   prev.onclick = () => go(index - 1);
