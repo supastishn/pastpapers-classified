@@ -13,6 +13,9 @@ def extract(text, pages, contexts=None):
     starts = {}
     lines = []
     for page, body in enumerate(text.split('\f'), 1):
+        # Bundled variants share a PDF. A later cover starts a different paper.
+        if page > max(pages.values()) and re.search(r'(?m)^\s*CHEMISTRY\s+0620/\d+\s*$', body):
+            break
         for line in body.split('\n'):
             line = line.replace('\x07', '').replace('(Ii)', '(ii)').strip()
             match = NUMBER.match(line)

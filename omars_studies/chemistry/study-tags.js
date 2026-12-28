@@ -1803,17 +1803,6 @@ window.studyTags = {
     "0620/31/M/J/09 Q9(c)(ii)": [
       "short"
     ],
-    "0620/31/M/J/09 Q9(c)(iii)": [
-      "short"
-    ],
-    "0620/31/M/J/09 Q9(c)(iv)": [
-      "short"
-    ],
-    "0620/31/M/J/09 Q9(c)(v)": [
-      "diagram",
-      "explanation",
-      "formula"
-    ],
     "0620/31/M/J/10 Q1(i)": [
       "short"
     ],

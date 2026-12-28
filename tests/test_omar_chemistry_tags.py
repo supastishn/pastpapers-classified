@@ -111,6 +111,24 @@ class OmarChemistryTagTests(unittest.TestCase):
             self.assertEqual(chapters[prefix + '(f)(i)'], 1)
         self.assertEqual(chapters['0620/06/O/N/07 Q4 (table)'], 12)
 
+    def test_reviewed_chapters_follow_the_task(self):
+        chapters = {c['reference']: int(c['chapter']) for c in self.dom.cards if c['paper'] != '2'}
+        for ref, chapter in {
+            '0620/03/O/N/06 Q2(i)': 1,      # Physical state at room temperature
+            '0620/42/M/J/24 Q3(e)': 5,      # Bond energy in ammonia production
+            '0620/43/O/N/17 Q3(b)': 9,      # Blast furnace reactions
+            '0620/61/O/N/15 Q3(a)': 4,      # Identify electrolysis from the stem
+            '0620/62/F/M/26 Q1(b)(i)': 12,  # Test for chlorine during electrolysis
+            '0620/62/O/N/16 Q1(c)': 12,     # Separation of dyes
+        }.items():
+            self.assertEqual(chapters[ref], chapter, ref)
+
+    def test_bundled_variant_does_not_extend_previous_question(self):
+        for component in ('31', '32'):
+            prefix = f'0620/{component}/M/J/09 Q9(c)'
+            self.assertEqual({c['reference'] for c in self.dom.cards if c['reference'].startswith(prefix)},
+                             {prefix + '(i)', prefix + '(ii)'})
+
     def test_balancing_equations(self):
         tags = self.published['tags']
         for ref in ('0620/41/M/J/24 Q5(c)', '0620/43/O/N/17 Q3(b)',
