@@ -2,12 +2,14 @@
 from collections import defaultdict
 import re
 
+from chemistry_chapters import choose
+
 NUMBER = re.compile(r'^([1-9])\s+(?=[A-Za-z(])')
 PART = re.compile(r'^\(([a-mv]|ii|iii|iv|vi|vii|viii|ix|xi|xii)\)\s*')
 ROMAN = 'i ii iii iv v vi vii viii ix x xi xii'.split()
 
 
-def extract(text, pages):
+def extract(text, pages, contexts=None):
     starts = {}
     lines = []
     for page, body in enumerate(text.split('\f'), 1):
@@ -49,6 +51,9 @@ def extract(text, pages):
             parts[key][1].append(line)
         for k, (p, body) in parts.items():
             if not any(other != k and other.startswith(k) for other in parts):
+                if contexts is not None:
+                    contexts[k] = ' '.join(' '.join(lines) for prefix, (_, lines) in reversed(parts.items())
+                                           if k != prefix and k.startswith(prefix))
                 result[k] = (p, ' '.join(' '.join(body).split()))
     return result
 
@@ -124,17 +129,20 @@ def classify(body):
     return sorted(tags or {'short'})
 
 
-def expand(rows, source_root, reviewed):
-    """Prefer reviewed subpart chapters, falling back to the parent classification."""
+def expand(rows, source_root, reviewed, chapter_reviews):
+    """Publish each written part once, using reviewed chapters and its own task."""
     from pathlib import Path
     papers = defaultdict(list)
     output = []
     tags = {}
+    tables = set()
     for row in rows:
         # Some papers award marks for a results table before the lettered parts.
         if row['question'].endswith(' (table)'):
-            output.append(row)
-            tags[row['question']] = reviewed[row['question']]
+            if row['question'] not in tables:
+                output.append(dict(row, chapter=12))
+                tables.add(row['question'])
+                tags[row['question']] = reviewed[row['question']]
         elif row['paper'] == 2:
             output.append(row)
         else:
@@ -148,7 +156,8 @@ def expand(rows, source_root, reviewed):
             pages[n] = min(pages.get(n, 999), int(row['page']))
             chapters[label].add(row['chapter'])
         source = source_root / 'audit/sources' / (Path(group[0]['pdf']).stem + '.txt')
-        parts = extract(source.read_text(), pages)
+        contexts = {}
+        parts = extract(source.read_text(), pages, contexts)
         for label in chapters:
             if not any(part.startswith(label) for part in parts):
                 raise ValueError(f'Missing {code} Q{label}')
@@ -160,6 +169,13 @@ def expand(rows, source_root, reviewed):
             tags[ref] = reviewed.get(ref) or classify(body)
             if requires_balancing(body):
                 tags[ref] = sorted((set(tags[ref]) - {'short'}) | {'equation', 'balancing'})
-            for chapter in sorted(chapters[parent]):
-                output.append(dict(group[0], question=ref, page=page, chapter=chapter))
+            chapter = chapter_reviews.get(ref)
+            if chapter is None:
+                chapter = choose(body, contexts[part], chapters[parent], group[0]['paper'], set(tags[ref]))
+            if chapter not in range(1, 13):
+                raise ValueError(f'Chapter review required for {ref}')
+            output.append(dict(group[0], question=ref, page=page, chapter=chapter))
+    stale = chapter_reviews.keys() - tags.keys()
+    if stale:
+        raise ValueError(f'Unknown reviewed Chemistry parts: {sorted(stale)}')
     return output, tags

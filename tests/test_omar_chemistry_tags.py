@@ -95,6 +95,22 @@ class OmarChemistryTagTests(unittest.TestCase):
         self.assertEqual(tags['0620/61/O/N/19 Q2(d)'], ['error', 'improvement'])
         self.assertEqual(tags['0620/61/O/N/19 Q2(b)'], ['graph'])
 
+    def test_chapters_are_specific_to_each_written_part(self):
+        written = [c for c in self.dom.cards if c['paper'] != '2']
+        chapters = {c['reference']: int(c['chapter']) for c in written}
+        self.assertEqual(len(chapters), len(written))
+        expected = {'(a)': 3, '(b)(i)': 2, '(b)(ii)': 2, '(b)(iii)': 1,
+                    '(b)(iv)': 2, '(c)(i)': 4, '(c)(ii)': 4}
+        prefix = '0620/41/M/J/24 Q3'
+        self.assertEqual({k.removeprefix(prefix): v for k, v in chapters.items()
+                          if k.startswith(prefix)}, expected)
+        for component in ('41', '43'):
+            prefix = f'0620/{component}/M/J/21 Q3'
+            self.assertEqual(chapters[prefix + '(c)(i)'], 4)
+            self.assertEqual(chapters[prefix + '(d)(ii)'], 4)
+            self.assertEqual(chapters[prefix + '(f)(i)'], 1)
+        self.assertEqual(chapters['0620/06/O/N/07 Q4 (table)'], 12)
+
     def test_balancing_equations(self):
         tags = self.published['tags']
         for ref in ('0620/41/M/J/24 Q5(c)', '0620/43/O/N/17 Q3(b)',

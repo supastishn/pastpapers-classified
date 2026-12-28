@@ -75,7 +75,8 @@ def build(root=ROOT):
     references = {r['question'] for r in rows if r['paper'] == 6}
     reviewed = load_study_tags(root / 'papers_CHEM_research/study_tags.json', references)
     starts = question_starts(rows)
-    rows, tags = expand(rows, source_root, reviewed)
+    chapter_reviews = json.loads((root / 'papers_CHEM_research/subpart_chapters.json').read_text())
+    rows, tags = expand(rows, source_root, reviewed, chapter_reviews)
     starts = question_starts(rows, starts)
     corrections = json.loads((root / 'papers_CHEM_research/experiment_review.json').read_text())
     for ref, skills in corrections.items():
