@@ -91,9 +91,20 @@ class OmarChemistryTagTests(unittest.TestCase):
         self.assertIn('readings', tags[prefix+'(a)'])
         self.assertEqual(tags[prefix+'(g)'], ['calculation'])
         self.assertEqual(tags[prefix+'(e)(ii)'], ['explanation'])
-        self.assertEqual(tags['0620/42/M/J/24 Q2(d)'], ['equation'])
+        self.assertEqual(tags['0620/42/M/J/24 Q2(d)'], ['balancing', 'equation'])
         self.assertEqual(tags['0620/61/O/N/19 Q2(d)'], ['error', 'improvement'])
         self.assertEqual(tags['0620/61/O/N/19 Q2(b)'], ['graph'])
+
+    def test_balancing_equations(self):
+        tags = self.published['tags']
+        for ref in ('0620/41/M/J/24 Q5(c)', '0620/43/O/N/17 Q3(b)',
+                    '0620/42/M/J/16 Q4(f)', '0620/43/M/J/18 Q5(b)(iii)',
+                    '0620/32/M/J/15 Q5(c)', '0620/41/M/J/26 Q6(a)(iv)'):
+            self.assertTrue({'balancing', 'equation'} <= set(tags[ref]), ref)
+        for ref in ('0620/32/M/J/15 Q5(a)', '0620/41/O/N/24 Q6(e)',
+                    '0620/42/O/N/24 Q4(a)', '0620/43/M/J/16 Q5(b)(iii)',
+                    '0620/42/F/M/17 Q4(b)(i)'):
+            self.assertNotIn('balancing', tags[ref], ref)
 
     def test_apparatus_naming(self):
         tags = self.published['tags']

@@ -6,6 +6,7 @@ TAGS = {
     'definition': 'Definitions',
     'formula': 'Formulae',
     'equation': 'Equations',
+    'balancing': 'Balancing equations',
     'short': 'Short answer',
     'error': 'Errors & improvements',
     'improvement': 'Improve experiment',
@@ -24,6 +25,7 @@ TAGS = {
 TAG_HELP = {
     'definition': 'Define a term or give its meaning',
     'formula': 'Write or deduce a chemical formula',
+    'balancing': 'Write, complete or balance a chemical symbol equation, ionic equation or half-equation',
     'equation': 'Write, balance or complete equations',
     'short': 'State, select or complete an answer',
     'error': 'Find mistakes in apparatus or diagrams, state sources of error, and explain or suggest improvements',

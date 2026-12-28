@@ -3,6 +3,7 @@ window.studyTags = {
     "definition": "Definitions",
     "formula": "Formulae",
     "equation": "Equations",
+    "balancing": "Balancing equations",
     "short": "Short answer",
     "error": "Errors & improvements",
     "improvement": "Improve experiment",
@@ -20,6 +21,7 @@ window.studyTags = {
   "help": {
     "definition": "Define a term or give its meaning",
     "formula": "Write or deduce a chemical formula",
+    "balancing": "Write, complete or balance a chemical symbol equation, ionic equation or half-equation",
     "equation": "Write, balance or complete equations",
     "short": "State, select or complete an answer",
     "error": "Find mistakes in apparatus or diagrams, state sources of error, and explain or suggest improvements",
@@ -44,9 +46,11 @@ window.studyTags = {
       "readings"
     ],
     "0620/03/M/J/03 Q1(a)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/03 Q1(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/03 Q1(b)(ii)": [
@@ -90,6 +94,7 @@ window.studyTags = {
       "calculation"
     ],
     "0620/03/M/J/03 Q3(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/03 Q3(a)(ii)": [
@@ -114,6 +119,7 @@ window.studyTags = {
       "short"
     ],
     "0620/03/M/J/03 Q4(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/03 Q4(b)(i)": [
@@ -136,6 +142,7 @@ window.studyTags = {
       "short"
     ],
     "0620/03/M/J/03 Q5(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/03 Q5(b)(ii)": [
@@ -170,6 +177,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/03/M/J/04 Q1(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/04 Q1(c)(ii)": [
@@ -191,6 +199,7 @@ window.studyTags = {
       "equation"
     ],
     "0620/03/M/J/04 Q2(a)(vii)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/04 Q2(b)(i)": [
@@ -227,12 +236,15 @@ window.studyTags = {
       "equation"
     ],
     "0620/03/M/J/04 Q4(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/04 Q4(a)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/04 Q4(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/04 Q4(b)(ii)": [
@@ -252,6 +264,7 @@ window.studyTags = {
       "short"
     ],
     "0620/03/M/J/04 Q5(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/04 Q5(b)(ii)": [
@@ -320,12 +333,14 @@ window.studyTags = {
       "method"
     ],
     "0620/03/M/J/05 Q1(c)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/05 Q1(d)": [
       "explanation"
     ],
     "0620/03/M/J/05 Q2(a)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/05 Q2(b)": [
@@ -379,6 +394,7 @@ window.studyTags = {
       "method"
     ],
     "0620/03/M/J/05 Q4(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/05 Q4(b)(ii)": [
@@ -413,6 +429,7 @@ window.studyTags = {
       "formula"
     ],
     "0620/03/M/J/05 Q5(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/05 Q5(c)(iii)": [
@@ -561,9 +578,11 @@ window.studyTags = {
       "observations"
     ],
     "0620/03/M/J/06 Q6(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/06 Q7(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/06 Q7(a)(ii)": [
@@ -610,10 +629,12 @@ window.studyTags = {
       "short"
     ],
     "0620/03/M/J/07 Q3(ii)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/03/M/J/07 Q3(iii)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/03/M/J/07 Q4(a)(i)": [
       "short"
@@ -673,6 +694,7 @@ window.studyTags = {
       "short"
     ],
     "0620/03/M/J/07 Q6(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/07 Q6(c)(ii)": [
@@ -703,6 +725,7 @@ window.studyTags = {
       "readings"
     ],
     "0620/03/M/J/07 Q7(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/03/M/J/07 Q7(d)": [
@@ -727,6 +750,7 @@ window.studyTags = {
       "short"
     ],
     "0620/03/O/N/03 Q1(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/03/O/N/03 Q1(d)": [
@@ -755,9 +779,11 @@ window.studyTags = {
       "method"
     ],
     "0620/03/O/N/03 Q2(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/O/N/03 Q3(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/03/O/N/03 Q3(a)(iii)": [
@@ -776,6 +802,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/03/O/N/03 Q3(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/03/O/N/03 Q4(a)(i)": [
@@ -856,6 +883,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/03/O/N/04 Q3(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/O/N/04 Q3(b)(ii)": [
@@ -865,6 +893,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/03/O/N/04 Q4(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/O/N/04 Q4(a)(ii)": [
@@ -961,6 +990,7 @@ window.studyTags = {
       "equation"
     ],
     "0620/03/O/N/05 Q2(c)": [
+      "balancing",
       "equation"
     ],
     "0620/03/O/N/05 Q3(a)(i)": [
@@ -1003,6 +1033,7 @@ window.studyTags = {
       "short"
     ],
     "0620/03/O/N/05 Q5(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/03/O/N/05 Q5(c)(iii)": [
@@ -1012,6 +1043,7 @@ window.studyTags = {
       "equation"
     ],
     "0620/03/O/N/05 Q5(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/03/O/N/05 Q6(a)(i)": [
@@ -1087,6 +1119,7 @@ window.studyTags = {
       "short"
     ],
     "0620/03/O/N/06 Q4(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/O/N/06 Q4(a)(ii)": [
@@ -1114,6 +1147,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/03/O/N/06 Q5(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/O/N/06 Q5(c)(ii)": [
@@ -1131,6 +1165,7 @@ window.studyTags = {
       "short"
     ],
     "0620/03/O/N/06 Q6(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/03/O/N/06 Q6(b)(iii)": [
@@ -1209,9 +1244,11 @@ window.studyTags = {
       "explanation"
     ],
     "0620/03/O/N/07 Q4(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/03/O/N/07 Q4(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/03/O/N/07 Q4(c)(iii)": [
@@ -1230,6 +1267,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/03/O/N/07 Q5(c)(i)": [
+      "balancing",
       "equation",
       "identification"
     ],
@@ -1246,6 +1284,7 @@ window.studyTags = {
       "short"
     ],
     "0620/03/O/N/07 Q6(a)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/03/O/N/07 Q6(a)(iv)": [
@@ -1472,6 +1511,7 @@ window.studyTags = {
       "short"
     ],
     "0620/3/O/N/02 Q4(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/3/O/N/02 Q4(b)(iv)": [
@@ -1551,6 +1591,7 @@ window.studyTags = {
       "short"
     ],
     "0620/31/M/J/08 Q3(b)": [
+      "balancing",
       "equation"
     ],
     "0620/31/M/J/08 Q3(c)(i)": [
@@ -1563,10 +1604,12 @@ window.studyTags = {
       "short"
     ],
     "0620/31/M/J/08 Q4(a)(ii)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/31/M/J/08 Q4(a)(iii)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/31/M/J/08 Q4(a)(iv)": [
       "short"
@@ -1675,6 +1718,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/31/M/J/09 Q5(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/31/M/J/09 Q5(a)(ii)": [
@@ -1750,6 +1794,7 @@ window.studyTags = {
       "formula"
     ],
     "0620/31/M/J/09 Q9(b)": [
+      "balancing",
       "equation"
     ],
     "0620/31/M/J/09 Q9(c)(i)": [
@@ -1794,6 +1839,7 @@ window.studyTags = {
       "method"
     ],
     "0620/31/M/J/10 Q2(v)": [
+      "balancing",
       "equation"
     ],
     "0620/31/M/J/10 Q3(a)(i)": [
@@ -1894,6 +1940,7 @@ window.studyTags = {
       "short"
     ],
     "0620/31/M/J/10 Q8(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/31/M/J/10 Q8(b)(ii)": [
@@ -2046,9 +2093,11 @@ window.studyTags = {
       "readings"
     ],
     "0620/31/M/J/12 Q2(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/31/M/J/12 Q2(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/31/M/J/12 Q3(a)(i)": [
@@ -2058,6 +2107,7 @@ window.studyTags = {
       "short"
     ],
     "0620/31/M/J/12 Q3(a)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/31/M/J/12 Q3(b)(i)": [
@@ -2169,6 +2219,7 @@ window.studyTags = {
       "method"
     ],
     "0620/31/M/J/13 Q3(b)": [
+      "balancing",
       "equation"
     ],
     "0620/31/M/J/13 Q3(c)(i)": [
@@ -2200,9 +2251,11 @@ window.studyTags = {
       "method"
     ],
     "0620/31/M/J/13 Q5(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/31/M/J/13 Q5(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/31/M/J/13 Q5(a)(iii)": [
@@ -2225,6 +2278,7 @@ window.studyTags = {
       "method"
     ],
     "0620/31/M/J/13 Q6(c)": [
+      "balancing",
       "equation"
     ],
     "0620/31/M/J/13 Q6(d)": [
@@ -2294,6 +2348,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/31/M/J/14 Q3(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/31/M/J/14 Q3(c)(ii)": [
@@ -2346,6 +2401,7 @@ window.studyTags = {
       "diagram"
     ],
     "0620/31/M/J/14 Q7(a)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/31/M/J/14 Q8(a)(i)": [
@@ -2405,6 +2461,8 @@ window.studyTags = {
       "explanation"
     ],
     "0620/31/M/J/15 Q3(b)(i)": [
+      "balancing",
+      "equation",
       "explanation"
     ],
     "0620/31/M/J/15 Q3(b)(ii)": [
@@ -2438,6 +2496,8 @@ window.studyTags = {
       "formula"
     ],
     "0620/31/M/J/15 Q5(a)": [
+      "balancing",
+      "equation",
       "plan"
     ],
     "0620/31/M/J/15 Q5(b)": [
@@ -2463,6 +2523,7 @@ window.studyTags = {
       "method"
     ],
     "0620/31/M/J/15 Q6(b)(i)": [
+      "balancing",
       "equation",
       "identification"
     ],
@@ -2504,6 +2565,7 @@ window.studyTags = {
       "short"
     ],
     "0620/31/O/N/08 Q3(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/31/O/N/08 Q3(c)(i)": [
@@ -2537,9 +2599,11 @@ window.studyTags = {
       "short"
     ],
     "0620/31/O/N/08 Q5(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/31/O/N/08 Q5(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/31/O/N/08 Q5(a)(iii)": [
@@ -2555,6 +2619,7 @@ window.studyTags = {
       "readings"
     ],
     "0620/31/O/N/08 Q6(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/31/O/N/08 Q6(a)(iii)": [
@@ -2579,6 +2644,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/31/O/N/08 Q7(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/31/O/N/08 Q7(c)(i)": [
@@ -2682,12 +2748,14 @@ window.studyTags = {
       "short"
     ],
     "0620/31/O/N/09 Q7(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/31/O/N/09 Q7(a)(iii)": [
       "short"
     ],
     "0620/31/O/N/09 Q7(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/31/O/N/09 Q7(b)(ii)": [
@@ -2755,6 +2823,7 @@ window.studyTags = {
       "short"
     ],
     "0620/31/O/N/10 Q3(iii)": [
+      "balancing",
       "equation",
       "observations"
     ],
@@ -2789,6 +2858,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/31/O/N/10 Q5(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/31/O/N/10 Q5(b)(ii)": [
@@ -3008,7 +3078,8 @@ window.studyTags = {
       "method"
     ],
     "0620/31/O/N/12 Q3(c)(ii)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/31/O/N/12 Q4(a)": [
       "definition"
@@ -3231,12 +3302,14 @@ window.studyTags = {
       "explanation"
     ],
     "0620/31/O/N/14 Q4(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/31/O/N/14 Q4(b)(i)": [
       "short"
     ],
     "0620/31/O/N/14 Q4(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/31/O/N/14 Q4(b)(iii)": [
@@ -3258,6 +3331,7 @@ window.studyTags = {
       "diagram"
     ],
     "0620/31/O/N/14 Q4(d)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/31/O/N/14 Q5(a)": [
@@ -3283,6 +3357,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/31/O/N/14 Q7(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/31/O/N/14 Q7(a)(ii)": [
@@ -3479,6 +3554,7 @@ window.studyTags = {
       "short"
     ],
     "0620/32/F/M/15 Q3(h)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/F/M/15 Q4(a)(i)": [
@@ -3519,6 +3595,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/32/F/M/15 Q5(d)": [
+      "balancing",
       "equation"
     ],
     "0620/32/F/M/15 Q5(e)(i)": [
@@ -3552,9 +3629,11 @@ window.studyTags = {
       "short"
     ],
     "0620/32/F/M/15 Q6(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/F/M/15 Q6(d)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/32/F/M/15 Q6(d)(ii)": [
@@ -3576,6 +3655,7 @@ window.studyTags = {
       "short"
     ],
     "0620/32/F/M/15 Q7(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/08 Q1(a)": [
@@ -3618,6 +3698,7 @@ window.studyTags = {
       "short"
     ],
     "0620/32/M/J/08 Q3(b)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/08 Q3(c)(i)": [
@@ -3630,10 +3711,12 @@ window.studyTags = {
       "short"
     ],
     "0620/32/M/J/08 Q4(a)(ii)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/32/M/J/08 Q4(a)(iii)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/32/M/J/08 Q4(a)(iv)": [
       "short"
@@ -3742,6 +3825,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/32/M/J/09 Q5(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/09 Q5(a)(ii)": [
@@ -3817,6 +3901,7 @@ window.studyTags = {
       "formula"
     ],
     "0620/32/M/J/09 Q9(b)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/09 Q9(c)(i)": [
@@ -3844,6 +3929,7 @@ window.studyTags = {
       "short"
     ],
     "0620/32/M/J/10 Q3(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/10 Q3(a)(iii)": [
@@ -3859,6 +3945,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/32/M/J/10 Q3(b)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/10 Q3(b)(v)": [
@@ -3918,9 +4005,11 @@ window.studyTags = {
       "equation"
     ],
     "0620/32/M/J/10 Q6(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/10 Q6(d)(iii)": [
+      "balancing",
       "equation",
       "observations"
     ],
@@ -3931,6 +4020,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/32/M/J/10 Q7(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/10 Q7(b)(iii)": [
@@ -3965,12 +4055,14 @@ window.studyTags = {
       "short"
     ],
     "0620/32/M/J/11 Q2(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/11 Q2(b)(i)": [
       "short"
     ],
     "0620/32/M/J/11 Q2(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/11 Q2(b)(iii)": [
@@ -3992,9 +4084,11 @@ window.studyTags = {
       "explanation"
     ],
     "0620/32/M/J/11 Q4": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/32/M/J/11 Q5(a)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/11 Q6(a)(i)": [
@@ -4020,6 +4114,7 @@ window.studyTags = {
       "diagram"
     ],
     "0620/32/M/J/11 Q7(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/11 Q7(b)(ii)": [
@@ -4097,7 +4192,8 @@ window.studyTags = {
       "method"
     ],
     "0620/32/M/J/12 Q4(b)(i)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/32/M/J/12 Q4(b)(ii)": [
       "short"
@@ -4149,6 +4245,7 @@ window.studyTags = {
       "formula"
     ],
     "0620/32/M/J/12 Q7(e)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/12 Q8(a)": [
@@ -4213,9 +4310,11 @@ window.studyTags = {
       "explanation"
     ],
     "0620/32/M/J/13 Q4(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/13 Q4(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/13 Q4(b)(iii)": [
@@ -4333,6 +4432,7 @@ window.studyTags = {
       "short"
     ],
     "0620/32/M/J/14 Q3(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/14 Q3(a)(ii)": [
@@ -4383,6 +4483,7 @@ window.studyTags = {
       "short"
     ],
     "0620/32/M/J/14 Q5(b)": [
+      "balancing",
       "equation",
       "identification"
     ],
@@ -4454,10 +4555,12 @@ window.studyTags = {
       "short"
     ],
     "0620/32/M/J/15 Q5(b)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/32/M/J/15 Q5(c)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/32/M/J/15 Q6(a)(i)": [
       "explanation"
@@ -4469,6 +4572,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/32/M/J/15 Q6(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/32/M/J/15 Q6(b)(ii)": [
@@ -4500,7 +4604,8 @@ window.studyTags = {
       "short"
     ],
     "0620/32/M/J/15 Q7(d)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/32/O/N/08 Q1": [
       "readings"
@@ -4531,6 +4636,7 @@ window.studyTags = {
       "short"
     ],
     "0620/32/O/N/08 Q3(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/08 Q3(c)(i)": [
@@ -4564,9 +4670,11 @@ window.studyTags = {
       "short"
     ],
     "0620/32/O/N/08 Q5(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/08 Q5(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/08 Q5(a)(iii)": [
@@ -4582,6 +4690,7 @@ window.studyTags = {
       "readings"
     ],
     "0620/32/O/N/08 Q6(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/08 Q6(a)(iii)": [
@@ -4606,6 +4715,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/32/O/N/08 Q7(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/08 Q7(c)(i)": [
@@ -4705,12 +4815,14 @@ window.studyTags = {
       "short"
     ],
     "0620/32/O/N/09 Q7(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/09 Q7(a)(iii)": [
       "short"
     ],
     "0620/32/O/N/09 Q7(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/09 Q7(b)(ii)": [
@@ -4779,6 +4891,7 @@ window.studyTags = {
       "formula"
     ],
     "0620/32/O/N/10 Q4(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/10 Q4(b)(iv)": [
@@ -4864,10 +4977,12 @@ window.studyTags = {
       "explanation"
     ],
     "0620/32/O/N/11 Q2(c)": [
+      "balancing",
       "equation",
       "method"
     ],
     "0620/32/O/N/11 Q2(d)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/11 Q3(b)": [
@@ -4943,6 +5058,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/32/O/N/11 Q7(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/11 Q7(b)(ii)": [
@@ -4984,6 +5100,7 @@ window.studyTags = {
       "short"
     ],
     "0620/32/O/N/12 Q2(b)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/12 Q2(c)": [
@@ -5018,6 +5135,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/32/O/N/12 Q4(a)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/12 Q4(b)(i)": [
@@ -5025,9 +5143,12 @@ window.studyTags = {
       "method"
     ],
     "0620/32/O/N/12 Q4(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/12 Q4(c)": [
+      "balancing",
+      "equation",
       "explanation"
     ],
     "0620/32/O/N/12 Q4(d)(i)": [
@@ -5058,9 +5179,11 @@ window.studyTags = {
       "readings"
     ],
     "0620/32/O/N/12 Q6(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/12 Q6(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/12 Q6(c)(iii)": [
@@ -5138,6 +5261,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/32/O/N/13 Q3(a)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/13 Q3(a)(v)": [
@@ -5150,6 +5274,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/32/O/N/13 Q4(a)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/13 Q4(b)(i)": [
@@ -5159,6 +5284,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/32/O/N/13 Q4(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/13 Q5(a)": [
@@ -5201,6 +5327,7 @@ window.studyTags = {
       "short"
     ],
     "0620/32/O/N/13 Q7(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/13 Q7(b)(iii)": [
@@ -5229,9 +5356,11 @@ window.studyTags = {
       "method"
     ],
     "0620/32/O/N/14 Q2(a)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/14 Q2(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/14 Q2(b)(ii)": [
@@ -5248,6 +5377,8 @@ window.studyTags = {
       "explanation"
     ],
     "0620/32/O/N/14 Q2(c)(iv)": [
+      "balancing",
+      "equation",
       "explanation"
     ],
     "0620/32/O/N/14 Q2(d)(i)": [
@@ -5287,12 +5418,14 @@ window.studyTags = {
       "identification"
     ],
     "0620/32/O/N/14 Q4(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/14 Q4(c)(i)": [
       "short"
     ],
     "0620/32/O/N/14 Q4(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/14 Q4(d)(iii)": [
@@ -5359,7 +5492,8 @@ window.studyTags = {
       "explanation"
     ],
     "0620/32/O/N/15 Q2(c)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/32/O/N/15 Q3(b)": [
       "equation"
@@ -5395,6 +5529,7 @@ window.studyTags = {
       "short"
     ],
     "0620/32/O/N/15 Q4(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/15 Q4(c)(iii)": [
@@ -5416,6 +5551,7 @@ window.studyTags = {
       "short"
     ],
     "0620/32/O/N/15 Q5(b)": [
+      "balancing",
       "equation"
     ],
     "0620/32/O/N/15 Q5(c)": [
@@ -5465,6 +5601,7 @@ window.studyTags = {
       "short"
     ],
     "0620/33/M/J/10 Q3(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/10 Q3(a)(iii)": [
@@ -5480,6 +5617,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/33/M/J/10 Q3(b)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/10 Q3(b)(v)": [
@@ -5539,9 +5677,11 @@ window.studyTags = {
       "equation"
     ],
     "0620/33/M/J/10 Q6(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/10 Q6(d)(iii)": [
+      "balancing",
       "equation",
       "observations"
     ],
@@ -5552,6 +5692,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/33/M/J/10 Q7(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/10 Q7(b)(iii)": [
@@ -5586,12 +5727,14 @@ window.studyTags = {
       "short"
     ],
     "0620/33/M/J/11 Q2(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/11 Q2(b)(i)": [
       "short"
     ],
     "0620/33/M/J/11 Q2(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/11 Q2(b)(iii)": [
@@ -5613,9 +5756,11 @@ window.studyTags = {
       "explanation"
     ],
     "0620/33/M/J/11 Q4": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/33/M/J/11 Q5(a)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/11 Q6(a)(i)": [
@@ -5641,6 +5786,7 @@ window.studyTags = {
       "diagram"
     ],
     "0620/33/M/J/11 Q7(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/11 Q7(b)(ii)": [
@@ -5718,7 +5864,8 @@ window.studyTags = {
       "method"
     ],
     "0620/33/M/J/12 Q4(b)(i)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/33/M/J/12 Q4(b)(ii)": [
       "short"
@@ -5770,6 +5917,7 @@ window.studyTags = {
       "formula"
     ],
     "0620/33/M/J/12 Q7(e)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/12 Q8(a)": [
@@ -5840,6 +5988,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/33/M/J/13 Q5(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/13 Q5(b)(i)": [
@@ -5896,19 +6045,23 @@ window.studyTags = {
       "explanation"
     ],
     "0620/33/M/J/13 Q7(b)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/13 Q7(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/13 Q7(c)(ii)": [
       "formula"
     ],
     "0620/33/M/J/13 Q7(c)(iii)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/33/M/J/13 Q7(c)(iv)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/33/M/J/13 Q7(d)(i)": [
       "short"
@@ -5917,6 +6070,7 @@ window.studyTags = {
       "short"
     ],
     "0620/33/M/J/13 Q7(d)(iii)": [
+      "balancing",
       "equation",
       "formula"
     ],
@@ -5993,9 +6147,11 @@ window.studyTags = {
       "calculation"
     ],
     "0620/33/M/J/14 Q6(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/14 Q6(c)(ii)": [
+      "balancing",
       "equation",
       "formula"
     ],
@@ -6003,6 +6159,7 @@ window.studyTags = {
       "short"
     ],
     "0620/33/M/J/14 Q6(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/14 Q6(e)(i)": [
@@ -6021,6 +6178,7 @@ window.studyTags = {
       "short"
     ],
     "0620/33/M/J/14 Q7(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/15 Q1(a)(i)": [
@@ -6063,6 +6221,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/33/M/J/15 Q3(b)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/15 Q3(c)": [
@@ -6124,15 +6283,18 @@ window.studyTags = {
       "identification"
     ],
     "0620/33/M/J/15 Q6(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/15 Q6(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/15 Q6(a)(iii)": [
       "explanation"
     ],
     "0620/33/M/J/15 Q6(c)": [
+      "balancing",
       "equation"
     ],
     "0620/33/M/J/15 Q6(d)(i)": [
@@ -6197,9 +6359,11 @@ window.studyTags = {
       "short"
     ],
     "0620/33/O/N/10 Q3(a)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/10 Q4(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/10 Q4(a)(ii)": [
@@ -6224,6 +6388,7 @@ window.studyTags = {
       "method"
     ],
     "0620/33/O/N/10 Q5(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/10 Q5(a)(ii)": [
@@ -6323,6 +6488,7 @@ window.studyTags = {
       "method"
     ],
     "0620/33/O/N/11 Q3(b)": [
+      "balancing",
       "equation",
       "method"
     ],
@@ -6345,6 +6511,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/33/O/N/11 Q4(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/11 Q4(c)(ii)": [
@@ -6391,6 +6558,7 @@ window.studyTags = {
       "short"
     ],
     "0620/33/O/N/11 Q7(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/11 Q7(c)(iii)": [
@@ -6451,9 +6619,12 @@ window.studyTags = {
       "explanation"
     ],
     "0620/33/O/N/12 Q4(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/12 Q4(b)(iii)": [
+      "balancing",
+      "equation",
       "explanation"
     ],
     "0620/33/O/N/12 Q4(b)(iv)": [
@@ -6482,6 +6653,7 @@ window.studyTags = {
       "formula"
     ],
     "0620/33/O/N/12 Q6(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/12 Q6(a)(ii)": [
@@ -6504,6 +6676,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/33/O/N/12 Q6(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/12 Q7(a)": [
@@ -6523,6 +6696,7 @@ window.studyTags = {
       "short"
     ],
     "0620/33/O/N/13 Q1(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/13 Q1(b)(iv)": [
@@ -6545,15 +6719,18 @@ window.studyTags = {
       "formula"
     ],
     "0620/33/O/N/13 Q3(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/13 Q3(b)(ii)": [
       "explanation"
     ],
     "0620/33/O/N/13 Q3(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/13 Q3(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/13 Q3(c)(iii)": [
@@ -6608,6 +6785,7 @@ window.studyTags = {
       "readings"
     ],
     "0620/33/O/N/13 Q6(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/13 Q6(b)": [
@@ -6636,6 +6814,7 @@ window.studyTags = {
       "short"
     ],
     "0620/33/O/N/14 Q2(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/14 Q2(a)(ii)": [
@@ -6679,12 +6858,14 @@ window.studyTags = {
       "short"
     ],
     "0620/33/O/N/14 Q4(b)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/14 Q4(c)(i)": [
       "explanation"
     ],
     "0620/33/O/N/14 Q4(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/14 Q4(d)": [
@@ -6704,11 +6885,13 @@ window.studyTags = {
       "explanation"
     ],
     "0620/33/O/N/14 Q5(b)(i)": [
+      "balancing",
       "equation",
       "explanation",
       "method"
     ],
     "0620/33/O/N/14 Q5(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/14 Q6(a)": [
@@ -6718,6 +6901,7 @@ window.studyTags = {
       "method"
     ],
     "0620/33/O/N/14 Q6(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/14 Q7(a)(i)": [
@@ -6737,6 +6921,7 @@ window.studyTags = {
       "formula"
     ],
     "0620/33/O/N/14 Q7(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/14 Q7(c)(ii)": [
@@ -6782,15 +6967,19 @@ window.studyTags = {
       "definition"
     ],
     "0620/33/O/N/15 Q3(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/15 Q3(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/15 Q3(b)(iv)": [
       "explanation"
     ],
     "0620/33/O/N/15 Q3(c)": [
+      "balancing",
+      "equation",
       "explanation",
       "observations"
     ],
@@ -6807,9 +6996,11 @@ window.studyTags = {
       "short"
     ],
     "0620/33/O/N/15 Q4(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/15 Q4(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/15 Q4(b)(iv)": [
@@ -6838,6 +7029,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/33/O/N/15 Q5(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/33/O/N/15 Q5(b)(iv)": [
@@ -6912,6 +7104,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/41/M/J/16 Q2(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/16 Q2(c)": [
@@ -6973,9 +7166,12 @@ window.studyTags = {
       "short"
     ],
     "0620/41/M/J/16 Q5(b)": [
+      "balancing",
+      "equation",
       "method"
     ],
     "0620/41/M/J/16 Q5(c)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/16 Q5(d)(i)": [
@@ -7082,6 +7278,7 @@ window.studyTags = {
       "method"
     ],
     "0620/41/M/J/17 Q3(d)(ii)": [
+      "balancing",
       "equation",
       "identification",
       "method"
@@ -7133,6 +7330,8 @@ window.studyTags = {
       "short"
     ],
     "0620/41/M/J/17 Q6(f)": [
+      "balancing",
+      "equation",
       "method"
     ],
     "0620/41/M/J/18 Q1(a)": [
@@ -7178,7 +7377,8 @@ window.studyTags = {
       "short"
     ],
     "0620/41/M/J/18 Q3(b)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/41/M/J/18 Q4(a)": [
       "short"
@@ -7218,6 +7418,7 @@ window.studyTags = {
       "diagram"
     ],
     "0620/41/M/J/18 Q5(e)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/18 Q5(e)(ii)": [
@@ -7243,6 +7444,7 @@ window.studyTags = {
       "short"
     ],
     "0620/41/M/J/18 Q6(c)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/18 Q6(d)(i)": [
@@ -7259,6 +7461,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/41/M/J/18 Q6(f)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/18 Q6(g)": [
@@ -7317,6 +7520,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/41/M/J/19 Q3(e)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/19 Q3(e)(ii)": [
@@ -7332,6 +7536,7 @@ window.studyTags = {
       "definition"
     ],
     "0620/41/M/J/19 Q4(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/19 Q4(b)(i)": [
@@ -7356,6 +7561,7 @@ window.studyTags = {
       "definition"
     ],
     "0620/41/M/J/19 Q4(e)(ii)": [
+      "balancing",
       "equation",
       "identification"
     ],
@@ -7389,6 +7595,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/41/M/J/19 Q5(g)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/19 Q5(g)(iv)": [
@@ -7439,6 +7646,7 @@ window.studyTags = {
       "short"
     ],
     "0620/41/M/J/20 Q2(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/20 Q2(c)(ii)": [
@@ -7469,6 +7677,7 @@ window.studyTags = {
       "definition"
     ],
     "0620/41/M/J/20 Q3(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/20 Q3(d)(iii)": [
@@ -7490,6 +7699,7 @@ window.studyTags = {
       "short"
     ],
     "0620/41/M/J/20 Q4(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/20 Q4(d)(i)": [
@@ -7552,6 +7762,7 @@ window.studyTags = {
       "readings"
     ],
     "0620/41/M/J/21 Q3(a)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/21 Q3(b)": [
@@ -7564,6 +7775,7 @@ window.studyTags = {
       "short"
     ],
     "0620/41/M/J/21 Q3(d)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/21 Q3(d)(ii)": [
@@ -7597,6 +7809,8 @@ window.studyTags = {
       "short"
     ],
     "0620/41/M/J/21 Q5(a)": [
+      "balancing",
+      "equation",
       "method"
     ],
     "0620/41/M/J/21 Q5(b)(i)": [
@@ -7604,6 +7818,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/41/M/J/21 Q5(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/21 Q5(c)(i)": [
@@ -7660,6 +7875,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/41/M/J/21 Q7(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/21 Q7(d)(iii)": [
@@ -7726,12 +7942,15 @@ window.studyTags = {
       "calculation"
     ],
     "0620/41/M/J/22 Q4(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/22 Q4(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/22 Q4(a)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/22 Q4(a)(iv)": [
@@ -7741,6 +7960,7 @@ window.studyTags = {
       "short"
     ],
     "0620/41/M/J/22 Q4(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/22 Q5(a)": [
@@ -7896,6 +8116,7 @@ window.studyTags = {
       "short"
     ],
     "0620/41/M/J/23 Q4(f)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/23 Q5(a)(i)": [
@@ -7905,6 +8126,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/41/M/J/23 Q5(a)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/23 Q5(a)(iv)": [
@@ -7926,12 +8148,14 @@ window.studyTags = {
       "explanation"
     ],
     "0620/41/M/J/23 Q5(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/23 Q5(c)(ii)": [
       "short"
     ],
     "0620/41/M/J/23 Q6(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/23 Q6(a)(ii)": [
@@ -7944,12 +8168,14 @@ window.studyTags = {
       "explanation"
     ],
     "0620/41/M/J/23 Q6(c)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/23 Q6(d)(i)": [
       "identification"
     ],
     "0620/41/M/J/23 Q6(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/23 Q6(d)(iii)": [
@@ -8003,6 +8229,7 @@ window.studyTags = {
       "readings"
     ],
     "0620/41/M/J/24 Q3(a)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/24 Q3(b)(i)": [
@@ -8021,6 +8248,7 @@ window.studyTags = {
       "definition"
     ],
     "0620/41/M/J/24 Q3(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/24 Q4(a)": [
@@ -8055,6 +8283,7 @@ window.studyTags = {
       "method"
     ],
     "0620/41/M/J/24 Q5(a)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/24 Q5(b)": [
@@ -8062,6 +8291,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/41/M/J/24 Q5(c)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/24 Q5(d)(i)": [
@@ -8118,6 +8348,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/41/M/J/24 Q7(c)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/24 Q7(d)(i)": [
@@ -8217,9 +8448,11 @@ window.studyTags = {
       "short"
     ],
     "0620/41/M/J/25 Q4(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/25 Q4(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/25 Q4(c)(ii)": [
@@ -8229,6 +8462,7 @@ window.studyTags = {
       "definition"
     ],
     "0620/41/M/J/25 Q4(c)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/25 Q4(d)": [
@@ -8275,6 +8509,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/41/M/J/25 Q6(d)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/25 Q6(d)(ii)": [
@@ -8347,6 +8582,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/41/M/J/26 Q4(a)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/26 Q4(b)": [
@@ -8368,6 +8604,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/41/M/J/26 Q5(a)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/26 Q5(a)(iv)": [
@@ -8398,9 +8635,11 @@ window.studyTags = {
       "formula"
     ],
     "0620/41/M/J/26 Q6(a)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/26 Q6(a)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/41/M/J/26 Q6(a)(v)": [
@@ -8503,6 +8742,7 @@ window.studyTags = {
       "calculation"
     ],
     "0620/41/O/N/16 Q4(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/16 Q4(a)(ii)": [
@@ -8615,6 +8855,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/41/O/N/17 Q3(a)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/17 Q3(b)(i)": [
@@ -8628,6 +8869,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/41/O/N/17 Q4(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/17 Q4(a)(ii)": [
@@ -8659,12 +8901,14 @@ window.studyTags = {
       "observations"
     ],
     "0620/41/O/N/17 Q5(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/17 Q5(b)(i)": [
       "method"
     ],
     "0620/41/O/N/17 Q5(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/17 Q5(c)(i)": [
@@ -8692,6 +8936,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/41/O/N/17 Q6(c)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/17 Q6(c)(iv)": [
@@ -8775,6 +9020,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/41/O/N/18 Q3(e)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/18 Q3(e)(iii)": [
@@ -8784,7 +9030,8 @@ window.studyTags = {
       "identification"
     ],
     "0620/41/O/N/18 Q4(a)(iii)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/41/O/N/18 Q4(c)(i)": [
       "definition"
@@ -8896,6 +9143,7 @@ window.studyTags = {
       "short"
     ],
     "0620/41/O/N/19 Q2(c)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/19 Q2(d)(i)": [
@@ -8931,9 +9179,11 @@ window.studyTags = {
       "short"
     ],
     "0620/41/O/N/19 Q4(b)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/19 Q4(c)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/19 Q4(d)": [
@@ -8955,6 +9205,7 @@ window.studyTags = {
       "diagram"
     ],
     "0620/41/O/N/19 Q5(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/19 Q6(a)": [
@@ -8976,9 +9227,12 @@ window.studyTags = {
       "explanation"
     ],
     "0620/41/O/N/19 Q6(c)(v)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/19 Q7(a)": [
+      "balancing",
+      "equation",
       "method"
     ],
     "0620/41/O/N/19 Q7(b)": [
@@ -9028,6 +9282,7 @@ window.studyTags = {
       "short"
     ],
     "0620/41/O/N/20 Q2(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/20 Q2(b)(ii)": [
@@ -9043,6 +9298,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/41/O/N/20 Q3(a)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/20 Q3(b)": [
@@ -9102,9 +9358,11 @@ window.studyTags = {
       "short"
     ],
     "0620/41/O/N/20 Q5(a)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/20 Q5(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/20 Q5(b)(ii)": [
@@ -9146,6 +9404,7 @@ window.studyTags = {
       "diagram"
     ],
     "0620/41/O/N/20 Q6(e)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/20 Q6(f)(i)": [
@@ -9228,6 +9487,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/41/O/N/21 Q2(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/21 Q2(b)(iii)": [
@@ -9240,12 +9500,14 @@ window.studyTags = {
       "short"
     ],
     "0620/41/O/N/21 Q2(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/21 Q2(d)": [
       "calculation"
     ],
     "0620/41/O/N/21 Q3(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/21 Q3(a)(ii)": [
@@ -9255,6 +9517,7 @@ window.studyTags = {
       "short"
     ],
     "0620/41/O/N/21 Q3(c)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/21 Q3(d)(i)": [
@@ -9271,6 +9534,7 @@ window.studyTags = {
       "short"
     ],
     "0620/41/O/N/21 Q4(a)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/21 Q4(b)(i)": [
@@ -9302,6 +9566,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/41/O/N/21 Q5(c)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/21 Q5(c)(iv)": [
@@ -9314,6 +9579,7 @@ window.studyTags = {
       "formula"
     ],
     "0620/41/O/N/21 Q5(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/21 Q5(d)(iii)": [
@@ -9381,6 +9647,7 @@ window.studyTags = {
       "short"
     ],
     "0620/41/O/N/22 Q2(e)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/22 Q3(a)": [
@@ -9408,6 +9675,7 @@ window.studyTags = {
       "formula"
     ],
     "0620/41/O/N/22 Q4(a)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/22 Q4(b)": [
@@ -9430,6 +9698,7 @@ window.studyTags = {
       "calculation"
     ],
     "0620/41/O/N/22 Q4(f)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/22 Q5(a)": [
@@ -9500,6 +9769,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/41/O/N/23 Q2(c)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/23 Q2(c)(iv)": [
@@ -9512,6 +9782,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/41/O/N/23 Q2(f)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/23 Q2(f)(ii)": [
@@ -9524,12 +9795,14 @@ window.studyTags = {
       "explanation"
     ],
     "0620/41/O/N/23 Q3(a)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/23 Q3(b)(i)": [
       "observations"
     ],
     "0620/41/O/N/23 Q3(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/23 Q3(b)(iii)": [
@@ -9651,6 +9924,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/41/O/N/24 Q3(a)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/24 Q3(b)": [
@@ -9681,6 +9955,7 @@ window.studyTags = {
       "short"
     ],
     "0620/41/O/N/24 Q3(e)(v)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/24 Q3(e)(vi)": [
@@ -9792,6 +10067,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/41/O/N/25 Q2(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/25 Q2(e)(i)": [
@@ -9801,6 +10077,7 @@ window.studyTags = {
       "calculation"
     ],
     "0620/41/O/N/25 Q3(a)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/25 Q3(b)": [
@@ -9852,9 +10129,11 @@ window.studyTags = {
       "readings"
     ],
     "0620/41/O/N/25 Q5(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/25 Q5(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/41/O/N/25 Q5(c)(i)": [
@@ -9900,6 +10179,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/42/F/M/16 Q2(d)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/16 Q2(d)(iv)": [
@@ -9927,7 +10207,8 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/F/M/16 Q3(c)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/42/F/M/16 Q3(d)(i)": [
       "identification"
@@ -9963,7 +10244,8 @@ window.studyTags = {
       "method"
     ],
     "0620/42/F/M/16 Q5(a)(i)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/42/F/M/16 Q5(a)(ii)": [
       "short"
@@ -9975,6 +10257,7 @@ window.studyTags = {
       "definition"
     ],
     "0620/42/F/M/16 Q5(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/16 Q5(d)(i)": [
@@ -9991,6 +10274,7 @@ window.studyTags = {
       "method"
     ],
     "0620/42/F/M/16 Q6(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/16 Q7(a)(i)": [
@@ -10060,6 +10344,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/F/M/17 Q2(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/17 Q2(c)": [
@@ -10075,6 +10360,7 @@ window.studyTags = {
       "definition"
     ],
     "0620/42/F/M/17 Q2(e)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/17 Q3(a)": [
@@ -10105,6 +10391,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/F/M/17 Q4(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/17 Q4(c)": [
@@ -10114,6 +10401,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/F/M/17 Q5(b)": [
+      "balancing",
       "equation",
       "explanation"
     ],
@@ -10121,6 +10409,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/F/M/17 Q5(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/17 Q5(d)(iii)": [
@@ -10220,6 +10509,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/F/M/18 Q2(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/18 Q2(c)(i)": [
@@ -10247,12 +10537,14 @@ window.studyTags = {
       "method"
     ],
     "0620/42/F/M/18 Q3(a)(v)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/18 Q3(a)(vi)": [
       "explanation"
     ],
     "0620/42/F/M/18 Q3(b)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/18 Q3(c)": [
@@ -10290,6 +10582,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/F/M/18 Q5(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/18 Q5(e)(i)": [
@@ -10341,6 +10634,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/F/M/19 Q3(c)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/19 Q3(d)": [
@@ -10378,6 +10672,7 @@ window.studyTags = {
       "readings"
     ],
     "0620/42/F/M/19 Q4(b)": [
+      "balancing",
       "equation",
       "method",
       "observations"
@@ -10408,15 +10703,18 @@ window.studyTags = {
       "calculation"
     ],
     "0620/42/F/M/19 Q5(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/19 Q5(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/19 Q5(c)(iii)": [
       "explanation"
     ],
     "0620/42/F/M/19 Q5(d)(i)": [
+      "balancing",
       "equation",
       "observations"
     ],
@@ -10454,6 +10752,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/F/M/19 Q6(g)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/19 Q6(g)(ii)": [
@@ -10469,6 +10768,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/F/M/20 Q1(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/20 Q1(c)(iii)": [
@@ -10496,6 +10796,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/F/M/20 Q2(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/20 Q2(b)(iv)": [
@@ -10512,6 +10813,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/F/M/20 Q2(c)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/20 Q3(a)": [
@@ -10555,6 +10857,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/42/F/M/20 Q4(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/20 Q4(c)(i)": [
@@ -10657,9 +10960,11 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/F/M/21 Q3(b)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/21 Q4(a)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/21 Q4(b)": [
@@ -10800,6 +11105,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/F/M/22 Q3(c)(ii)": [
+      "balancing",
       "equation",
       "formula"
     ],
@@ -10808,6 +11114,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/42/F/M/22 Q3(d)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/22 Q3(d)(ii)": [
@@ -10827,6 +11134,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/F/M/22 Q4(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/22 Q4(c)(i)": [
@@ -10851,6 +11159,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/F/M/22 Q5(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/22 Q5(b)(i)": [
@@ -10942,6 +11251,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/F/M/23 Q2(b)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/23 Q2(c)(i)": [
@@ -11023,6 +11333,7 @@ window.studyTags = {
       "calculation"
     ],
     "0620/42/F/M/23 Q4(e)(v)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/23 Q5(a)": [
@@ -11039,6 +11350,7 @@ window.studyTags = {
       "formula"
     ],
     "0620/42/F/M/23 Q5(e)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/23 Q5(e)(ii)": [
@@ -11083,6 +11395,7 @@ window.studyTags = {
       "method"
     ],
     "0620/42/F/M/24 Q1(b)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/24 Q1(b)(v)": [
@@ -11137,6 +11450,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/F/M/24 Q2(g)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/24 Q2(g)(iii)": [
@@ -11159,9 +11473,11 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/F/M/24 Q3(e)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/24 Q3(f)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/24 Q3(g)": [
@@ -11251,6 +11567,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/F/M/25 Q2(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/25 Q2(d)(iii)": [
@@ -11278,6 +11595,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/F/M/25 Q3(g)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/25 Q3(g)(ii)": [
@@ -11324,6 +11642,7 @@ window.studyTags = {
       "definition"
     ],
     "0620/42/F/M/25 Q5(c)(ii)": [
+      "balancing",
       "equation",
       "formula"
     ],
@@ -11345,6 +11664,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/F/M/25 Q6(c)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/25 Q6(d)": [
@@ -11374,6 +11694,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/F/M/25 Q6(h)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/26 Q1(a)": [
@@ -11414,6 +11735,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/F/M/26 Q2(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/26 Q2(c)(ii)": [
@@ -11438,6 +11760,7 @@ window.studyTags = {
       "calculation"
     ],
     "0620/42/F/M/26 Q3(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/26 Q3(b)(ii)": [
@@ -11474,6 +11797,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/F/M/26 Q4(f)": [
+      "balancing",
       "equation"
     ],
     "0620/42/F/M/26 Q5(a)": [
@@ -11566,9 +11890,11 @@ window.studyTags = {
       "formula"
     ],
     "0620/42/M/J/16 Q3(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/16 Q3(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/16 Q3(d)": [
@@ -11593,6 +11919,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/M/J/16 Q4(e)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/16 Q4(e)(iv)": [
@@ -11602,6 +11929,7 @@ window.studyTags = {
       "method"
     ],
     "0620/42/M/J/16 Q4(f)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/16 Q4(g)": [
@@ -11617,10 +11945,12 @@ window.studyTags = {
       "readings"
     ],
     "0620/42/M/J/16 Q5(a)(iv)": [
+      "balancing",
       "equation",
       "formula"
     ],
     "0620/42/M/J/16 Q5(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/16 Q5(b)(ii)": [
@@ -11713,6 +12043,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/M/J/17 Q2(f)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/17 Q3(a)(i)": [
@@ -11722,6 +12053,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/M/J/17 Q3(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/17 Q3(b)(ii)": [
@@ -11731,9 +12063,12 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/M/J/17 Q3(c)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/17 Q3(d)": [
+      "balancing",
+      "equation",
       "method"
     ],
     "0620/42/M/J/17 Q4(a)": [
@@ -11746,6 +12081,7 @@ window.studyTags = {
       "readings"
     ],
     "0620/42/M/J/17 Q5(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/17 Q5(b)(i)": [
@@ -11764,6 +12100,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/M/J/17 Q5(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/17 Q5(d)(i)": [
@@ -11830,6 +12167,7 @@ window.studyTags = {
       "readings"
     ],
     "0620/42/M/J/18 Q4(a)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/18 Q4(b)(i)": [
@@ -11842,12 +12180,15 @@ window.studyTags = {
       "definition"
     ],
     "0620/42/M/J/18 Q4(c)(ii)": [
+      "balancing",
+      "equation",
       "identification"
     ],
     "0620/42/M/J/18 Q4(c)(iii)": [
       "short"
     ],
     "0620/42/M/J/18 Q4(d)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/18 Q4(d)(ii)": [
@@ -11857,6 +12198,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/M/J/18 Q4(f)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/18 Q4(f)(ii)": [
@@ -11878,9 +12220,12 @@ window.studyTags = {
       "short"
     ],
     "0620/42/M/J/18 Q6(a)": [
+      "balancing",
+      "equation",
       "method"
     ],
     "0620/42/M/J/18 Q6(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/18 Q6(b)(iii)": [
@@ -11902,6 +12247,7 @@ window.studyTags = {
       "diagram"
     ],
     "0620/42/M/J/18 Q7(c)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/18 Q7(d)(i)": [
@@ -11917,7 +12263,8 @@ window.studyTags = {
       "formula"
     ],
     "0620/42/M/J/18 Q7(f)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/42/M/J/19 Q1(a)": [
       "short"
@@ -11962,12 +12309,14 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/M/J/19 Q3(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/19 Q3(b)(ii)": [
       "short"
     ],
     "0620/42/M/J/19 Q3(c)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/19 Q3(d)": [
@@ -11977,6 +12326,7 @@ window.studyTags = {
       "definition"
     ],
     "0620/42/M/J/19 Q3(e)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/19 Q4(a)": [
@@ -12039,6 +12389,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/42/M/J/19 Q6(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/19 Q6(c)": [
@@ -12052,6 +12403,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/M/J/19 Q7(b)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/19 Q7(c)": [
@@ -12124,27 +12476,33 @@ window.studyTags = {
       "short"
     ],
     "0620/42/M/J/20 Q3(a)(ii)": [
+      "balancing",
+      "equation",
       "method"
     ],
     "0620/42/M/J/20 Q3(a)(iii)": [
       "definition"
     ],
     "0620/42/M/J/20 Q3(c)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/20 Q3(d)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/20 Q3(e)": [
       "observations"
     ],
     "0620/42/M/J/20 Q3(f)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/20 Q3(g)(i)": [
       "identification"
     ],
     "0620/42/M/J/20 Q3(g)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/20 Q4(a)": [
@@ -12164,6 +12522,7 @@ window.studyTags = {
       "calculation"
     ],
     "0620/42/M/J/20 Q4(f)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/20 Q5(a)": [
@@ -12173,6 +12532,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/M/J/20 Q5(c)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/20 Q5(d)": [
@@ -12259,6 +12619,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/M/J/21 Q2(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/21 Q2(d)": [
@@ -12286,6 +12647,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/M/J/21 Q4(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/21 Q4(b)(ii)": [
@@ -12296,6 +12658,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/M/J/21 Q4(d)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/21 Q4(e)(i)": [
@@ -12309,6 +12672,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/M/J/21 Q5(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/21 Q5(a)(ii)": [
@@ -12357,6 +12721,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/M/J/21 Q6(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/22 Q1(a)": [
@@ -12381,6 +12746,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/M/J/22 Q2(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/22 Q2(a)(ii)": [
@@ -12461,6 +12827,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/M/J/22 Q5(b)": [
+      "balancing",
       "equation",
       "identification"
     ],
@@ -12544,6 +12911,7 @@ window.studyTags = {
       "calculation"
     ],
     "0620/42/M/J/23 Q2(e)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/23 Q2(e)(ii)": [
@@ -12553,6 +12921,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/M/J/23 Q2(f)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/23 Q3(a)": [
@@ -12601,9 +12970,11 @@ window.studyTags = {
       "short"
     ],
     "0620/42/M/J/23 Q4(f)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/23 Q4(f)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/23 Q4(g)": [
@@ -12619,6 +12990,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/M/J/23 Q5(a)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/23 Q5(b)(i)": [
@@ -12666,6 +13038,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/M/J/24 Q1(b)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/24 Q2(a)(i)": [
@@ -12694,6 +13067,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/M/J/24 Q2(d)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/24 Q3(a)": [
@@ -12712,6 +13086,7 @@ window.studyTags = {
       "calculation"
     ],
     "0620/42/M/J/24 Q3(f)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/24 Q3(f)(ii)": [
@@ -12786,6 +13161,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/M/J/24 Q6(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/24 Q6(a)(iii)": [
@@ -12867,6 +13243,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/M/J/25 Q3(b)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/25 Q3(c)(i)": [
@@ -12885,6 +13262,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/M/J/25 Q4(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/25 Q4(a)(ii)": [
@@ -12939,6 +13317,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/M/J/25 Q6(c)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/25 Q6(d)(i)": [
@@ -12993,6 +13372,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/M/J/26 Q3(a)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/26 Q3(b)": [
@@ -13020,6 +13400,7 @@ window.studyTags = {
       "method"
     ],
     "0620/42/M/J/26 Q3(e)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/26 Q3(e)(v)": [
@@ -13053,6 +13434,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/M/J/26 Q5(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/26 Q5(a)(iii)": [
@@ -13099,6 +13481,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/M/J/26 Q6(d)": [
+      "balancing",
       "equation"
     ],
     "0620/42/M/J/26 Q6(e)(i)": [
@@ -13161,6 +13544,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/O/N/16 Q4(b)(i)": [
+      "balancing",
       "equation",
       "formula"
     ],
@@ -13174,6 +13558,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/42/O/N/16 Q5(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/16 Q5(c)(i)": [
@@ -13199,6 +13584,8 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/O/N/16 Q6(a)": [
+      "balancing",
+      "equation",
       "method"
     ],
     "0620/42/O/N/16 Q6(b)": [
@@ -13262,6 +13649,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/O/N/17 Q3(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/17 Q3(d)(iii)": [
@@ -13277,6 +13665,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/O/N/17 Q3(e)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/17 Q3(e)(iii)": [
@@ -13313,6 +13702,7 @@ window.studyTags = {
       "method"
     ],
     "0620/42/O/N/17 Q4(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/17 Q4(c)": [
@@ -13355,6 +13745,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/O/N/18 Q1(c)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/18 Q2(a)": [
@@ -13376,6 +13767,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/O/N/18 Q2(c)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/18 Q2(d)(i)": [
@@ -13385,6 +13777,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/O/N/18 Q2(e)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/18 Q3(a)": [
@@ -13392,6 +13785,7 @@ window.studyTags = {
       "method"
     ],
     "0620/42/O/N/18 Q3(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/18 Q3(b)(ii)": [
@@ -13507,6 +13901,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/O/N/19 Q1(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/19 Q2(a)": [
@@ -13525,6 +13920,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/O/N/19 Q2(f)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/19 Q2(g)(iv)": [
@@ -13534,7 +13930,8 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/O/N/19 Q3(a)(ii)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/42/O/N/19 Q3(a)(iii)": [
       "short"
@@ -13546,6 +13943,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/O/N/19 Q3(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/19 Q3(c)(i)": [
@@ -13573,6 +13971,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/O/N/19 Q4(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/19 Q4(b)(iv)": [
@@ -13582,12 +13981,14 @@ window.studyTags = {
       "short"
     ],
     "0620/42/O/N/19 Q5(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/19 Q5(a)(iii)": [
       "short"
     ],
     "0620/42/O/N/19 Q5(a)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/19 Q5(b)": [
@@ -13657,6 +14058,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/42/O/N/20 Q2(d)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/20 Q2(e)": [
@@ -13687,6 +14089,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/O/N/20 Q3(c)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/20 Q3(d)(i)": [
@@ -13717,6 +14120,7 @@ window.studyTags = {
       "diagram"
     ],
     "0620/42/O/N/20 Q4(c)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/20 Q5(a)(i)": [
@@ -13779,6 +14183,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/O/N/21 Q2(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/21 Q2(a)(iii)": [
@@ -13845,9 +14250,11 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/O/N/21 Q5(d)(v)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/21 Q5(e)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/21 Q5(e)(ii)": [
@@ -13866,6 +14273,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/O/N/21 Q6(d)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/21 Q6(e)(i)": [
@@ -13915,6 +14323,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/42/O/N/22 Q2(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/22 Q2(b)(iv)": [
@@ -13943,6 +14352,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/O/N/22 Q2(d)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/22 Q3(a)": [
@@ -13973,6 +14383,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/O/N/22 Q4(a)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/22 Q4(b)": [
@@ -13994,6 +14405,7 @@ window.studyTags = {
       "calculation"
     ],
     "0620/42/O/N/22 Q4(f)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/22 Q5(a)": [
@@ -14095,6 +14507,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/O/N/23 Q3(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/23 Q3(b)(iii)": [
@@ -14105,6 +14518,7 @@ window.studyTags = {
       "method"
     ],
     "0620/42/O/N/23 Q3(c)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/23 Q3(d)(i)": [
@@ -14130,6 +14544,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/42/O/N/23 Q4(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/23 Q4(a)(iii)": [
@@ -14139,6 +14554,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/O/N/23 Q4(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/23 Q4(b)(iii)": [
@@ -14225,6 +14641,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/O/N/24 Q2(d)(i)": [
+      "balancing",
       "equation",
       "readings"
     ],
@@ -14244,6 +14661,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/42/O/N/24 Q3(b)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/24 Q3(c)": [
@@ -14277,7 +14695,9 @@ window.studyTags = {
       "observations"
     ],
     "0620/42/O/N/24 Q4(e)": [
-      "calculation"
+      "balancing",
+      "calculation",
+      "equation"
     ],
     "0620/42/O/N/24 Q4(f)": [
       "identification"
@@ -14292,6 +14712,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/O/N/24 Q4(h)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/24 Q5(a)": [
@@ -14301,6 +14722,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/O/N/24 Q5(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/24 Q5(c)(ii)": [
@@ -14370,9 +14792,11 @@ window.studyTags = {
       "short"
     ],
     "0620/42/O/N/25 Q2(a)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/25 Q2(a)(v)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/25 Q2(b)": [
@@ -14398,6 +14822,7 @@ window.studyTags = {
       "short"
     ],
     "0620/42/O/N/25 Q3(a)": [
+      "balancing",
       "equation"
     ],
     "0620/42/O/N/25 Q3(b)": [
@@ -14494,6 +14919,7 @@ window.studyTags = {
       "calculation"
     ],
     "0620/42/O/N/25 Q6(f)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/16 Q1(a)(i)": [
@@ -14537,6 +14963,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/M/J/16 Q2(e)": [
+      "balancing",
       "equation",
       "method"
     ],
@@ -14563,6 +14990,7 @@ window.studyTags = {
       "method"
     ],
     "0620/43/M/J/16 Q4(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/16 Q4(c)(i)": [
@@ -14591,6 +15019,7 @@ window.studyTags = {
       "calculation"
     ],
     "0620/43/M/J/16 Q6(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/16 Q6(a)(ii)": [
@@ -14693,6 +15122,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/M/J/17 Q4(b)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/17 Q4(c)(i)": [
@@ -14706,6 +15136,8 @@ window.studyTags = {
       "short"
     ],
     "0620/43/M/J/17 Q4(c)(iv)": [
+      "balancing",
+      "equation",
       "explanation",
       "method"
     ],
@@ -14722,15 +15154,18 @@ window.studyTags = {
       "definition"
     ],
     "0620/43/M/J/17 Q5(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/17 Q6(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/17 Q6(a)(ii)": [
       "short"
     ],
     "0620/43/M/J/17 Q6(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/17 Q6(b)(ii)": [
@@ -14829,9 +15264,11 @@ window.studyTags = {
       "short"
     ],
     "0620/43/M/J/18 Q4(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/18 Q4(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/18 Q4(c)(iii)": [
@@ -14871,7 +15308,8 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/M/J/18 Q5(b)(iii)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/43/M/J/18 Q5(c)(i)": [
       "explanation"
@@ -14905,6 +15343,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/M/J/18 Q6(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/18 Q6(c)(i)": [
@@ -14914,6 +15353,7 @@ window.studyTags = {
       "definition"
     ],
     "0620/43/M/J/18 Q6(c)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/19 Q1(a)": [
@@ -14929,6 +15369,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/M/J/19 Q2(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/19 Q2(b)(iii)": [
@@ -14962,6 +15403,7 @@ window.studyTags = {
       "formula"
     ],
     "0620/43/M/J/19 Q3(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/19 Q3(d)(iii)": [
@@ -14988,6 +15430,8 @@ window.studyTags = {
       "identification"
     ],
     "0620/43/M/J/19 Q4(b)(i)": [
+      "balancing",
+      "equation",
       "method"
     ],
     "0620/43/M/J/19 Q4(b)(ii)": [
@@ -15030,6 +15474,7 @@ window.studyTags = {
       "diagram"
     ],
     "0620/43/M/J/19 Q6(c)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/19 Q6(d)": [
@@ -15136,6 +15581,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/M/J/20 Q6(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/20 Q6(a)(ii)": [
@@ -15160,6 +15606,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/M/J/20 Q7(c)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/20 Q7(d)": [
@@ -15213,6 +15660,7 @@ window.studyTags = {
       "readings"
     ],
     "0620/43/M/J/21 Q3(a)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/21 Q3(b)": [
@@ -15228,6 +15676,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/M/J/21 Q3(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/21 Q3(e)": [
@@ -15256,6 +15705,8 @@ window.studyTags = {
       "short"
     ],
     "0620/43/M/J/21 Q5(a)": [
+      "balancing",
+      "equation",
       "method"
     ],
     "0620/43/M/J/21 Q5(b)(i)": [
@@ -15263,6 +15714,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/43/M/J/21 Q5(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/21 Q5(c)(i)": [
@@ -15319,6 +15771,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/43/M/J/21 Q7(d)": [
+      "balancing",
       "equation",
       "identification"
     ],
@@ -15371,9 +15824,11 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/M/J/22 Q3(b)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/22 Q3(c)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/22 Q3(d)": [
@@ -15383,6 +15838,7 @@ window.studyTags = {
       "definition"
     ],
     "0620/43/M/J/22 Q3(e)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/22 Q4(a)": [
@@ -15444,6 +15900,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/M/J/22 Q6(a)(ii)": [
+      "balancing",
       "equation",
       "observations"
     ],
@@ -15542,6 +15999,7 @@ window.studyTags = {
       "calculation"
     ],
     "0620/43/M/J/23 Q4(d)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/23 Q4(d)(ii)": [
@@ -15557,6 +16015,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/43/M/J/23 Q5(a)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/23 Q5(a)(v)": [
@@ -15596,9 +16055,11 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/M/J/23 Q6(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/23 Q6(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/23 Q6(c)(ii)": [
@@ -15666,12 +16127,14 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/M/J/24 Q3(b)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/24 Q3(c)(i)": [
       "definition"
     ],
     "0620/43/M/J/24 Q3(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/24 Q4(a)": [
@@ -15696,6 +16159,7 @@ window.studyTags = {
       "method"
     ],
     "0620/43/M/J/24 Q5(a)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/24 Q5(b)": [
@@ -15706,6 +16170,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/43/M/J/24 Q5(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/24 Q5(d)(i)": [
@@ -15759,6 +16224,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/43/M/J/24 Q7(c)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/24 Q7(d)(i)": [
@@ -15845,6 +16311,7 @@ window.studyTags = {
       "definition"
     ],
     "0620/43/M/J/25 Q4(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/25 Q4(a)(ii)": [
@@ -15854,9 +16321,11 @@ window.studyTags = {
       "short"
     ],
     "0620/43/M/J/25 Q4(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/25 Q4(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/25 Q4(c)": [
@@ -15903,6 +16372,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/43/M/J/25 Q6(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/25 Q6(d)": [
@@ -15912,6 +16382,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/43/M/J/25 Q6(e)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/25 Q6(e)(iii)": [
@@ -15981,6 +16452,7 @@ window.studyTags = {
       "definition"
     ],
     "0620/43/M/J/26 Q4(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/26 Q4(a)(iii)": [
@@ -16005,6 +16477,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/M/J/26 Q5(a)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/26 Q5(a)(iv)": [
@@ -16029,15 +16502,18 @@ window.studyTags = {
       "formula"
     ],
     "0620/43/M/J/26 Q6(a)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/26 Q6(a)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/26 Q6(b)(i)": [
       "identification"
     ],
     "0620/43/M/J/26 Q6(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/M/J/26 Q6(c)(i)": [
@@ -16109,10 +16585,12 @@ window.studyTags = {
       "formula"
     ],
     "0620/43/O/N/16 Q2(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/16 Q2(d)(iii)": [
-      "short"
+      "balancing",
+      "equation"
     ],
     "0620/43/O/N/16 Q3(a)": [
       "calculation"
@@ -16133,6 +16611,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/O/N/16 Q3(d)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/16 Q4(a)": [
@@ -16154,6 +16633,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/O/N/16 Q4(e)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/16 Q4(f)": [
@@ -16163,6 +16643,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/O/N/16 Q4(g)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/16 Q4(g)(iii)": [
@@ -16172,6 +16653,7 @@ window.studyTags = {
       "method"
     ],
     "0620/43/O/N/16 Q5(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/16 Q5(b)(i)": [
@@ -16200,6 +16682,7 @@ window.studyTags = {
       "method"
     ],
     "0620/43/O/N/16 Q5(f)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/16 Q6(a)(i)": [
@@ -16260,6 +16743,8 @@ window.studyTags = {
       "short"
     ],
     "0620/43/O/N/17 Q3(b)": [
+      "balancing",
+      "equation",
       "explanation"
     ],
     "0620/43/O/N/17 Q3(c)(i)": [
@@ -16272,9 +16757,11 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/O/N/17 Q3(d)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/17 Q3(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/17 Q4(a)": [
@@ -16287,6 +16774,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/O/N/17 Q4(c)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/17 Q4(d)(i)": [
@@ -16296,6 +16784,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/O/N/17 Q4(e)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/17 Q4(e)(ii)": [
@@ -16342,6 +16831,7 @@ window.studyTags = {
       "readings"
     ],
     "0620/43/O/N/17 Q6(b)(iv)": [
+      "balancing",
       "equation",
       "formula"
     ],
@@ -16352,6 +16842,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/O/N/17 Q7(a)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/18 Q1(a)": [
@@ -16398,15 +16889,18 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/O/N/18 Q3(d)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/18 Q3(e)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/18 Q3(f)(i)": [
       "method"
     ],
     "0620/43/O/N/18 Q3(f)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/18 Q3(g)(i)": [
@@ -16452,6 +16946,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/O/N/18 Q6(a)(i)": [
+      "balancing",
       "equation",
       "identification"
     ],
@@ -16504,12 +16999,14 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/O/N/19 Q3(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/19 Q3(b)(iii)": [
       "explanation"
     ],
     "0620/43/O/N/19 Q3(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/19 Q3(c)(ii)": [
@@ -16519,12 +17016,14 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/O/N/19 Q3(d)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/19 Q4(a)": [
       "formula"
     ],
     "0620/43/O/N/19 Q4(b)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/19 Q4(b)(ii)": [
@@ -16540,6 +17039,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/O/N/19 Q4(e)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/19 Q4(f)(i)": [
@@ -16578,6 +17078,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/43/O/N/19 Q6(d)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/19 Q7(a)": [
@@ -16644,6 +17145,7 @@ window.studyTags = {
       "method"
     ],
     "0620/43/O/N/20 Q3(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/20 Q3(c)(i)": [
@@ -16656,12 +17158,14 @@ window.studyTags = {
       "readings"
     ],
     "0620/43/O/N/20 Q3(d)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/20 Q3(e)": [
       "calculation"
     ],
     "0620/43/O/N/20 Q4(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/20 Q4(b)(iii)": [
@@ -16693,9 +17197,11 @@ window.studyTags = {
       "observations"
     ],
     "0620/43/O/N/20 Q5(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/20 Q5(c)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/20 Q5(c)(ii)": [
@@ -16708,6 +17214,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/O/N/20 Q5(d)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/20 Q5(e)(i)": [
@@ -16773,6 +17280,7 @@ window.studyTags = {
       "readings"
     ],
     "0620/43/O/N/21 Q2(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/21 Q2(b)(iii)": [
@@ -16791,9 +17299,11 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/O/N/21 Q3(d)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/21 Q3(e)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/21 Q3(f)(i)": [
@@ -16803,6 +17313,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/O/N/21 Q3(g)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/21 Q3(h)(i)": [
@@ -16861,9 +17372,11 @@ window.studyTags = {
       "short"
     ],
     "0620/43/O/N/21 Q7(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/21 Q7(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/21 Q7(b)(iv)": [
@@ -16924,6 +17437,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/O/N/22 Q3(c)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/22 Q3(c)(iii)": [
@@ -16936,6 +17450,7 @@ window.studyTags = {
       "definition"
     ],
     "0620/43/O/N/22 Q3(e)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/22 Q3(f)": [
@@ -16951,6 +17466,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/O/N/22 Q4(c)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/22 Q4(d)": [
@@ -16963,6 +17479,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/O/N/22 Q5(a)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/22 Q5(a)(iii)": [
@@ -16984,6 +17501,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/O/N/22 Q5(e)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/22 Q6(a)(i)": [
@@ -17062,6 +17580,7 @@ window.studyTags = {
       "short"
     ],
     "0620/43/O/N/23 Q3(a)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/23 Q3(b)(i)": [
@@ -17080,6 +17599,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/O/N/23 Q3(c)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/23 Q4(a)(i)": [
@@ -17124,6 +17644,7 @@ window.studyTags = {
       "method"
     ],
     "0620/43/O/N/23 Q5(b)(iii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/23 Q5(b)(iv)": [
@@ -17207,6 +17728,7 @@ window.studyTags = {
       "readings"
     ],
     "0620/43/O/N/24 Q2(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/24 Q2(c)(i)": [
@@ -17225,6 +17747,7 @@ window.studyTags = {
       "definition"
     ],
     "0620/43/O/N/24 Q3(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/24 Q3(c)": [
@@ -17240,12 +17763,14 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/O/N/24 Q3(e)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/24 Q3(f)(i)": [
       "definition"
     ],
     "0620/43/O/N/24 Q3(f)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/24 Q4(a)(i)": [
@@ -17261,6 +17786,7 @@ window.studyTags = {
       "method"
     ],
     "0620/43/O/N/24 Q4(d)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/24 Q4(e)(i)": [
@@ -17369,6 +17895,7 @@ window.studyTags = {
       "identification"
     ],
     "0620/43/O/N/25 Q3(a)(iv)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/25 Q3(b)(i)": [
@@ -17376,6 +17903,7 @@ window.studyTags = {
       "observations"
     ],
     "0620/43/O/N/25 Q3(b)(ii)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/25 Q3(b)(iii)": [
@@ -17395,6 +17923,7 @@ window.studyTags = {
       "explanation"
     ],
     "0620/43/O/N/25 Q3(e)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/25 Q3(f)": [
@@ -17422,6 +17951,7 @@ window.studyTags = {
       "calculation"
     ],
     "0620/43/O/N/25 Q5(a)(i)": [
+      "balancing",
       "equation"
     ],
     "0620/43/O/N/25 Q5(a)(ii)": [

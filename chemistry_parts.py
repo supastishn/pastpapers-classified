@@ -85,6 +85,31 @@ NAME_EQUIPMENT = re.compile(
 )
 
 
+# A symbol equation must balance even when the instruction only says "write".
+BALANCING = re.compile(
+    r"\b(?:write|complete|give|balance|construct|deduce|include|suggest|change into|convert into) "
+    r"(?:(?:the|a|an|one|two|following|different|overall|balanced|chemical|symbol|ionic|"
+    r"and balance|at least|in your description) )*(?:half-)?equations?\b"
+    r"|(?:\binto|\band|●+|\breagent|\bgiving) (?:the |an? |one )?"
+    r"(?:(?:balanced|chemical|symbol|ionic|reaction) )*(?:half-)?equations?\b"
+    r"|(?:\breagent \.{3,} |\bionic (?:half-)?)equation \.{3,}"
+    r"|\bequations for all the reactions\b"
+)
+
+
+def requires_balancing(body):
+    body = re.split(r'\[total', body, maxsplit=1, flags=re.I)[0]
+    prompt = ' '.join(body.lower().replace('‑', '-').replace('do not write in this margin', '').split())
+    for match in BALANCING.finditer(prompt):
+        if match[0].startswith('and the ') and 'use your answer' in prompt[:match.start()]:
+            continue
+        tail = prompt[match.end():]
+        if re.match(r' for r\s*f\b|[^.]{0,100}by (?:adding|inserting) [^.]{0,35}state symbols?', tail):
+            continue
+        return True
+    return False
+
+
 def classify(body):
     prompt = re.split(r'\[total|permission to reproduce|notes for use in qualitative|periodic table of the elements', body.lower())[0]
     prompt = re.sub(r'\.{3,}|do not write in this margin', ' ', prompt)
@@ -133,6 +158,8 @@ def expand(rows, source_root, reviewed):
             if parent is None:
                 continue
             tags[ref] = reviewed.get(ref) or classify(body)
+            if requires_balancing(body):
+                tags[ref] = sorted((set(tags[ref]) - {'short'}) | {'equation', 'balancing'})
             for chapter in sorted(chapters[parent]):
                 output.append(dict(group[0], question=ref, page=page, chapter=chapter))
     return output, tags
